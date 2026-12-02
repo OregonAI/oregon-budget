@@ -3,11 +3,11 @@
   "groups": {
     "manifest": {
       "archive_unreadable": 0,
-      "changed": 2,
+      "changed": 3,
       "checked": 3,
       "fetch_failed": 0,
       "no_baseline": 0,
-      "unchanged": 1,
+      "unchanged": 0,
       "unreadable_json": 0,
       "watch_path_missing": 0
     }
@@ -22,7 +22,7 @@
       "group": "manifest",
       "had_baseline": true,
       "id": "agency-expenditures",
-      "outcome": "unchanged",
+      "outcome": "changed",
       "url": "https://data.oregon.gov/api/views/y9g9-xsxs.json"
     },
     {
@@ -42,11 +42,11 @@
   ],
   "totals": {
     "archive_unreadable": 0,
-    "changed": 2,
+    "changed": 3,
     "fetch_failed": 0,
     "no_baseline": 0,
     "total": 3,
-    "unchanged": 1,
+    "unchanged": 0,
     "unreadable_json": 0,
     "watch_path_missing": 0
   }
