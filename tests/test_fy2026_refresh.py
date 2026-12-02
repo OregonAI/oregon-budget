@@ -28,8 +28,8 @@ def test_fy2026_documents_say_the_label_was_not_published_where_the_source_omits
     Parquet below, not assumed), so its document must print the code with NO_LABEL and say
     why; agency 107's FY2025 rows all carry one, so that document must not."""
     parquet = ROOT / "data/expenditures/expenditures-2026.parquet"
-    rows, labelled = duckdb.sql(
-        f"select count(*), count(budget_class_1) from '{parquet}' where agency = '107'").fetchone()
+    [(rows, labelled)] = duckdb.sql(
+        f"select count(*), count(budget_class_1) from '{parquet}' where agency = '107'").fetchall()
     assert rows > 0 and labelled == 0
     new = (ROOT / "expenditures/expenditures-107-fy2026.md").read_text()
     old = (ROOT / "expenditures/expenditures-107-fy2025.md").read_text()
