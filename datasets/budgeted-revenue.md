@@ -37,7 +37,7 @@ mirrored_locally: false
 > **NON-AUTHORITATIVE — AI-friendly reference only.** This describes the shape of a
 > live dataset, not a snapshot of its contents, and it is not an official
 > budget document. Fetch the live data for a current answer:
-> `https://data.oregon.gov/d/mwsa-rpk9` (schema last checked 2026-07-28).
+> `https://data.oregon.gov/d/mwsa-rpk9` (schema last checked 2026-12-02).
 
 # Budgeted Revenue (2025–27 biennium)
 
@@ -53,7 +53,7 @@ This is the *budget* side of the question, and it is not mirrored: at 80 rows it
 |---|---|
 | Socrata id | `mwsa-rpk9` |
 | Endpoint | `https://data.oregon.gov/resource/mwsa-rpk9.json` |
-| Rows | 80 (measured 2026-07-28) |
+| Rows | 80 (measured 2026-12-02) |
 | Columns | 7 |
 | Mirrored in this repo | no — queried live |
 | Licence | `USGOV_WORKS` |
@@ -76,13 +76,13 @@ Types are as Socrata *declares* them. Every value is delivered as a JSON string 
 | `other_funds` | number | Other Funds |
 | `grand_total` | number | Total |
 
-### Quirks (measured, this build — 2026-07-28)
+### Quirks (measured, this build — 2026-12-02)
 
 **THE DATASET CONTAINS ITS OWN TOTALS ROW.** One of the 80 rows has `dept_no: 'Totals'` and no `dept_description`. Summing `grand_total` across all 80 rows yields **$281,553,047,958** against a true **$140,776,523,979** — exactly double the biennial budget, with no error, no null, and nothing in the response to signal it. Filter `dept_no = 'Totals'` before any aggregation. This is the single most likely way to fabricate a fiscal claim from this corpus.
 
-**Agency NAMES never match the expenditure dataset.** Zero exact string matches between the 83 agency names in expenditures and the 79 department names here. This dataset writes `Administrative Svcs, Dept of`; expenditures writes `ADMINISTRATIVE SRVCS, DEPT OF` — different case AND different abbreviations. Joining on name produces nothing; joining on a fuzzy-matched name produces something worse. Use `dept_no / 100`.
+**Agency NAMES never match the expenditure dataset.** Zero exact string matches between the 84 agency names in expenditures and the 79 department names here. This dataset writes `Administrative Svcs, Dept of`; expenditures writes `ADMINISTRATIVE SRVCS, DEPT OF` — different case AND different abbreviations. Joining on name produces nothing; joining on a fuzzy-matched name produces something worse. Use `dept_no / 100`.
 
-**This is a BIENNIUM; expenditures are FISCAL YEARS.** The 2025–27 biennium spans FY2026 and FY2027, and this dataset has no year column at all. FY2026 is not yet in the expenditure data, so for the current biennium there is nothing to compare against. Mapping biennial budget to fiscal-year actuals is an assumption that must be stated per join, never applied silently.
+**This is a BIENNIUM; expenditures are FISCAL YEARS.** The 2025–27 biennium spans FY2026 and FY2027, and this dataset has no year column at all. FY2026 is in the expenditure data and FY2027 is not, so only the first year of the current biennium has actuals to compare against. Mapping biennial budget to fiscal-year actuals is an assumption that must be stated per join, never applied silently.
 
 **Coverage does not line up in either direction.** `14600 Emergency Board` has budgeted revenue and no expenditure agency — it is a contingency fund that disburses through other agencies. Four expenditure agencies have no budgeted-revenue row: `172` Facilities Authority, `524` Chief Education Office, `628` Forest Resources Institute, and `999` Central Agency / General Fund. An unmatched key here means genuinely absent, not an error.
 

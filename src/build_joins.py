@@ -116,6 +116,8 @@ def pinned_registry_ref(path: Path = ERF_REGISTRY_PIN) -> str:
     return ref
 
 
+# The years the JOIN LAYER covers, not the years mirrored: data/expenditures/ has held FY2026
+# since 2026-12-02, and joining the 2025-27 appropriations to it is separate work.
 MIRROR_YEARS = set(range(2019, 2026))
 MAINTAINER = "@dzinck"
 DISCLAIMER = "NON-AUTHORITATIVE"

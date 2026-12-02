@@ -1,7 +1,7 @@
 {
  "corpus": "oregon-budget",
- "n_nodes": 1762,
- "n_edges": 4017,
+ "n_nodes": 1842,
+ "n_edges": 4257,
  "n_edges_external": 1214,
  "nodes": [
   {
@@ -54,6 +54,13 @@
    "path": "expenditures/expenditures-100-fy2025.md"
   },
   {
+   "id": "expenditures-100-fy2026",
+   "title": "Human Services, Dept of — FY2026 expenditures",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "expenditures/expenditures-100-fy2026.md"
+  },
+  {
    "id": "expenditures-104-fy2024",
    "title": "Public Records Advocate, Office of — FY2024 expenditures",
    "doc_type": "dataset_doc",
@@ -66,6 +73,13 @@
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "expenditures/expenditures-104-fy2025.md"
+  },
+  {
+   "id": "expenditures-104-fy2026",
+   "title": "Public Records Advocate, Office of — FY2026 expenditures",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "expenditures/expenditures-104-fy2026.md"
   },
   {
    "id": "expenditures-107-fy2019",
@@ -117,6 +131,13 @@
    "path": "expenditures/expenditures-107-fy2025.md"
   },
   {
+   "id": "expenditures-107-fy2026",
+   "title": "Administrative Srvcs, Dept of — FY2026 expenditures",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "expenditures/expenditures-107-fy2026.md"
+  },
+  {
    "id": "expenditures-108-fy2019",
    "title": "Mental Health Regulatory Agy — FY2019 expenditures",
    "doc_type": "dataset_doc",
@@ -164,6 +185,13 @@
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "expenditures/expenditures-108-fy2025.md"
+  },
+  {
+   "id": "expenditures-108-fy2026",
+   "title": "Mental Health Regulatory Agy — FY2026 expenditures",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "expenditures/expenditures-108-fy2026.md"
   },
   {
    "id": "expenditures-109-fy2019",
@@ -215,6 +243,13 @@
    "path": "expenditures/expenditures-109-fy2025.md"
   },
   {
+   "id": "expenditures-109-fy2026",
+   "title": "Aviation, Dept of — FY2026 expenditures",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "expenditures/expenditures-109-fy2026.md"
+  },
+  {
    "id": "expenditures-114-fy2019",
    "title": "Long Term Care Ombud — FY2019 expenditures",
    "doc_type": "dataset_doc",
@@ -262,6 +297,13 @@
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "expenditures/expenditures-114-fy2025.md"
+  },
+  {
+   "id": "expenditures-114-fy2026",
+   "title": "Long Term Care Ombud — FY2026 expenditures",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "expenditures/expenditures-114-fy2026.md"
   },
   {
    "id": "expenditures-115-fy2019",
@@ -313,6 +355,13 @@
    "path": "expenditures/expenditures-115-fy2025.md"
   },
   {
+   "id": "expenditures-115-fy2026",
+   "title": "Employment Relations Brd — FY2026 expenditures",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "expenditures/expenditures-115-fy2026.md"
+  },
+  {
    "id": "expenditures-119-fy2019",
    "title": "Tax Practitioners, St Brd of — FY2019 expenditures",
    "doc_type": "dataset_doc",
@@ -360,6 +409,13 @@
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "expenditures/expenditures-119-fy2025.md"
+  },
+  {
+   "id": "expenditures-119-fy2026",
+   "title": "Tax Practitioners, St Brd of — FY2026 expenditures",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "expenditures/expenditures-119-fy2026.md"
   },
   {
    "id": "expenditures-120-fy2019",
@@ -411,6 +467,13 @@
    "path": "expenditures/expenditures-120-fy2025.md"
   },
   {
+   "id": "expenditures-120-fy2026",
+   "title": "Accountancy, Oregon Brd of — FY2026 expenditures",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "expenditures/expenditures-120-fy2026.md"
+  },
+  {
    "id": "expenditures-121-fy2019",
    "title": "Governor, Office of the — FY2019 expenditures",
    "doc_type": "dataset_doc",
@@ -458,6 +521,13 @@
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "expenditures/expenditures-121-fy2025.md"
+  },
+  {
+   "id": "expenditures-121-fy2026",
+   "title": "Governor, Office of the — FY2026 expenditures",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "expenditures/expenditures-121-fy2026.md"
   },
   {
    "id": "expenditures-123-fy2019",
@@ -509,6 +579,13 @@
    "path": "expenditures/expenditures-123-fy2025.md"
   },
   {
+   "id": "expenditures-123-fy2026",
+   "title": "Business Oregon — FY2026 expenditures",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "expenditures/expenditures-123-fy2026.md"
+  },
+  {
    "id": "expenditures-124-fy2019",
    "title": "Licensed Social Workers Brd — FY2019 expenditures",
    "doc_type": "dataset_doc",
@@ -556,6 +633,13 @@
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "expenditures/expenditures-124-fy2025.md"
+  },
+  {
+   "id": "expenditures-124-fy2026",
+   "title": "Licensed Social Workers Brd — FY2026 expenditures",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "expenditures/expenditures-124-fy2026.md"
   },
   {
    "id": "expenditures-131-fy2019",
@@ -607,6 +691,13 @@
    "path": "expenditures/expenditures-131-fy2025.md"
   },
   {
+   "id": "expenditures-131-fy2026",
+   "title": "Advocacy Commissions, OR — FY2026 expenditures",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "expenditures/expenditures-131-fy2026.md"
+  },
+  {
    "id": "expenditures-137-fy2019",
    "title": "Justice, Dept of — FY2019 expenditures",
    "doc_type": "dataset_doc",
@@ -654,6 +745,13 @@
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "expenditures/expenditures-137-fy2025.md"
+  },
+  {
+   "id": "expenditures-137-fy2026",
+   "title": "Justice, Dept of — FY2026 expenditures",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "expenditures/expenditures-137-fy2026.md"
   },
   {
    "id": "expenditures-141-fy2019",
@@ -705,6 +803,13 @@
    "path": "expenditures/expenditures-141-fy2025.md"
   },
   {
+   "id": "expenditures-141-fy2026",
+   "title": "Lands, Dept of St — FY2026 expenditures",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "expenditures/expenditures-141-fy2026.md"
+  },
+  {
    "id": "expenditures-142-fy2019",
    "title": "Legislative Counsel Office — FY2019 expenditures",
    "doc_type": "dataset_doc",
@@ -752,6 +857,13 @@
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "expenditures/expenditures-142-fy2025.md"
+  },
+  {
+   "id": "expenditures-142-fy2026",
+   "title": "Legislative Counsel Office — FY2026 expenditures",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "expenditures/expenditures-142-fy2026.md"
   },
   {
    "id": "expenditures-143-fy2019",
@@ -803,6 +915,13 @@
    "path": "expenditures/expenditures-143-fy2025.md"
   },
   {
+   "id": "expenditures-143-fy2026",
+   "title": "Legislative Pol & Research Cmte — FY2026 expenditures",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "expenditures/expenditures-143-fy2026.md"
+  },
+  {
    "id": "expenditures-144-fy2019",
    "title": "Legislative Rev Office — FY2019 expenditures",
    "doc_type": "dataset_doc",
@@ -850,6 +969,13 @@
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "expenditures/expenditures-144-fy2025.md"
+  },
+  {
+   "id": "expenditures-144-fy2026",
+   "title": "Legislative Rev Office — FY2026 expenditures",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "expenditures/expenditures-144-fy2026.md"
   },
   {
    "id": "expenditures-145-fy2019",
@@ -901,6 +1027,13 @@
    "path": "expenditures/expenditures-145-fy2025.md"
   },
   {
+   "id": "expenditures-145-fy2026",
+   "title": "Legislative Fiscal Officer — FY2026 expenditures",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "expenditures/expenditures-145-fy2026.md"
+  },
+  {
    "id": "expenditures-150-fy2019",
    "title": "Revenue, Dept of — FY2019 expenditures",
    "doc_type": "dataset_doc",
@@ -948,6 +1081,13 @@
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "expenditures/expenditures-150-fy2025.md"
+  },
+  {
+   "id": "expenditures-150-fy2026",
+   "title": "Revenue, Dept of — FY2026 expenditures",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "expenditures/expenditures-150-fy2026.md"
   },
   {
    "id": "expenditures-155-fy2019",
@@ -999,6 +1139,13 @@
    "path": "expenditures/expenditures-155-fy2025.md"
   },
   {
+   "id": "expenditures-155-fy2026",
+   "title": "Legislative Assembly — FY2026 expenditures",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "expenditures/expenditures-155-fy2026.md"
+  },
+  {
    "id": "expenditures-156-fy2019",
    "title": "Legislative Admin Cmte — FY2019 expenditures",
    "doc_type": "dataset_doc",
@@ -1046,6 +1193,13 @@
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "expenditures/expenditures-156-fy2025.md"
+  },
+  {
+   "id": "expenditures-156-fy2026",
+   "title": "Legislative Admin Cmte — FY2026 expenditures",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "expenditures/expenditures-156-fy2026.md"
   },
   {
    "id": "expenditures-165-fy2019",
@@ -1097,6 +1251,13 @@
    "path": "expenditures/expenditures-165-fy2025.md"
   },
   {
+   "id": "expenditures-165-fy2026",
+   "title": "Secretary of State — FY2026 expenditures",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "expenditures/expenditures-165-fy2026.md"
+  },
+  {
    "id": "expenditures-170-fy2019",
    "title": "Treasury, Oregon St — FY2019 expenditures",
    "doc_type": "dataset_doc",
@@ -1144,6 +1305,13 @@
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "expenditures/expenditures-170-fy2025.md"
+  },
+  {
+   "id": "expenditures-170-fy2026",
+   "title": "Treasury, Oregon St — FY2026 expenditures",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "expenditures/expenditures-170-fy2026.md"
   },
   {
    "id": "expenditures-172-fy2019",
@@ -1195,6 +1363,13 @@
    "path": "expenditures/expenditures-172-fy2025.md"
   },
   {
+   "id": "expenditures-172-fy2026",
+   "title": "Facilites Auth, Oregon — FY2026 expenditures",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "expenditures/expenditures-172-fy2026.md"
+  },
+  {
    "id": "expenditures-175-fy2019",
    "title": "Judicial Fitness & Disability — FY2019 expenditures",
    "doc_type": "dataset_doc",
@@ -1242,6 +1417,13 @@
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "expenditures/expenditures-175-fy2025.md"
+  },
+  {
+   "id": "expenditures-175-fy2026",
+   "title": "Judicial Fitness & Disability — FY2026 expenditures",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "expenditures/expenditures-175-fy2026.md"
   },
   {
    "id": "expenditures-196-fy2019",
@@ -1293,6 +1475,13 @@
    "path": "expenditures/expenditures-196-fy2025.md"
   },
   {
+   "id": "expenditures-196-fy2026",
+   "title": "Dist Attorneys/Deputies — FY2026 expenditures",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "expenditures/expenditures-196-fy2026.md"
+  },
+  {
    "id": "expenditures-198-fy2019",
    "title": "Judicial Dept — FY2019 expenditures",
    "doc_type": "dataset_doc",
@@ -1340,6 +1529,13 @@
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "expenditures/expenditures-198-fy2025.md"
+  },
+  {
+   "id": "expenditures-198-fy2026",
+   "title": "Judicial Dept — FY2026 expenditures",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "expenditures/expenditures-198-fy2026.md"
   },
   {
    "id": "expenditures-199-fy2019",
@@ -1391,6 +1587,13 @@
    "path": "expenditures/expenditures-199-fy2025.md"
   },
   {
+   "id": "expenditures-199-fy2026",
+   "title": "Government Ethics Cmsn — FY2026 expenditures",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "expenditures/expenditures-199-fy2026.md"
+  },
+  {
    "id": "expenditures-213-fy2019",
    "title": "Criminal Justice Cmsn — FY2019 expenditures",
    "doc_type": "dataset_doc",
@@ -1438,6 +1641,13 @@
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "expenditures/expenditures-213-fy2025.md"
+  },
+  {
+   "id": "expenditures-213-fy2026",
+   "title": "Criminal Justice Cmsn — FY2026 expenditures",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "expenditures/expenditures-213-fy2026.md"
   },
   {
    "id": "expenditures-248-fy2019",
@@ -1489,6 +1699,13 @@
    "path": "expenditures/expenditures-248-fy2025.md"
   },
   {
+   "id": "expenditures-248-fy2026",
+   "title": "Military, Dept of — FY2026 expenditures",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "expenditures/expenditures-248-fy2026.md"
+  },
+  {
    "id": "expenditures-250-fy2019",
    "title": "Marine Board — FY2019 expenditures",
    "doc_type": "dataset_doc",
@@ -1536,6 +1753,13 @@
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "expenditures/expenditures-250-fy2025.md"
+  },
+  {
+   "id": "expenditures-250-fy2026",
+   "title": "Marine Board — FY2026 expenditures",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "expenditures/expenditures-250-fy2026.md"
   },
   {
    "id": "expenditures-255-fy2019",
@@ -1587,6 +1811,13 @@
    "path": "expenditures/expenditures-255-fy2025.md"
   },
   {
+   "id": "expenditures-255-fy2026",
+   "title": "Parole/Post Prison Supv, Brd — FY2026 expenditures",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "expenditures/expenditures-255-fy2026.md"
+  },
+  {
    "id": "expenditures-257-fy2019",
    "title": "Police, Oregon State — FY2019 expenditures",
    "doc_type": "dataset_doc",
@@ -1636,6 +1867,13 @@
    "path": "expenditures/expenditures-257-fy2025.md"
   },
   {
+   "id": "expenditures-257-fy2026",
+   "title": "Police, Oregon State — FY2026 expenditures",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "expenditures/expenditures-257-fy2026.md"
+  },
+  {
    "id": "expenditures-258-fy2023",
    "title": "Emergency Management, Dept of — FY2023 expenditures",
    "doc_type": "dataset_doc",
@@ -1655,6 +1893,13 @@
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "expenditures/expenditures-258-fy2025.md"
+  },
+  {
+   "id": "expenditures-258-fy2026",
+   "title": "Emergency Management, Dept of — FY2026 expenditures",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "expenditures/expenditures-258-fy2026.md"
   },
   {
    "id": "expenditures-259-fy2019",
@@ -1706,6 +1951,13 @@
    "path": "expenditures/expenditures-259-fy2025.md"
   },
   {
+   "id": "expenditures-259-fy2026",
+   "title": "Public Safety Standards & Trng — FY2026 expenditures",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "expenditures/expenditures-259-fy2026.md"
+  },
+  {
    "id": "expenditures-260-fy2024",
    "title": "State Fire Marshal, Dept of — FY2024 expenditures",
    "doc_type": "dataset_doc",
@@ -1718,6 +1970,13 @@
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "expenditures/expenditures-260-fy2025.md"
+  },
+  {
+   "id": "expenditures-260-fy2026",
+   "title": "State Fire Marshal, Dept of — FY2026 expenditures",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "expenditures/expenditures-260-fy2026.md"
   },
   {
    "id": "expenditures-274-fy2019",
@@ -1769,6 +2028,13 @@
    "path": "expenditures/expenditures-274-fy2025.md"
   },
   {
+   "id": "expenditures-274-fy2026",
+   "title": "Veterans Affairs, Dept of — FY2026 expenditures",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "expenditures/expenditures-274-fy2026.md"
+  },
+  {
    "id": "expenditures-291-fy2019",
    "title": "Corrections, Dept of — FY2019 expenditures",
    "doc_type": "dataset_doc",
@@ -1816,6 +2082,13 @@
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "expenditures/expenditures-291-fy2025.md"
+  },
+  {
+   "id": "expenditures-291-fy2026",
+   "title": "Corrections, Dept of — FY2026 expenditures",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "expenditures/expenditures-291-fy2026.md"
   },
   {
    "id": "expenditures-330-fy2019",
@@ -1867,6 +2140,13 @@
    "path": "expenditures/expenditures-330-fy2025.md"
   },
   {
+   "id": "expenditures-330-fy2026",
+   "title": "Energy, Dept of — FY2026 expenditures",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "expenditures/expenditures-330-fy2026.md"
+  },
+  {
    "id": "expenditures-340-fy2019",
    "title": "Envi Quality, Dept — FY2019 expenditures",
    "doc_type": "dataset_doc",
@@ -1914,6 +2194,13 @@
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "expenditures/expenditures-340-fy2025.md"
+  },
+  {
+   "id": "expenditures-340-fy2026",
+   "title": "Envi Quality, Dept — FY2026 expenditures",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "expenditures/expenditures-340-fy2026.md"
   },
   {
    "id": "expenditures-350-fy2019",
@@ -1965,6 +2252,13 @@
    "path": "expenditures/expenditures-350-fy2025.md"
   },
   {
+   "id": "expenditures-350-fy2026",
+   "title": "Columbia River Gorge Cmsn — FY2026 expenditures",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "expenditures/expenditures-350-fy2026.md"
+  },
+  {
    "id": "expenditures-399-fy2019",
    "title": "Psychiatric Security Rev Brd — FY2019 expenditures",
    "doc_type": "dataset_doc",
@@ -2012,6 +2306,13 @@
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "expenditures/expenditures-399-fy2025.md"
+  },
+  {
+   "id": "expenditures-399-fy2026",
+   "title": "Psychiatric Security Rev Brd — FY2026 expenditures",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "expenditures/expenditures-399-fy2026.md"
   },
   {
    "id": "expenditures-404-fy2019",
@@ -2063,6 +2364,13 @@
    "path": "expenditures/expenditures-404-fy2025.md"
   },
   {
+   "id": "expenditures-404-fy2026",
+   "title": "Public Defense Services — FY2026 expenditures",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "expenditures/expenditures-404-fy2026.md"
+  },
+  {
    "id": "expenditures-415-fy2019",
    "title": "Youth Authority, OR — FY2019 expenditures",
    "doc_type": "dataset_doc",
@@ -2110,6 +2418,13 @@
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "expenditures/expenditures-415-fy2025.md"
+  },
+  {
+   "id": "expenditures-415-fy2026",
+   "title": "Youth Authority, OR — FY2026 expenditures",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "expenditures/expenditures-415-fy2026.md"
   },
   {
    "id": "expenditures-425-fy2019",
@@ -2161,6 +2476,13 @@
    "path": "expenditures/expenditures-425-fy2025.md"
   },
   {
+   "id": "expenditures-425-fy2026",
+   "title": "Indian Services Cmsn — FY2026 expenditures",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "expenditures/expenditures-425-fy2026.md"
+  },
+  {
    "id": "expenditures-440-fy2019",
    "title": "Consumer & Bus Srvcs, Dept — FY2019 expenditures",
    "doc_type": "dataset_doc",
@@ -2208,6 +2530,13 @@
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "expenditures/expenditures-440-fy2025.md"
+  },
+  {
+   "id": "expenditures-440-fy2026",
+   "title": "Consumer & Bus Srvcs, Dept — FY2026 expenditures",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "expenditures/expenditures-440-fy2026.md"
   },
   {
    "id": "expenditures-443-fy2019",
@@ -2259,6 +2588,13 @@
    "path": "expenditures/expenditures-443-fy2025.md"
   },
   {
+   "id": "expenditures-443-fy2026",
+   "title": "Oregon Health Authority — FY2026 expenditures",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "expenditures/expenditures-443-fy2026.md"
+  },
+  {
    "id": "expenditures-459-fy2019",
    "title": "Public Emps Retirement Sys — FY2019 expenditures",
    "doc_type": "dataset_doc",
@@ -2308,6 +2644,13 @@
    "path": "expenditures/expenditures-459-fy2025.md"
   },
   {
+   "id": "expenditures-459-fy2026",
+   "title": "Public Emps Retirement Sys — FY2026 expenditures",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "expenditures/expenditures-459-fy2026.md"
+  },
+  {
    "id": "expenditures-471-fy2019",
    "title": "Employment Dept — FY2019 expenditures",
    "doc_type": "dataset_doc",
@@ -2355,6 +2698,13 @@
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "expenditures/expenditures-471-fy2025.md"
+  },
+  {
+   "id": "expenditures-471-fy2026",
+   "title": "Employment Dept — FY2026 expenditures",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "expenditures/expenditures-471-fy2026.md"
   },
   {
    "id": "expenditures-524-fy2019",
@@ -2420,6 +2770,13 @@
    "path": "expenditures/expenditures-525-fy2025.md"
   },
   {
+   "id": "expenditures-525-fy2026",
+   "title": "Hi-Ed Coord Cmsn — FY2026 expenditures",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "expenditures/expenditures-525-fy2026.md"
+  },
+  {
    "id": "expenditures-543-fy2019",
    "title": "Library, Oregon St — FY2019 expenditures",
    "doc_type": "dataset_doc",
@@ -2467,6 +2824,13 @@
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "expenditures/expenditures-543-fy2025.md"
+  },
+  {
+   "id": "expenditures-543-fy2026",
+   "title": "Library, Oregon St — FY2026 expenditures",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "expenditures/expenditures-543-fy2026.md"
   },
   {
    "id": "expenditures-581-fy2019",
@@ -2518,6 +2882,13 @@
    "path": "expenditures/expenditures-581-fy2025.md"
   },
   {
+   "id": "expenditures-581-fy2026",
+   "title": "Education, Dept of — FY2026 expenditures",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "expenditures/expenditures-581-fy2026.md"
+  },
+  {
    "id": "expenditures-584-fy2019",
    "title": "Teacher Standards & Practices — FY2019 expenditures",
    "doc_type": "dataset_doc",
@@ -2565,6 +2936,13 @@
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "expenditures/expenditures-584-fy2025.md"
+  },
+  {
+   "id": "expenditures-584-fy2026",
+   "title": "Teacher Standards & Practices — FY2026 expenditures",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "expenditures/expenditures-584-fy2026.md"
   },
   {
    "id": "expenditures-585-fy2019",
@@ -2616,6 +2994,13 @@
    "path": "expenditures/expenditures-585-fy2025.md"
   },
   {
+   "id": "expenditures-585-fy2026",
+   "title": "Blind, Cmsn for the — FY2026 expenditures",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "expenditures/expenditures-585-fy2026.md"
+  },
+  {
    "id": "expenditures-588-fy2024",
    "title": "Early Learning & Care, Dept of — FY2024 expenditures",
    "doc_type": "dataset_doc",
@@ -2628,6 +3013,13 @@
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "expenditures/expenditures-588-fy2025.md"
+  },
+  {
+   "id": "expenditures-588-fy2026",
+   "title": "Early Learning & Care, Dept of — FY2026 expenditures",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "expenditures/expenditures-588-fy2026.md"
   },
   {
    "id": "expenditures-603-fy2019",
@@ -2679,6 +3071,13 @@
    "path": "expenditures/expenditures-603-fy2025.md"
   },
   {
+   "id": "expenditures-603-fy2026",
+   "title": "Agriculture, Dept of — FY2026 expenditures",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "expenditures/expenditures-603-fy2026.md"
+  },
+  {
    "id": "expenditures-628-fy2019",
    "title": "Forest Resources Inst, OR — FY2019 expenditures",
    "doc_type": "dataset_doc",
@@ -2726,6 +3125,13 @@
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "expenditures/expenditures-628-fy2025.md"
+  },
+  {
+   "id": "expenditures-628-fy2026",
+   "title": "Forest Resources Inst, OR — FY2026 expenditures",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "expenditures/expenditures-628-fy2026.md"
   },
   {
    "id": "expenditures-629-fy2019",
@@ -2777,6 +3183,13 @@
    "path": "expenditures/expenditures-629-fy2025.md"
   },
   {
+   "id": "expenditures-629-fy2026",
+   "title": "Forestry, Dept of — FY2026 expenditures",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "expenditures/expenditures-629-fy2026.md"
+  },
+  {
    "id": "expenditures-632-fy2019",
    "title": "Geology & Mineral Ind, Dept of — FY2019 expenditures",
    "doc_type": "dataset_doc",
@@ -2824,6 +3237,13 @@
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "expenditures/expenditures-632-fy2025.md"
+  },
+  {
+   "id": "expenditures-632-fy2026",
+   "title": "Geology & Mineral Ind, Dept of — FY2026 expenditures",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "expenditures/expenditures-632-fy2026.md"
   },
   {
    "id": "expenditures-634-fy2019",
@@ -2875,6 +3295,13 @@
    "path": "expenditures/expenditures-634-fy2025.md"
   },
   {
+   "id": "expenditures-634-fy2026",
+   "title": "Parks & Recreation, Dept of — FY2026 expenditures",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "expenditures/expenditures-634-fy2026.md"
+  },
+  {
    "id": "expenditures-635-fy2019",
    "title": "Fish & Wildlife, Dept of — FY2019 expenditures",
    "doc_type": "dataset_doc",
@@ -2922,6 +3349,13 @@
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "expenditures/expenditures-635-fy2025.md"
+  },
+  {
+   "id": "expenditures-635-fy2026",
+   "title": "Fish & Wildlife, Dept of — FY2026 expenditures",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "expenditures/expenditures-635-fy2026.md"
   },
   {
    "id": "expenditures-660-fy2019",
@@ -2973,6 +3407,13 @@
    "path": "expenditures/expenditures-660-fy2025.md"
   },
   {
+   "id": "expenditures-660-fy2026",
+   "title": "Land Conserv & Dev, Dept of — FY2026 expenditures",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "expenditures/expenditures-660-fy2026.md"
+  },
+  {
    "id": "expenditures-662-fy2019",
    "title": "Land Use Brd of Appeals — FY2019 expenditures",
    "doc_type": "dataset_doc",
@@ -3020,6 +3461,13 @@
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "expenditures/expenditures-662-fy2025.md"
+  },
+  {
+   "id": "expenditures-662-fy2026",
+   "title": "Land Use Brd of Appeals — FY2026 expenditures",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "expenditures/expenditures-662-fy2026.md"
   },
   {
    "id": "expenditures-690-fy2019",
@@ -3071,6 +3519,13 @@
    "path": "expenditures/expenditures-690-fy2025.md"
   },
   {
+   "id": "expenditures-690-fy2026",
+   "title": "Water Resources, Dept of — FY2026 expenditures",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "expenditures/expenditures-690-fy2026.md"
+  },
+  {
    "id": "expenditures-691-fy2019",
    "title": "Watershed Enh Brd — FY2019 expenditures",
    "doc_type": "dataset_doc",
@@ -3118,6 +3573,13 @@
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "expenditures/expenditures-691-fy2025.md"
+  },
+  {
+   "id": "expenditures-691-fy2026",
+   "title": "Watershed Enh Brd — FY2026 expenditures",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "expenditures/expenditures-691-fy2026.md"
   },
   {
    "id": "expenditures-730-fy2019",
@@ -3169,6 +3631,13 @@
    "path": "expenditures/expenditures-730-fy2025.md"
   },
   {
+   "id": "expenditures-730-fy2026",
+   "title": "Transportation, Dept of — FY2026 expenditures",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "expenditures/expenditures-730-fy2026.md"
+  },
+  {
    "id": "expenditures-811-fy2019",
    "title": "Chiropractic Exam, Brd of — FY2019 expenditures",
    "doc_type": "dataset_doc",
@@ -3216,6 +3685,13 @@
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "expenditures/expenditures-811-fy2025.md"
+  },
+  {
+   "id": "expenditures-811-fy2026",
+   "title": "Chiropractic Exam, Brd of — FY2026 expenditures",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "expenditures/expenditures-811-fy2026.md"
   },
   {
    "id": "expenditures-833-fy2019",
@@ -3267,6 +3743,13 @@
    "path": "expenditures/expenditures-833-fy2025.md"
   },
   {
+   "id": "expenditures-833-fy2026",
+   "title": "Health Related Licensing Brds — FY2026 expenditures",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "expenditures/expenditures-833-fy2026.md"
+  },
+  {
    "id": "expenditures-834-fy2019",
    "title": "Dentistry, Brd of — FY2019 expenditures",
    "doc_type": "dataset_doc",
@@ -3314,6 +3797,13 @@
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "expenditures/expenditures-834-fy2025.md"
+  },
+  {
+   "id": "expenditures-834-fy2026",
+   "title": "Dentistry, Brd of — FY2026 expenditures",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "expenditures/expenditures-834-fy2026.md"
   },
   {
    "id": "expenditures-839-fy2019",
@@ -3365,6 +3855,13 @@
    "path": "expenditures/expenditures-839-fy2025.md"
   },
   {
+   "id": "expenditures-839-fy2026",
+   "title": "Labor & Ind, Bureau of — FY2026 expenditures",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "expenditures/expenditures-839-fy2026.md"
+  },
+  {
    "id": "expenditures-845-fy2019",
    "title": "Liquor Control Cmsn — FY2019 expenditures",
    "doc_type": "dataset_doc",
@@ -3412,6 +3909,13 @@
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "expenditures/expenditures-845-fy2025.md"
+  },
+  {
+   "id": "expenditures-845-fy2026",
+   "title": "Liquor & Cannabis Com, OR — FY2026 expenditures",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "expenditures/expenditures-845-fy2026.md"
   },
   {
    "id": "expenditures-847-fy2019",
@@ -3463,6 +3967,13 @@
    "path": "expenditures/expenditures-847-fy2025.md"
   },
   {
+   "id": "expenditures-847-fy2026",
+   "title": "Medical Brd, OR — FY2026 expenditures",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "expenditures/expenditures-847-fy2026.md"
+  },
+  {
    "id": "expenditures-851-fy2019",
    "title": "Nursing, Brd of — FY2019 expenditures",
    "doc_type": "dataset_doc",
@@ -3510,6 +4021,13 @@
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "expenditures/expenditures-851-fy2025.md"
+  },
+  {
+   "id": "expenditures-851-fy2026",
+   "title": "Nursing, Brd of — FY2026 expenditures",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "expenditures/expenditures-851-fy2026.md"
   },
   {
    "id": "expenditures-855-fy2019",
@@ -3561,6 +4079,13 @@
    "path": "expenditures/expenditures-855-fy2025.md"
   },
   {
+   "id": "expenditures-855-fy2026",
+   "title": "Pharmacy, Oregon Brd of — FY2026 expenditures",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "expenditures/expenditures-855-fy2026.md"
+  },
+  {
    "id": "expenditures-860-fy2019",
    "title": "Public Utility Cmsn — FY2019 expenditures",
    "doc_type": "dataset_doc",
@@ -3608,6 +4133,13 @@
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "expenditures/expenditures-860-fy2025.md"
+  },
+  {
+   "id": "expenditures-860-fy2026",
+   "title": "Public Utility Cmsn — FY2026 expenditures",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "expenditures/expenditures-860-fy2026.md"
   },
   {
    "id": "expenditures-862-fy2019",
@@ -3659,6 +4191,13 @@
    "path": "expenditures/expenditures-862-fy2025.md"
   },
   {
+   "id": "expenditures-862-fy2026",
+   "title": "Racing Cmsn — FY2026 expenditures",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "expenditures/expenditures-862-fy2026.md"
+  },
+  {
    "id": "expenditures-914-fy2019",
    "title": "Housing & Comm Srvcs, Dept of — FY2019 expenditures",
    "doc_type": "dataset_doc",
@@ -3706,6 +4245,13 @@
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "expenditures/expenditures-914-fy2025.md"
+  },
+  {
+   "id": "expenditures-914-fy2026",
+   "title": "Housing & Comm Srvcs, Dept of — FY2026 expenditures",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "expenditures/expenditures-914-fy2026.md"
   },
   {
    "id": "expenditures-915-fy2019",
@@ -3757,6 +4303,13 @@
    "path": "expenditures/expenditures-915-fy2025.md"
   },
   {
+   "id": "expenditures-915-fy2026",
+   "title": "Construction Ctr Brd — FY2026 expenditures",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "expenditures/expenditures-915-fy2026.md"
+  },
+  {
    "id": "expenditures-919-fy2019",
    "title": "Real Estate Agy — FY2019 expenditures",
    "doc_type": "dataset_doc",
@@ -3804,6 +4357,13 @@
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "expenditures/expenditures-919-fy2025.md"
+  },
+  {
+   "id": "expenditures-919-fy2026",
+   "title": "Real Estate Agy — FY2026 expenditures",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "expenditures/expenditures-919-fy2026.md"
   },
   {
    "id": "expenditures-999-fy2019",
@@ -12433,6 +12993,21 @@
   {
    "from": "expenditures-100-fy2025",
    "type": "related",
+   "to": "expenditures-100-fy2026"
+  },
+  {
+   "from": "expenditures-100-fy2025",
+   "type": "related",
+   "to": "agency-expenditures"
+  },
+  {
+   "from": "expenditures-100-fy2026",
+   "type": "related",
+   "to": "expenditures-100-fy2025"
+  },
+  {
+   "from": "expenditures-100-fy2026",
+   "type": "related",
    "to": "agency-expenditures"
   },
   {
@@ -12452,6 +13027,21 @@
   },
   {
    "from": "expenditures-104-fy2025",
+   "type": "related",
+   "to": "expenditures-104-fy2026"
+  },
+  {
+   "from": "expenditures-104-fy2025",
+   "type": "related",
+   "to": "agency-expenditures"
+  },
+  {
+   "from": "expenditures-104-fy2026",
+   "type": "related",
+   "to": "expenditures-104-fy2025"
+  },
+  {
+   "from": "expenditures-104-fy2026",
    "type": "related",
    "to": "agency-expenditures"
   },
@@ -12548,6 +13138,21 @@
   {
    "from": "expenditures-107-fy2025",
    "type": "related",
+   "to": "expenditures-107-fy2026"
+  },
+  {
+   "from": "expenditures-107-fy2025",
+   "type": "related",
+   "to": "agency-expenditures"
+  },
+  {
+   "from": "expenditures-107-fy2026",
+   "type": "related",
+   "to": "expenditures-107-fy2025"
+  },
+  {
+   "from": "expenditures-107-fy2026",
+   "type": "related",
    "to": "agency-expenditures"
   },
   {
@@ -12642,6 +13247,21 @@
   },
   {
    "from": "expenditures-108-fy2025",
+   "type": "related",
+   "to": "expenditures-108-fy2026"
+  },
+  {
+   "from": "expenditures-108-fy2025",
+   "type": "related",
+   "to": "agency-expenditures"
+  },
+  {
+   "from": "expenditures-108-fy2026",
+   "type": "related",
+   "to": "expenditures-108-fy2025"
+  },
+  {
+   "from": "expenditures-108-fy2026",
    "type": "related",
    "to": "agency-expenditures"
   },
@@ -12738,6 +13358,21 @@
   {
    "from": "expenditures-109-fy2025",
    "type": "related",
+   "to": "expenditures-109-fy2026"
+  },
+  {
+   "from": "expenditures-109-fy2025",
+   "type": "related",
+   "to": "agency-expenditures"
+  },
+  {
+   "from": "expenditures-109-fy2026",
+   "type": "related",
+   "to": "expenditures-109-fy2025"
+  },
+  {
+   "from": "expenditures-109-fy2026",
+   "type": "related",
    "to": "agency-expenditures"
   },
   {
@@ -12832,6 +13467,21 @@
   },
   {
    "from": "expenditures-114-fy2025",
+   "type": "related",
+   "to": "expenditures-114-fy2026"
+  },
+  {
+   "from": "expenditures-114-fy2025",
+   "type": "related",
+   "to": "agency-expenditures"
+  },
+  {
+   "from": "expenditures-114-fy2026",
+   "type": "related",
+   "to": "expenditures-114-fy2025"
+  },
+  {
+   "from": "expenditures-114-fy2026",
    "type": "related",
    "to": "agency-expenditures"
   },
@@ -12928,6 +13578,21 @@
   {
    "from": "expenditures-115-fy2025",
    "type": "related",
+   "to": "expenditures-115-fy2026"
+  },
+  {
+   "from": "expenditures-115-fy2025",
+   "type": "related",
+   "to": "agency-expenditures"
+  },
+  {
+   "from": "expenditures-115-fy2026",
+   "type": "related",
+   "to": "expenditures-115-fy2025"
+  },
+  {
+   "from": "expenditures-115-fy2026",
+   "type": "related",
    "to": "agency-expenditures"
   },
   {
@@ -13022,6 +13687,21 @@
   },
   {
    "from": "expenditures-119-fy2025",
+   "type": "related",
+   "to": "expenditures-119-fy2026"
+  },
+  {
+   "from": "expenditures-119-fy2025",
+   "type": "related",
+   "to": "agency-expenditures"
+  },
+  {
+   "from": "expenditures-119-fy2026",
+   "type": "related",
+   "to": "expenditures-119-fy2025"
+  },
+  {
+   "from": "expenditures-119-fy2026",
    "type": "related",
    "to": "agency-expenditures"
   },
@@ -13118,6 +13798,21 @@
   {
    "from": "expenditures-120-fy2025",
    "type": "related",
+   "to": "expenditures-120-fy2026"
+  },
+  {
+   "from": "expenditures-120-fy2025",
+   "type": "related",
+   "to": "agency-expenditures"
+  },
+  {
+   "from": "expenditures-120-fy2026",
+   "type": "related",
+   "to": "expenditures-120-fy2025"
+  },
+  {
+   "from": "expenditures-120-fy2026",
+   "type": "related",
    "to": "agency-expenditures"
   },
   {
@@ -13212,6 +13907,21 @@
   },
   {
    "from": "expenditures-121-fy2025",
+   "type": "related",
+   "to": "expenditures-121-fy2026"
+  },
+  {
+   "from": "expenditures-121-fy2025",
+   "type": "related",
+   "to": "agency-expenditures"
+  },
+  {
+   "from": "expenditures-121-fy2026",
+   "type": "related",
+   "to": "expenditures-121-fy2025"
+  },
+  {
+   "from": "expenditures-121-fy2026",
    "type": "related",
    "to": "agency-expenditures"
   },
@@ -13308,6 +14018,21 @@
   {
    "from": "expenditures-123-fy2025",
    "type": "related",
+   "to": "expenditures-123-fy2026"
+  },
+  {
+   "from": "expenditures-123-fy2025",
+   "type": "related",
+   "to": "agency-expenditures"
+  },
+  {
+   "from": "expenditures-123-fy2026",
+   "type": "related",
+   "to": "expenditures-123-fy2025"
+  },
+  {
+   "from": "expenditures-123-fy2026",
+   "type": "related",
    "to": "agency-expenditures"
   },
   {
@@ -13402,6 +14127,21 @@
   },
   {
    "from": "expenditures-124-fy2025",
+   "type": "related",
+   "to": "expenditures-124-fy2026"
+  },
+  {
+   "from": "expenditures-124-fy2025",
+   "type": "related",
+   "to": "agency-expenditures"
+  },
+  {
+   "from": "expenditures-124-fy2026",
+   "type": "related",
+   "to": "expenditures-124-fy2025"
+  },
+  {
+   "from": "expenditures-124-fy2026",
    "type": "related",
    "to": "agency-expenditures"
   },
@@ -13498,6 +14238,21 @@
   {
    "from": "expenditures-131-fy2025",
    "type": "related",
+   "to": "expenditures-131-fy2026"
+  },
+  {
+   "from": "expenditures-131-fy2025",
+   "type": "related",
+   "to": "agency-expenditures"
+  },
+  {
+   "from": "expenditures-131-fy2026",
+   "type": "related",
+   "to": "expenditures-131-fy2025"
+  },
+  {
+   "from": "expenditures-131-fy2026",
+   "type": "related",
    "to": "agency-expenditures"
   },
   {
@@ -13592,6 +14347,21 @@
   },
   {
    "from": "expenditures-137-fy2025",
+   "type": "related",
+   "to": "expenditures-137-fy2026"
+  },
+  {
+   "from": "expenditures-137-fy2025",
+   "type": "related",
+   "to": "agency-expenditures"
+  },
+  {
+   "from": "expenditures-137-fy2026",
+   "type": "related",
+   "to": "expenditures-137-fy2025"
+  },
+  {
+   "from": "expenditures-137-fy2026",
    "type": "related",
    "to": "agency-expenditures"
   },
@@ -13688,6 +14458,21 @@
   {
    "from": "expenditures-141-fy2025",
    "type": "related",
+   "to": "expenditures-141-fy2026"
+  },
+  {
+   "from": "expenditures-141-fy2025",
+   "type": "related",
+   "to": "agency-expenditures"
+  },
+  {
+   "from": "expenditures-141-fy2026",
+   "type": "related",
+   "to": "expenditures-141-fy2025"
+  },
+  {
+   "from": "expenditures-141-fy2026",
+   "type": "related",
    "to": "agency-expenditures"
   },
   {
@@ -13782,6 +14567,21 @@
   },
   {
    "from": "expenditures-142-fy2025",
+   "type": "related",
+   "to": "expenditures-142-fy2026"
+  },
+  {
+   "from": "expenditures-142-fy2025",
+   "type": "related",
+   "to": "agency-expenditures"
+  },
+  {
+   "from": "expenditures-142-fy2026",
+   "type": "related",
+   "to": "expenditures-142-fy2025"
+  },
+  {
+   "from": "expenditures-142-fy2026",
    "type": "related",
    "to": "agency-expenditures"
   },
@@ -13878,6 +14678,21 @@
   {
    "from": "expenditures-143-fy2025",
    "type": "related",
+   "to": "expenditures-143-fy2026"
+  },
+  {
+   "from": "expenditures-143-fy2025",
+   "type": "related",
+   "to": "agency-expenditures"
+  },
+  {
+   "from": "expenditures-143-fy2026",
+   "type": "related",
+   "to": "expenditures-143-fy2025"
+  },
+  {
+   "from": "expenditures-143-fy2026",
+   "type": "related",
    "to": "agency-expenditures"
   },
   {
@@ -13972,6 +14787,21 @@
   },
   {
    "from": "expenditures-144-fy2025",
+   "type": "related",
+   "to": "expenditures-144-fy2026"
+  },
+  {
+   "from": "expenditures-144-fy2025",
+   "type": "related",
+   "to": "agency-expenditures"
+  },
+  {
+   "from": "expenditures-144-fy2026",
+   "type": "related",
+   "to": "expenditures-144-fy2025"
+  },
+  {
+   "from": "expenditures-144-fy2026",
    "type": "related",
    "to": "agency-expenditures"
   },
@@ -14068,6 +14898,21 @@
   {
    "from": "expenditures-145-fy2025",
    "type": "related",
+   "to": "expenditures-145-fy2026"
+  },
+  {
+   "from": "expenditures-145-fy2025",
+   "type": "related",
+   "to": "agency-expenditures"
+  },
+  {
+   "from": "expenditures-145-fy2026",
+   "type": "related",
+   "to": "expenditures-145-fy2025"
+  },
+  {
+   "from": "expenditures-145-fy2026",
+   "type": "related",
    "to": "agency-expenditures"
   },
   {
@@ -14162,6 +15007,21 @@
   },
   {
    "from": "expenditures-150-fy2025",
+   "type": "related",
+   "to": "expenditures-150-fy2026"
+  },
+  {
+   "from": "expenditures-150-fy2025",
+   "type": "related",
+   "to": "agency-expenditures"
+  },
+  {
+   "from": "expenditures-150-fy2026",
+   "type": "related",
+   "to": "expenditures-150-fy2025"
+  },
+  {
+   "from": "expenditures-150-fy2026",
    "type": "related",
    "to": "agency-expenditures"
   },
@@ -14258,6 +15118,21 @@
   {
    "from": "expenditures-155-fy2025",
    "type": "related",
+   "to": "expenditures-155-fy2026"
+  },
+  {
+   "from": "expenditures-155-fy2025",
+   "type": "related",
+   "to": "agency-expenditures"
+  },
+  {
+   "from": "expenditures-155-fy2026",
+   "type": "related",
+   "to": "expenditures-155-fy2025"
+  },
+  {
+   "from": "expenditures-155-fy2026",
+   "type": "related",
    "to": "agency-expenditures"
   },
   {
@@ -14352,6 +15227,21 @@
   },
   {
    "from": "expenditures-156-fy2025",
+   "type": "related",
+   "to": "expenditures-156-fy2026"
+  },
+  {
+   "from": "expenditures-156-fy2025",
+   "type": "related",
+   "to": "agency-expenditures"
+  },
+  {
+   "from": "expenditures-156-fy2026",
+   "type": "related",
+   "to": "expenditures-156-fy2025"
+  },
+  {
+   "from": "expenditures-156-fy2026",
    "type": "related",
    "to": "agency-expenditures"
   },
@@ -14448,6 +15338,21 @@
   {
    "from": "expenditures-165-fy2025",
    "type": "related",
+   "to": "expenditures-165-fy2026"
+  },
+  {
+   "from": "expenditures-165-fy2025",
+   "type": "related",
+   "to": "agency-expenditures"
+  },
+  {
+   "from": "expenditures-165-fy2026",
+   "type": "related",
+   "to": "expenditures-165-fy2025"
+  },
+  {
+   "from": "expenditures-165-fy2026",
+   "type": "related",
    "to": "agency-expenditures"
   },
   {
@@ -14542,6 +15447,21 @@
   },
   {
    "from": "expenditures-170-fy2025",
+   "type": "related",
+   "to": "expenditures-170-fy2026"
+  },
+  {
+   "from": "expenditures-170-fy2025",
+   "type": "related",
+   "to": "agency-expenditures"
+  },
+  {
+   "from": "expenditures-170-fy2026",
+   "type": "related",
+   "to": "expenditures-170-fy2025"
+  },
+  {
+   "from": "expenditures-170-fy2026",
    "type": "related",
    "to": "agency-expenditures"
   },
@@ -14638,6 +15558,21 @@
   {
    "from": "expenditures-172-fy2025",
    "type": "related",
+   "to": "expenditures-172-fy2026"
+  },
+  {
+   "from": "expenditures-172-fy2025",
+   "type": "related",
+   "to": "agency-expenditures"
+  },
+  {
+   "from": "expenditures-172-fy2026",
+   "type": "related",
+   "to": "expenditures-172-fy2025"
+  },
+  {
+   "from": "expenditures-172-fy2026",
+   "type": "related",
    "to": "agency-expenditures"
   },
   {
@@ -14732,6 +15667,21 @@
   },
   {
    "from": "expenditures-175-fy2025",
+   "type": "related",
+   "to": "expenditures-175-fy2026"
+  },
+  {
+   "from": "expenditures-175-fy2025",
+   "type": "related",
+   "to": "agency-expenditures"
+  },
+  {
+   "from": "expenditures-175-fy2026",
+   "type": "related",
+   "to": "expenditures-175-fy2025"
+  },
+  {
+   "from": "expenditures-175-fy2026",
    "type": "related",
    "to": "agency-expenditures"
   },
@@ -14828,6 +15778,21 @@
   {
    "from": "expenditures-196-fy2025",
    "type": "related",
+   "to": "expenditures-196-fy2026"
+  },
+  {
+   "from": "expenditures-196-fy2025",
+   "type": "related",
+   "to": "agency-expenditures"
+  },
+  {
+   "from": "expenditures-196-fy2026",
+   "type": "related",
+   "to": "expenditures-196-fy2025"
+  },
+  {
+   "from": "expenditures-196-fy2026",
+   "type": "related",
    "to": "agency-expenditures"
   },
   {
@@ -14922,6 +15887,21 @@
   },
   {
    "from": "expenditures-198-fy2025",
+   "type": "related",
+   "to": "expenditures-198-fy2026"
+  },
+  {
+   "from": "expenditures-198-fy2025",
+   "type": "related",
+   "to": "agency-expenditures"
+  },
+  {
+   "from": "expenditures-198-fy2026",
+   "type": "related",
+   "to": "expenditures-198-fy2025"
+  },
+  {
+   "from": "expenditures-198-fy2026",
    "type": "related",
    "to": "agency-expenditures"
   },
@@ -15018,6 +15998,21 @@
   {
    "from": "expenditures-199-fy2025",
    "type": "related",
+   "to": "expenditures-199-fy2026"
+  },
+  {
+   "from": "expenditures-199-fy2025",
+   "type": "related",
+   "to": "agency-expenditures"
+  },
+  {
+   "from": "expenditures-199-fy2026",
+   "type": "related",
+   "to": "expenditures-199-fy2025"
+  },
+  {
+   "from": "expenditures-199-fy2026",
+   "type": "related",
    "to": "agency-expenditures"
   },
   {
@@ -15112,6 +16107,21 @@
   },
   {
    "from": "expenditures-213-fy2025",
+   "type": "related",
+   "to": "expenditures-213-fy2026"
+  },
+  {
+   "from": "expenditures-213-fy2025",
+   "type": "related",
+   "to": "agency-expenditures"
+  },
+  {
+   "from": "expenditures-213-fy2026",
+   "type": "related",
+   "to": "expenditures-213-fy2025"
+  },
+  {
+   "from": "expenditures-213-fy2026",
    "type": "related",
    "to": "agency-expenditures"
   },
@@ -15208,6 +16218,21 @@
   {
    "from": "expenditures-248-fy2025",
    "type": "related",
+   "to": "expenditures-248-fy2026"
+  },
+  {
+   "from": "expenditures-248-fy2025",
+   "type": "related",
+   "to": "agency-expenditures"
+  },
+  {
+   "from": "expenditures-248-fy2026",
+   "type": "related",
+   "to": "expenditures-248-fy2025"
+  },
+  {
+   "from": "expenditures-248-fy2026",
+   "type": "related",
    "to": "agency-expenditures"
   },
   {
@@ -15302,6 +16327,21 @@
   },
   {
    "from": "expenditures-250-fy2025",
+   "type": "related",
+   "to": "expenditures-250-fy2026"
+  },
+  {
+   "from": "expenditures-250-fy2025",
+   "type": "related",
+   "to": "agency-expenditures"
+  },
+  {
+   "from": "expenditures-250-fy2026",
+   "type": "related",
+   "to": "expenditures-250-fy2025"
+  },
+  {
+   "from": "expenditures-250-fy2026",
    "type": "related",
    "to": "agency-expenditures"
   },
@@ -15398,6 +16438,21 @@
   {
    "from": "expenditures-255-fy2025",
    "type": "related",
+   "to": "expenditures-255-fy2026"
+  },
+  {
+   "from": "expenditures-255-fy2025",
+   "type": "related",
+   "to": "agency-expenditures"
+  },
+  {
+   "from": "expenditures-255-fy2026",
+   "type": "related",
+   "to": "expenditures-255-fy2025"
+  },
+  {
+   "from": "expenditures-255-fy2026",
+   "type": "related",
    "to": "agency-expenditures"
   },
   {
@@ -15493,6 +16548,21 @@
   {
    "from": "expenditures-257-fy2025",
    "type": "related",
+   "to": "expenditures-257-fy2026"
+  },
+  {
+   "from": "expenditures-257-fy2025",
+   "type": "related",
+   "to": "agency-expenditures"
+  },
+  {
+   "from": "expenditures-257-fy2026",
+   "type": "related",
+   "to": "expenditures-257-fy2025"
+  },
+  {
+   "from": "expenditures-257-fy2026",
+   "type": "related",
    "to": "agency-expenditures"
   },
   {
@@ -15527,6 +16597,21 @@
   },
   {
    "from": "expenditures-258-fy2025",
+   "type": "related",
+   "to": "expenditures-258-fy2026"
+  },
+  {
+   "from": "expenditures-258-fy2025",
+   "type": "related",
+   "to": "agency-expenditures"
+  },
+  {
+   "from": "expenditures-258-fy2026",
+   "type": "related",
+   "to": "expenditures-258-fy2025"
+  },
+  {
+   "from": "expenditures-258-fy2026",
    "type": "related",
    "to": "agency-expenditures"
   },
@@ -15623,6 +16708,21 @@
   {
    "from": "expenditures-259-fy2025",
    "type": "related",
+   "to": "expenditures-259-fy2026"
+  },
+  {
+   "from": "expenditures-259-fy2025",
+   "type": "related",
+   "to": "agency-expenditures"
+  },
+  {
+   "from": "expenditures-259-fy2026",
+   "type": "related",
+   "to": "expenditures-259-fy2025"
+  },
+  {
+   "from": "expenditures-259-fy2026",
+   "type": "related",
    "to": "agency-expenditures"
   },
   {
@@ -15642,6 +16742,21 @@
   },
   {
    "from": "expenditures-260-fy2025",
+   "type": "related",
+   "to": "expenditures-260-fy2026"
+  },
+  {
+   "from": "expenditures-260-fy2025",
+   "type": "related",
+   "to": "agency-expenditures"
+  },
+  {
+   "from": "expenditures-260-fy2026",
+   "type": "related",
+   "to": "expenditures-260-fy2025"
+  },
+  {
+   "from": "expenditures-260-fy2026",
    "type": "related",
    "to": "agency-expenditures"
   },
@@ -15738,6 +16853,21 @@
   {
    "from": "expenditures-274-fy2025",
    "type": "related",
+   "to": "expenditures-274-fy2026"
+  },
+  {
+   "from": "expenditures-274-fy2025",
+   "type": "related",
+   "to": "agency-expenditures"
+  },
+  {
+   "from": "expenditures-274-fy2026",
+   "type": "related",
+   "to": "expenditures-274-fy2025"
+  },
+  {
+   "from": "expenditures-274-fy2026",
+   "type": "related",
    "to": "agency-expenditures"
   },
   {
@@ -15832,6 +16962,21 @@
   },
   {
    "from": "expenditures-291-fy2025",
+   "type": "related",
+   "to": "expenditures-291-fy2026"
+  },
+  {
+   "from": "expenditures-291-fy2025",
+   "type": "related",
+   "to": "agency-expenditures"
+  },
+  {
+   "from": "expenditures-291-fy2026",
+   "type": "related",
+   "to": "expenditures-291-fy2025"
+  },
+  {
+   "from": "expenditures-291-fy2026",
    "type": "related",
    "to": "agency-expenditures"
   },
@@ -15928,6 +17073,21 @@
   {
    "from": "expenditures-330-fy2025",
    "type": "related",
+   "to": "expenditures-330-fy2026"
+  },
+  {
+   "from": "expenditures-330-fy2025",
+   "type": "related",
+   "to": "agency-expenditures"
+  },
+  {
+   "from": "expenditures-330-fy2026",
+   "type": "related",
+   "to": "expenditures-330-fy2025"
+  },
+  {
+   "from": "expenditures-330-fy2026",
+   "type": "related",
    "to": "agency-expenditures"
   },
   {
@@ -16022,6 +17182,21 @@
   },
   {
    "from": "expenditures-340-fy2025",
+   "type": "related",
+   "to": "expenditures-340-fy2026"
+  },
+  {
+   "from": "expenditures-340-fy2025",
+   "type": "related",
+   "to": "agency-expenditures"
+  },
+  {
+   "from": "expenditures-340-fy2026",
+   "type": "related",
+   "to": "expenditures-340-fy2025"
+  },
+  {
+   "from": "expenditures-340-fy2026",
    "type": "related",
    "to": "agency-expenditures"
   },
@@ -16118,6 +17293,21 @@
   {
    "from": "expenditures-350-fy2025",
    "type": "related",
+   "to": "expenditures-350-fy2026"
+  },
+  {
+   "from": "expenditures-350-fy2025",
+   "type": "related",
+   "to": "agency-expenditures"
+  },
+  {
+   "from": "expenditures-350-fy2026",
+   "type": "related",
+   "to": "expenditures-350-fy2025"
+  },
+  {
+   "from": "expenditures-350-fy2026",
+   "type": "related",
    "to": "agency-expenditures"
   },
   {
@@ -16212,6 +17402,21 @@
   },
   {
    "from": "expenditures-399-fy2025",
+   "type": "related",
+   "to": "expenditures-399-fy2026"
+  },
+  {
+   "from": "expenditures-399-fy2025",
+   "type": "related",
+   "to": "agency-expenditures"
+  },
+  {
+   "from": "expenditures-399-fy2026",
+   "type": "related",
+   "to": "expenditures-399-fy2025"
+  },
+  {
+   "from": "expenditures-399-fy2026",
    "type": "related",
    "to": "agency-expenditures"
   },
@@ -16308,6 +17513,21 @@
   {
    "from": "expenditures-404-fy2025",
    "type": "related",
+   "to": "expenditures-404-fy2026"
+  },
+  {
+   "from": "expenditures-404-fy2025",
+   "type": "related",
+   "to": "agency-expenditures"
+  },
+  {
+   "from": "expenditures-404-fy2026",
+   "type": "related",
+   "to": "expenditures-404-fy2025"
+  },
+  {
+   "from": "expenditures-404-fy2026",
+   "type": "related",
    "to": "agency-expenditures"
   },
   {
@@ -16402,6 +17622,21 @@
   },
   {
    "from": "expenditures-415-fy2025",
+   "type": "related",
+   "to": "expenditures-415-fy2026"
+  },
+  {
+   "from": "expenditures-415-fy2025",
+   "type": "related",
+   "to": "agency-expenditures"
+  },
+  {
+   "from": "expenditures-415-fy2026",
+   "type": "related",
+   "to": "expenditures-415-fy2025"
+  },
+  {
+   "from": "expenditures-415-fy2026",
    "type": "related",
    "to": "agency-expenditures"
   },
@@ -16498,6 +17733,21 @@
   {
    "from": "expenditures-425-fy2025",
    "type": "related",
+   "to": "expenditures-425-fy2026"
+  },
+  {
+   "from": "expenditures-425-fy2025",
+   "type": "related",
+   "to": "agency-expenditures"
+  },
+  {
+   "from": "expenditures-425-fy2026",
+   "type": "related",
+   "to": "expenditures-425-fy2025"
+  },
+  {
+   "from": "expenditures-425-fy2026",
+   "type": "related",
    "to": "agency-expenditures"
   },
   {
@@ -16592,6 +17842,21 @@
   },
   {
    "from": "expenditures-440-fy2025",
+   "type": "related",
+   "to": "expenditures-440-fy2026"
+  },
+  {
+   "from": "expenditures-440-fy2025",
+   "type": "related",
+   "to": "agency-expenditures"
+  },
+  {
+   "from": "expenditures-440-fy2026",
+   "type": "related",
+   "to": "expenditures-440-fy2025"
+  },
+  {
+   "from": "expenditures-440-fy2026",
    "type": "related",
    "to": "agency-expenditures"
   },
@@ -16688,6 +17953,21 @@
   {
    "from": "expenditures-443-fy2025",
    "type": "related",
+   "to": "expenditures-443-fy2026"
+  },
+  {
+   "from": "expenditures-443-fy2025",
+   "type": "related",
+   "to": "agency-expenditures"
+  },
+  {
+   "from": "expenditures-443-fy2026",
+   "type": "related",
+   "to": "expenditures-443-fy2025"
+  },
+  {
+   "from": "expenditures-443-fy2026",
+   "type": "related",
    "to": "agency-expenditures"
   },
   {
@@ -16783,6 +18063,21 @@
   {
    "from": "expenditures-459-fy2025",
    "type": "related",
+   "to": "expenditures-459-fy2026"
+  },
+  {
+   "from": "expenditures-459-fy2025",
+   "type": "related",
+   "to": "agency-expenditures"
+  },
+  {
+   "from": "expenditures-459-fy2026",
+   "type": "related",
+   "to": "expenditures-459-fy2025"
+  },
+  {
+   "from": "expenditures-459-fy2026",
+   "type": "related",
    "to": "agency-expenditures"
   },
   {
@@ -16877,6 +18172,21 @@
   },
   {
    "from": "expenditures-471-fy2025",
+   "type": "related",
+   "to": "expenditures-471-fy2026"
+  },
+  {
+   "from": "expenditures-471-fy2025",
+   "type": "related",
+   "to": "agency-expenditures"
+  },
+  {
+   "from": "expenditures-471-fy2026",
+   "type": "related",
+   "to": "expenditures-471-fy2025"
+  },
+  {
+   "from": "expenditures-471-fy2026",
    "type": "related",
    "to": "agency-expenditures"
   },
@@ -16993,6 +18303,21 @@
   {
    "from": "expenditures-525-fy2025",
    "type": "related",
+   "to": "expenditures-525-fy2026"
+  },
+  {
+   "from": "expenditures-525-fy2025",
+   "type": "related",
+   "to": "agency-expenditures"
+  },
+  {
+   "from": "expenditures-525-fy2026",
+   "type": "related",
+   "to": "expenditures-525-fy2025"
+  },
+  {
+   "from": "expenditures-525-fy2026",
+   "type": "related",
    "to": "agency-expenditures"
   },
   {
@@ -17087,6 +18412,21 @@
   },
   {
    "from": "expenditures-543-fy2025",
+   "type": "related",
+   "to": "expenditures-543-fy2026"
+  },
+  {
+   "from": "expenditures-543-fy2025",
+   "type": "related",
+   "to": "agency-expenditures"
+  },
+  {
+   "from": "expenditures-543-fy2026",
+   "type": "related",
+   "to": "expenditures-543-fy2025"
+  },
+  {
+   "from": "expenditures-543-fy2026",
    "type": "related",
    "to": "agency-expenditures"
   },
@@ -17183,6 +18523,21 @@
   {
    "from": "expenditures-581-fy2025",
    "type": "related",
+   "to": "expenditures-581-fy2026"
+  },
+  {
+   "from": "expenditures-581-fy2025",
+   "type": "related",
+   "to": "agency-expenditures"
+  },
+  {
+   "from": "expenditures-581-fy2026",
+   "type": "related",
+   "to": "expenditures-581-fy2025"
+  },
+  {
+   "from": "expenditures-581-fy2026",
+   "type": "related",
    "to": "agency-expenditures"
   },
   {
@@ -17277,6 +18632,21 @@
   },
   {
    "from": "expenditures-584-fy2025",
+   "type": "related",
+   "to": "expenditures-584-fy2026"
+  },
+  {
+   "from": "expenditures-584-fy2025",
+   "type": "related",
+   "to": "agency-expenditures"
+  },
+  {
+   "from": "expenditures-584-fy2026",
+   "type": "related",
+   "to": "expenditures-584-fy2025"
+  },
+  {
+   "from": "expenditures-584-fy2026",
    "type": "related",
    "to": "agency-expenditures"
   },
@@ -17373,6 +18743,21 @@
   {
    "from": "expenditures-585-fy2025",
    "type": "related",
+   "to": "expenditures-585-fy2026"
+  },
+  {
+   "from": "expenditures-585-fy2025",
+   "type": "related",
+   "to": "agency-expenditures"
+  },
+  {
+   "from": "expenditures-585-fy2026",
+   "type": "related",
+   "to": "expenditures-585-fy2025"
+  },
+  {
+   "from": "expenditures-585-fy2026",
+   "type": "related",
    "to": "agency-expenditures"
   },
   {
@@ -17392,6 +18777,21 @@
   },
   {
    "from": "expenditures-588-fy2025",
+   "type": "related",
+   "to": "expenditures-588-fy2026"
+  },
+  {
+   "from": "expenditures-588-fy2025",
+   "type": "related",
+   "to": "agency-expenditures"
+  },
+  {
+   "from": "expenditures-588-fy2026",
+   "type": "related",
+   "to": "expenditures-588-fy2025"
+  },
+  {
+   "from": "expenditures-588-fy2026",
    "type": "related",
    "to": "agency-expenditures"
   },
@@ -17488,6 +18888,21 @@
   {
    "from": "expenditures-603-fy2025",
    "type": "related",
+   "to": "expenditures-603-fy2026"
+  },
+  {
+   "from": "expenditures-603-fy2025",
+   "type": "related",
+   "to": "agency-expenditures"
+  },
+  {
+   "from": "expenditures-603-fy2026",
+   "type": "related",
+   "to": "expenditures-603-fy2025"
+  },
+  {
+   "from": "expenditures-603-fy2026",
+   "type": "related",
    "to": "agency-expenditures"
   },
   {
@@ -17582,6 +18997,21 @@
   },
   {
    "from": "expenditures-628-fy2025",
+   "type": "related",
+   "to": "expenditures-628-fy2026"
+  },
+  {
+   "from": "expenditures-628-fy2025",
+   "type": "related",
+   "to": "agency-expenditures"
+  },
+  {
+   "from": "expenditures-628-fy2026",
+   "type": "related",
+   "to": "expenditures-628-fy2025"
+  },
+  {
+   "from": "expenditures-628-fy2026",
    "type": "related",
    "to": "agency-expenditures"
   },
@@ -17678,6 +19108,21 @@
   {
    "from": "expenditures-629-fy2025",
    "type": "related",
+   "to": "expenditures-629-fy2026"
+  },
+  {
+   "from": "expenditures-629-fy2025",
+   "type": "related",
+   "to": "agency-expenditures"
+  },
+  {
+   "from": "expenditures-629-fy2026",
+   "type": "related",
+   "to": "expenditures-629-fy2025"
+  },
+  {
+   "from": "expenditures-629-fy2026",
+   "type": "related",
    "to": "agency-expenditures"
   },
   {
@@ -17772,6 +19217,21 @@
   },
   {
    "from": "expenditures-632-fy2025",
+   "type": "related",
+   "to": "expenditures-632-fy2026"
+  },
+  {
+   "from": "expenditures-632-fy2025",
+   "type": "related",
+   "to": "agency-expenditures"
+  },
+  {
+   "from": "expenditures-632-fy2026",
+   "type": "related",
+   "to": "expenditures-632-fy2025"
+  },
+  {
+   "from": "expenditures-632-fy2026",
    "type": "related",
    "to": "agency-expenditures"
   },
@@ -17868,6 +19328,21 @@
   {
    "from": "expenditures-634-fy2025",
    "type": "related",
+   "to": "expenditures-634-fy2026"
+  },
+  {
+   "from": "expenditures-634-fy2025",
+   "type": "related",
+   "to": "agency-expenditures"
+  },
+  {
+   "from": "expenditures-634-fy2026",
+   "type": "related",
+   "to": "expenditures-634-fy2025"
+  },
+  {
+   "from": "expenditures-634-fy2026",
+   "type": "related",
    "to": "agency-expenditures"
   },
   {
@@ -17962,6 +19437,21 @@
   },
   {
    "from": "expenditures-635-fy2025",
+   "type": "related",
+   "to": "expenditures-635-fy2026"
+  },
+  {
+   "from": "expenditures-635-fy2025",
+   "type": "related",
+   "to": "agency-expenditures"
+  },
+  {
+   "from": "expenditures-635-fy2026",
+   "type": "related",
+   "to": "expenditures-635-fy2025"
+  },
+  {
+   "from": "expenditures-635-fy2026",
    "type": "related",
    "to": "agency-expenditures"
   },
@@ -18058,6 +19548,21 @@
   {
    "from": "expenditures-660-fy2025",
    "type": "related",
+   "to": "expenditures-660-fy2026"
+  },
+  {
+   "from": "expenditures-660-fy2025",
+   "type": "related",
+   "to": "agency-expenditures"
+  },
+  {
+   "from": "expenditures-660-fy2026",
+   "type": "related",
+   "to": "expenditures-660-fy2025"
+  },
+  {
+   "from": "expenditures-660-fy2026",
+   "type": "related",
    "to": "agency-expenditures"
   },
   {
@@ -18152,6 +19657,21 @@
   },
   {
    "from": "expenditures-662-fy2025",
+   "type": "related",
+   "to": "expenditures-662-fy2026"
+  },
+  {
+   "from": "expenditures-662-fy2025",
+   "type": "related",
+   "to": "agency-expenditures"
+  },
+  {
+   "from": "expenditures-662-fy2026",
+   "type": "related",
+   "to": "expenditures-662-fy2025"
+  },
+  {
+   "from": "expenditures-662-fy2026",
    "type": "related",
    "to": "agency-expenditures"
   },
@@ -18248,6 +19768,21 @@
   {
    "from": "expenditures-690-fy2025",
    "type": "related",
+   "to": "expenditures-690-fy2026"
+  },
+  {
+   "from": "expenditures-690-fy2025",
+   "type": "related",
+   "to": "agency-expenditures"
+  },
+  {
+   "from": "expenditures-690-fy2026",
+   "type": "related",
+   "to": "expenditures-690-fy2025"
+  },
+  {
+   "from": "expenditures-690-fy2026",
+   "type": "related",
    "to": "agency-expenditures"
   },
   {
@@ -18342,6 +19877,21 @@
   },
   {
    "from": "expenditures-691-fy2025",
+   "type": "related",
+   "to": "expenditures-691-fy2026"
+  },
+  {
+   "from": "expenditures-691-fy2025",
+   "type": "related",
+   "to": "agency-expenditures"
+  },
+  {
+   "from": "expenditures-691-fy2026",
+   "type": "related",
+   "to": "expenditures-691-fy2025"
+  },
+  {
+   "from": "expenditures-691-fy2026",
    "type": "related",
    "to": "agency-expenditures"
   },
@@ -18438,6 +19988,21 @@
   {
    "from": "expenditures-730-fy2025",
    "type": "related",
+   "to": "expenditures-730-fy2026"
+  },
+  {
+   "from": "expenditures-730-fy2025",
+   "type": "related",
+   "to": "agency-expenditures"
+  },
+  {
+   "from": "expenditures-730-fy2026",
+   "type": "related",
+   "to": "expenditures-730-fy2025"
+  },
+  {
+   "from": "expenditures-730-fy2026",
+   "type": "related",
    "to": "agency-expenditures"
   },
   {
@@ -18532,6 +20097,21 @@
   },
   {
    "from": "expenditures-811-fy2025",
+   "type": "related",
+   "to": "expenditures-811-fy2026"
+  },
+  {
+   "from": "expenditures-811-fy2025",
+   "type": "related",
+   "to": "agency-expenditures"
+  },
+  {
+   "from": "expenditures-811-fy2026",
+   "type": "related",
+   "to": "expenditures-811-fy2025"
+  },
+  {
+   "from": "expenditures-811-fy2026",
    "type": "related",
    "to": "agency-expenditures"
   },
@@ -18628,6 +20208,21 @@
   {
    "from": "expenditures-833-fy2025",
    "type": "related",
+   "to": "expenditures-833-fy2026"
+  },
+  {
+   "from": "expenditures-833-fy2025",
+   "type": "related",
+   "to": "agency-expenditures"
+  },
+  {
+   "from": "expenditures-833-fy2026",
+   "type": "related",
+   "to": "expenditures-833-fy2025"
+  },
+  {
+   "from": "expenditures-833-fy2026",
+   "type": "related",
    "to": "agency-expenditures"
   },
   {
@@ -18722,6 +20317,21 @@
   },
   {
    "from": "expenditures-834-fy2025",
+   "type": "related",
+   "to": "expenditures-834-fy2026"
+  },
+  {
+   "from": "expenditures-834-fy2025",
+   "type": "related",
+   "to": "agency-expenditures"
+  },
+  {
+   "from": "expenditures-834-fy2026",
+   "type": "related",
+   "to": "expenditures-834-fy2025"
+  },
+  {
+   "from": "expenditures-834-fy2026",
    "type": "related",
    "to": "agency-expenditures"
   },
@@ -18818,6 +20428,21 @@
   {
    "from": "expenditures-839-fy2025",
    "type": "related",
+   "to": "expenditures-839-fy2026"
+  },
+  {
+   "from": "expenditures-839-fy2025",
+   "type": "related",
+   "to": "agency-expenditures"
+  },
+  {
+   "from": "expenditures-839-fy2026",
+   "type": "related",
+   "to": "expenditures-839-fy2025"
+  },
+  {
+   "from": "expenditures-839-fy2026",
+   "type": "related",
    "to": "agency-expenditures"
   },
   {
@@ -18912,6 +20537,21 @@
   },
   {
    "from": "expenditures-845-fy2025",
+   "type": "related",
+   "to": "expenditures-845-fy2026"
+  },
+  {
+   "from": "expenditures-845-fy2025",
+   "type": "related",
+   "to": "agency-expenditures"
+  },
+  {
+   "from": "expenditures-845-fy2026",
+   "type": "related",
+   "to": "expenditures-845-fy2025"
+  },
+  {
+   "from": "expenditures-845-fy2026",
    "type": "related",
    "to": "agency-expenditures"
   },
@@ -19008,6 +20648,21 @@
   {
    "from": "expenditures-847-fy2025",
    "type": "related",
+   "to": "expenditures-847-fy2026"
+  },
+  {
+   "from": "expenditures-847-fy2025",
+   "type": "related",
+   "to": "agency-expenditures"
+  },
+  {
+   "from": "expenditures-847-fy2026",
+   "type": "related",
+   "to": "expenditures-847-fy2025"
+  },
+  {
+   "from": "expenditures-847-fy2026",
+   "type": "related",
    "to": "agency-expenditures"
   },
   {
@@ -19102,6 +20757,21 @@
   },
   {
    "from": "expenditures-851-fy2025",
+   "type": "related",
+   "to": "expenditures-851-fy2026"
+  },
+  {
+   "from": "expenditures-851-fy2025",
+   "type": "related",
+   "to": "agency-expenditures"
+  },
+  {
+   "from": "expenditures-851-fy2026",
+   "type": "related",
+   "to": "expenditures-851-fy2025"
+  },
+  {
+   "from": "expenditures-851-fy2026",
    "type": "related",
    "to": "agency-expenditures"
   },
@@ -19198,6 +20868,21 @@
   {
    "from": "expenditures-855-fy2025",
    "type": "related",
+   "to": "expenditures-855-fy2026"
+  },
+  {
+   "from": "expenditures-855-fy2025",
+   "type": "related",
+   "to": "agency-expenditures"
+  },
+  {
+   "from": "expenditures-855-fy2026",
+   "type": "related",
+   "to": "expenditures-855-fy2025"
+  },
+  {
+   "from": "expenditures-855-fy2026",
+   "type": "related",
    "to": "agency-expenditures"
   },
   {
@@ -19292,6 +20977,21 @@
   },
   {
    "from": "expenditures-860-fy2025",
+   "type": "related",
+   "to": "expenditures-860-fy2026"
+  },
+  {
+   "from": "expenditures-860-fy2025",
+   "type": "related",
+   "to": "agency-expenditures"
+  },
+  {
+   "from": "expenditures-860-fy2026",
+   "type": "related",
+   "to": "expenditures-860-fy2025"
+  },
+  {
+   "from": "expenditures-860-fy2026",
    "type": "related",
    "to": "agency-expenditures"
   },
@@ -19388,6 +21088,21 @@
   {
    "from": "expenditures-862-fy2025",
    "type": "related",
+   "to": "expenditures-862-fy2026"
+  },
+  {
+   "from": "expenditures-862-fy2025",
+   "type": "related",
+   "to": "agency-expenditures"
+  },
+  {
+   "from": "expenditures-862-fy2026",
+   "type": "related",
+   "to": "expenditures-862-fy2025"
+  },
+  {
+   "from": "expenditures-862-fy2026",
+   "type": "related",
    "to": "agency-expenditures"
   },
   {
@@ -19482,6 +21197,21 @@
   },
   {
    "from": "expenditures-914-fy2025",
+   "type": "related",
+   "to": "expenditures-914-fy2026"
+  },
+  {
+   "from": "expenditures-914-fy2025",
+   "type": "related",
+   "to": "agency-expenditures"
+  },
+  {
+   "from": "expenditures-914-fy2026",
+   "type": "related",
+   "to": "expenditures-914-fy2025"
+  },
+  {
+   "from": "expenditures-914-fy2026",
    "type": "related",
    "to": "agency-expenditures"
   },
@@ -19578,6 +21308,21 @@
   {
    "from": "expenditures-915-fy2025",
    "type": "related",
+   "to": "expenditures-915-fy2026"
+  },
+  {
+   "from": "expenditures-915-fy2025",
+   "type": "related",
+   "to": "agency-expenditures"
+  },
+  {
+   "from": "expenditures-915-fy2026",
+   "type": "related",
+   "to": "expenditures-915-fy2025"
+  },
+  {
+   "from": "expenditures-915-fy2026",
+   "type": "related",
    "to": "agency-expenditures"
   },
   {
@@ -19672,6 +21417,21 @@
   },
   {
    "from": "expenditures-919-fy2025",
+   "type": "related",
+   "to": "expenditures-919-fy2026"
+  },
+  {
+   "from": "expenditures-919-fy2025",
+   "type": "related",
+   "to": "agency-expenditures"
+  },
+  {
+   "from": "expenditures-919-fy2026",
+   "type": "related",
+   "to": "expenditures-919-fy2025"
+  },
+  {
+   "from": "expenditures-919-fy2026",
    "type": "related",
    "to": "agency-expenditures"
   },

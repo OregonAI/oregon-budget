@@ -1,10 +1,10 @@
 {
   "dataset": "y9g9-xsxs",
   "source": "https://data.oregon.gov/d/y9g9-xsxs",
-  "mirrored_at": "2026-07-28T02:07:14Z",
+  "mirrored_at": "2026-12-02T15:51:55Z",
   "live_schema_hash": "3d5ab79dfc275effffbfaf9c7925f22913dfb650ffa57f27c835a376773aac67",
-  "total_rows": 668906,
-  "total_sum_expense": "199601500470.97",
+  "total_rows": 758789,
+  "total_sum_expense": "235229450497.49",
   "files": [
     {
       "fiscal_year": "2019",
@@ -12,7 +12,8 @@
       "rows": 114515,
       "sum_expense": "20745841274.19",
       "sha256": "3900810723066d4651c7227ef0c74a8b9c41ff76c2e4bcebbbb6f2268e443d34",
-      "bytes": 1019148
+      "bytes": 1019148,
+      "mirrored_at": "2026-07-28T02:07:14Z"
     },
     {
       "fiscal_year": "2020",
@@ -20,7 +21,8 @@
       "rows": 109156,
       "sum_expense": "23315251234.06",
       "sha256": "b73d59a16a10ad7f6ae4f4b415cba8d78894a3ead0e3928fe994cc49b9b11284",
-      "bytes": 947635
+      "bytes": 947635,
+      "mirrored_at": "2026-07-28T02:07:14Z"
     },
     {
       "fiscal_year": "2021",
@@ -28,7 +30,8 @@
       "rows": 67606,
       "sum_expense": "27010059496.47",
       "sha256": "81c90c241c212dba4cc304dd132bb03379de0003138cc2451899f8f95b1dcc97",
-      "bytes": 667781
+      "bytes": 667781,
+      "mirrored_at": "2026-07-28T02:07:14Z"
     },
     {
       "fiscal_year": "2022",
@@ -36,7 +39,8 @@
       "rows": 76540,
       "sum_expense": "30846521641.15",
       "sha256": "5378b32aad5d54d03160dd49832cc5c4f45e517dde8ba96c7e5b8bbb6e3a99f4",
-      "bytes": 730831
+      "bytes": 730831,
+      "mirrored_at": "2026-07-28T02:07:14Z"
     },
     {
       "fiscal_year": "2023",
@@ -44,7 +48,8 @@
       "rows": 97693,
       "sum_expense": "30726070119.27",
       "sha256": "6400163010ab2f341831c864272a89c5e9f2a261fad3fd9572b230042f26e3d5",
-      "bytes": 862626
+      "bytes": 862626,
+      "mirrored_at": "2026-07-28T02:07:14Z"
     },
     {
       "fiscal_year": "2024",
@@ -52,7 +57,8 @@
       "rows": 102218,
       "sum_expense": "31836364350.07",
       "sha256": "decef95a644d748f5c62eca57f2ec65a1ac01802ec192ae6fe9a4da7eed2a7c0",
-      "bytes": 1044126
+      "bytes": 1044126,
+      "mirrored_at": "2026-07-28T02:07:14Z"
     },
     {
       "fiscal_year": "2025",
@@ -60,7 +66,17 @@
       "rows": 101178,
       "sum_expense": "35121392355.76",
       "sha256": "5e9f0c30287913ac0bfff8d74a1225d0c2816ca6a307f2141ebb35602c5a91ed",
-      "bytes": 892654
+      "bytes": 892654,
+      "mirrored_at": "2026-07-28T02:07:14Z"
+    },
+    {
+      "fiscal_year": "2026",
+      "file": "expenditures-2026.parquet",
+      "rows": 89883,
+      "sum_expense": "35627950026.52",
+      "sha256": "c9a376c396ff7f272cecfbe191e85da2125bb683d2e2625b65a3ee4cf84d46c9",
+      "bytes": 816240,
+      "mirrored_at": "2026-12-02T15:51:55Z"
     }
   ]
 }

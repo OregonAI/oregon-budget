@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 """Generate one expenditure document per agency per fiscal year from the Parquet mirror.
 
-544 documents, not 574. The plan's 82 x 7 was an upper bound; 30 agency-years have no
-spending at all (agencies appear and disappear across FY2019-2025), and emitting a document
+624 documents, not 656. 82 agencies x 8 years is an upper bound; 32 agency-years have no
+spending at all (agencies appear and disappear across FY2019-2026), and emitting a document
 for those would fabricate a year that never existed.
 
 VENDOR DETAIL IS INCLUDED, DELIBERATELY
 ---------------------------------------
-The source names 98,933 distinct vendors, and these documents report the largest of them
+The source names 105,647 distinct vendors, and these documents report the largest of them
 per agency-year. This is public record published by the State of Oregon under
 USGOV_WORKS, and who the state pays is the substance of the transparency question, not an
 incidental detail of it. Withholding or masking it would make the corpus a less faithful
@@ -137,7 +137,7 @@ def q(con, sql, *a):
 
 
 def gather(con) -> dict:
-    """Everything the documents need, in a handful of queries rather than 544 x N.
+    """Everything the documents need, in a handful of queries rather than 624 x N.
 
     EVERY ranking query carries a deterministic tiebreaker. Ties are common — agency 603
     alone has three vendors at exactly $348,750.00 — and without one the engine returns
@@ -189,6 +189,20 @@ def registry_fields(code: str, cw: dict) -> dict:
     all, not a guess -- exactly the state `--stamp` leaves them in.
     """
     return registry_link.expenditure_registry_fields(code, cw) or {}
+
+
+NO_LABEL = "(no label published)"
+
+
+def label_of(name) -> str:
+    """A class label as the source gave it, case-converted; or NO_LABEL.
+
+    FY2026 arrived (rows updated upstream 2026-11-21) with `budget_class_1` absent from
+    59,393 of 89,883 rows: every row of 76 of the 80 agencies reporting that year. The code
+    is still there. The label is NOT filled in from another year or another agency: three
+    of those codes carry two different labels across FY2019-FY2025, so a borrowed label
+    would be a choice this corpus made, printed as if the source had said it."""
+    return name.title() if name else NO_LABEL
 
 
 def build_one(agency, year, name, total, txns, d, retrieved, sha, cw) -> tuple[str, str, dict]:
@@ -271,7 +285,8 @@ def build_one(agency, year, name, total, txns, d, retrieved, sha, cw) -> tuple[s
     L.append("")
     if budget:
         top = budget[0]
-        L.append(f"The largest budget category was **{top[1].title()}** at {money(top[2])} "
+        top_name = top[1].title() if top[1] else f"budget class {top[0]}"
+        L.append(f"The largest budget category was **{top_name}** at {money(top[2])} "
                  f"({top[2] / total * 100:.1f}% of the agency's total).")
         L.append("")
 
@@ -311,8 +326,15 @@ def build_one(agency, year, name, total, txns, d, retrieved, sha, cw) -> tuple[s
     L.append("")
     L.append("| Code | Budget class | Band | Amount | Share | Records |")
     L.append("|---|---|---|---:|---:|---:|")
+    unlabelled = sum(1 for _c, bname, _a, _n in budget if not bname)
+    if unlabelled:
+        L.append(f"The source data carries no label for {unlabelled} of the {len(budget)} "
+                 f"budget classes below in FY{year}: the `budget_class_1` field is absent "
+                 f"from this agency's rows. The codes are as published; the band is derived "
+                 f"from the code. No label has been filled in from another year.")
+        L.append("")
     for code, bname, amt, n in budget:
-        L.append(f"| {code} | {bname.title()} | {band_of(code)[0]} | {money(amt)} | "
+        L.append(f"| {code} | {label_of(bname)} | {band_of(code)[0]} | {money(amt)} | "
                  f"{amt / total * 100:.1f}% | {n:,} |")
     L.append("")
 
@@ -325,7 +347,7 @@ def build_one(agency, year, name, total, txns, d, retrieved, sha, cw) -> tuple[s
     L.append("| Code | Expenditure class | Amount | Share |")
     L.append("|---|---|---:|---:|")
     for code, ename, amt, n in shown:
-        L.append(f"| {code} | {ename.title()} | {money(amt)} | {amt / total * 100:.1f}% |")
+        L.append(f"| {code} | {label_of(ename)} | {money(amt)} | {amt / total * 100:.1f}% |")
     L.append("")
 
     vendors = d["by_vendor"].get((agency, year), [])
@@ -399,7 +421,9 @@ def main() -> int:
         print("no manifest — run src/ingest_expenditures.py first", file=sys.stderr)
         return 2
     man = json.loads(MANIFEST.read_text())
-    retrieved = man["mirrored_at"][:10]
+    # Per file: a year whose Parquet was not refetched keeps the date it was fetched on.
+    retrieved_by_year = {e["fiscal_year"]: (e.get("mirrored_at") or man["mirrored_at"])[:10]
+                         for e in man["files"]}
     sha_by_year = {e["fiscal_year"]: e["sha256"] for e in man["files"]}
 
     con = duckdb.connect()
@@ -413,7 +437,8 @@ def main() -> int:
     OUT.mkdir(exist_ok=True)
     written = 0
     for agency, year, name, total, txns in d["pairs"]:
-        doc_id, body, fm = build_one(agency, year, name, total, txns, d, retrieved,
+        doc_id, body, fm = build_one(agency, year, name, total, txns, d,
+                                     retrieved_by_year[str(year)],
                                      sha_by_year[str(year)], cw)
         (OUT / f"{doc_id}.md").write_text(f"---\n{dump_fm(fm)}---\n\n{body}")
         written += 1

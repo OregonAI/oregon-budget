@@ -22,12 +22,12 @@ queryable mirror.
 
 | | |
 |---|---|
-| Agency-year documents | **544** — one per agency per fiscal year, FY2019–FY2025 |
+| Agency-year documents | **624** — one per agency per fiscal year, FY2019–FY2026 |
 | Dataset docs | 3 — the shape, keys, and quirks of each upstream Socrata dataset |
-| Mirrored rows | **668,906**, totalling **$199,601,500,470.97** |
+| Mirrored rows | **758,789**, totalling **$235,229,450,497.49** |
 | Mirror format | Parquet, one file per fiscal year (5.9 MB total) |
 
-544, not 574: 82 agencies × 7 years is an upper bound, but 30 of those agency-years have
+624, not 656: 82 agencies × 8 years is an upper bound, but 32 of those agency-years have
 no spending at all. Emitting documents for them would invent years that never happened.
 
 ### MCP tools
@@ -62,12 +62,12 @@ and this dataset has no such column.
 |---|---|
 | appropriations extracted | **740** across 18 sessions (2017R1–2026R1) |
 | of those, sums left blank in the bill | 142 — appropriated, amount unspecified |
-| biennium outside the FY2019–FY2025 mirror | 196 — the money is not spent yet |
-| overlapping the mirror | 544 |
+| biennium outside FY2019–FY2025, the years the join layer covers | 196 — FY2026 is mirrored but not yet joined |
+| overlapping FY2019–FY2025 | 544 |
 | agency resolves exactly → joined | **473** |
 | agency does not resolve → recorded unresolved, never guessed | 71 — of which 51 are bills that name no agency at all |
 
-Joins now span **all seven mirrored fiscal years** (FY2019–FY2025) across 36 agencies,
+Joins span **seven of the eight mirrored fiscal years** (FY2019–FY2025; FY2026 is mirrored but not yet joined) across 36 agencies,
 rather than the FY2024–25 sliver the first pass could reach.
 
 Mapping a biennium onto fiscal years is the single most likely source of a plausible wrong
@@ -91,7 +91,7 @@ fresh-looking citation.
 ```
 pip install -r requirements.txt -r requirements-build.txt
 python3 src/ingest_expenditures.py      # mirror SODA -> data/expenditures/*.parquet
-python3 src/build_documents.py          # 544 agency-year documents
+python3 src/build_documents.py          # 624 agency-year documents
 python3 src/build_dataset_docs.py       # 3 dataset docs
 python3 src/extract_appropriations.py --sibling ../oregon-legislature --session 2025R1
 python3 src/build_joins.py              # 18 appropriation -> spending joins
@@ -138,7 +138,7 @@ Measured, not assumed. The full detail is in `datasets/*.md`.
   request looks complete and is not; `$limit=60000` against a 101,178-row year returns
   exactly 60,000. Every paged fetch here reconciles against a separate `count(*)`.
 - **Three datasets, three agency identifier systems, and the names never match.** Zero
-  exact string matches between the 83 agency names in expenditures and the 79 in budgeted
+  exact string matches between the 84 agency names in expenditures and the 79 in budgeted
   revenue. Join on `dept_no / 100`, never on a name.
 - **Budgets are biennial; expenditures are by fiscal year.** No mapping between them is
   applied anywhere in this repo. Stating it per join is required, and it is the single

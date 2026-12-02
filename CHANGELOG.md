@@ -6,6 +6,36 @@ Repo-curation dates only — official effective dates live in frontmatter.
 
 ## [Unreleased]
 
+### Source-Updated
+- 2026-12-02 — **FY2026 agency expenditures mirrored: 89,883 rows, $35,627,950,026.52,
+  80 new agency-year documents.** `data.oregon.gov` dataset `y9g9-xsxs` gained fiscal year
+  2026 (rows updated upstream 2026-11-21), and the weekly `live-reconciliation` job failed
+  from 2026-11-24 on `expenditures-2026.parquet missing`. The mirror is now 758,789 rows
+  totalling $235,229,450,497.49 in eight files, and `expenditures/` holds 624 documents
+  (82 agencies × 8 years less 32 agency-years with no spending). FY2019–FY2025 still
+  reconcile to the row and the cent and were not refetched.
+  - **Upstream publishes no budget class label on two thirds of FY2026.** `budget_class_1`
+    is absent from 59,393 of the 89,883 rows: every row of 76 of the 80 agencies, no row
+    of the other four, and no row of any earlier year. `build_documents.py` crashed on it.
+    It now prints the code with "(no label published)" and a sentence saying so. It does
+    not borrow a label from another year: codes `4425`, `4700` and `5650` each carry two
+    labels across FY2019–FY2025. The dataset document records this as a measured quirk.
+  - **A year that was not refetched keeps its fetch date.** The manifest had one
+    `mirrored_at` for every file, so adding a year would have restamped all 544 existing
+    documents as retrieved today. Each file entry now carries its own `mirrored_at`
+    (2026-07-28 for FY2019–FY2025, 2026-12-02 for FY2026) and each document's `retrieved`
+    reads it. The 80 FY2025 documents change by one line, a `related` link to FY2026.
+  - **One new agency name string.** Agency `833` is `HEALTH RELATED LICENSING BRDS` in
+    FY2026 and `HEALTH RELATED LICENSING BRDs` before. `_meta/agency-crosswalk.yml` records
+    the new spelling as unmapped for the reason already recorded on the old one.
+  - **Figures the dataset documents quote were re-measured**, live for the two datasets
+    that are not mirrored: lottery 6,503 rows / $1,016,573,532.95 / 215 negative / `Oregon`
+    1,505 rows (were 5,702 / $849,423,778.83 / 182 / 1,083); expenditures 84 name strings,
+    105,647 vendor strings, largest single expense $5,701,313,581.00; `vendor_st` is absent
+    from about 38% of rows, not "roughly 30%" (it was 37.7% before FY2026 as well).
+  - **Not done here: joins.** `build_joins.py` still covers FY2019–FY2025, so the 2025–27
+    appropriations are not yet joined to FY2026 spending. README and the generator say so.
+
 ### Added
 - 2026-08-22 — **`_meta/agency-crosswalk.yml`, and `src/link_agency_registry.py` to keep
   it honest** (OregonAI/oregon-budget#23). Before this, 474 documents carried an

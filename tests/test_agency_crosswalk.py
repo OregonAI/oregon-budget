@@ -513,16 +513,16 @@ def test_expenditure_registry_fields_is_none_for_an_unmapped_code():
 
 
 def test_deq_expenditure_documents_carry_the_slug_the_crosswalk_maps_them_to():
-    """#42, on the real committed data. DEQ's seven `expenditures-340-fy20XX.md`
+    """#42, on the real committed data. DEQ's eight `expenditures-340-fy20XX.md`
     documents are the ones the issue names as "the documents that actually hold what DEQ
     spent" — they must carry the slug, not just the 13 join documents that already did.
-    Independent literals: das_agency_number 340 and the seven fiscal years come from the
+    Independent literals: das_agency_number 340 and the eight fiscal years come from the
     committed crosswalk and the issue's own count, not from re-running the code under
     test."""
     cw = lar.load_crosswalk()
     docs = {p.stem: yaml.safe_load(p.read_text().split("---\n", 2)[1])
             for p in sorted((ROOT / "expenditures").glob("expenditures-340-fy*.md"))}
-    assert set(docs) == {f"expenditures-340-fy{y}" for y in range(2019, 2026)}
+    assert set(docs) == {f"expenditures-340-fy{y}" for y in range(2019, 2027)}
     for doc_id, fm in sorted(docs.items()):
         assert fm.get("agency_registry_slug") == "department-of-environmental-quality", \
             (doc_id, fm.get("agency_registry_slug"))
@@ -655,8 +655,8 @@ def test_documents_by_agency_floor_for_deq_now_includes_its_spending():
     """#42's headline number. Measured 2026-08-22 at 13 (joins only); this is the count
     #23's verification pinned and the issue's own warning says SHOULD change when this
     lands — deliberately re-measured and updated here, not left stale. DEQ has 13 join
-    documents and 7 expenditure documents, both now carrying the slug, so the floor
-    documents_by_agency answers from this corpus's committed files is 20."""
+    documents and 8 expenditure documents, both now carrying the slug, so the floor
+    documents_by_agency answers from this corpus's committed files is 21 (20 until FY2026 was mirrored on 2026-12-02)."""
     import yaml as _yaml
     matches = []
     for root in ("joins", "expenditures"):
@@ -664,4 +664,4 @@ def test_documents_by_agency_floor_for_deq_now_includes_its_spending():
             fm = _yaml.safe_load(p.read_text().split("---\n", 2)[1])
             if fm.get("agency_registry_slug") == "department-of-environmental-quality":
                 matches.append(fm["id"])
-    assert len(matches) == 20, (len(matches), matches)
+    assert len(matches) == 21, (len(matches), matches)
