@@ -47,7 +47,7 @@ jobs:
   #
   # `detect-upstream-changes` above watches each dataset's METADATA document. It cannot
   # see row-level drift, because the manifest URLs point at /api/views/<id>.json rather
-  # than at 668,906 rows of data. These two jobs cover what it cannot.
+  # than at 758,789 rows of data. These two jobs cover what it cannot.
   live-reconciliation:
     runs-on: ubuntu-latest
     timeout-minutes: 25

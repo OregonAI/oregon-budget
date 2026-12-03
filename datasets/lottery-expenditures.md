@@ -30,20 +30,20 @@ tags:
 - dataset-doc
 - lottery-expenditures
 socrata_dataset_id: anxj-teqh
-row_count_at_verification: 5702
+row_count_at_verification: 6503
 mirrored_locally: false
 ---
 
 > **NON-AUTHORITATIVE — AI-friendly reference only.** This describes the shape of a
 > live dataset, not a snapshot of its contents, and it is not an official
 > budget document. Fetch the live data for a current answer:
-> `https://data.oregon.gov/d/anxj-teqh` (schema last checked 2026-07-28).
+> `https://data.oregon.gov/d/anxj-teqh` (schema last checked 2026-12-02).
 
 # Lottery Expenditures — Multi-Year Report
 
 ## At a glance
 
-Expenditures of the Oregon State Lottery, FY2019–FY2025: 5,702 rows totalling $849,423,778.83. Not mirrored — small enough to read live.
+Expenditures of the Oregon State Lottery, FY2019–FY2026: 6,503 rows totalling $1,016,573,532.95. Not mirrored — small enough to read live.
 
 The Lottery runs a separate ERP (Microsoft Dynamics 365), which is why its spending is reported here rather than in the main agency expenditure dataset.
 
@@ -53,7 +53,7 @@ The Lottery runs a separate ERP (Microsoft Dynamics 365), which is why its spend
 |---|---|
 | Socrata id | `anxj-teqh` |
 | Endpoint | `https://data.oregon.gov/resource/anxj-teqh.json` |
-| Rows | 5,702 (measured 2026-07-28) |
+| Rows | 6,503 (measured 2026-12-02) |
 | Columns | 7 |
 | Mirrored in this repo | no — queried live |
 | Licence | `USGOV_WORKS` |
@@ -76,13 +76,13 @@ Types are as Socrata *declares* them. Every value is delivered as a JSON string 
 | `state` | text | State |
 | `gl_acct` | number | GL Acct |
 
-### Quirks (measured, this build — 2026-07-28)
+### Quirks (measured, this build — 2026-12-02)
 
-**This spending is NOT in the agency expenditure dataset.** Agency code `177` does not appear in `y9g9-xsxs` at all — verified, not assumed. So the two datasets are disjoint and may be added together. That is the opposite of the usual hazard, and worth stating: $849,423,778.83 of lottery spending is absent from the $199,601,500,470.97 statewide figure.
+**This spending is NOT in the agency expenditure dataset.** Agency code `177` does not appear in `y9g9-xsxs` at all — verified, not assumed. So the two datasets are disjoint and may be added together. That is the opposite of the usual hazard, and worth stating: $1,016,573,532.95 of lottery spending is absent from the $235,229,450,497.49 statewide figure.
 
-**`amount` includes negatives; the agency dataset does not.** 182 of 5,702 rows are negative — reversals and credits. Totals here are net, whereas `y9g9-xsxs` has no values below $0.01. Comparing a gross total to a net one is not like-for-like.
+**`amount` includes negatives; the agency dataset does not.** 215 of 6,503 rows are negative — reversals and credits. Totals here are net, whereas `y9g9-xsxs` has no values below $0.01. Comparing a gross total to a net one is not like-for-like.
 
-**`state` is recorded inconsistently for Oregon itself.** Both `OR` (2,276 rows) and `Oregon` (1,083 rows) appear for the same state, alongside `CA`, `NV`, and `WA`. Grouping by `state` without normalising undercounts Oregon by roughly a third. The agency dataset uses `vendor_st` with two-letter codes only — a third naming convention across three datasets.
+**`state` is recorded inconsistently for Oregon itself.** Both `OR` (2,276 rows) and `Oregon` (1,505 rows) appear for the same state, and other states are written both ways too (`CA` and `California`, `WA` and `Washington`). Grouping by `state` without normalising undercounts Oregon by about 40%. The agency dataset uses `vendor_st` with two-letter codes only — a third naming convention across three datasets.
 
 **`department` packs a code and a name into one field.** `177-OREGON STATE LOTTERY`, not separate code and name columns as in the other two datasets. Splitting on the first hyphen is safe here only because there is exactly one department.
 

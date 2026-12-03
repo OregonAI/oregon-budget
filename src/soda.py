@@ -50,7 +50,7 @@ APP_TOKEN_ENV = "SOCRATA_APP_TOKEN"
 PAGE_SIZE = 50_000        # honoured; measured against a 101,178-row year
 TIMEOUT_S = 90
 MAX_RETRIES = 1
-DEFAULT_ROW_CAP = 1_000_000   # above the 668,906-row full corpus, so a normal run is uncapped
+DEFAULT_ROW_CAP = 1_000_000   # above the 758,789-row full corpus, so a normal run is uncapped
 
 
 def _utc_now() -> str:

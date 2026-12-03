@@ -71,7 +71,7 @@ No expenditure row in this corpus carries an 8000-series code, so no total here 
 
 ## Where the mirrored data disagrees with the crosswalk
 
-Of 379 distinct `(budget_class, expend_class)` pairings in the mirrored expenditure data, **366 agree** with this crosswalk, **8 disagree**, and **5 comparative objects do not appear in it at all**.
+Of 381 distinct `(budget_class, expend_class)` pairings in the mirrored expenditure data, **366 agree** with this crosswalk, **8 disagree**, and **7 comparative objects do not appear in it at all**.
 
 Reported, not corrected. The crosswalk is a point-in-time snapshot and the mirror spans FY2019–FY2025, so applying it to historical rows would silently re-attribute spending. The disagreements are also not purely chronological — some comparative objects appear under two different accounts *within the same fiscal year*, which the crosswalk cannot express and which is a property of the source data.
 

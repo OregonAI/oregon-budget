@@ -49,18 +49,18 @@ DATASETS = {
         "key": ("`agency` + `fiscal_year`. Neither is unique alone, and there is no row "
                 "identifier beyond Socrata's synthetic `:id`. The corpus mirrors this "
                 "dataset to Parquet and derives one document per `(agency, fiscal_year)` "
-                "pair — 544 of them, the grain the budget question is actually asked at."),
+                "pair — 624 of them, the grain the budget question is actually asked at."),
         "glance": (
-            "Vendor-level expenditure transactions for Oregon state agencies, FY2019–FY2025. "
+            "Vendor-level expenditure transactions for Oregon state agencies, FY2019–FY2026. "
             "This is the spending half of the appropriation-versus-actuals question, and the "
-            "only one of the three datasets mirrored in full — 668,906 rows totalling "
-            "$199,601,500,470.97, committed as one Parquet file per fiscal year.\n\n"
+            "only one of the three datasets mirrored in full — 758,789 rows totalling "
+            "$235,229,450,497.49, committed as one Parquet file per fiscal year.\n\n"
             "It is a database, not a document collection. Nothing here should be read as a "
             "budget: these are payments recorded against expenditure classes, after the fact."),
         "quirks": [
             ("Every value arrives as a JSON string, including `expense`",
              "Socrata declares `expense` as `number` and delivers `'270.72'`. The mirror "
-             "stores it as `decimal128(18,2)`; summing 668,906 amounts as float64 does not "
+             "stores it as `decimal128(18,2)`; summing 758,789 amounts as float64 does not "
              "reliably reproduce the published total, and the ingest gate compares to the cent."),
             ("The default page size is 1000 and there is no continuation token",
              "A request with no `$limit` returns 1000 rows, HTTP 200, and no `Link` header — "
@@ -71,7 +71,8 @@ DATASETS = {
              "Pages may overlap or skip rows with nothing in the response saying so. Every "
              "paged call sends an explicit `$order`, defaulting to `:id`."),
             ("Absent values are omitted, not null",
-             "`vendor_st` is missing from roughly 30% of rows — the key is simply not "
+             "`vendor_st` is missing from about 38% of rows (18% to 44% depending on the "
+             "fiscal year) — the key is simply not "
              "present in the JSON object. The mirror stores absent as null, never as an "
              "empty string, which would read as a known-blank state and join to itself "
              "across unrelated vendors."),
@@ -79,16 +80,25 @@ DATASETS = {
              "Agency `845` appears as `LIQUOR CONTROL CMSN` through FY2021 and "
              "`LIQUOR & CANNABIS COM, OR` from FY2022. Codes are stable, names are not, so "
              "document ids key on the code and each document uses the name as it was "
-             "recorded that year. No name maps to two codes."),
+             "recorded that year. Agency `833` is `HEALTH RELATED LICENSING BRDs` through "
+             "FY2025 and `HEALTH RELATED LICENSING BRDS` in FY2026, a change of one letter's "
+             "case. No name maps to two codes."),
+            ("FY2026 has no budget class label on two thirds of its rows",
+             "`budget_class_1` is absent from 59,393 of the 89,883 FY2026 rows: every row of "
+             "76 of the 80 agencies reporting that year, and no row of the other four. No "
+             "earlier year is missing one. The code (`budget_class`) is present on every "
+             "row. The FY2026 agency documents print the code and say the label was not "
+             "published; they do not borrow one from an earlier year, because three codes "
+             "(`4425`, `4700`, `5650`) carry two different labels across FY2019–FY2025."),
             ("Agency names are shouted, abbreviated, and contain at least one typo",
              "`FACILITES AUTH, OREGON` is misspelled upstream and is reproduced as-is. "
              "Generated titles apply case conversion only; abbreviations such as `SRVCS` "
              "are never expanded, because expanding them would be a guess."),
             ("No negative amounts",
-             "`expense` ranges from $0.01 to $5,325,594,372.67 with no reversals or credits, "
+             "`expense` ranges from $0.01 to $5,701,313,581.00 with no reversals or credits, "
              "unlike the Lottery dataset. Refunds are evidently netted upstream."),
             ("`vendor` is free text and is not de-duplicated",
-             "98,933 distinct strings, but not 98,933 distinct organisations: a payee is "
+             "105,647 distinct strings, but not 105,647 distinct organisations: a payee is "
              "whatever was entered in the statewide financial system, so one organisation "
              "appears under several spellings — `OREGON STATE TREASURY` and `OFFICE OF THE "
              "STATE TREASURER` are both present, as are `DEPARTMENT OF ADMINISTRATIVE "
@@ -120,15 +130,15 @@ DATASETS = {
              "before any aggregation. This is the single most likely way to fabricate a "
              "fiscal claim from this corpus."),
             ("Agency NAMES never match the expenditure dataset",
-             "Zero exact string matches between the 83 agency names in expenditures and the "
+             "Zero exact string matches between the 84 agency names in expenditures and the "
              "79 department names here. This dataset writes `Administrative Svcs, Dept of`; "
              "expenditures writes `ADMINISTRATIVE SRVCS, DEPT OF` — different case AND "
              "different abbreviations. Joining on name produces nothing; joining on a "
              "fuzzy-matched name produces something worse. Use `dept_no / 100`."),
             ("This is a BIENNIUM; expenditures are FISCAL YEARS",
              "The 2025–27 biennium spans FY2026 and FY2027, and this dataset has no year "
-             "column at all. FY2026 is not yet in the expenditure data, so for the current "
-             "biennium there is nothing to compare against. Mapping biennial budget to "
+             "column at all. FY2026 is in the expenditure data and FY2027 is not, so only the "
+             "first year of the current biennium has actuals to compare against. Mapping biennial budget to "
              "fiscal-year actuals is an assumption that must be stated per join, never "
              "applied silently."),
             ("Coverage does not line up in either direction",
@@ -150,24 +160,25 @@ DATASETS = {
                 "the single department `177-OREGON STATE LOTTERY`, so there is no agency "
                 "dimension to join on within this dataset."),
         "glance": (
-            "Expenditures of the Oregon State Lottery, FY2019–FY2025: 5,702 rows totalling "
-            "$849,423,778.83. Not mirrored — small enough to read live.\n\n"
+            "Expenditures of the Oregon State Lottery, FY2019–FY2026: 6,503 rows totalling "
+            "$1,016,573,532.95. Not mirrored — small enough to read live.\n\n"
             "The Lottery runs a separate ERP (Microsoft Dynamics 365), which is why its "
             "spending is reported here rather than in the main agency expenditure dataset."),
         "quirks": [
             ("This spending is NOT in the agency expenditure dataset",
              "Agency code `177` does not appear in `y9g9-xsxs` at all — verified, not "
              "assumed. So the two datasets are disjoint and may be added together. That is "
-             "the opposite of the usual hazard, and worth stating: $849,423,778.83 of "
-             "lottery spending is absent from the $199,601,500,470.97 statewide figure."),
+             "the opposite of the usual hazard, and worth stating: $1,016,573,532.95 of "
+             "lottery spending is absent from the $235,229,450,497.49 statewide figure."),
             ("`amount` includes negatives; the agency dataset does not",
-             "182 of 5,702 rows are negative — reversals and credits. Totals here are net, "
+             "215 of 6,503 rows are negative — reversals and credits. Totals here are net, "
              "whereas `y9g9-xsxs` has no values below $0.01. Comparing a gross total to a "
              "net one is not like-for-like."),
             ("`state` is recorded inconsistently for Oregon itself",
-             "Both `OR` (2,276 rows) and `Oregon` (1,083 rows) appear for the same state, "
-             "alongside `CA`, `NV`, and `WA`. Grouping by `state` without normalising "
-             "undercounts Oregon by roughly a third. The agency dataset uses `vendor_st` "
+             "Both `OR` (2,276 rows) and `Oregon` (1,505 rows) appear for the same state, "
+             "and other states are written both ways too (`CA` and `California`, `WA` and "
+             "`Washington`). Grouping by `state` without normalising undercounts Oregon by "
+             "about 40%. The agency dataset uses `vendor_st` "
              "with two-letter codes only — a third naming convention across three datasets."),
             ("`department` packs a code and a name into one field",
              "`177-OREGON STATE LOTTERY`, not separate code and name columns as in the other "

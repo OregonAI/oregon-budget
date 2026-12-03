@@ -404,6 +404,16 @@ unmapped:
       literal expansion of "B-UP WH" is not established and is deliberately not asserted.'
     source: data.oregon.gov dataset y9g9-xsxs, column descriptions for `agency` and `agency_1` (fetched
       2026-09-10); OregonAI/executive-regulatory-frameworks src/link_budget_codes.py UNMAPPED["999"].
+  'HEALTH RELATED LICENSING BRDS':
+    basis: reviewed
+    checked: Measured 2026-12-02 in the mirrored Parquet -- this string appears only in FY2026 and only on
+      agency code 833; 'HEALTH RELATED LICENSING BRDs' (lower-case s) is the same code's string in FY2019-FY2025.
+      No organization in ERF's registry carries das_agency_number 833 (re-read at ERF main, 2026-12-02).
+    reason: The same DAS 833 accounting line as 'HEALTH RELATED LICENSING BRDs', spelled in full capitals in
+      the FY2026 rows. It is unmapped for the reason recorded on that entry -- a combined budget unit covering
+      several small boards, not one legal entity.
+    source: data.oregon.gov dataset y9g9-xsxs, fiscal_year 2026 rows (mirrored 2026-12-02); the
+      'HEALTH RELATED LICENSING BRDs' entry in this file.
   'HEALTH RELATED LICENSING BRDs':
     basis: reviewed
     checked: No organization in ERF's registry carries das_agency_number 833, and no registry name matches

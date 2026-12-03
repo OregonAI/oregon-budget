@@ -91,7 +91,21 @@ def to_table(rows: list) -> pa.Table:
     return pa.Table.from_pydict(cols, schema=SCHEMA)
 
 
-def write_year(year: str, force: bool = False) -> dict:
+def _previous_dates() -> dict:
+    """fiscal_year -> the date its committed Parquet was fetched, read from the manifest
+    this run is about to replace. Entries written before 2026-12-02 carry no date of their
+    own; the manifest's single `mirrored_at` was true of every file then, so it stands in."""
+    if not MANIFEST.is_file():
+        return {}
+    man = json.loads(MANIFEST.read_text())
+    return {e["fiscal_year"]: e.get("mirrored_at") or man.get("mirrored_at")
+            for e in man.get("files", [])}
+
+
+def write_year(year: str, force: bool = False, fetched_at: str | None = None) -> dict:
+    """`fetched_at` is the date already recorded for this year's file. A year that still
+    reconciles keeps it: the bytes on disk are the ones fetched then, and a run that
+    refetched nothing must not restamp 544 documents as retrieved today."""
     live_n, live_sum = live_totals(year)
     out = OUT_DIR / f"expenditures-{year}.parquet"
 
@@ -100,7 +114,7 @@ def write_year(year: str, force: bool = False) -> dict:
         got = sum(t.column("expense").to_pylist())
         if t.num_rows == live_n and got == live_sum:
             print(f"  FY{year}  up to date ({live_n:,} rows)")
-            return _entry(year, out, live_n, live_sum)
+            return _entry(year, out, live_n, live_sum, fetched_at or soda._utc_now())
         print(f"  FY{year}  stale (have {t.num_rows:,}/{got}, live {live_n:,}/{live_sum}) — refetching")
 
     def progress(n, total):
@@ -131,13 +145,13 @@ def write_year(year: str, force: bool = False) -> dict:
                    use_dictionary=DICT_COLS, version="2.6")
     print(f"  FY{year}  {table.num_rows:,} rows, ${live_sum:,} -> {out.name} "
           f"({out.stat().st_size / 1e6:.1f} MB)")
-    return _entry(year, out, live_n, live_sum)
+    return _entry(year, out, live_n, live_sum, soda._utc_now())
 
 
-def _entry(year: str, path: Path, n: int, total: Decimal) -> dict:
+def _entry(year: str, path: Path, n: int, total: Decimal, mirrored_at: str) -> dict:
     h = hashlib.sha256(path.read_bytes()).hexdigest()
     return {"fiscal_year": year, "file": path.name, "rows": n, "sum_expense": str(total),
-            "sha256": h, "bytes": path.stat().st_size}
+            "sha256": h, "bytes": path.stat().st_size, "mirrored_at": mirrored_at}
 
 
 def main() -> int:
@@ -161,13 +175,17 @@ def main() -> int:
         return check(years)
 
     print(f"mirroring {DATASET} for {len(years)} fiscal years -> {OUT_DIR}")
-    entries = [write_year(y, args.force) for y in years]
+    before = _previous_dates()
+    entries = [write_year(y, args.force, before.get(y)) for y in years]
 
     total_rows = sum(e["rows"] for e in entries)
     total_sum = sum(Decimal(e["sum_expense"]) for e in entries)
     schema_res = soda.schema(DATASET)
     MANIFEST.write_text(json.dumps({
         "dataset": DATASET, "source": f"https://{soda.DOMAIN}/d/{DATASET}",
+        # The last run that reconciled EVERY file against live. Each file's own
+        # `mirrored_at` below is when its bytes were fetched, which is what a document
+        # derived from that file cites as `retrieved`.
         "mirrored_at": soda._utc_now(),
         "live_schema_hash": soda.schema_hash(schema_res.rows[0]) if schema_res.ok else None,
         "total_rows": total_rows, "total_sum_expense": str(total_sum),

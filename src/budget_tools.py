@@ -29,7 +29,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 import soda  # noqa: E402
 
-MAX_ROWS = 500          # a tool response is read by a model; 668,906 rows is not an answer
+MAX_ROWS = 500          # a tool response is read by a model; 758,789 rows is not an answer
 MAX_GROUPS = 200
 
 # The datasets this corpus will query, and the columns callers may filter or group on.

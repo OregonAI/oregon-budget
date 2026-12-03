@@ -26,6 +26,7 @@ relationships:
   references_external: []
   related:
   - expenditures-862-fy2024
+  - expenditures-862-fy2026
   - agency-expenditures
   supersedes: []
 tags:
