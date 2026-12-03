@@ -105,7 +105,7 @@ python3 src/ingest_expenditures.py      # mirror SODA -> data/expenditures/*.par
 python3 src/build_documents.py          # 624 agency-year documents
 python3 src/build_dataset_docs.py       # 3 dataset docs
 python3 src/extract_appropriations.py --sibling ../oregon-legislature --session 2025R1
-python3 src/build_joins.py              # 18 appropriation -> spending joins
+python3 src/build_joins.py              # 648 appropriation -> spending joins
 python3 src/build_graph.py              # _meta/graph.json
 ```
 
@@ -123,7 +123,7 @@ wired into CI. The split is deliberate:
 | `build_graph.py --check` | every PR | offline; catches a document added without rebuilding the graph |
 | `ingest_expenditures.py --check` | weekly | needs the live API; compares row count **and** summed expense per year |
 | `build_dataset_docs.py --check` | weekly | needs the live API; detects upstream schema drift |
-| `build_joins.py --check` | every PR | offline; every `document_id` resolves and every key selects rows |
+| `build_joins.py --check` | every PR | offline; every `document_id` resolves, every key selects rows, and every join over part of its biennium (2025–27: FY2026 only; 2017–19: FY2019 only) is marked partial (fields, title and PARTIAL BIENNIUM banner), re-derived from the bill and the manifest |
 | `extract_appropriations.py --check` | every PR | clones the sibling; all 1,704 quoted bill lines must still exist |
 | `link_agency_registry.py --check` | every PR | offline; every agency name string is a recorded decision, and every stamped slug agrees with the crosswalk |
 | `link_agency_registry.py --verify-registry` | locally, in review | resolves every crosswalk slug and DAS number against ERF; **exits 2**, never 0, with no sibling present |

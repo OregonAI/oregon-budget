@@ -38,7 +38,7 @@ Repo-curation dates only — official effective dates live in frontmatter.
 
 ### Added
 - 2026-12-03 — **The 2025–27 appropriations are joined to FY2026 spending (#82): 474 → 648
-  join documents, 854 → 1,028 join entries, 36 → 56 agencies, seven → all eight mirrored
+  join documents, 854 → 1,028 join entries, 55 → 56 agencies (the README's 36 was stale; the one agency new here is 143, Legislative Policy and Research Committee), seven → all eight mirrored
   fiscal years.** Of the 190 appropriations whose biennium is entirely after FY2025 (184
   "beginning 2025", 6 "ending 2027"; the issue's 192 and the README's 196 were both stale
   — 196 was these 190 plus 2 that end before FY2019 and 4 with no biennium), 174 name a

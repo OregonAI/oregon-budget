@@ -214,6 +214,19 @@ def test_check_fails_a_partial_join_that_dropped_its_marker(tree, capsys):
     assert "partial" in capsys.readouterr().out.lower()
 
 
+def test_check_fails_a_partial_join_that_dropped_only_its_banner(tree, capsys):
+    """The three fields are all present; only the banner paragraph is gone."""
+    tree([2026, 2027])
+    p = next((build_joins.OUT).glob("*.md"))
+    text = p.read_text()
+    assert "PARTIAL BIENNIUM" in text and run_check() == 0
+    kept = "\n".join(ln for ln in text.splitlines() if not ln.startswith("> **PARTIAL BIENNIUM"))
+    assert "PARTIAL BIENNIUM" not in kept
+    p.write_text(kept + "\n")
+    assert run_check() == 1
+    assert "PARTIAL BIENNIUM banner" in capsys.readouterr().out
+
+
 def test_check_fails_a_full_join_wrongly_marked_partial(tree):
     tree([2024, 2025], lambda fm: fm.update(biennium_coverage="partial"))
     assert run_check() == 1
@@ -257,6 +270,5 @@ def test_unresolved_report_derives_its_window_from_the_mirror(tmp_path, monkeypa
     monkeypatch.setattr(build_joins, "MIRROR_YEARS", MIRROR)
     assert build_joins.unresolved_report(reg) == 0
     text = (tmp_path / "_meta" / "unresolved-agencies.md").read_text()
-    assert "**1 appropriations** across **1 distinct names**" in text.replace(
-        "**1 appropriations**", "**1 appropriations**")
+    assert "**1 appropriations** across **1 distinct names**" in text
     assert "FY2019–FY2026" in text and "FY2019–FY2025" not in text

@@ -144,9 +144,11 @@ def register(mcp, framework):
         hits = joins_by_doc.get(document_id, []) if document_id \
             else joins_by_key.get(dataset_key, [])
         if not hits:
-            # "No mapping recorded" is NOT "no relationship exists". 150 of 170
+            # "No mapping recorded" is NOT "no relationship exists". 6 of 740
             # appropriations fall outside the mirrored fiscal years and can never be
-            # joined; a caller must be able to tell that from a missing document.
+            # joined, and 86 more name no agency that resolves (2026-12-03; `build_joins.py
+            # --unresolved-report` has the live list). A caller must be able to tell that
+            # from a missing document.
             return framework.with_envelope(
     {"found": False, "searched": document_id or dataset_key,
                         "join_documents": 0,
