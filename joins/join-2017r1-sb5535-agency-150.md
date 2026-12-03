@@ -3,7 +3,7 @@ schema_version: 1
 corpus: oregon-budget
 jurisdiction: oregon
 id: join-2017r1-sb5535-agency-150
-title: 2017 Regular Session Senate Bill 5535 → agency 150 spending, FY2019–FY2019
+title: 2017 Regular Session Senate Bill 5535 → agency 150 spending, FY2019 only (partial biennium FY2018–FY2019)
 doc_type: dataset_doc
 citation: 'Join: 2017 Regular Session Senate Bill 5535 to Oregon Agency Expenditures agency 150'
 issuing_body: Oregon Department of Administrative Services
@@ -45,6 +45,12 @@ agency_registry_corpus: executive-regulatory-frameworks
 biennium: beginning 2017
 fiscal_years:
 - 2019
+biennium_coverage: partial
+biennium_fiscal_years:
+- 2018
+- 2019
+fiscal_years_not_mirrored:
+- 2018
 biennium_to_fiscal_year_assumption: Oregon's fiscal year runs 1 July to 30 June and is named for the calendar
   year it ends in, so a biennium ending 30 June 2025 covers FY2024 and FY2025. This is a stated convention,
   not something the expenditure dataset asserts about itself.
@@ -54,17 +60,23 @@ biennium_to_fiscal_year_assumption: Oregon's fiscal year runs 1 July to 30 June 
 > agency's spending records. The spending figures **do not account for** the
 > appropriation — see below. Neither side has been checked by a person.
 
+> **PARTIAL BIENNIUM — FY2019 ONLY.** The appropriation is for the biennium FY2018–FY2019. The spending mirror holds FY2019 and holds nothing for FY2018, so every spending figure below covers part of the biennium. It is not a full-biennium total, and it must not be set against the appropriation as a share or a percentage spent.
+
 # 2017 Regular Session Senate Bill 5535 → agency 150
 
 ## At a glance
 
-2017 Regular Session Senate Bill 5535 appropriates to **Department of Revenue** (budget agency code `150`, registry slug `department-of-revenue`) for the **biennium beginning 2017**, which on the stated fiscal-year convention covers **FY2019–FY2019**.
+2017 Regular Session Senate Bill 5535 appropriates to **Department of Revenue** (budget agency code `150`, registry slug `department-of-revenue`) for the **biennium beginning 2017**, which on the stated fiscal-year convention covers **FY2018–FY2019**.
 
-In those fiscal years that agency recorded **$39,693,769.24** of spending across 1,093 transactions and 568 distinct payees.
+**The spending mirror holds FY2019 only** — 1 of the biennium's 2 fiscal years. FY2018 is not in the mirror.
+
+In FY2019 that agency recorded **$39,693,769.24** of spending across 1,093 transactions and 568 distinct payees. This is FY2019 alone, not the biennium.
 
 ## What this join does and does not say
 
 **It links an entity and a period, not dollars.** The appropriation was made to this agency for a purpose stated in the bill. The figure above is that agency's *total* recorded spending from *every* funding source, at vendor-transaction grain. It is not the appropriation being spent, it is not a superset of it in any traceable way, and the two numbers must not be compared as though one accounts for the other.
+
+**It also covers only part of the biennium.** The appropriation spans FY2018–FY2019; the spending shown is FY2019. Even setting aside that the agency's total is not the appropriation, the two do not cover the same period, so no ratio of one to the other is offered anywhere in this document and none should be derived from it.
 
 Answering "was this appropriation spent?" needs an expenditure record carrying the appropriation's own identifier. This dataset has no such column, so that question cannot be answered from this corpus, and this document does not pretend otherwise.
 
