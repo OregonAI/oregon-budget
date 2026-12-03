@@ -103,6 +103,13 @@ def _load_joins():
                "agency_registry_slug": fm.get("agency_registry_slug"),
                "agency_registry_corpus": fm.get("agency_registry_corpus"),
                "biennium": fm.get("biennium"), "fiscal_years": fm.get("fiscal_years"),
+               # "full" is what a join document that carries no marker means (see
+               # build_joins.build); spelled out here so a tool consumer never has to know
+               # that absence is the signal.
+               "biennium_coverage": fm.get("biennium_coverage", "full"),
+               "biennium_fiscal_years": fm.get("biennium_fiscal_years")
+                                        or fm.get("fiscal_years"),
+               "fiscal_years_not_mirrored": fm.get("fiscal_years_not_mirrored") or [],
                "human_reviewed": fm.get("human_reviewed", False),
                "joins": fm.get("joins") or [],
                "biennium_to_fiscal_year_assumption":
@@ -146,9 +153,10 @@ def register(mcp, framework):
                         "note": ("No join is recorded for this. That is not evidence no "
                                  "relationship exists: joins are only built where an "
                                  "appropriation's biennium overlaps the mirrored fiscal years "
-                                 "FY2019-FY2025, which excludes 150 of the 170 extracted "
-                                 "appropriation documents, and where the agency name resolves "
-                                 "exactly against the sibling registry."),
+                                 "(the years in data/expenditures/manifest.json) and where "
+                                 "the agency name resolves exactly against the sibling "
+                                 "registry. Appropriations for a biennium the mirror holds "
+                                 "no year of, or that name no resolvable agency, have none."),
                         "disclaimer": "non-authoritative"})
         return framework.with_envelope(
     {"found": True, "searched": document_id or dataset_key,
@@ -156,7 +164,15 @@ def register(mcp, framework):
                     "warning": ("These links pair an ENTITY and a PERIOD, never dollars with "
                                 "dollars. Agency spending totals do not account for a given "
                                 "appropriation and must not be presented as though they do. "
-                                "Every join is human_reviewed: false."),
+                                "Every join is human_reviewed: false."
+                                + (" PARTIAL BIENNIUM: at least one of these joins covers "
+                                   "only some of its biennium's fiscal years "
+                                   "(biennium_coverage: partial; see "
+                                   "fiscal_years_not_mirrored). Its spending is not a "
+                                   "full-biennium figure and must not be compared with the "
+                                   "appropriation as a share or percentage spent."
+                                   if any(h.get("biennium_coverage") == "partial"
+                                          for h in hits) else "")),
                     "disclaimer": "non-authoritative"})
 
     @mcp.tool()

@@ -27,20 +27,33 @@ FIRST. The link is entity-and-period, not dollars.
 
 THE COVERAGE IS PARTIAL, AND SAYING SO IS THE POINT
 ---------------------------------------------------
-Re-measured 2026-09-04 over the 740 appropriation documents in bills/ (oregon-budget#54; the
-first version of this note was measured over 170 and said 88% fell outside the mirror):
+Re-measured 2026-12-03 over the 740 appropriation documents in bills/ (oregon-budget#82;
+the 2026-09-04 note said 192 fell after the mirror and the README said 196 -- both counted a
+mirror that stopped at FY2025, and neither survives FY2026 being mirrored):
 
-    544  biennium overlaps FY2019-FY2025   -> inside the expenditure mirror
-    192  biennium entirely after FY2025    -> OUTSIDE the mirror (money not yet spent, or
-                                              data not yet published)
-      4  no biennium recorded
+    544  biennium overlaps FY2019-FY2025   -> was the whole join window until #82
+    734  biennium overlaps FY2019-FY2026   -> inside the expenditure mirror, wholly or in part
+      6  entirely outside it               (2 end before FY2019, 4 record no biennium)
 
-So about a quarter of the appropriations in this corpus have no spending to compare against.
-Of the 544 inside, the ones whose recipient resolves to an agency code get a join document
-(474 documents, 854 entries at the time of writing, every one checked by `--check`); the rest
-are recorded as unresolved with a stated reason rather than guessed -- `--unresolved-report`
-writes _meta/unresolved-agencies.md with the breakdown (51 bills leave the recipient blank,
-12 name a body the registry has no counterpart for, 4 name a body with no DAS number, ...).
+The window is the manifest's (see `mirrored_years`), not a literal, so a refresh that adds
+FY2027 widens it with no edit here. Of the 734 inside, a recipient that resolves to an
+agency code gets a join document (648 documents, 1,028 entries at the time of writing,
+every one checked by `--check`); the rest are recorded as unresolved with a stated reason
+rather than guessed -- `--unresolved-report` writes _meta/unresolved-agencies.md with the
+breakdown (62 bills leave the recipient blank, 14 name a body the registry has no
+counterpart for, 5 name a body with no DAS number, 2 are a probable name variant awaiting
+a human, ...).
+
+PARTIAL BIENNIUMS. A biennium is two fiscal years and the mirror may hold only one of them:
+2025-27 has FY2026 and no FY2027; 2017-19 has FY2019 and no FY2018. 268 of the 648 joins
+are such (174 and 94). They are joined to the year the mirror has and say so three ways --
+a PARTIAL BIENNIUM banner at the top of the document, the title ("FY2026 only (partial
+biennium FY2026-FY2027)"), and the frontmatter fields `biennium_coverage: partial`,
+`biennium_fiscal_years` (the whole biennium) and `fiscal_years_not_mirrored`. Those fields
+appear ONLY on a partial join; a join over a whole biennium carries none of them, which is
+what keeps the 380 older documents byte-identical. `--check` re-derives the coverage from
+the bill and the manifest and fails a join that is partial and does not say so, or says so
+and is not. No document, here or in the MCP tool, offers a spent-to-appropriated ratio.
 
 Do not trust these numbers over the live ones: `python3 src/build_joins.py --check` prints
 the join count and `--unresolved-report` the rest. They are here so the denominator is
@@ -116,11 +129,60 @@ def pinned_registry_ref(path: Path = ERF_REGISTRY_PIN) -> str:
     return ref
 
 
-# The years the JOIN LAYER covers, not the years mirrored: data/expenditures/ has held FY2026
-# since 2026-12-02, and joining the 2025-27 appropriations to it is separate work.
-MIRROR_YEARS = set(range(2019, 2026))
+MANIFEST = ROOT / "data" / "expenditures" / "manifest.json"
+
+
+def mirrored_years(manifest: Path | None = None) -> frozenset[int]:
+    """The fiscal years the expenditure mirror actually holds, read from its manifest.
+
+    This used to be `set(range(2019, 2026))`, a literal that had to be edited by hand every
+    time a year was mirrored -- and was not, for FY2026, so the 2025-27 appropriations sat
+    unjoined (oregon-budget#82) while the spending they could be joined to was committed.
+    The manifest is written by ingest_expenditures.py from the files it wrote, so the window
+    cannot disagree with the data.
+
+    Raises rather than returning an empty set: an empty window would quietly join nothing
+    and report every appropriation as outside the mirror."""
+    import json
+    path = manifest or MANIFEST
+    years = frozenset(int(f["fiscal_year"])
+                      for f in json.loads(path.read_text(encoding="utf-8"))["files"])
+    if not years:
+        sys.exit(f"{path} lists no fiscal years -- refusing to build joins against an "
+                 f"empty mirror")
+    return years
+
+
+MIRROR_YEARS = mirrored_years()
 MAINTAINER = "@dzinck"
 DISCLAIMER = "NON-AUTHORITATIVE"
+
+
+def fy_span(years) -> str:
+    """'FY2024–FY2025', or 'FY2026' for a single year."""
+    years = sorted(years)
+    return f"FY{years[0]}" if len(years) == 1 else f"FY{years[0]}–FY{years[-1]}"
+
+
+def mirror_span(mirror=None) -> str:
+    return fy_span(MIRROR_YEARS if mirror is None else mirror)
+
+
+def biennium_coverage(biennium_years, mirror=None) -> tuple[list[int], list[int], str]:
+    """(fiscal years of the biennium the mirror holds, those it does not, 'full'|'partial'|'none').
+
+    A biennium is two fiscal years. Joining it to the spending of only one of them is
+    allowed -- the entity-and-period link is still true -- but the document MUST say so and
+    carry it as a field, because a full-biennium appropriation read beside half a
+    biennium of spending looks complete. 'none' is not joinable at all.
+    """
+    mirror = MIRROR_YEARS if mirror is None else mirror
+    years = sorted(biennium_years or [])
+    covered = [y for y in years if y in mirror]
+    missing = [y for y in years if y not in mirror]
+    if not years or not covered:
+        return covered, missing, "none"
+    return covered, missing, ("full" if not missing else "partial")
 
 
 def erf_agencies(registry: Path) -> dict:
@@ -274,10 +336,17 @@ def spending(con, agency: str, years: list[int]) -> dict:
     return {"total": row[0], "records": row[1], "vendors": row[2], "by_year": per}
 
 
-def build(fm: dict, org: dict, con, today: str, cw: dict) -> tuple[str, str]:
+def build(fm: dict, org: dict, con, today: str, cw: dict,
+          mirror=None) -> tuple[str, str]:
     code = org["das_agency_number"]
     basis, basis_key = basis_provenance(code, cw)
-    years = [y for y in fm["biennium_fiscal_years"] if y in MIRROR_YEARS]
+    years, not_mirrored, coverage = biennium_coverage(fm["biennium_fiscal_years"], mirror)
+    if coverage == "none":
+        raise ValueError(f"{fm['id']}: no fiscal year of its biennium "
+                         f"{fm['biennium_fiscal_years']} is in the mirror; nothing to join")
+    partial = coverage == "partial"
+    bspan = fy_span(fm["biennium_fiscal_years"])      # the whole biennium
+    cspan = fy_span(years)                            # the part the mirror holds
     sp = spending(con, code, years)
     doc_id = f"join-{fm['id'].replace('appropriations-', '')}-agency-{code}"
 
@@ -289,7 +358,9 @@ def build(fm: dict, org: dict, con, today: str, cw: dict) -> tuple[str, str]:
     out_fm = {
         "schema_version": 1, "corpus": "oregon-budget", "jurisdiction": "oregon",
         "id": doc_id,
-        "title": f"{fm['citation']} → agency {code} spending, FY{years[0]}–FY{years[-1]}",
+        "title": (f"{fm['citation']} → agency {code} spending, {cspan} only "
+                  f"(partial biennium {bspan})" if partial else
+                  f"{fm['citation']} → agency {code} spending, {cspan}"),
         "doc_type": "dataset_doc",
         "citation": f"Join: {fm['citation']} to Oregon Agency Expenditures agency {code}",
         "issuing_body": "Oregon Department of Administrative Services",
@@ -322,6 +393,14 @@ def build(fm: dict, org: dict, con, today: str, cw: dict) -> tuple[str, str]:
         "agency_registry_corpus": "executive-regulatory-frameworks",
         "biennium": fm.get("biennium"),
         "fiscal_years": years,
+        # PARTIAL BIENNIUM, machine-readable. Present ONLY when the mirror holds some but
+        # not all of the appropriation's fiscal years, so a join over a full biennium is
+        # byte-for-byte what it was before this field existed; absence means complete.
+        # A tool that sets the appropriation against `fiscal_years` spending must read
+        # `biennium_coverage` first -- see the banner and "At a glance" in the body.
+        **({"biennium_coverage": "partial",
+            "biennium_fiscal_years": list(fm["biennium_fiscal_years"]),
+            "fiscal_years_not_mirrored": not_mirrored} if partial else {}),
         # The mapping that makes this join possible, recorded ON the join rather than
         # applied silently. A reader who rejects it can discard this document.
         "biennium_to_fiscal_year_assumption": (
@@ -335,6 +414,13 @@ def build(fm: dict, org: dict, con, today: str, cw: dict) -> tuple[str, str]:
     L.append(f"> **{DISCLAIMER} — UNREVIEWED.** This document links an appropriation to an")
     L.append("> agency's spending records. The spending figures **do not account for** the")
     L.append("> appropriation — see below. Neither side has been checked by a person.")
+    if partial:
+        L.append("")
+        L.append(f"> **PARTIAL BIENNIUM — {cspan} ONLY.** The appropriation is for the "
+                 f"biennium {bspan}. The spending mirror holds {cspan} and holds nothing "
+                 f"for {fy_span(not_mirrored)}, so every spending figure below covers "
+                 f"part of the biennium. It is not a full-biennium total, and it must not "
+                 f"be set against the appropriation as a share or a percentage spent.")
     L.append("")
     L.append(f"# {fm['citation']} → agency {code}")
     L.append("")
@@ -343,16 +429,23 @@ def build(fm: dict, org: dict, con, today: str, cw: dict) -> tuple[str, str]:
     L.append(f"{fm['citation']} appropriates to **{org['name']}** "
              f"(budget agency code `{code}`, registry slug `{org['slug']}`) for the "
              f"**biennium {fm.get('biennium')}**, which on the stated fiscal-year "
-             f"convention covers **FY{years[0]}–FY{years[-1]}**.")
+             f"convention covers **{bspan}**.")
     L.append("")
+    if partial:
+        L.append(f"**The spending mirror holds {cspan} only** — {len(years)} of the "
+                 f"biennium's {len(fm['biennium_fiscal_years'])} fiscal years. "
+                 f"{fy_span(not_mirrored)} is not in the mirror.")
+        L.append("")
+    scope = f"In {cspan}" if partial else "In those fiscal years"
     if sp["total"] is not None:
-        L.append(f"In those fiscal years that agency recorded **${sp['total']:,}** of "
+        L.append(f"{scope} that agency recorded **${sp['total']:,}** of "
                  f"spending across {sp['records']:,} transactions and "
-                 f"{sp['vendors']:,} distinct payees.")
+                 f"{sp['vendors']:,} distinct payees."
+                 + (f" This is {cspan} alone, not the biennium." if partial else ""))
     else:
         L.append(f"The mirror holds **no spending at all** for agency {code} in "
-                 f"FY{years[0]}–FY{years[-1]}. That is a finding, not an error: it means "
-                 f"this agency recorded no expenditures in those years.")
+                 f"{cspan}. That is a finding, not an error: it means "
+                 f"this agency recorded no expenditures in {'that year' if len(years) == 1 else 'those years'}.")
     L.append("")
     L.append("## What this join does and does not say")
     L.append("")
@@ -363,6 +456,13 @@ def build(fm: dict, org: dict, con, today: str, cw: dict) -> tuple[str, str]:
              "not a superset of it in any traceable way, and the two numbers must not be "
              "compared as though one accounts for the other.")
     L.append("")
+    if partial:
+        L.append(f"**It also covers only part of the biennium.** The appropriation spans "
+                 f"{bspan}; the spending shown is {cspan}. Even setting aside that the "
+                 f"agency's total is not the appropriation, the two do not cover the same "
+                 f"period, so no ratio of one to the other is offered anywhere in this "
+                 f"document and none should be derived from it.")
+        L.append("")
     L.append("Answering \"was this appropriation spent?\" needs an expenditure record "
              "carrying the appropriation's own identifier. This dataset has no such "
              "column, so that question cannot be answered from this corpus, and this "
@@ -397,6 +497,41 @@ def build(fm: dict, org: dict, con, today: str, cw: dict) -> tuple[str, str]:
     return doc_id, f"---\n{yaml.safe_dump(out_fm, sort_keys=False, allow_unicode=True, width=100)}---\n\n" + "\n".join(L)
 
 
+def check_coverage(p: Path, fm: dict, mirror) -> int:
+    """Problems with one join's statement of how much of its biennium it covers.
+
+    A join over part of a biennium must be marked partial, name the years it lacks, and say
+    so in its text; a join over all of it must not claim otherwise. Derived from the BILL's
+    own fiscal years and the manifest, never from what the join says about itself -- a
+    document that dropped its marker would otherwise vouch for itself.
+    """
+    bill_path = BILLS / f"{fm.get('appropriation_document')}.md"
+    if not bill_path.is_file():
+        return 0                      # the dangling reference is reported by the caller
+    bill = yaml.safe_load(bill_path.read_text().split("---\n", 2)[1])
+    covered, missing, kind = biennium_coverage(bill.get("biennium_fiscal_years"), mirror)
+    bad = 0
+    if list(fm.get("fiscal_years") or []) != covered:
+        print(f"  FAIL {p.name}: fiscal_years {fm.get('fiscal_years')} is not the part of "
+              f"its biennium the mirror holds ({covered})")
+        bad += 1
+    if kind == "partial":
+        if (fm.get("biennium_coverage") != "partial"
+                or list(fm.get("fiscal_years_not_mirrored") or []) != missing
+                or list(fm.get("biennium_fiscal_years") or []) != list(
+                    bill["biennium_fiscal_years"])
+                or "PARTIAL BIENNIUM" not in p.read_text()):
+            print(f"  FAIL {p.name}: covers {covered} of {bill['biennium_fiscal_years']} "
+                  f"but does not say so (needs biennium_coverage: partial, "
+                  f"biennium_fiscal_years, fiscal_years_not_mirrored: {missing}, and the "
+                  f"PARTIAL BIENNIUM banner)")
+            bad += 1
+    elif fm.get("biennium_coverage") or fm.get("fiscal_years_not_mirrored"):
+        print(f"  FAIL {p.name}: marked partial but its whole biennium is in the mirror")
+        bad += 1
+    return bad
+
+
 def check(con) -> int:
     """Referential integrity for every `joins:` block. The gate the toolkit does not have."""
     docs = {p.stem for root in ("expenditures", "bills", "datasets", "joins")
@@ -406,6 +541,7 @@ def check(con) -> int:
         print("no join documents", file=sys.stderr)
         return 1
     bad = entries = 0
+    mirror = mirrored_years()
     for p in files:
         fm = yaml.safe_load(p.read_text().split("---\n", 2)[1])
         for j in fm.get("joins") or []:
@@ -427,6 +563,7 @@ def check(con) -> int:
             if fm.get(ref) and fm[ref] not in docs:
                 print(f"  FAIL {p.name}: {ref} {fm[ref]!r} resolves nowhere")
                 bad += 1
+        bad += check_coverage(p, fm, mirror)
     print(f"\n{len(files)} join document(s), {entries} join entries checked")
     print("every document_id resolves and every key matches rows" if not bad
           else f"  {bad} problem(s)")
@@ -546,7 +683,7 @@ def unresolved_report(registry: Path) -> int:
     groups = collections.defaultdict(list)
     for p in sorted(BILLS.glob("*.md")):
         fm = yaml.safe_load(p.read_text().split("---\n", 2)[1])
-        if not (set(fm.get("biennium_fiscal_years") or []) & MIRROR_YEARS):
+        if biennium_coverage(fm.get("biennium_fiscal_years"))[2] == "none":
             continue
         name = (fm.get("appropriated_to") or "").strip()
         if resolve_agency(name, by_name):
@@ -601,8 +738,10 @@ def unresolved_report(registry: Path) -> int:
          f"_Generated {today} by `python3 src/build_joins.py --unresolved-report`. "
          f"Do not edit by hand._", "",
          f"**{n} appropriations** across **{len(groups)} distinct names** overlap the "
-         f"FY2019–FY2025 expenditure mirror but name an agency that does not resolve "
-         f"against the sibling registry's `das_agency_number`, so no join was built.", "",
+         f"{mirror_span()} expenditure mirror (wholly or in part — a biennium the mirror "
+         f"holds only one fiscal year of counts) but name an agency that does not "
+         f"resolve against the sibling registry's `das_agency_number`, so no join was "
+         f"built.", "",
          "Resolution is deliberately exact-only. A near-match attaches an appropriation to "
          "the wrong agency and the result reads as a finding — which is how the "
          "*Legislative* Revenue Office once got matched to the Department of Revenue. "
@@ -706,7 +845,7 @@ def unresolved_report(registry: Path) -> int:
                  f"{crosswalk_decision(name, cw).replace('|', chr(92) + '|')} |")
 
     L += ["", "---", "",
-          "Appropriations whose biennium falls OUTSIDE FY2019–FY2025 are not listed here — "
+          f"Appropriations whose biennium falls OUTSIDE {mirror_span()} are not listed here — "
           "they cannot be joined regardless of agency, because the expenditure mirror does "
           "not reach those years. See the README's coverage table.", ""]
 
@@ -764,13 +903,15 @@ def main() -> int:
 
     today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     OUT.mkdir(exist_ok=True)
-    written = out_of_range = unresolved = 0
+    written = out_of_range = unresolved = partial_n = 0
     unresolved_names = []
     for fm in load_bills():
         years = fm.get("biennium_fiscal_years") or []
-        if not (set(years) & MIRROR_YEARS):
+        coverage = biennium_coverage(years)[2]
+        if coverage == "none":
             out_of_range += 1
             continue
+        partial_n += coverage == "partial"
         org = resolve_agency(fm.get("appropriated_to") or "", by_name)
         if not org:
             unresolved += 1
@@ -781,8 +922,11 @@ def main() -> int:
         written += 1
 
     print(f"{written} join document(s) -> {OUT.relative_to(ROOT)}/")
-    print(f"  {out_of_range} appropriation(s) fall outside the mirror's FY2019-FY2025 "
+    print(f"  {out_of_range} appropriation(s) fall outside the mirror's {mirror_span()} "
           f"range and CANNOT be joined")
+    print(f"  {partial_n} appropriation(s) cover only part of their biennium in the mirror "
+          f"(joined, marked biennium_coverage: partial; includes any that went unresolved "
+          f"below)")
     print(f"  {unresolved} overlap the mirror but name an agency that does not resolve "
           f"exactly:")
     for i, n in unresolved_names:

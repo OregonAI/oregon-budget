@@ -240,13 +240,34 @@ def test_join_lookup_resolves_both_directions(config):
 
 
 def test_no_join_is_not_no_relationship(config):
-    """150 of 170 appropriations fall outside the mirrored fiscal years and can never be
-    joined. A bare empty result would read as 'these are unrelated'."""
+    """Some appropriations can never be joined (here the Emergency Board, which names no
+    agency the registry resolves). A bare empty result would read as 'these are unrelated'.
+    Was appropriations-2025r1-hb2408 until FY2026 joined the 2025-27 biennium (#82)."""
     r = call(build_server(config), "join_lookup",
-             document_id="appropriations-2025r1-hb2408")
+             document_id="appropriations-2025r1-hb5006")
     assert r["found"] is False
     assert "not evidence no relationship exists" in r["note"]
-    assert r["searched"] == "appropriations-2025r1-hb2408"
+    assert r["searched"] == "appropriations-2025r1-hb5006"
+
+
+def test_a_partial_biennium_join_says_so_in_the_tool_response(config):
+    """2025-27 has FY2026 actuals and no FY2027. The tool must hand a caller the field AND
+    a warning, so a full-biennium appropriation is not read beside half a biennium."""
+    r = call(build_server(config), "join_lookup",
+             document_id="appropriations-2025r1-hb2408")
+    assert r["found"] is True
+    j = r["joins"][0]
+    assert j["biennium_coverage"] == "partial"
+    assert j["biennium_fiscal_years"] == [2026, 2027]
+    assert j["fiscal_years"] == [2026] and j["fiscal_years_not_mirrored"] == [2027]
+    assert "PARTIAL BIENNIUM" in r["warning"]
+
+
+def test_a_full_biennium_join_is_not_flagged_partial(config):
+    r = call(build_server(config), "join_lookup",
+             document_id="appropriations-2024r1-hb4105")
+    assert r["joins"][0]["biennium_coverage"] == "full"
+    assert "PARTIAL BIENNIUM" not in r["warning"]
 
 
 def test_joins_never_claim_dollars_account_for_dollars(config):
