@@ -141,7 +141,7 @@
    "fiscal_year": 2019,
    "agency_code": "143",
    "agency_name": "LEGISLATIVE POL & RESEARCH CMTE",
-   "agency_registry_slug": null,
+   "agency_registry_slug": "legislative-policy-and-research-committee",
    "n_payees": 49,
    "total_expense": 555546.78,
    "top20_share": 0.9861
@@ -843,7 +843,7 @@
    "fiscal_year": 2020,
    "agency_code": "143",
    "agency_name": "LEGISLATIVE POL & RESEARCH CMTE",
-   "agency_registry_slug": null,
+   "agency_registry_slug": "legislative-policy-and-research-committee",
    "n_payees": 48,
    "total_expense": 280722.07,
    "top20_share": 0.9768
@@ -1536,7 +1536,7 @@
    "fiscal_year": 2021,
    "agency_code": "143",
    "agency_name": "LEGISLATIVE POL & RESEARCH CMTE",
-   "agency_registry_slug": null,
+   "agency_registry_slug": "legislative-policy-and-research-committee",
    "n_payees": 35,
    "total_expense": 223683.39,
    "top20_share": 0.9954
@@ -2220,7 +2220,7 @@
    "fiscal_year": 2022,
    "agency_code": "143",
    "agency_name": "LEGISLATIVE POL & RESEARCH CMTE",
-   "agency_registry_slug": null,
+   "agency_registry_slug": "legislative-policy-and-research-committee",
    "n_payees": 41,
    "total_expense": 410933.31,
    "top20_share": 0.9934
@@ -2904,7 +2904,7 @@
    "fiscal_year": 2023,
    "agency_code": "143",
    "agency_name": "LEGISLATIVE POL & RESEARCH CMTE",
-   "agency_registry_slug": null,
+   "agency_registry_slug": "legislative-policy-and-research-committee",
    "n_payees": 55,
    "total_expense": 892787.37,
    "top20_share": 0.983
@@ -3606,7 +3606,7 @@
    "fiscal_year": 2024,
    "agency_code": "143",
    "agency_name": "LEGISLATIVE POL & RESEARCH CMTE",
-   "agency_registry_slug": null,
+   "agency_registry_slug": "legislative-policy-and-research-committee",
    "n_payees": 59,
    "total_expense": 754553.98,
    "top20_share": 0.9797
@@ -4326,7 +4326,7 @@
    "fiscal_year": 2025,
    "agency_code": "143",
    "agency_name": "LEGISLATIVE POL & RESEARCH CMTE",
-   "agency_registry_slug": null,
+   "agency_registry_slug": "legislative-policy-and-research-committee",
    "n_payees": 76,
    "total_expense": 1244353.35,
    "top20_share": 0.9738
@@ -5046,7 +5046,7 @@
    "fiscal_year": 2026,
    "agency_code": "143",
    "agency_name": "LEGISLATIVE POL & RESEARCH CMTE",
-   "agency_registry_slug": null,
+   "agency_registry_slug": "legislative-policy-and-research-committee",
    "n_payees": 62,
    "total_expense": 1209528.72,
    "top20_share": 0.978

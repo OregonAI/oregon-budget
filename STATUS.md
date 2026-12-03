@@ -1,15 +1,15 @@
 # STATUS — Oregon Budget — Appropriations and Expenditures
 
-Generated 2026-12-02. Non-authoritative; see DISCLAIMER.md.
+Generated 2026-12-03. Non-authoritative; see DISCLAIMER.md.
 
 ## Documents by type
 
 | doc_type | count |
 |---|---|
-| dataset_doc | 1838 |
+| dataset_doc | 2012 |
 | entity_doc | 4 |
 
-**Total: 1842**
+**Total: 2016**
 
 ## Source manifest
 
@@ -17,7 +17,7 @@ Generated 2026-12-02. Non-authoritative; see DISCLAIMER.md.
 
 ## Freshness (reverify every 90 days)
 
-1842 of 1842 document(s) overdue for re-verification.
+2016 of 2016 document(s) overdue for re-verification.
 
 | id | doc_type | last_verified |
 |---|---|---|
@@ -71,5 +71,5 @@ Generated 2026-12-02. Non-authoritative; see DISCLAIMER.md.
 | expenditures-115-fy2023 | dataset_doc | never |
 | expenditures-115-fy2024 | dataset_doc | never |
 | expenditures-115-fy2025 | dataset_doc | never |
-| … | *1792 more* | |
+| … | *1966 more* | |
 

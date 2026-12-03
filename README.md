@@ -62,13 +62,23 @@ and this dataset has no such column.
 |---|---|
 | appropriations extracted | **740** across 18 sessions (2017R1–2026R1) |
 | of those, sums left blank in the bill | 142 — appropriated, amount unspecified |
-| biennium outside FY2019–FY2025, the years the join layer covers | 196 — FY2026 is mirrored but not yet joined |
-| overlapping FY2019–FY2025 | 544 |
-| agency resolves exactly → joined | **473** |
-| agency does not resolve → recorded unresolved, never guessed | 71 — of which 51 are bills that name no agency at all |
+| biennium entirely outside the mirrored years (FY2019–FY2026), or none recorded | 6 — 2 end before FY2019, 4 record no biennium |
+| overlapping FY2019–FY2026, wholly or in part | 734 |
+| agency resolves exactly → joined | **648** |
+| agency does not resolve → recorded unresolved, never guessed | 86 — of which 62 are bills that name no agency at all |
 
-Joins span **seven of the eight mirrored fiscal years** (FY2019–FY2025; FY2026 is mirrored but not yet joined) across 36 agencies,
-rather than the FY2024–25 sliver the first pass could reach.
+Joins span **all eight mirrored fiscal years** (FY2019–FY2026) across 56 agencies.
+
+**268 of the 648 joins cover only part of their biennium, and say so.** The mirror's window
+is read from `data/expenditures/manifest.json`, so a biennium the mirror holds one fiscal
+year of is still joined to that year. That is 174 joins for the 2025–27 biennium, which has
+FY2026 actuals and no FY2027 yet, and 94 for 2017–19, which has FY2019 and no FY2018. Each
+such document opens with a **PARTIAL BIENNIUM** banner and carries `biennium_coverage: partial`,
+`biennium_fiscal_years` and `fiscal_years_not_mirrored` in its frontmatter; the other 380
+carry none of the three, and no partial join offers a spent-to-appropriated ratio. A tool
+that sets an appropriation beside a join's spending must read `biennium_coverage` first,
+or it compares a full biennium with half of one. `join_lookup` returns the field and a
+warning.
 
 Mapping a biennium onto fiscal years is the single most likely source of a plausible wrong
 number, so the assumption travels **on every join document** rather than living in a
@@ -76,7 +86,8 @@ script: Oregon's fiscal year runs 1 July–30 June and is named for the year it 
 biennium ending 30 June 2025 covers FY2024–FY2025.
 
 `join_lookup` answering `found: false` means *no join is recorded*, never *no relationship
-exists* — 150 appropriations can never be joined at all.
+exists* — 6 appropriations can never be joined at all (no fiscal year of their biennium is
+mirrored, or none is recorded), and 86 more name no agency that resolves.
 
 ### Two provenance clocks, never one
 

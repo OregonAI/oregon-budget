@@ -37,6 +37,47 @@ Repo-curation dates only — official effective dates live in frontmatter.
     appropriations are not yet joined to FY2026 spending. README and the generator say so.
 
 ### Added
+- 2026-12-03 — **The 2025–27 appropriations are joined to FY2026 spending (#82): 474 → 648
+  join documents, 854 → 1,028 join entries, 36 → 56 agencies, seven → all eight mirrored
+  fiscal years.** Of the 190 appropriations whose biennium is entirely after FY2025 (184
+  "beginning 2025", 6 "ending 2027"; the issue's 192 and the README's 196 were both stale
+  — 196 was these 190 plus 2 that end before FY2019 and 4 with no biennium), 174 name a
+  recipient that resolves through the ERF registry to an agency already in
+  `_meta/agency-crosswalk.yml` and now have a join document; 0 resolved to an agency
+  missing from the crosswalk. 16 stay unjoined and are recorded in
+  `_meta/unresolved-agencies.md`: 11 bills that leave the recipient blank, 2 naming
+  "Oregon Public Defense Commission" (a probable name variant of DAS 404, left for a human
+  to confirm in the registry), 2 naming bodies the registry holds with no DAS number
+  (Invasive Species Council) or not at all (Ocean Science Trust), 1 Emergency Board. No
+  crosswalk entry was added and the ERF pin (`_meta/erf-registry-pin.yml`) is unmoved.
+  - **The join window is read from the manifest, not a literal.** `MIRROR_YEARS =
+    set(range(2019, 2026))` is now `mirrored_years()` over
+    `data/expenditures/manifest.json`, so mirroring FY2027 widens it with no code edit.
+    `tests/test_join_window.py` covers a fully mirrored, a half mirrored and an unmirrored
+    biennium.
+  - **A join over part of a biennium says so.** 2025–27 has FY2026 actuals and no FY2027, so
+    its 174 joins carry a PARTIAL BIENNIUM banner, a title reading "FY2026 only (partial
+    biennium FY2026–FY2027)", and `biennium_coverage: partial`, `biennium_fiscal_years`,
+    `fiscal_years_not_mirrored` in frontmatter. No document offers a spent-to-appropriated
+    ratio. The fields appear only on partial joins, so the 380 whole-biennium joins are
+    byte-identical. `--check` re-derives coverage from the bill and manifest and fails a
+    partial join that does not say so, and a whole one marked partial. `join_lookup`
+    returns `biennium_coverage` on every join and adds a warning when any hit is partial.
+  - **94 existing 2017–19 joins changed, for the same reason.** The mirror starts at
+    FY2019, so a biennium of FY2018–FY2019 was already being joined to FY2019 alone, with
+    the title "FY2019–FY2019" and no word that FY2018 was missing. The same rule now covers
+    it; those 94 documents gain the banner, a corrected title and the three fields. Their
+    spending figures are unchanged.
+  - **Re-measured and regenerated:** README coverage table (544 → 734 overlapping, 473 →
+    648 joined, 71 → 86 unresolved of which 51 → 62 blank-recipient, "150 can never be
+    joined" → 6), `build_joins.py` docstring and its `join_lookup` note, `llms.txt`,
+    `_meta/unresolved-agencies.md` (also picks up the crosswalk's recorded reasons, which
+    the 2026-08-31 copy predated), `_meta/graph.json`, `_meta/vendor-concentration.json`
+    (agency 143's slug is read from joins; it now has one), `STATUS.md` (1,842 → 2,016
+    documents). `tests/test_agency_crosswalk.py`: DEQ's floor 21 → 23 (two 2025–27 joins).
+    `tests/test_hybrid.py`: the "no join is not no relationship" case moved from HB 2408
+    (now joined) to HB 5006 (Emergency Board).
+
 - 2026-08-22 — **`_meta/agency-crosswalk.yml`, and `src/link_agency_registry.py` to keep
   it honest** (OregonAI/oregon-budget#23). Before this, 474 documents carried an
   `agency_registry_slug` with no recorded warrant and the 83 agency name strings the

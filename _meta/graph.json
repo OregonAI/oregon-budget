@@ -1,8 +1,8 @@
 {
  "corpus": "oregon-budget",
- "n_nodes": 1842,
- "n_edges": 4257,
- "n_edges_external": 1214,
+ "n_nodes": 2016,
+ "n_edges": 4779,
+ "n_edges_external": 1388,
  "nodes": [
   {
    "id": "expenditures-100-fy2019",
@@ -9582,651 +9582,651 @@
   },
   {
    "id": "join-2017r1-hb2026-agency-137",
-   "title": "2017 Regular Session House Bill 2026 → agency 137 spending, FY2019–FY2019",
+   "title": "2017 Regular Session House Bill 2026 → agency 137 spending, FY2019 only (partial biennium FY2018–FY2019)",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2017r1-hb2026-agency-137.md"
   },
   {
    "id": "join-2017r1-hb2043-agency-603",
-   "title": "2017 Regular Session House Bill 2043 → agency 603 spending, FY2019–FY2019",
+   "title": "2017 Regular Session House Bill 2043 → agency 603 spending, FY2019 only (partial biennium FY2018–FY2019)",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2017r1-hb2043-agency-603.md"
   },
   {
    "id": "join-2017r1-hb2185-agency-525",
-   "title": "2017 Regular Session House Bill 2185 → agency 525 spending, FY2019–FY2019",
+   "title": "2017 Regular Session House Bill 2185 → agency 525 spending, FY2019 only (partial biennium FY2018–FY2019)",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2017r1-hb2185-agency-525.md"
   },
   {
    "id": "join-2017r1-hb2408-agency-443",
-   "title": "2017 Regular Session House Bill 2408 → agency 443 spending, FY2019–FY2019",
+   "title": "2017 Regular Session House Bill 2408 → agency 443 spending, FY2019 only (partial biennium FY2018–FY2019)",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2017r1-hb2408-agency-443.md"
   },
   {
    "id": "join-2017r1-hb2496-agency-107",
-   "title": "2017 Regular Session House Bill 2496 → agency 107 spending, FY2019–FY2019",
+   "title": "2017 Regular Session House Bill 2496 → agency 107 spending, FY2019 only (partial biennium FY2018–FY2019)",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2017r1-hb2496-agency-107.md"
   },
   {
    "id": "join-2017r1-hb2528-agency-581",
-   "title": "2017 Regular Session House Bill 2528 → agency 581 spending, FY2019–FY2019",
+   "title": "2017 Regular Session House Bill 2528 → agency 581 spending, FY2019 only (partial biennium FY2018–FY2019)",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2017r1-hb2528-agency-581.md"
   },
   {
    "id": "join-2017r1-hb2547-agency-100",
-   "title": "2017 Regular Session House Bill 2547 → agency 100 spending, FY2019–FY2019",
+   "title": "2017 Regular Session House Bill 2547 → agency 100 spending, FY2019 only (partial biennium FY2018–FY2019)",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2017r1-hb2547-agency-100.md"
   },
   {
    "id": "join-2017r1-hb2655-agency-100",
-   "title": "2017 Regular Session House Bill 2655 → agency 100 spending, FY2019–FY2019",
+   "title": "2017 Regular Session House Bill 2655 → agency 100 spending, FY2019 only (partial biennium FY2018–FY2019)",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2017r1-hb2655-agency-100.md"
   },
   {
    "id": "join-2017r1-hb2707-agency-690",
-   "title": "2017 Regular Session House Bill 2707 → agency 690 spending, FY2019–FY2019",
+   "title": "2017 Regular Session House Bill 2707 → agency 690 spending, FY2019 only (partial biennium FY2018–FY2019)",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2017r1-hb2707-agency-690.md"
   },
   {
    "id": "join-2017r1-hb2725-agency-340",
-   "title": "2017 Regular Session House Bill 2725 → agency 340 spending, FY2019–FY2019",
+   "title": "2017 Regular Session House Bill 2725 → agency 340 spending, FY2019 only (partial biennium FY2018–FY2019)",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2017r1-hb2725-agency-340.md"
   },
   {
    "id": "join-2017r1-hb2741-agency-914",
-   "title": "2017 Regular Session House Bill 2741 → agency 914 spending, FY2019–FY2019",
+   "title": "2017 Regular Session House Bill 2741 → agency 914 spending, FY2019 only (partial biennium FY2018–FY2019)",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2017r1-hb2741-agency-914.md"
   },
   {
    "id": "join-2017r1-hb2881-agency-100",
-   "title": "2017 Regular Session House Bill 2881 → agency 100 spending, FY2019–FY2019",
+   "title": "2017 Regular Session House Bill 2881 → agency 100 spending, FY2019 only (partial biennium FY2018–FY2019)",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2017r1-hb2881-agency-100.md"
   },
   {
    "id": "join-2017r1-hb2895-agency-581",
-   "title": "2017 Regular Session House Bill 2895 → agency 581 spending, FY2019–FY2019",
+   "title": "2017 Regular Session House Bill 2895 → agency 581 spending, FY2019 only (partial biennium FY2018–FY2019)",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2017r1-hb2895-agency-581.md"
   },
   {
    "id": "join-2017r1-hb2950-agency-107",
-   "title": "2017 Regular Session House Bill 2950 → agency 107 spending, FY2019–FY2019",
+   "title": "2017 Regular Session House Bill 2950 → agency 107 spending, FY2019 only (partial biennium FY2018–FY2019)",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2017r1-hb2950-agency-107.md"
   },
   {
    "id": "join-2017r1-hb2954-agency-107",
-   "title": "2017 Regular Session House Bill 2954 → agency 107 spending, FY2019–FY2019",
+   "title": "2017 Regular Session House Bill 2954 → agency 107 spending, FY2019 only (partial biennium FY2018–FY2019)",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2017r1-hb2954-agency-107.md"
   },
   {
    "id": "join-2017r1-hb2959-agency-100",
-   "title": "2017 Regular Session House Bill 2959 → agency 100 spending, FY2019–FY2019",
+   "title": "2017 Regular Session House Bill 2959 → agency 100 spending, FY2019 only (partial biennium FY2018–FY2019)",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2017r1-hb2959-agency-100.md"
   },
   {
    "id": "join-2017r1-hb2984-agency-691",
-   "title": "2017 Regular Session House Bill 2984 → agency 691 spending, FY2019–FY2019",
+   "title": "2017 Regular Session House Bill 2984 → agency 691 spending, FY2019 only (partial biennium FY2018–FY2019)",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2017r1-hb2984-agency-691.md"
   },
   {
    "id": "join-2017r1-hb3128-agency-629",
-   "title": "2017 Regular Session House Bill 3128 → agency 629 spending, FY2019–FY2019",
+   "title": "2017 Regular Session House Bill 3128 → agency 629 spending, FY2019 only (partial biennium FY2018–FY2019)",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2017r1-hb3128-agency-629.md"
   },
   {
    "id": "join-2017r1-hb3151-agency-629",
-   "title": "2017 Regular Session House Bill 3151 → agency 629 spending, FY2019–FY2019",
+   "title": "2017 Regular Session House Bill 3151 → agency 629 spending, FY2019 only (partial biennium FY2018–FY2019)",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2017r1-hb3151-agency-629.md"
   },
   {
    "id": "join-2017r1-hb3182-agency-730",
-   "title": "2017 Regular Session House Bill 3182 → agency 730 spending, FY2019–FY2019",
+   "title": "2017 Regular Session House Bill 3182 → agency 730 spending, FY2019 only (partial biennium FY2018–FY2019)",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2017r1-hb3182-agency-730.md"
   },
   {
    "id": "join-2017r1-hb3230-agency-730",
-   "title": "2017 Regular Session House Bill 3230 → agency 730 spending, FY2019–FY2019",
+   "title": "2017 Regular Session House Bill 3230 → agency 730 spending, FY2019 only (partial biennium FY2018–FY2019)",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2017r1-hb3230-agency-730.md"
   },
   {
    "id": "join-2017r1-hb3235-agency-603",
-   "title": "2017 Regular Session House Bill 3235 → agency 603 spending, FY2019–FY2019",
+   "title": "2017 Regular Session House Bill 3235 → agency 603 spending, FY2019 only (partial biennium FY2018–FY2019)",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2017r1-hb3235-agency-603.md"
   },
   {
    "id": "join-2017r1-hb3249-agency-691",
-   "title": "2017 Regular Session House Bill 3249 → agency 691 spending, FY2019–FY2019",
+   "title": "2017 Regular Session House Bill 3249 → agency 691 spending, FY2019 only (partial biennium FY2018–FY2019)",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2017r1-hb3249-agency-691.md"
   },
   {
    "id": "join-2017r1-hb3373-agency-914",
-   "title": "2017 Regular Session House Bill 3373 → agency 914 spending, FY2019–FY2019",
+   "title": "2017 Regular Session House Bill 3373 → agency 914 spending, FY2019 only (partial biennium FY2018–FY2019)",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2017r1-hb3373-agency-914.md"
   },
   {
    "id": "join-2017r1-hb3433-agency-107",
-   "title": "2017 Regular Session House Bill 3433 → agency 107 spending, FY2019–FY2019",
+   "title": "2017 Regular Session House Bill 3433 → agency 107 spending, FY2019 only (partial biennium FY2018–FY2019)",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2017r1-hb3433-agency-107.md"
   },
   {
    "id": "join-2017r1-hb5002-agency-107",
-   "title": "2017 Regular Session House Bill 5002 → agency 107 spending, FY2019–FY2019",
+   "title": "2017 Regular Session House Bill 5002 → agency 107 spending, FY2019 only (partial biennium FY2018–FY2019)",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2017r1-hb5002-agency-107.md"
   },
   {
    "id": "join-2017r1-hb5003-agency-585",
-   "title": "2017 Regular Session House Bill 5003 → agency 585 spending, FY2019–FY2019",
+   "title": "2017 Regular Session House Bill 5003 → agency 585 spending, FY2019 only (partial biennium FY2018–FY2019)",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2017r1-hb5003-agency-585.md"
   },
   {
    "id": "join-2017r1-hb5004-agency-291",
-   "title": "2017 Regular Session House Bill 5004 → agency 291 spending, FY2019–FY2019",
+   "title": "2017 Regular Session House Bill 5004 → agency 291 spending, FY2019 only (partial biennium FY2018–FY2019)",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2017r1-hb5004-agency-291.md"
   },
   {
    "id": "join-2017r1-hb5005-agency-213",
-   "title": "2017 Regular Session House Bill 5005 → agency 213 spending, FY2019–FY2019",
+   "title": "2017 Regular Session House Bill 5005 → agency 213 spending, FY2019 only (partial biennium FY2018–FY2019)",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2017r1-hb5005-agency-213.md"
   },
   {
    "id": "join-2017r1-hb5008-agency-115",
-   "title": "2017 Regular Session House Bill 5008 → agency 115 spending, FY2019–FY2019",
+   "title": "2017 Regular Session House Bill 5008 → agency 115 spending, FY2019 only (partial biennium FY2018–FY2019)",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2017r1-hb5008-agency-115.md"
   },
   {
    "id": "join-2017r1-hb5010-agency-635",
-   "title": "2017 Regular Session House Bill 5010 → agency 635 spending, FY2019–FY2019",
+   "title": "2017 Regular Session House Bill 5010 → agency 635 spending, FY2019 only (partial biennium FY2018–FY2019)",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2017r1-hb5010-agency-635.md"
   },
   {
    "id": "join-2017r1-hb5011-agency-632",
-   "title": "2017 Regular Session House Bill 5011 → agency 632 spending, FY2019–FY2019",
+   "title": "2017 Regular Session House Bill 5011 → agency 632 spending, FY2019 only (partial biennium FY2018–FY2019)",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2017r1-hb5011-agency-632.md"
   },
   {
    "id": "join-2017r1-hb5012-agency-914",
-   "title": "2017 Regular Session House Bill 5012 → agency 914 spending, FY2019–FY2019",
+   "title": "2017 Regular Session House Bill 5012 → agency 914 spending, FY2019 only (partial biennium FY2018–FY2019)",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2017r1-hb5012-agency-914.md"
   },
   {
    "id": "join-2017r1-hb5013-agency-198",
-   "title": "2017 Regular Session House Bill 5013 → agency 198 spending, FY2019–FY2019",
+   "title": "2017 Regular Session House Bill 5013 → agency 198 spending, FY2019 only (partial biennium FY2018–FY2019)",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2017r1-hb5013-agency-198.md"
   },
   {
    "id": "join-2017r1-hb5014-agency-175",
-   "title": "2017 Regular Session House Bill 5014 → agency 175 spending, FY2019–FY2019",
+   "title": "2017 Regular Session House Bill 5014 → agency 175 spending, FY2019 only (partial biennium FY2018–FY2019)",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2017r1-hb5014-agency-175.md"
   },
   {
    "id": "join-2017r1-hb5015-agency-137",
-   "title": "2017 Regular Session House Bill 5015 → agency 137 spending, FY2019–FY2019",
+   "title": "2017 Regular Session House Bill 5015 → agency 137 spending, FY2019 only (partial biennium FY2018–FY2019)",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2017r1-hb5015-agency-137.md"
   },
   {
    "id": "join-2017r1-hb5016-agency-839",
-   "title": "2017 Regular Session House Bill 5016 → agency 839 spending, FY2019–FY2019",
+   "title": "2017 Regular Session House Bill 5016 → agency 839 spending, FY2019 only (partial biennium FY2018–FY2019)",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2017r1-hb5016-agency-839.md"
   },
   {
    "id": "join-2017r1-hb5017-agency-156",
-   "title": "2017 Regular Session House Bill 5017 → agency 156 spending, FY2019–FY2019",
+   "title": "2017 Regular Session House Bill 5017 → agency 156 spending, FY2019 only (partial biennium FY2018–FY2019)",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2017r1-hb5017-agency-156.md"
   },
   {
    "id": "join-2017r1-hb5018-agency-543",
-   "title": "2017 Regular Session House Bill 5018 → agency 543 spending, FY2019–FY2019",
+   "title": "2017 Regular Session House Bill 5018 → agency 543 spending, FY2019 only (partial biennium FY2018–FY2019)",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2017r1-hb5018-agency-543.md"
   },
   {
    "id": "join-2017r1-hb5021-agency-114",
-   "title": "2017 Regular Session House Bill 5021 → agency 114 spending, FY2019–FY2019",
+   "title": "2017 Regular Session House Bill 5021 → agency 114 spending, FY2019 only (partial biennium FY2018–FY2019)",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2017r1-hb5021-agency-114.md"
   },
   {
    "id": "join-2017r1-hb5025-agency-123",
-   "title": "2017 Regular Session House Bill 5025 → agency 123 spending, FY2019–FY2019",
+   "title": "2017 Regular Session House Bill 5025 → agency 123 spending, FY2019 only (partial biennium FY2018–FY2019)",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2017r1-hb5025-agency-123.md"
   },
   {
    "id": "join-2017r1-hb5026-agency-443",
-   "title": "2017 Regular Session House Bill 5026 → agency 443 spending, FY2019–FY2019",
+   "title": "2017 Regular Session House Bill 5026 → agency 443 spending, FY2019 only (partial biennium FY2018–FY2019)",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2017r1-hb5026-agency-443.md"
   },
   {
    "id": "join-2017r1-hb5029-agency-255",
-   "title": "2017 Regular Session House Bill 5029 → agency 255 spending, FY2019–FY2019",
+   "title": "2017 Regular Session House Bill 5029 → agency 255 spending, FY2019 only (partial biennium FY2018–FY2019)",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2017r1-hb5029-agency-255.md"
   },
   {
    "id": "join-2017r1-hb5031-agency-257",
-   "title": "2017 Regular Session House Bill 5031 → agency 257 spending, FY2019–FY2019",
+   "title": "2017 Regular Session House Bill 5031 → agency 257 spending, FY2019 only (partial biennium FY2018–FY2019)",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2017r1-hb5031-agency-257.md"
   },
   {
    "id": "join-2017r1-hb5032-agency-399",
-   "title": "2017 Regular Session House Bill 5032 → agency 399 spending, FY2019–FY2019",
+   "title": "2017 Regular Session House Bill 5032 → agency 399 spending, FY2019 only (partial biennium FY2018–FY2019)",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2017r1-hb5032-agency-399.md"
   },
   {
    "id": "join-2017r1-hb5033-agency-404",
-   "title": "2017 Regular Session House Bill 5033 → agency 404 spending, FY2019–FY2019",
+   "title": "2017 Regular Session House Bill 5033 → agency 404 spending, FY2019 only (partial biennium FY2018–FY2019)",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2017r1-hb5033-agency-404.md"
   },
   {
    "id": "join-2017r1-hb5034-agency-259",
-   "title": "2017 Regular Session House Bill 5034 → agency 259 spending, FY2019–FY2019",
+   "title": "2017 Regular Session House Bill 5034 → agency 259 spending, FY2019 only (partial biennium FY2018–FY2019)",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2017r1-hb5034-agency-259.md"
   },
   {
    "id": "join-2017r1-hb5039-agency-274",
-   "title": "2017 Regular Session House Bill 5039 → agency 274 spending, FY2019–FY2019",
+   "title": "2017 Regular Session House Bill 5039 → agency 274 spending, FY2019 only (partial biennium FY2018–FY2019)",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2017r1-hb5039-agency-274.md"
   },
   {
    "id": "join-2017r1-hb5042-agency-415",
-   "title": "2017 Regular Session House Bill 5042 → agency 415 spending, FY2019–FY2019",
+   "title": "2017 Regular Session House Bill 5042 → agency 415 spending, FY2019 only (partial biennium FY2018–FY2019)",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2017r1-hb5042-agency-415.md"
   },
   {
    "id": "join-2017r1-sb1029-agency-443",
-   "title": "2017 Regular Session Senate Bill 1029 → agency 443 spending, FY2019–FY2019",
+   "title": "2017 Regular Session Senate Bill 1029 → agency 443 spending, FY2019 only (partial biennium FY2018–FY2019)",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2017r1-sb1029-agency-443.md"
   },
   {
    "id": "join-2017r1-sb1064-agency-107",
-   "title": "2017 Regular Session Senate Bill 1064 → agency 107 spending, FY2019–FY2019",
+   "title": "2017 Regular Session Senate Bill 1064 → agency 107 spending, FY2019 only (partial biennium FY2018–FY2019)",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2017r1-sb1064-agency-107.md"
   },
   {
    "id": "join-2017r1-sb139-agency-107",
-   "title": "2017 Regular Session Senate Bill 139 → agency 107 spending, FY2019–FY2019",
+   "title": "2017 Regular Session Senate Bill 139 → agency 107 spending, FY2019 only (partial biennium FY2018–FY2019)",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2017r1-sb139-agency-107.md"
   },
   {
    "id": "join-2017r1-sb141-agency-581",
-   "title": "2017 Regular Session Senate Bill 141 → agency 581 spending, FY2019–FY2019",
+   "title": "2017 Regular Session Senate Bill 141 → agency 581 spending, FY2019 only (partial biennium FY2018–FY2019)",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2017r1-sb141-agency-581.md"
   },
   {
    "id": "join-2017r1-sb242-agency-107",
-   "title": "2017 Regular Session Senate Bill 242 → agency 107 spending, FY2019–FY2019",
+   "title": "2017 Regular Session Senate Bill 242 → agency 107 spending, FY2019 only (partial biennium FY2018–FY2019)",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2017r1-sb242-agency-107.md"
   },
   {
    "id": "join-2017r1-sb280-agency-581",
-   "title": "2017 Regular Session Senate Bill 280 → agency 581 spending, FY2019–FY2019",
+   "title": "2017 Regular Session Senate Bill 280 → agency 581 spending, FY2019 only (partial biennium FY2018–FY2019)",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2017r1-sb280-agency-581.md"
   },
   {
    "id": "join-2017r1-sb283-agency-107",
-   "title": "2017 Regular Session Senate Bill 283 → agency 107 spending, FY2019–FY2019",
+   "title": "2017 Regular Session Senate Bill 283 → agency 107 spending, FY2019 only (partial biennium FY2018–FY2019)",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2017r1-sb283-agency-107.md"
   },
   {
    "id": "join-2017r1-sb285-agency-525",
-   "title": "2017 Regular Session Senate Bill 285 → agency 525 spending, FY2019–FY2019",
+   "title": "2017 Regular Session Senate Bill 285 → agency 525 spending, FY2019 only (partial biennium FY2018–FY2019)",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2017r1-sb285-agency-525.md"
   },
   {
    "id": "join-2017r1-sb320-agency-248",
-   "title": "2017 Regular Session Senate Bill 320 → agency 248 spending, FY2019–FY2019",
+   "title": "2017 Regular Session Senate Bill 320 → agency 248 spending, FY2019 only (partial biennium FY2018–FY2019)",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2017r1-sb320-agency-248.md"
   },
   {
    "id": "join-2017r1-sb383-agency-340",
-   "title": "2017 Regular Session Senate Bill 383 → agency 340 spending, FY2019–FY2019",
+   "title": "2017 Regular Session Senate Bill 383 → agency 340 spending, FY2019 only (partial biennium FY2018–FY2019)",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2017r1-sb383-agency-340.md"
   },
   {
    "id": "join-2017r1-sb5501-agency-131",
-   "title": "2017 Regular Session Senate Bill 5501 → agency 131 spending, FY2019–FY2019",
+   "title": "2017 Regular Session Senate Bill 5501 → agency 131 spending, FY2019 only (partial biennium FY2018–FY2019)",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2017r1-sb5501-agency-131.md"
   },
   {
    "id": "join-2017r1-sb5502-agency-603",
-   "title": "2017 Regular Session Senate Bill 5502 → agency 603 spending, FY2019–FY2019",
+   "title": "2017 Regular Session Senate Bill 5502 → agency 603 spending, FY2019 only (partial biennium FY2018–FY2019)",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2017r1-sb5502-agency-603.md"
   },
   {
    "id": "join-2017r1-sb5510-agency-350",
-   "title": "2017 Regular Session Senate Bill 5510 → agency 350 spending, FY2019–FY2019",
+   "title": "2017 Regular Session Senate Bill 5510 → agency 350 spending, FY2019 only (partial biennium FY2018–FY2019)",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2017r1-sb5510-agency-350.md"
   },
   {
    "id": "join-2017r1-sb5515-agency-137",
-   "title": "2017 Regular Session Senate Bill 5515 → agency 137 spending, FY2019–FY2019",
+   "title": "2017 Regular Session Senate Bill 5515 → agency 137 spending, FY2019 only (partial biennium FY2018–FY2019)",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2017r1-sb5515-agency-137.md"
   },
   {
    "id": "join-2017r1-sb5516-agency-581",
-   "title": "2017 Regular Session Senate Bill 5516 → agency 581 spending, FY2019–FY2019",
+   "title": "2017 Regular Session Senate Bill 5516 → agency 581 spending, FY2019 only (partial biennium FY2018–FY2019)",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2017r1-sb5516-agency-581.md"
   },
   {
    "id": "join-2017r1-sb5517-agency-581",
-   "title": "2017 Regular Session Senate Bill 5517 → agency 581 spending, FY2019–FY2019",
+   "title": "2017 Regular Session Senate Bill 5517 → agency 581 spending, FY2019 only (partial biennium FY2018–FY2019)",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2017r1-sb5517-agency-581.md"
   },
   {
    "id": "join-2017r1-sb5518-agency-340",
-   "title": "2017 Regular Session Senate Bill 5518 → agency 340 spending, FY2019–FY2019",
+   "title": "2017 Regular Session Senate Bill 5518 → agency 340 spending, FY2019 only (partial biennium FY2018–FY2019)",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2017r1-sb5518-agency-340.md"
   },
   {
    "id": "join-2017r1-sb5519-agency-629",
-   "title": "2017 Regular Session Senate Bill 5519 → agency 629 spending, FY2019–FY2019",
+   "title": "2017 Regular Session Senate Bill 5519 → agency 629 spending, FY2019 only (partial biennium FY2018–FY2019)",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2017r1-sb5519-agency-629.md"
   },
   {
    "id": "join-2017r1-sb5521-agency-121",
-   "title": "2017 Regular Session Senate Bill 5521 → agency 121 spending, FY2019–FY2019",
+   "title": "2017 Regular Session Senate Bill 5521 → agency 121 spending, FY2019 only (partial biennium FY2018–FY2019)",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2017r1-sb5521-agency-121.md"
   },
   {
    "id": "join-2017r1-sb5522-agency-524",
-   "title": "2017 Regular Session Senate Bill 5522 → agency 524 spending, FY2019–FY2019",
+   "title": "2017 Regular Session Senate Bill 5522 → agency 524 spending, FY2019 only (partial biennium FY2018–FY2019)",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2017r1-sb5522-agency-524.md"
   },
   {
    "id": "join-2017r1-sb5524-agency-525",
-   "title": "2017 Regular Session Senate Bill 5524 → agency 525 spending, FY2019–FY2019",
+   "title": "2017 Regular Session Senate Bill 5524 → agency 525 spending, FY2019 only (partial biennium FY2018–FY2019)",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2017r1-sb5524-agency-525.md"
   },
   {
    "id": "join-2017r1-sb5526-agency-100",
-   "title": "2017 Regular Session Senate Bill 5526 → agency 100 spending, FY2019–FY2019",
+   "title": "2017 Regular Session Senate Bill 5526 → agency 100 spending, FY2019 only (partial biennium FY2018–FY2019)",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2017r1-sb5526-agency-100.md"
   },
   {
    "id": "join-2017r1-sb5527-agency-660",
-   "title": "2017 Regular Session Senate Bill 5527 → agency 660 spending, FY2019–FY2019",
+   "title": "2017 Regular Session Senate Bill 5527 → agency 660 spending, FY2019 only (partial biennium FY2018–FY2019)",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2017r1-sb5527-agency-660.md"
   },
   {
    "id": "join-2017r1-sb5528-agency-662",
-   "title": "2017 Regular Session Senate Bill 5528 → agency 662 spending, FY2019–FY2019",
+   "title": "2017 Regular Session Senate Bill 5528 → agency 662 spending, FY2019 only (partial biennium FY2018–FY2019)",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2017r1-sb5528-agency-662.md"
   },
   {
    "id": "join-2017r1-sb5532-agency-248",
-   "title": "2017 Regular Session Senate Bill 5532 → agency 248 spending, FY2019–FY2019",
+   "title": "2017 Regular Session Senate Bill 5532 → agency 248 spending, FY2019 only (partial biennium FY2018–FY2019)",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2017r1-sb5532-agency-248.md"
   },
   {
    "id": "join-2017r1-sb5533-agency-107",
-   "title": "2017 Regular Session Senate Bill 5533 → agency 107 spending, FY2019–FY2019",
+   "title": "2017 Regular Session Senate Bill 5533 → agency 107 spending, FY2019 only (partial biennium FY2018–FY2019)",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2017r1-sb5533-agency-107.md"
   },
   {
    "id": "join-2017r1-sb5535-agency-150",
-   "title": "2017 Regular Session Senate Bill 5535 → agency 150 spending, FY2019–FY2019",
+   "title": "2017 Regular Session Senate Bill 5535 → agency 150 spending, FY2019 only (partial biennium FY2018–FY2019)",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2017r1-sb5535-agency-150.md"
   },
   {
    "id": "join-2017r1-sb5536-agency-165",
-   "title": "2017 Regular Session Senate Bill 5536 → agency 165 spending, FY2019–FY2019",
+   "title": "2017 Regular Session Senate Bill 5536 → agency 165 spending, FY2019 only (partial biennium FY2018–FY2019)",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2017r1-sb5536-agency-165.md"
   },
   {
    "id": "join-2017r1-sb5540-agency-730",
-   "title": "2017 Regular Session Senate Bill 5540 → agency 730 spending, FY2019–FY2019",
+   "title": "2017 Regular Session Senate Bill 5540 → agency 730 spending, FY2019 only (partial biennium FY2018–FY2019)",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2017r1-sb5540-agency-730.md"
   },
   {
    "id": "join-2017r1-sb5541-agency-170",
-   "title": "2017 Regular Session Senate Bill 5541 → agency 170 spending, FY2019–FY2019",
+   "title": "2017 Regular Session Senate Bill 5541 → agency 170 spending, FY2019 only (partial biennium FY2018–FY2019)",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2017r1-sb5541-agency-170.md"
   },
   {
    "id": "join-2017r1-sb5542-agency-690",
-   "title": "2017 Regular Session Senate Bill 5542 → agency 690 spending, FY2019–FY2019",
+   "title": "2017 Regular Session Senate Bill 5542 → agency 690 spending, FY2019 only (partial biennium FY2018–FY2019)",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2017r1-sb5542-agency-690.md"
   },
   {
    "id": "join-2017r1-sb610-agency-525",
-   "title": "2017 Regular Session Senate Bill 610 → agency 525 spending, FY2019–FY2019",
+   "title": "2017 Regular Session Senate Bill 610 → agency 525 spending, FY2019 only (partial biennium FY2018–FY2019)",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2017r1-sb610-agency-525.md"
   },
   {
    "id": "join-2017r1-sb635-agency-629",
-   "title": "2017 Regular Session Senate Bill 635 → agency 629 spending, FY2019–FY2019",
+   "title": "2017 Regular Session Senate Bill 635 → agency 629 spending, FY2019 only (partial biennium FY2018–FY2019)",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2017r1-sb635-agency-629.md"
   },
   {
    "id": "join-2017r1-sb653-agency-525",
-   "title": "2017 Regular Session Senate Bill 653 → agency 525 spending, FY2019–FY2019",
+   "title": "2017 Regular Session Senate Bill 653 → agency 525 spending, FY2019 only (partial biennium FY2018–FY2019)",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2017r1-sb653-agency-525.md"
   },
   {
    "id": "join-2017r1-sb671-agency-581",
-   "title": "2017 Regular Session Senate Bill 671 → agency 581 spending, FY2019–FY2019",
+   "title": "2017 Regular Session Senate Bill 671 → agency 581 spending, FY2019 only (partial biennium FY2018–FY2019)",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2017r1-sb671-agency-581.md"
   },
   {
    "id": "join-2017r1-sb672-agency-581",
-   "title": "2017 Regular Session Senate Bill 672 → agency 581 spending, FY2019–FY2019",
+   "title": "2017 Regular Session Senate Bill 672 → agency 581 spending, FY2019 only (partial biennium FY2018–FY2019)",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2017r1-sb672-agency-581.md"
   },
   {
    "id": "join-2017r1-sb673-agency-525",
-   "title": "2017 Regular Session Senate Bill 673 → agency 525 spending, FY2019–FY2019",
+   "title": "2017 Regular Session Senate Bill 673 → agency 525 spending, FY2019 only (partial biennium FY2018–FY2019)",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2017r1-sb673-agency-525.md"
   },
   {
    "id": "join-2017r1-sb674-agency-525",
-   "title": "2017 Regular Session Senate Bill 674 → agency 525 spending, FY2019–FY2019",
+   "title": "2017 Regular Session Senate Bill 674 → agency 525 spending, FY2019 only (partial biennium FY2018–FY2019)",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2017r1-sb674-agency-525.md"
   },
   {
    "id": "join-2017r1-sb692-agency-404",
-   "title": "2017 Regular Session Senate Bill 692 → agency 404 spending, FY2019–FY2019",
+   "title": "2017 Regular Session Senate Bill 692 → agency 404 spending, FY2019 only (partial biennium FY2018–FY2019)",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2017r1-sb692-agency-404.md"
   },
   {
    "id": "join-2017r1-sb771-agency-690",
-   "title": "2017 Regular Session Senate Bill 771 → agency 690 spending, FY2019–FY2019",
+   "title": "2017 Regular Session Senate Bill 771 → agency 690 spending, FY2019 only (partial biennium FY2018–FY2019)",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2017r1-sb771-agency-690.md"
   },
   {
    "id": "join-2017r1-sb805-agency-525",
-   "title": "2017 Regular Session Senate Bill 805 → agency 525 spending, FY2019–FY2019",
+   "title": "2017 Regular Session Senate Bill 805 → agency 525 spending, FY2019 only (partial biennium FY2018–FY2019)",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2017r1-sb805-agency-525.md"
   },
   {
    "id": "join-2017r1-sb806-agency-123",
-   "title": "2017 Regular Session Senate Bill 806 → agency 123 spending, FY2019–FY2019",
+   "title": "2017 Regular Session Senate Bill 806 → agency 123 spending, FY2019 only (partial biennium FY2018–FY2019)",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2017r1-sb806-agency-123.md"
   },
   {
    "id": "join-2017r1-sb944-agency-443",
-   "title": "2017 Regular Session Senate Bill 944 → agency 443 spending, FY2019–FY2019",
+   "title": "2017 Regular Session Senate Bill 944 → agency 443 spending, FY2019 only (partial biennium FY2018–FY2019)",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2017r1-sb944-agency-443.md"
   },
   {
    "id": "join-2018r1-hb5201-agency-524",
-   "title": "2018 Regular Session House Bill 5201 → agency 524 spending, FY2019–FY2019",
+   "title": "2018 Regular Session House Bill 5201 → agency 524 spending, FY2019 only (partial biennium FY2018–FY2019)",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2018r1-hb5201-agency-524.md"
@@ -10604,7 +10604,7 @@
   },
   {
    "id": "join-2019r1-hb5046-agency-137",
-   "title": "2019 Regular Session House Bill 5046 → agency 137 spending, FY2019–FY2019",
+   "title": "2019 Regular Session House Bill 5046 → agency 137 spending, FY2019 only (partial biennium FY2018–FY2019)",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2019r1-hb5046-agency-137.md"
@@ -12871,11 +12871,536 @@
    "path": "joins/join-2025r1-hb2018-agency-123.md"
   },
   {
+   "id": "join-2025r1-hb2030-agency-107",
+   "title": "2025 Regular Session House Bill 2030 → agency 107 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb2030-agency-107.md"
+  },
+  {
+   "id": "join-2025r1-hb2043-agency-107",
+   "title": "2025 Regular Session House Bill 2043 → agency 107 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb2043-agency-107.md"
+  },
+  {
+   "id": "join-2025r1-hb2164-agency-603",
+   "title": "2025 Regular Session House Bill 2164 → agency 603 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb2164-agency-603.md"
+  },
+  {
+   "id": "join-2025r1-hb2165-agency-690",
+   "title": "2025 Regular Session House Bill 2165 → agency 690 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb2165-agency-690.md"
+  },
+  {
+   "id": "join-2025r1-hb2167-agency-525",
+   "title": "2025 Regular Session House Bill 2167 → agency 525 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb2167-agency-525.md"
+  },
+  {
+   "id": "join-2025r1-hb2257-agency-123",
+   "title": "2025 Regular Session House Bill 2257 → agency 123 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb2257-agency-123.md"
+  },
+  {
+   "id": "join-2025r1-hb2401-agency-525",
+   "title": "2025 Regular Session House Bill 2401 → agency 525 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb2401-agency-525.md"
+  },
+  {
+   "id": "join-2025r1-hb2405-agency-291",
+   "title": "2025 Regular Session House Bill 2405 → agency 291 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb2405-agency-291.md"
+  },
+  {
+   "id": "join-2025r1-hb2408-agency-525",
+   "title": "2025 Regular Session House Bill 2408 → agency 525 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb2408-agency-525.md"
+  },
+  {
+   "id": "join-2025r1-hb2527-agency-107",
+   "title": "2025 Regular Session House Bill 2527 → agency 107 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb2527-agency-107.md"
+  },
+  {
+   "id": "join-2025r1-hb2531-agency-107",
+   "title": "2025 Regular Session House Bill 2531 → agency 107 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb2531-agency-107.md"
+  },
+  {
+   "id": "join-2025r1-hb2532-agency-107",
+   "title": "2025 Regular Session House Bill 2532 → agency 107 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb2532-agency-107.md"
+  },
+  {
+   "id": "join-2025r1-hb2543-agency-107",
+   "title": "2025 Regular Session House Bill 2543 → agency 107 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb2543-agency-107.md"
+  },
+  {
+   "id": "join-2025r1-hb2546-agency-525",
+   "title": "2025 Regular Session House Bill 2546 → agency 525 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb2546-agency-525.md"
+  },
+  {
+   "id": "join-2025r1-hb2588-agency-584",
+   "title": "2025 Regular Session House Bill 2588 → agency 584 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb2588-agency-584.md"
+  },
+  {
+   "id": "join-2025r1-hb2589-agency-581",
+   "title": "2025 Regular Session House Bill 2589 → agency 581 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb2589-agency-581.md"
+  },
+  {
+   "id": "join-2025r1-hb2673-agency-581",
+   "title": "2025 Regular Session House Bill 2673 → agency 581 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb2673-agency-581.md"
+  },
+  {
+   "id": "join-2025r1-hb2675-agency-525",
+   "title": "2025 Regular Session House Bill 2675 → agency 525 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb2675-agency-525.md"
+  },
+  {
+   "id": "join-2025r1-hb2681-agency-581",
+   "title": "2025 Regular Session House Bill 2681 → agency 581 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb2681-agency-581.md"
+  },
+  {
+   "id": "join-2025r1-hb2749-agency-730",
+   "title": "2025 Regular Session House Bill 2749 → agency 730 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb2749-agency-730.md"
+  },
+  {
+   "id": "join-2025r1-hb2767-agency-660",
+   "title": "2025 Regular Session House Bill 2767 → agency 660 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb2767-agency-660.md"
+  },
+  {
+   "id": "join-2025r1-hb2772-agency-248",
+   "title": "2025 Regular Session House Bill 2772 → agency 248 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb2772-agency-248.md"
+  },
+  {
+   "id": "join-2025r1-hb2839-agency-248",
+   "title": "2025 Regular Session House Bill 2839 → agency 248 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb2839-agency-248.md"
+  },
+  {
+   "id": "join-2025r1-hb2842-agency-107",
+   "title": "2025 Regular Session House Bill 2842 → agency 107 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb2842-agency-107.md"
+  },
+  {
+   "id": "join-2025r1-hb2865-agency-260",
+   "title": "2025 Regular Session House Bill 2865 → agency 260 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb2865-agency-260.md"
+  },
+  {
+   "id": "join-2025r1-hb2954-agency-443",
+   "title": "2025 Regular Session House Bill 2954 → agency 443 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb2954-agency-443.md"
+  },
+  {
+   "id": "join-2025r1-hb2976-agency-107",
+   "title": "2025 Regular Session House Bill 2976 → agency 107 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb2976-agency-107.md"
+  },
+  {
+   "id": "join-2025r1-hb2979-agency-107",
+   "title": "2025 Regular Session House Bill 2979 → agency 107 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb2979-agency-107.md"
+  },
+  {
+   "id": "join-2025r1-hb2984-agency-635",
+   "title": "2025 Regular Session House Bill 2984 → agency 635 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb2984-agency-635.md"
+  },
+  {
+   "id": "join-2025r1-hb2991-agency-100",
+   "title": "2025 Regular Session House Bill 2991 → agency 100 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb2991-agency-100.md"
+  },
+  {
+   "id": "join-2025r1-hb3001-agency-291",
+   "title": "2025 Regular Session House Bill 3001 → agency 291 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb3001-agency-291.md"
+  },
+  {
+   "id": "join-2025r1-hb3006-agency-581",
+   "title": "2025 Regular Session House Bill 3006 → agency 581 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb3006-agency-581.md"
+  },
+  {
+   "id": "join-2025r1-hb3008-agency-525",
+   "title": "2025 Regular Session House Bill 3008 → agency 525 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb3008-agency-525.md"
+  },
+  {
+   "id": "join-2025r1-hb3011-agency-525",
+   "title": "2025 Regular Session House Bill 3011 → agency 525 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb3011-agency-525.md"
+  },
+  {
+   "id": "join-2025r1-hb3066-agency-291",
+   "title": "2025 Regular Session House Bill 3066 → agency 291 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb3066-agency-291.md"
+  },
+  {
+   "id": "join-2025r1-hb3070-agency-137",
+   "title": "2025 Regular Session House Bill 3070 → agency 137 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb3070-agency-137.md"
+  },
+  {
+   "id": "join-2025r1-hb3109-agency-525",
+   "title": "2025 Regular Session House Bill 3109 → agency 525 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb3109-agency-525.md"
+  },
+  {
+   "id": "join-2025r1-hb3116-agency-690",
+   "title": "2025 Regular Session House Bill 3116 → agency 690 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb3116-agency-690.md"
+  },
+  {
+   "id": "join-2025r1-hb3131-agency-691",
+   "title": "2025 Regular Session House Bill 3131 → agency 691 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb3131-agency-691.md"
+  },
+  {
+   "id": "join-2025r1-hb3135-agency-107",
+   "title": "2025 Regular Session House Bill 3135 → agency 107 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb3135-agency-107.md"
+  },
+  {
+   "id": "join-2025r1-hb3162-agency-581",
+   "title": "2025 Regular Session House Bill 3162 → agency 581 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb3162-agency-581.md"
+  },
+  {
+   "id": "join-2025r1-hb3180-agency-198",
+   "title": "2025 Regular Session House Bill 3180 → agency 198 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb3180-agency-198.md"
+  },
+  {
+   "id": "join-2025r1-hb3183-agency-525",
+   "title": "2025 Regular Session House Bill 3183 → agency 525 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb3183-agency-525.md"
+  },
+  {
+   "id": "join-2025r1-hb3189-agency-123",
+   "title": "2025 Regular Session House Bill 3189 → agency 123 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb3189-agency-123.md"
+  },
+  {
+   "id": "join-2025r1-hb3191-agency-107",
+   "title": "2025 Regular Session House Bill 3191 → agency 107 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb3191-agency-107.md"
+  },
+  {
+   "id": "join-2025r1-hb3192-agency-443",
+   "title": "2025 Regular Session House Bill 3192 → agency 443 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb3192-agency-443.md"
+  },
+  {
+   "id": "join-2025r1-hb3196-agency-137",
+   "title": "2025 Regular Session House Bill 3196 → agency 137 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb3196-agency-137.md"
+  },
+  {
+   "id": "join-2025r1-hb3219-agency-525",
+   "title": "2025 Regular Session House Bill 3219 → agency 525 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb3219-agency-525.md"
+  },
+  {
+   "id": "join-2025r1-hb3239-agency-100",
+   "title": "2025 Regular Session House Bill 3239 → agency 100 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb3239-agency-100.md"
+  },
+  {
+   "id": "join-2025r1-hb3273-agency-260",
+   "title": "2025 Regular Session House Bill 3273 → agency 260 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb3273-agency-260.md"
+  },
+  {
+   "id": "join-2025r1-hb3295-agency-730",
+   "title": "2025 Regular Session House Bill 3295 → agency 730 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb3295-agency-730.md"
+  },
+  {
+   "id": "join-2025r1-hb3314-agency-525",
+   "title": "2025 Regular Session House Bill 3314 → agency 525 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb3314-agency-525.md"
+  },
+  {
+   "id": "join-2025r1-hb3341-agency-691",
+   "title": "2025 Regular Session House Bill 3341 → agency 691 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb3341-agency-691.md"
+  },
+  {
+   "id": "join-2025r1-hb3350-agency-629",
+   "title": "2025 Regular Session House Bill 3350 → agency 629 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb3350-agency-629.md"
+  },
+  {
+   "id": "join-2025r1-hb3356-agency-107",
+   "title": "2025 Regular Session House Bill 3356 → agency 107 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb3356-agency-107.md"
+  },
+  {
+   "id": "join-2025r1-hb3361-agency-581",
+   "title": "2025 Regular Session House Bill 3361 → agency 581 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb3361-agency-581.md"
+  },
+  {
+   "id": "join-2025r1-hb3366-agency-107",
+   "title": "2025 Regular Session House Bill 3366 → agency 107 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb3366-agency-107.md"
+  },
+  {
+   "id": "join-2025r1-hb3476-agency-107",
+   "title": "2025 Regular Session House Bill 3476 → agency 107 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb3476-agency-107.md"
+  },
+  {
+   "id": "join-2025r1-hb3504-agency-584",
+   "title": "2025 Regular Session House Bill 3504 → agency 584 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb3504-agency-584.md"
+  },
+  {
+   "id": "join-2025r1-hb3528-agency-525",
+   "title": "2025 Regular Session House Bill 3528 → agency 525 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb3528-agency-525.md"
+  },
+  {
+   "id": "join-2025r1-hb3543-agency-340",
+   "title": "2025 Regular Session House Bill 3543 → agency 340 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb3543-agency-340.md"
+  },
+  {
+   "id": "join-2025r1-hb3567-agency-914",
+   "title": "2025 Regular Session House Bill 3567 → agency 914 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb3567-agency-914.md"
+  },
+  {
+   "id": "join-2025r1-hb3568-agency-581",
+   "title": "2025 Regular Session House Bill 3568 → agency 581 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb3568-agency-581.md"
+  },
+  {
    "id": "join-2025r1-hb3570-agency-123",
    "title": "2025 Regular Session House Bill 3570 → agency 123 spending, FY2024–FY2025",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2025r1-hb3570-agency-123.md"
+  },
+  {
+   "id": "join-2025r1-hb3571-agency-525",
+   "title": "2025 Regular Session House Bill 3571 → agency 525 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb3571-agency-525.md"
+  },
+  {
+   "id": "join-2025r1-hb3573-agency-690",
+   "title": "2025 Regular Session House Bill 3573 → agency 690 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb3573-agency-690.md"
+  },
+  {
+   "id": "join-2025r1-hb3577-agency-107",
+   "title": "2025 Regular Session House Bill 3577 → agency 107 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb3577-agency-107.md"
+  },
+  {
+   "id": "join-2025r1-hb3616-agency-107",
+   "title": "2025 Regular Session House Bill 3616 → agency 107 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb3616-agency-107.md"
+  },
+  {
+   "id": "join-2025r1-hb3617-agency-107",
+   "title": "2025 Regular Session House Bill 3617 → agency 107 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb3617-agency-107.md"
+  },
+  {
+   "id": "join-2025r1-hb3618-agency-525",
+   "title": "2025 Regular Session House Bill 3618 → agency 525 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb3618-agency-525.md"
+  },
+  {
+   "id": "join-2025r1-hb3714-agency-107",
+   "title": "2025 Regular Session House Bill 3714 → agency 107 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb3714-agency-107.md"
+  },
+  {
+   "id": "join-2025r1-hb3717-agency-730",
+   "title": "2025 Regular Session House Bill 3717 → agency 730 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb3717-agency-730.md"
+  },
+  {
+   "id": "join-2025r1-hb3732-agency-730",
+   "title": "2025 Regular Session House Bill 3732 → agency 730 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb3732-agency-730.md"
+  },
+  {
+   "id": "join-2025r1-hb3733-agency-107",
+   "title": "2025 Regular Session House Bill 3733 → agency 107 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb3733-agency-107.md"
+  },
+  {
+   "id": "join-2025r1-hb3734-agency-914",
+   "title": "2025 Regular Session House Bill 3734 → agency 914 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb3734-agency-914.md"
+  },
+  {
+   "id": "join-2025r1-hb3775-agency-107",
+   "title": "2025 Regular Session House Bill 3775 → agency 107 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb3775-agency-107.md"
   },
   {
    "id": "join-2025r1-hb3837-agency-123",
@@ -12885,6 +13410,223 @@
    "path": "joins/join-2025r1-hb3837-agency-123.md"
   },
   {
+   "id": "join-2025r1-hb3842-agency-581",
+   "title": "2025 Regular Session House Bill 3842 → agency 581 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb3842-agency-581.md"
+  },
+  {
+   "id": "join-2025r1-hb3870-agency-123",
+   "title": "2025 Regular Session House Bill 3870 → agency 123 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb3870-agency-123.md"
+  },
+  {
+   "id": "join-2025r1-hb3911-agency-107",
+   "title": "2025 Regular Session House Bill 3911 → agency 107 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb3911-agency-107.md"
+  },
+  {
+   "id": "join-2025r1-hb3933-agency-588",
+   "title": "2025 Regular Session House Bill 3933 → agency 588 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb3933-agency-588.md"
+  },
+  {
+   "id": "join-2025r1-hb3952-agency-255",
+   "title": "2025 Regular Session House Bill 3952 → agency 255 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb3952-agency-255.md"
+  },
+  {
+   "id": "join-2025r1-hb5002-agency-107",
+   "title": "2025 Regular Session House Bill 5002 → agency 107 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb5002-agency-107.md"
+  },
+  {
+   "id": "join-2025r1-hb5003-agency-585",
+   "title": "2025 Regular Session House Bill 5003 → agency 585 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb5003-agency-585.md"
+  },
+  {
+   "id": "join-2025r1-hb5004-agency-291",
+   "title": "2025 Regular Session House Bill 5004 → agency 291 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb5004-agency-291.md"
+  },
+  {
+   "id": "join-2025r1-hb5005-agency-213",
+   "title": "2025 Regular Session House Bill 5005 → agency 213 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb5005-agency-213.md"
+  },
+  {
+   "id": "join-2025r1-hb5008-agency-115",
+   "title": "2025 Regular Session House Bill 5008 → agency 115 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb5008-agency-115.md"
+  },
+  {
+   "id": "join-2025r1-hb5009-agency-635",
+   "title": "2025 Regular Session House Bill 5009 → agency 635 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb5009-agency-635.md"
+  },
+  {
+   "id": "join-2025r1-hb5010-agency-632",
+   "title": "2025 Regular Session House Bill 5010 → agency 632 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb5010-agency-632.md"
+  },
+  {
+   "id": "join-2025r1-hb5011-agency-914",
+   "title": "2025 Regular Session House Bill 5011 → agency 914 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb5011-agency-914.md"
+  },
+  {
+   "id": "join-2025r1-hb5012-agency-198",
+   "title": "2025 Regular Session House Bill 5012 → agency 198 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb5012-agency-198.md"
+  },
+  {
+   "id": "join-2025r1-hb5013-agency-175",
+   "title": "2025 Regular Session House Bill 5013 → agency 175 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb5013-agency-175.md"
+  },
+  {
+   "id": "join-2025r1-hb5014-agency-137",
+   "title": "2025 Regular Session House Bill 5014 → agency 137 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb5014-agency-137.md"
+  },
+  {
+   "id": "join-2025r1-hb5015-agency-839",
+   "title": "2025 Regular Session House Bill 5015 → agency 839 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb5015-agency-839.md"
+  },
+  {
+   "id": "join-2025r1-hb5016-agency-156",
+   "title": "2025 Regular Session House Bill 5016 → agency 156 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb5016-agency-156.md"
+  },
+  {
+   "id": "join-2025r1-hb5017-agency-543",
+   "title": "2025 Regular Session House Bill 5017 → agency 543 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb5017-agency-543.md"
+  },
+  {
+   "id": "join-2025r1-hb5020-agency-114",
+   "title": "2025 Regular Session House Bill 5020 → agency 114 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb5020-agency-114.md"
+  },
+  {
+   "id": "join-2025r1-hb5024-agency-123",
+   "title": "2025 Regular Session House Bill 5024 → agency 123 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb5024-agency-123.md"
+  },
+  {
+   "id": "join-2025r1-hb5025-agency-443",
+   "title": "2025 Regular Session House Bill 5025 → agency 443 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb5025-agency-443.md"
+  },
+  {
+   "id": "join-2025r1-hb5026-agency-634",
+   "title": "2025 Regular Session House Bill 5026 → agency 634 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb5026-agency-634.md"
+  },
+  {
+   "id": "join-2025r1-hb5027-agency-255",
+   "title": "2025 Regular Session House Bill 5027 → agency 255 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb5027-agency-255.md"
+  },
+  {
+   "id": "join-2025r1-hb5029-agency-257",
+   "title": "2025 Regular Session House Bill 5029 → agency 257 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb5029-agency-257.md"
+  },
+  {
+   "id": "join-2025r1-hb5030-agency-399",
+   "title": "2025 Regular Session House Bill 5030 → agency 399 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb5030-agency-399.md"
+  },
+  {
+   "id": "join-2025r1-hb5032-agency-259",
+   "title": "2025 Regular Session House Bill 5032 → agency 259 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb5032-agency-259.md"
+  },
+  {
+   "id": "join-2025r1-hb5037-agency-584",
+   "title": "2025 Regular Session House Bill 5037 → agency 584 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb5037-agency-584.md"
+  },
+  {
+   "id": "join-2025r1-hb5038-agency-274",
+   "title": "2025 Regular Session House Bill 5038 → agency 274 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb5038-agency-274.md"
+  },
+  {
+   "id": "join-2025r1-hb5039-agency-691",
+   "title": "2025 Regular Session House Bill 5039 → agency 691 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb5039-agency-691.md"
+  },
+  {
+   "id": "join-2025r1-hb5041-agency-415",
+   "title": "2025 Regular Session House Bill 5041 → agency 415 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb5041-agency-415.md"
+  },
+  {
    "id": "join-2025r1-hb5047-agency-581",
    "title": "2025 Regular Session House Bill 5047 → agency 581 spending, FY2024–FY2025",
    "doc_type": "dataset_doc",
@@ -12892,11 +13634,487 @@
    "path": "joins/join-2025r1-hb5047-agency-581.md"
   },
   {
+   "id": "join-2025r1-sb1000-agency-107",
+   "title": "2025 Regular Session Senate Bill 1000 → agency 107 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-sb1000-agency-107.md"
+  },
+  {
+   "id": "join-2025r1-sb1001-agency-107",
+   "title": "2025 Regular Session Senate Bill 1001 → agency 107 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-sb1001-agency-107.md"
+  },
+  {
+   "id": "join-2025r1-sb1013-agency-137",
+   "title": "2025 Regular Session Senate Bill 1013 → agency 137 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-sb1013-agency-137.md"
+  },
+  {
+   "id": "join-2025r1-sb1050-agency-107",
+   "title": "2025 Regular Session Senate Bill 1050 → agency 107 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-sb1050-agency-107.md"
+  },
+  {
+   "id": "join-2025r1-sb1079-agency-914",
+   "title": "2025 Regular Session Senate Bill 1079 → agency 914 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-sb1079-agency-914.md"
+  },
+  {
+   "id": "join-2025r1-sb1167-agency-107",
+   "title": "2025 Regular Session Senate Bill 1167 → agency 107 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-sb1167-agency-107.md"
+  },
+  {
+   "id": "join-2025r1-sb1183-agency-260",
+   "title": "2025 Regular Session Senate Bill 1183 → agency 260 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-sb1183-agency-260.md"
+  },
+  {
+   "id": "join-2025r1-sb1184-agency-155",
+   "title": "2025 Regular Session Senate Bill 1184 → agency 155 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-sb1184-agency-155.md"
+  },
+  {
+   "id": "join-2025r1-sb1207-agency-107",
+   "title": "2025 Regular Session Senate Bill 1207 → agency 107 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-sb1207-agency-107.md"
+  },
+  {
+   "id": "join-2025r1-sb2-agency-107",
+   "title": "2025 Regular Session Senate Bill 2 → agency 107 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-sb2-agency-107.md"
+  },
+  {
+   "id": "join-2025r1-sb231-agency-525",
+   "title": "2025 Regular Session Senate Bill 231 → agency 525 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-sb231-agency-525.md"
+  },
+  {
+   "id": "join-2025r1-sb297-agency-730",
+   "title": "2025 Regular Session Senate Bill 297 → agency 730 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-sb297-agency-730.md"
+  },
+  {
+   "id": "join-2025r1-sb336-agency-603",
+   "title": "2025 Regular Session Senate Bill 336 → agency 603 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-sb336-agency-603.md"
+  },
+  {
+   "id": "join-2025r1-sb339-agency-629",
+   "title": "2025 Regular Session Senate Bill 339 → agency 629 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-sb339-agency-629.md"
+  },
+  {
+   "id": "join-2025r1-sb351-agency-635",
+   "title": "2025 Regular Session Senate Bill 351 → agency 635 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-sb351-agency-635.md"
+  },
+  {
+   "id": "join-2025r1-sb353-agency-603",
+   "title": "2025 Regular Session Senate Bill 353 → agency 603 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-sb353-agency-603.md"
+  },
+  {
+   "id": "join-2025r1-sb361-agency-107",
+   "title": "2025 Regular Session Senate Bill 361 → agency 107 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-sb361-agency-107.md"
+  },
+  {
+   "id": "join-2025r1-sb363-agency-603",
+   "title": "2025 Regular Session Senate Bill 363 → agency 603 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-sb363-agency-603.md"
+  },
+  {
+   "id": "join-2025r1-sb420-agency-588",
+   "title": "2025 Regular Session Senate Bill 420 → agency 588 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-sb420-agency-588.md"
+  },
+  {
+   "id": "join-2025r1-sb424-agency-443",
+   "title": "2025 Regular Session Senate Bill 424 → agency 443 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-sb424-agency-443.md"
+  },
+  {
+   "id": "join-2025r1-sb443-agency-525",
+   "title": "2025 Regular Session Senate Bill 443 → agency 525 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-sb443-agency-525.md"
+  },
+  {
+   "id": "join-2025r1-sb452-agency-107",
+   "title": "2025 Regular Session Senate Bill 452 → agency 107 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-sb452-agency-107.md"
+  },
+  {
+   "id": "join-2025r1-sb456-agency-581",
+   "title": "2025 Regular Session Senate Bill 456 → agency 581 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-sb456-agency-581.md"
+  },
+  {
+   "id": "join-2025r1-sb466-agency-107",
+   "title": "2025 Regular Session Senate Bill 466 → agency 107 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-sb466-agency-107.md"
+  },
+  {
+   "id": "join-2025r1-sb477-agency-213",
+   "title": "2025 Regular Session Senate Bill 477 → agency 213 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-sb477-agency-213.md"
+  },
+  {
+   "id": "join-2025r1-sb499-agency-914",
+   "title": "2025 Regular Session Senate Bill 499 → agency 914 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-sb499-agency-914.md"
+  },
+  {
+   "id": "join-2025r1-sb515-agency-107",
+   "title": "2025 Regular Session Senate Bill 515 → agency 107 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-sb515-agency-107.md"
+  },
+  {
+   "id": "join-2025r1-sb516-agency-603",
+   "title": "2025 Regular Session Senate Bill 516 → agency 603 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-sb516-agency-603.md"
+  },
+  {
+   "id": "join-2025r1-sb520-agency-107",
+   "title": "2025 Regular Session Senate Bill 520 → agency 107 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-sb520-agency-107.md"
+  },
+  {
+   "id": "join-2025r1-sb528-agency-443",
+   "title": "2025 Regular Session Senate Bill 528 → agency 443 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-sb528-agency-443.md"
+  },
+  {
+   "id": "join-2025r1-sb5501-agency-131",
+   "title": "2025 Regular Session Senate Bill 5501 → agency 131 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-sb5501-agency-131.md"
+  },
+  {
+   "id": "join-2025r1-sb5502-agency-603",
+   "title": "2025 Regular Session Senate Bill 5502 → agency 603 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-sb5502-agency-603.md"
+  },
+  {
+   "id": "join-2025r1-sb5508-agency-350",
+   "title": "2025 Regular Session Senate Bill 5508 → agency 350 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-sb5508-agency-350.md"
+  },
+  {
+   "id": "join-2025r1-sb5511-agency-440",
+   "title": "2025 Regular Session Senate Bill 5511 → agency 440 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-sb5511-agency-440.md"
+  },
+  {
+   "id": "join-2025r1-sb5513-agency-137",
+   "title": "2025 Regular Session Senate Bill 5513 → agency 137 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-sb5513-agency-137.md"
+  },
+  {
+   "id": "join-2025r1-sb5514-agency-588",
+   "title": "2025 Regular Session Senate Bill 5514 → agency 588 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-sb5514-agency-588.md"
+  },
+  {
+   "id": "join-2025r1-sb5515-agency-581",
+   "title": "2025 Regular Session Senate Bill 5515 → agency 581 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-sb5515-agency-581.md"
+  },
+  {
+   "id": "join-2025r1-sb5516-agency-581",
+   "title": "2025 Regular Session Senate Bill 5516 → agency 581 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-sb5516-agency-581.md"
+  },
+  {
+   "id": "join-2025r1-sb5517-agency-258",
+   "title": "2025 Regular Session Senate Bill 5517 → agency 258 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-sb5517-agency-258.md"
+  },
+  {
+   "id": "join-2025r1-sb5518-agency-330",
+   "title": "2025 Regular Session Senate Bill 5518 → agency 330 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-sb5518-agency-330.md"
+  },
+  {
+   "id": "join-2025r1-sb5520-agency-340",
+   "title": "2025 Regular Session Senate Bill 5520 → agency 340 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-sb5520-agency-340.md"
+  },
+  {
+   "id": "join-2025r1-sb5521-agency-629",
+   "title": "2025 Regular Session Senate Bill 5521 → agency 629 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-sb5521-agency-629.md"
+  },
+  {
+   "id": "join-2025r1-sb5523-agency-121",
+   "title": "2025 Regular Session Senate Bill 5523 → agency 121 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-sb5523-agency-121.md"
+  },
+  {
+   "id": "join-2025r1-sb5525-agency-525",
+   "title": "2025 Regular Session Senate Bill 5525 → agency 525 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-sb5525-agency-525.md"
+  },
+  {
+   "id": "join-2025r1-sb5526-agency-100",
+   "title": "2025 Regular Session Senate Bill 5526 → agency 100 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-sb5526-agency-100.md"
+  },
+  {
+   "id": "join-2025r1-sb5528-agency-660",
+   "title": "2025 Regular Session Senate Bill 5528 → agency 660 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-sb5528-agency-660.md"
+  },
+  {
+   "id": "join-2025r1-sb5529-agency-662",
+   "title": "2025 Regular Session Senate Bill 5529 → agency 662 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-sb5529-agency-662.md"
+  },
+  {
+   "id": "join-2025r1-sb5533-agency-248",
+   "title": "2025 Regular Session Senate Bill 5533 → agency 248 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-sb5533-agency-248.md"
+  },
+  {
+   "id": "join-2025r1-sb5536-agency-150",
+   "title": "2025 Regular Session Senate Bill 5536 → agency 150 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-sb5536-agency-150.md"
+  },
+  {
+   "id": "join-2025r1-sb5537-agency-165",
+   "title": "2025 Regular Session Senate Bill 5537 → agency 165 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-sb5537-agency-165.md"
+  },
+  {
+   "id": "join-2025r1-sb5538-agency-260",
+   "title": "2025 Regular Session Senate Bill 5538 → agency 260 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-sb5538-agency-260.md"
+  },
+  {
+   "id": "join-2025r1-sb5541-agency-730",
+   "title": "2025 Regular Session Senate Bill 5541 → agency 730 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-sb5541-agency-730.md"
+  },
+  {
+   "id": "join-2025r1-sb5543-agency-690",
+   "title": "2025 Regular Session Senate Bill 5543 → agency 690 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-sb5543-agency-690.md"
+  },
+  {
    "id": "join-2025r1-sb5550-agency-123",
    "title": "2025 Regular Session Senate Bill 5550 → agency 123 spending, FY2024–FY2025",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2025r1-sb5550-agency-123.md"
+  },
+  {
+   "id": "join-2025r1-sb576-agency-603",
+   "title": "2025 Regular Session Senate Bill 576 → agency 603 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-sb576-agency-603.md"
+  },
+  {
+   "id": "join-2025r1-sb579-agency-260",
+   "title": "2025 Regular Session Senate Bill 579 → agency 260 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-sb579-agency-260.md"
+  },
+  {
+   "id": "join-2025r1-sb642-agency-257",
+   "title": "2025 Regular Session Senate Bill 642 → agency 257 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-sb642-agency-257.md"
+  },
+  {
+   "id": "join-2025r1-sb720-agency-107",
+   "title": "2025 Regular Session Senate Bill 720 → agency 107 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-sb720-agency-107.md"
+  },
+  {
+   "id": "join-2025r1-sb779-agency-525",
+   "title": "2025 Regular Session Senate Bill 779 → agency 525 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-sb779-agency-525.md"
+  },
+  {
+   "id": "join-2025r1-sb850-agency-443",
+   "title": "2025 Regular Session Senate Bill 850 → agency 443 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-sb850-agency-443.md"
+  },
+  {
+   "id": "join-2025r1-sb923-agency-123",
+   "title": "2025 Regular Session Senate Bill 923 → agency 123 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-sb923-agency-123.md"
+  },
+  {
+   "id": "join-2025r1-sb929-agency-634",
+   "title": "2025 Regular Session Senate Bill 929 → agency 634 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-sb929-agency-634.md"
+  },
+  {
+   "id": "join-2025r1-sb956-agency-107",
+   "title": "2025 Regular Session Senate Bill 956 → agency 107 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-sb956-agency-107.md"
+  },
+  {
+   "id": "join-2025r1-sb985-agency-603",
+   "title": "2025 Regular Session Senate Bill 985 → agency 603 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-sb985-agency-603.md"
+  },
+  {
+   "id": "join-2025r1-sb986-agency-603",
+   "title": "2025 Regular Session Senate Bill 986 → agency 603 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-sb986-agency-603.md"
+  },
+  {
+   "id": "join-2025s1-hb3992-agency-143",
+   "title": "2025 1st Special Session House Bill 3992 → agency 143 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025s1-hb3992-agency-143.md"
+  },
+  {
+   "id": "join-2026r1-hb4056-agency-629",
+   "title": "2026 Regular Session House Bill 4056 → agency 629 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2026r1-hb4056-agency-629.md"
+  },
+  {
+   "id": "join-2026r1-hb4117-agency-107",
+   "title": "2026 Regular Session House Bill 4117 → agency 107 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2026r1-hb4117-agency-107.md"
+  },
+  {
+   "id": "join-2026r1-hb5204-agency-107",
+   "title": "2026 Regular Session House Bill 5204 → agency 107 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2026r1-hb5204-agency-107.md"
   }
  ],
  "edges": [
@@ -34106,6 +35324,951 @@
    "to": "expenditures-123-fy2025"
   },
   {
+   "from": "join-2025r1-hb2030-agency-107",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 2030"
+  },
+  {
+   "from": "join-2025r1-hb2030-agency-107",
+   "type": "related",
+   "to": "appropriations-2025r1-hb2030"
+  },
+  {
+   "from": "join-2025r1-hb2030-agency-107",
+   "type": "related",
+   "to": "expenditures-107-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb2043-agency-107",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 2043"
+  },
+  {
+   "from": "join-2025r1-hb2043-agency-107",
+   "type": "related",
+   "to": "appropriations-2025r1-hb2043"
+  },
+  {
+   "from": "join-2025r1-hb2043-agency-107",
+   "type": "related",
+   "to": "expenditures-107-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb2164-agency-603",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 2164"
+  },
+  {
+   "from": "join-2025r1-hb2164-agency-603",
+   "type": "related",
+   "to": "appropriations-2025r1-hb2164"
+  },
+  {
+   "from": "join-2025r1-hb2164-agency-603",
+   "type": "related",
+   "to": "expenditures-603-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb2165-agency-690",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 2165"
+  },
+  {
+   "from": "join-2025r1-hb2165-agency-690",
+   "type": "related",
+   "to": "appropriations-2025r1-hb2165"
+  },
+  {
+   "from": "join-2025r1-hb2165-agency-690",
+   "type": "related",
+   "to": "expenditures-690-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb2167-agency-525",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 2167"
+  },
+  {
+   "from": "join-2025r1-hb2167-agency-525",
+   "type": "related",
+   "to": "appropriations-2025r1-hb2167"
+  },
+  {
+   "from": "join-2025r1-hb2167-agency-525",
+   "type": "related",
+   "to": "expenditures-525-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb2257-agency-123",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 2257"
+  },
+  {
+   "from": "join-2025r1-hb2257-agency-123",
+   "type": "related",
+   "to": "appropriations-2025r1-hb2257"
+  },
+  {
+   "from": "join-2025r1-hb2257-agency-123",
+   "type": "related",
+   "to": "expenditures-123-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb2401-agency-525",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 2401"
+  },
+  {
+   "from": "join-2025r1-hb2401-agency-525",
+   "type": "related",
+   "to": "appropriations-2025r1-hb2401"
+  },
+  {
+   "from": "join-2025r1-hb2401-agency-525",
+   "type": "related",
+   "to": "expenditures-525-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb2405-agency-291",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 2405"
+  },
+  {
+   "from": "join-2025r1-hb2405-agency-291",
+   "type": "related",
+   "to": "appropriations-2025r1-hb2405"
+  },
+  {
+   "from": "join-2025r1-hb2405-agency-291",
+   "type": "related",
+   "to": "expenditures-291-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb2408-agency-525",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 2408"
+  },
+  {
+   "from": "join-2025r1-hb2408-agency-525",
+   "type": "related",
+   "to": "appropriations-2025r1-hb2408"
+  },
+  {
+   "from": "join-2025r1-hb2408-agency-525",
+   "type": "related",
+   "to": "expenditures-525-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb2527-agency-107",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 2527"
+  },
+  {
+   "from": "join-2025r1-hb2527-agency-107",
+   "type": "related",
+   "to": "appropriations-2025r1-hb2527"
+  },
+  {
+   "from": "join-2025r1-hb2527-agency-107",
+   "type": "related",
+   "to": "expenditures-107-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb2531-agency-107",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 2531"
+  },
+  {
+   "from": "join-2025r1-hb2531-agency-107",
+   "type": "related",
+   "to": "appropriations-2025r1-hb2531"
+  },
+  {
+   "from": "join-2025r1-hb2531-agency-107",
+   "type": "related",
+   "to": "expenditures-107-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb2532-agency-107",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 2532"
+  },
+  {
+   "from": "join-2025r1-hb2532-agency-107",
+   "type": "related",
+   "to": "appropriations-2025r1-hb2532"
+  },
+  {
+   "from": "join-2025r1-hb2532-agency-107",
+   "type": "related",
+   "to": "expenditures-107-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb2543-agency-107",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 2543"
+  },
+  {
+   "from": "join-2025r1-hb2543-agency-107",
+   "type": "related",
+   "to": "appropriations-2025r1-hb2543"
+  },
+  {
+   "from": "join-2025r1-hb2543-agency-107",
+   "type": "related",
+   "to": "expenditures-107-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb2546-agency-525",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 2546"
+  },
+  {
+   "from": "join-2025r1-hb2546-agency-525",
+   "type": "related",
+   "to": "appropriations-2025r1-hb2546"
+  },
+  {
+   "from": "join-2025r1-hb2546-agency-525",
+   "type": "related",
+   "to": "expenditures-525-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb2588-agency-584",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 2588"
+  },
+  {
+   "from": "join-2025r1-hb2588-agency-584",
+   "type": "related",
+   "to": "appropriations-2025r1-hb2588"
+  },
+  {
+   "from": "join-2025r1-hb2588-agency-584",
+   "type": "related",
+   "to": "expenditures-584-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb2589-agency-581",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 2589"
+  },
+  {
+   "from": "join-2025r1-hb2589-agency-581",
+   "type": "related",
+   "to": "appropriations-2025r1-hb2589"
+  },
+  {
+   "from": "join-2025r1-hb2589-agency-581",
+   "type": "related",
+   "to": "expenditures-581-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb2673-agency-581",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 2673"
+  },
+  {
+   "from": "join-2025r1-hb2673-agency-581",
+   "type": "related",
+   "to": "appropriations-2025r1-hb2673"
+  },
+  {
+   "from": "join-2025r1-hb2673-agency-581",
+   "type": "related",
+   "to": "expenditures-581-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb2675-agency-525",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 2675"
+  },
+  {
+   "from": "join-2025r1-hb2675-agency-525",
+   "type": "related",
+   "to": "appropriations-2025r1-hb2675"
+  },
+  {
+   "from": "join-2025r1-hb2675-agency-525",
+   "type": "related",
+   "to": "expenditures-525-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb2681-agency-581",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 2681"
+  },
+  {
+   "from": "join-2025r1-hb2681-agency-581",
+   "type": "related",
+   "to": "appropriations-2025r1-hb2681"
+  },
+  {
+   "from": "join-2025r1-hb2681-agency-581",
+   "type": "related",
+   "to": "expenditures-581-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb2749-agency-730",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 2749"
+  },
+  {
+   "from": "join-2025r1-hb2749-agency-730",
+   "type": "related",
+   "to": "appropriations-2025r1-hb2749"
+  },
+  {
+   "from": "join-2025r1-hb2749-agency-730",
+   "type": "related",
+   "to": "expenditures-730-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb2767-agency-660",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 2767"
+  },
+  {
+   "from": "join-2025r1-hb2767-agency-660",
+   "type": "related",
+   "to": "appropriations-2025r1-hb2767"
+  },
+  {
+   "from": "join-2025r1-hb2767-agency-660",
+   "type": "related",
+   "to": "expenditures-660-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb2772-agency-248",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 2772"
+  },
+  {
+   "from": "join-2025r1-hb2772-agency-248",
+   "type": "related",
+   "to": "appropriations-2025r1-hb2772"
+  },
+  {
+   "from": "join-2025r1-hb2772-agency-248",
+   "type": "related",
+   "to": "expenditures-248-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb2839-agency-248",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 2839"
+  },
+  {
+   "from": "join-2025r1-hb2839-agency-248",
+   "type": "related",
+   "to": "appropriations-2025r1-hb2839"
+  },
+  {
+   "from": "join-2025r1-hb2839-agency-248",
+   "type": "related",
+   "to": "expenditures-248-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb2842-agency-107",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 2842"
+  },
+  {
+   "from": "join-2025r1-hb2842-agency-107",
+   "type": "related",
+   "to": "appropriations-2025r1-hb2842"
+  },
+  {
+   "from": "join-2025r1-hb2842-agency-107",
+   "type": "related",
+   "to": "expenditures-107-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb2865-agency-260",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 2865"
+  },
+  {
+   "from": "join-2025r1-hb2865-agency-260",
+   "type": "related",
+   "to": "appropriations-2025r1-hb2865"
+  },
+  {
+   "from": "join-2025r1-hb2865-agency-260",
+   "type": "related",
+   "to": "expenditures-260-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb2954-agency-443",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 2954"
+  },
+  {
+   "from": "join-2025r1-hb2954-agency-443",
+   "type": "related",
+   "to": "appropriations-2025r1-hb2954"
+  },
+  {
+   "from": "join-2025r1-hb2954-agency-443",
+   "type": "related",
+   "to": "expenditures-443-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb2976-agency-107",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 2976"
+  },
+  {
+   "from": "join-2025r1-hb2976-agency-107",
+   "type": "related",
+   "to": "appropriations-2025r1-hb2976"
+  },
+  {
+   "from": "join-2025r1-hb2976-agency-107",
+   "type": "related",
+   "to": "expenditures-107-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb2979-agency-107",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 2979"
+  },
+  {
+   "from": "join-2025r1-hb2979-agency-107",
+   "type": "related",
+   "to": "appropriations-2025r1-hb2979"
+  },
+  {
+   "from": "join-2025r1-hb2979-agency-107",
+   "type": "related",
+   "to": "expenditures-107-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb2984-agency-635",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 2984"
+  },
+  {
+   "from": "join-2025r1-hb2984-agency-635",
+   "type": "related",
+   "to": "appropriations-2025r1-hb2984"
+  },
+  {
+   "from": "join-2025r1-hb2984-agency-635",
+   "type": "related",
+   "to": "expenditures-635-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb2991-agency-100",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 2991"
+  },
+  {
+   "from": "join-2025r1-hb2991-agency-100",
+   "type": "related",
+   "to": "appropriations-2025r1-hb2991"
+  },
+  {
+   "from": "join-2025r1-hb2991-agency-100",
+   "type": "related",
+   "to": "expenditures-100-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb3001-agency-291",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 3001"
+  },
+  {
+   "from": "join-2025r1-hb3001-agency-291",
+   "type": "related",
+   "to": "appropriations-2025r1-hb3001"
+  },
+  {
+   "from": "join-2025r1-hb3001-agency-291",
+   "type": "related",
+   "to": "expenditures-291-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb3006-agency-581",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 3006"
+  },
+  {
+   "from": "join-2025r1-hb3006-agency-581",
+   "type": "related",
+   "to": "appropriations-2025r1-hb3006"
+  },
+  {
+   "from": "join-2025r1-hb3006-agency-581",
+   "type": "related",
+   "to": "expenditures-581-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb3008-agency-525",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 3008"
+  },
+  {
+   "from": "join-2025r1-hb3008-agency-525",
+   "type": "related",
+   "to": "appropriations-2025r1-hb3008"
+  },
+  {
+   "from": "join-2025r1-hb3008-agency-525",
+   "type": "related",
+   "to": "expenditures-525-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb3011-agency-525",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 3011"
+  },
+  {
+   "from": "join-2025r1-hb3011-agency-525",
+   "type": "related",
+   "to": "appropriations-2025r1-hb3011"
+  },
+  {
+   "from": "join-2025r1-hb3011-agency-525",
+   "type": "related",
+   "to": "expenditures-525-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb3066-agency-291",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 3066"
+  },
+  {
+   "from": "join-2025r1-hb3066-agency-291",
+   "type": "related",
+   "to": "appropriations-2025r1-hb3066"
+  },
+  {
+   "from": "join-2025r1-hb3066-agency-291",
+   "type": "related",
+   "to": "expenditures-291-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb3070-agency-137",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 3070"
+  },
+  {
+   "from": "join-2025r1-hb3070-agency-137",
+   "type": "related",
+   "to": "appropriations-2025r1-hb3070"
+  },
+  {
+   "from": "join-2025r1-hb3070-agency-137",
+   "type": "related",
+   "to": "expenditures-137-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb3109-agency-525",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 3109"
+  },
+  {
+   "from": "join-2025r1-hb3109-agency-525",
+   "type": "related",
+   "to": "appropriations-2025r1-hb3109"
+  },
+  {
+   "from": "join-2025r1-hb3109-agency-525",
+   "type": "related",
+   "to": "expenditures-525-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb3116-agency-690",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 3116"
+  },
+  {
+   "from": "join-2025r1-hb3116-agency-690",
+   "type": "related",
+   "to": "appropriations-2025r1-hb3116"
+  },
+  {
+   "from": "join-2025r1-hb3116-agency-690",
+   "type": "related",
+   "to": "expenditures-690-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb3131-agency-691",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 3131"
+  },
+  {
+   "from": "join-2025r1-hb3131-agency-691",
+   "type": "related",
+   "to": "appropriations-2025r1-hb3131"
+  },
+  {
+   "from": "join-2025r1-hb3131-agency-691",
+   "type": "related",
+   "to": "expenditures-691-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb3135-agency-107",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 3135"
+  },
+  {
+   "from": "join-2025r1-hb3135-agency-107",
+   "type": "related",
+   "to": "appropriations-2025r1-hb3135"
+  },
+  {
+   "from": "join-2025r1-hb3135-agency-107",
+   "type": "related",
+   "to": "expenditures-107-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb3162-agency-581",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 3162"
+  },
+  {
+   "from": "join-2025r1-hb3162-agency-581",
+   "type": "related",
+   "to": "appropriations-2025r1-hb3162"
+  },
+  {
+   "from": "join-2025r1-hb3162-agency-581",
+   "type": "related",
+   "to": "expenditures-581-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb3180-agency-198",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 3180"
+  },
+  {
+   "from": "join-2025r1-hb3180-agency-198",
+   "type": "related",
+   "to": "appropriations-2025r1-hb3180"
+  },
+  {
+   "from": "join-2025r1-hb3180-agency-198",
+   "type": "related",
+   "to": "expenditures-198-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb3183-agency-525",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 3183"
+  },
+  {
+   "from": "join-2025r1-hb3183-agency-525",
+   "type": "related",
+   "to": "appropriations-2025r1-hb3183"
+  },
+  {
+   "from": "join-2025r1-hb3183-agency-525",
+   "type": "related",
+   "to": "expenditures-525-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb3189-agency-123",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 3189"
+  },
+  {
+   "from": "join-2025r1-hb3189-agency-123",
+   "type": "related",
+   "to": "appropriations-2025r1-hb3189"
+  },
+  {
+   "from": "join-2025r1-hb3189-agency-123",
+   "type": "related",
+   "to": "expenditures-123-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb3191-agency-107",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 3191"
+  },
+  {
+   "from": "join-2025r1-hb3191-agency-107",
+   "type": "related",
+   "to": "appropriations-2025r1-hb3191"
+  },
+  {
+   "from": "join-2025r1-hb3191-agency-107",
+   "type": "related",
+   "to": "expenditures-107-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb3192-agency-443",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 3192"
+  },
+  {
+   "from": "join-2025r1-hb3192-agency-443",
+   "type": "related",
+   "to": "appropriations-2025r1-hb3192"
+  },
+  {
+   "from": "join-2025r1-hb3192-agency-443",
+   "type": "related",
+   "to": "expenditures-443-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb3196-agency-137",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 3196"
+  },
+  {
+   "from": "join-2025r1-hb3196-agency-137",
+   "type": "related",
+   "to": "appropriations-2025r1-hb3196"
+  },
+  {
+   "from": "join-2025r1-hb3196-agency-137",
+   "type": "related",
+   "to": "expenditures-137-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb3219-agency-525",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 3219"
+  },
+  {
+   "from": "join-2025r1-hb3219-agency-525",
+   "type": "related",
+   "to": "appropriations-2025r1-hb3219"
+  },
+  {
+   "from": "join-2025r1-hb3219-agency-525",
+   "type": "related",
+   "to": "expenditures-525-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb3239-agency-100",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 3239"
+  },
+  {
+   "from": "join-2025r1-hb3239-agency-100",
+   "type": "related",
+   "to": "appropriations-2025r1-hb3239"
+  },
+  {
+   "from": "join-2025r1-hb3239-agency-100",
+   "type": "related",
+   "to": "expenditures-100-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb3273-agency-260",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 3273"
+  },
+  {
+   "from": "join-2025r1-hb3273-agency-260",
+   "type": "related",
+   "to": "appropriations-2025r1-hb3273"
+  },
+  {
+   "from": "join-2025r1-hb3273-agency-260",
+   "type": "related",
+   "to": "expenditures-260-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb3295-agency-730",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 3295"
+  },
+  {
+   "from": "join-2025r1-hb3295-agency-730",
+   "type": "related",
+   "to": "appropriations-2025r1-hb3295"
+  },
+  {
+   "from": "join-2025r1-hb3295-agency-730",
+   "type": "related",
+   "to": "expenditures-730-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb3314-agency-525",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 3314"
+  },
+  {
+   "from": "join-2025r1-hb3314-agency-525",
+   "type": "related",
+   "to": "appropriations-2025r1-hb3314"
+  },
+  {
+   "from": "join-2025r1-hb3314-agency-525",
+   "type": "related",
+   "to": "expenditures-525-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb3341-agency-691",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 3341"
+  },
+  {
+   "from": "join-2025r1-hb3341-agency-691",
+   "type": "related",
+   "to": "appropriations-2025r1-hb3341"
+  },
+  {
+   "from": "join-2025r1-hb3341-agency-691",
+   "type": "related",
+   "to": "expenditures-691-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb3350-agency-629",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 3350"
+  },
+  {
+   "from": "join-2025r1-hb3350-agency-629",
+   "type": "related",
+   "to": "appropriations-2025r1-hb3350"
+  },
+  {
+   "from": "join-2025r1-hb3350-agency-629",
+   "type": "related",
+   "to": "expenditures-629-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb3356-agency-107",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 3356"
+  },
+  {
+   "from": "join-2025r1-hb3356-agency-107",
+   "type": "related",
+   "to": "appropriations-2025r1-hb3356"
+  },
+  {
+   "from": "join-2025r1-hb3356-agency-107",
+   "type": "related",
+   "to": "expenditures-107-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb3361-agency-581",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 3361"
+  },
+  {
+   "from": "join-2025r1-hb3361-agency-581",
+   "type": "related",
+   "to": "appropriations-2025r1-hb3361"
+  },
+  {
+   "from": "join-2025r1-hb3361-agency-581",
+   "type": "related",
+   "to": "expenditures-581-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb3366-agency-107",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 3366"
+  },
+  {
+   "from": "join-2025r1-hb3366-agency-107",
+   "type": "related",
+   "to": "appropriations-2025r1-hb3366"
+  },
+  {
+   "from": "join-2025r1-hb3366-agency-107",
+   "type": "related",
+   "to": "expenditures-107-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb3476-agency-107",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 3476"
+  },
+  {
+   "from": "join-2025r1-hb3476-agency-107",
+   "type": "related",
+   "to": "appropriations-2025r1-hb3476"
+  },
+  {
+   "from": "join-2025r1-hb3476-agency-107",
+   "type": "related",
+   "to": "expenditures-107-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb3504-agency-584",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 3504"
+  },
+  {
+   "from": "join-2025r1-hb3504-agency-584",
+   "type": "related",
+   "to": "appropriations-2025r1-hb3504"
+  },
+  {
+   "from": "join-2025r1-hb3504-agency-584",
+   "type": "related",
+   "to": "expenditures-584-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb3528-agency-525",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 3528"
+  },
+  {
+   "from": "join-2025r1-hb3528-agency-525",
+   "type": "related",
+   "to": "appropriations-2025r1-hb3528"
+  },
+  {
+   "from": "join-2025r1-hb3528-agency-525",
+   "type": "related",
+   "to": "expenditures-525-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb3543-agency-340",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 3543"
+  },
+  {
+   "from": "join-2025r1-hb3543-agency-340",
+   "type": "related",
+   "to": "appropriations-2025r1-hb3543"
+  },
+  {
+   "from": "join-2025r1-hb3543-agency-340",
+   "type": "related",
+   "to": "expenditures-340-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb3567-agency-914",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 3567"
+  },
+  {
+   "from": "join-2025r1-hb3567-agency-914",
+   "type": "related",
+   "to": "appropriations-2025r1-hb3567"
+  },
+  {
+   "from": "join-2025r1-hb3567-agency-914",
+   "type": "related",
+   "to": "expenditures-914-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb3568-agency-581",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 3568"
+  },
+  {
+   "from": "join-2025r1-hb3568-agency-581",
+   "type": "related",
+   "to": "appropriations-2025r1-hb3568"
+  },
+  {
+   "from": "join-2025r1-hb3568-agency-581",
+   "type": "related",
+   "to": "expenditures-581-fy2026"
+  },
+  {
    "from": "join-2025r1-hb3570-agency-123",
    "type": "references_external",
    "to": "2025 Regular Session House Bill 3570"
@@ -34124,6 +36287,186 @@
    "from": "join-2025r1-hb3570-agency-123",
    "type": "related",
    "to": "expenditures-123-fy2025"
+  },
+  {
+   "from": "join-2025r1-hb3571-agency-525",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 3571"
+  },
+  {
+   "from": "join-2025r1-hb3571-agency-525",
+   "type": "related",
+   "to": "appropriations-2025r1-hb3571"
+  },
+  {
+   "from": "join-2025r1-hb3571-agency-525",
+   "type": "related",
+   "to": "expenditures-525-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb3573-agency-690",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 3573"
+  },
+  {
+   "from": "join-2025r1-hb3573-agency-690",
+   "type": "related",
+   "to": "appropriations-2025r1-hb3573"
+  },
+  {
+   "from": "join-2025r1-hb3573-agency-690",
+   "type": "related",
+   "to": "expenditures-690-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb3577-agency-107",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 3577"
+  },
+  {
+   "from": "join-2025r1-hb3577-agency-107",
+   "type": "related",
+   "to": "appropriations-2025r1-hb3577"
+  },
+  {
+   "from": "join-2025r1-hb3577-agency-107",
+   "type": "related",
+   "to": "expenditures-107-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb3616-agency-107",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 3616"
+  },
+  {
+   "from": "join-2025r1-hb3616-agency-107",
+   "type": "related",
+   "to": "appropriations-2025r1-hb3616"
+  },
+  {
+   "from": "join-2025r1-hb3616-agency-107",
+   "type": "related",
+   "to": "expenditures-107-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb3617-agency-107",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 3617"
+  },
+  {
+   "from": "join-2025r1-hb3617-agency-107",
+   "type": "related",
+   "to": "appropriations-2025r1-hb3617"
+  },
+  {
+   "from": "join-2025r1-hb3617-agency-107",
+   "type": "related",
+   "to": "expenditures-107-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb3618-agency-525",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 3618"
+  },
+  {
+   "from": "join-2025r1-hb3618-agency-525",
+   "type": "related",
+   "to": "appropriations-2025r1-hb3618"
+  },
+  {
+   "from": "join-2025r1-hb3618-agency-525",
+   "type": "related",
+   "to": "expenditures-525-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb3714-agency-107",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 3714"
+  },
+  {
+   "from": "join-2025r1-hb3714-agency-107",
+   "type": "related",
+   "to": "appropriations-2025r1-hb3714"
+  },
+  {
+   "from": "join-2025r1-hb3714-agency-107",
+   "type": "related",
+   "to": "expenditures-107-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb3717-agency-730",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 3717"
+  },
+  {
+   "from": "join-2025r1-hb3717-agency-730",
+   "type": "related",
+   "to": "appropriations-2025r1-hb3717"
+  },
+  {
+   "from": "join-2025r1-hb3717-agency-730",
+   "type": "related",
+   "to": "expenditures-730-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb3732-agency-730",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 3732"
+  },
+  {
+   "from": "join-2025r1-hb3732-agency-730",
+   "type": "related",
+   "to": "appropriations-2025r1-hb3732"
+  },
+  {
+   "from": "join-2025r1-hb3732-agency-730",
+   "type": "related",
+   "to": "expenditures-730-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb3733-agency-107",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 3733"
+  },
+  {
+   "from": "join-2025r1-hb3733-agency-107",
+   "type": "related",
+   "to": "appropriations-2025r1-hb3733"
+  },
+  {
+   "from": "join-2025r1-hb3733-agency-107",
+   "type": "related",
+   "to": "expenditures-107-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb3734-agency-914",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 3734"
+  },
+  {
+   "from": "join-2025r1-hb3734-agency-914",
+   "type": "related",
+   "to": "appropriations-2025r1-hb3734"
+  },
+  {
+   "from": "join-2025r1-hb3734-agency-914",
+   "type": "related",
+   "to": "expenditures-914-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb3775-agency-107",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 3775"
+  },
+  {
+   "from": "join-2025r1-hb3775-agency-107",
+   "type": "related",
+   "to": "appropriations-2025r1-hb3775"
+  },
+  {
+   "from": "join-2025r1-hb3775-agency-107",
+   "type": "related",
+   "to": "expenditures-107-fy2026"
   },
   {
    "from": "join-2025r1-hb3837-agency-123",
@@ -34146,6 +36489,471 @@
    "to": "expenditures-123-fy2025"
   },
   {
+   "from": "join-2025r1-hb3842-agency-581",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 3842"
+  },
+  {
+   "from": "join-2025r1-hb3842-agency-581",
+   "type": "related",
+   "to": "appropriations-2025r1-hb3842"
+  },
+  {
+   "from": "join-2025r1-hb3842-agency-581",
+   "type": "related",
+   "to": "expenditures-581-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb3870-agency-123",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 3870"
+  },
+  {
+   "from": "join-2025r1-hb3870-agency-123",
+   "type": "related",
+   "to": "appropriations-2025r1-hb3870"
+  },
+  {
+   "from": "join-2025r1-hb3870-agency-123",
+   "type": "related",
+   "to": "expenditures-123-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb3911-agency-107",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 3911"
+  },
+  {
+   "from": "join-2025r1-hb3911-agency-107",
+   "type": "related",
+   "to": "appropriations-2025r1-hb3911"
+  },
+  {
+   "from": "join-2025r1-hb3911-agency-107",
+   "type": "related",
+   "to": "expenditures-107-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb3933-agency-588",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 3933"
+  },
+  {
+   "from": "join-2025r1-hb3933-agency-588",
+   "type": "related",
+   "to": "appropriations-2025r1-hb3933"
+  },
+  {
+   "from": "join-2025r1-hb3933-agency-588",
+   "type": "related",
+   "to": "expenditures-588-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb3952-agency-255",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 3952"
+  },
+  {
+   "from": "join-2025r1-hb3952-agency-255",
+   "type": "related",
+   "to": "appropriations-2025r1-hb3952"
+  },
+  {
+   "from": "join-2025r1-hb3952-agency-255",
+   "type": "related",
+   "to": "expenditures-255-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb5002-agency-107",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 5002"
+  },
+  {
+   "from": "join-2025r1-hb5002-agency-107",
+   "type": "related",
+   "to": "appropriations-2025r1-hb5002"
+  },
+  {
+   "from": "join-2025r1-hb5002-agency-107",
+   "type": "related",
+   "to": "expenditures-107-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb5003-agency-585",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 5003"
+  },
+  {
+   "from": "join-2025r1-hb5003-agency-585",
+   "type": "related",
+   "to": "appropriations-2025r1-hb5003"
+  },
+  {
+   "from": "join-2025r1-hb5003-agency-585",
+   "type": "related",
+   "to": "expenditures-585-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb5004-agency-291",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 5004"
+  },
+  {
+   "from": "join-2025r1-hb5004-agency-291",
+   "type": "related",
+   "to": "appropriations-2025r1-hb5004"
+  },
+  {
+   "from": "join-2025r1-hb5004-agency-291",
+   "type": "related",
+   "to": "expenditures-291-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb5005-agency-213",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 5005"
+  },
+  {
+   "from": "join-2025r1-hb5005-agency-213",
+   "type": "related",
+   "to": "appropriations-2025r1-hb5005"
+  },
+  {
+   "from": "join-2025r1-hb5005-agency-213",
+   "type": "related",
+   "to": "expenditures-213-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb5008-agency-115",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 5008"
+  },
+  {
+   "from": "join-2025r1-hb5008-agency-115",
+   "type": "related",
+   "to": "appropriations-2025r1-hb5008"
+  },
+  {
+   "from": "join-2025r1-hb5008-agency-115",
+   "type": "related",
+   "to": "expenditures-115-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb5009-agency-635",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 5009"
+  },
+  {
+   "from": "join-2025r1-hb5009-agency-635",
+   "type": "related",
+   "to": "appropriations-2025r1-hb5009"
+  },
+  {
+   "from": "join-2025r1-hb5009-agency-635",
+   "type": "related",
+   "to": "expenditures-635-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb5010-agency-632",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 5010"
+  },
+  {
+   "from": "join-2025r1-hb5010-agency-632",
+   "type": "related",
+   "to": "appropriations-2025r1-hb5010"
+  },
+  {
+   "from": "join-2025r1-hb5010-agency-632",
+   "type": "related",
+   "to": "expenditures-632-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb5011-agency-914",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 5011"
+  },
+  {
+   "from": "join-2025r1-hb5011-agency-914",
+   "type": "related",
+   "to": "appropriations-2025r1-hb5011"
+  },
+  {
+   "from": "join-2025r1-hb5011-agency-914",
+   "type": "related",
+   "to": "expenditures-914-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb5012-agency-198",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 5012"
+  },
+  {
+   "from": "join-2025r1-hb5012-agency-198",
+   "type": "related",
+   "to": "appropriations-2025r1-hb5012"
+  },
+  {
+   "from": "join-2025r1-hb5012-agency-198",
+   "type": "related",
+   "to": "expenditures-198-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb5013-agency-175",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 5013"
+  },
+  {
+   "from": "join-2025r1-hb5013-agency-175",
+   "type": "related",
+   "to": "appropriations-2025r1-hb5013"
+  },
+  {
+   "from": "join-2025r1-hb5013-agency-175",
+   "type": "related",
+   "to": "expenditures-175-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb5014-agency-137",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 5014"
+  },
+  {
+   "from": "join-2025r1-hb5014-agency-137",
+   "type": "related",
+   "to": "appropriations-2025r1-hb5014"
+  },
+  {
+   "from": "join-2025r1-hb5014-agency-137",
+   "type": "related",
+   "to": "expenditures-137-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb5015-agency-839",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 5015"
+  },
+  {
+   "from": "join-2025r1-hb5015-agency-839",
+   "type": "related",
+   "to": "appropriations-2025r1-hb5015"
+  },
+  {
+   "from": "join-2025r1-hb5015-agency-839",
+   "type": "related",
+   "to": "expenditures-839-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb5016-agency-156",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 5016"
+  },
+  {
+   "from": "join-2025r1-hb5016-agency-156",
+   "type": "related",
+   "to": "appropriations-2025r1-hb5016"
+  },
+  {
+   "from": "join-2025r1-hb5016-agency-156",
+   "type": "related",
+   "to": "expenditures-156-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb5017-agency-543",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 5017"
+  },
+  {
+   "from": "join-2025r1-hb5017-agency-543",
+   "type": "related",
+   "to": "appropriations-2025r1-hb5017"
+  },
+  {
+   "from": "join-2025r1-hb5017-agency-543",
+   "type": "related",
+   "to": "expenditures-543-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb5020-agency-114",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 5020"
+  },
+  {
+   "from": "join-2025r1-hb5020-agency-114",
+   "type": "related",
+   "to": "appropriations-2025r1-hb5020"
+  },
+  {
+   "from": "join-2025r1-hb5020-agency-114",
+   "type": "related",
+   "to": "expenditures-114-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb5024-agency-123",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 5024"
+  },
+  {
+   "from": "join-2025r1-hb5024-agency-123",
+   "type": "related",
+   "to": "appropriations-2025r1-hb5024"
+  },
+  {
+   "from": "join-2025r1-hb5024-agency-123",
+   "type": "related",
+   "to": "expenditures-123-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb5025-agency-443",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 5025"
+  },
+  {
+   "from": "join-2025r1-hb5025-agency-443",
+   "type": "related",
+   "to": "appropriations-2025r1-hb5025"
+  },
+  {
+   "from": "join-2025r1-hb5025-agency-443",
+   "type": "related",
+   "to": "expenditures-443-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb5026-agency-634",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 5026"
+  },
+  {
+   "from": "join-2025r1-hb5026-agency-634",
+   "type": "related",
+   "to": "appropriations-2025r1-hb5026"
+  },
+  {
+   "from": "join-2025r1-hb5026-agency-634",
+   "type": "related",
+   "to": "expenditures-634-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb5027-agency-255",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 5027"
+  },
+  {
+   "from": "join-2025r1-hb5027-agency-255",
+   "type": "related",
+   "to": "appropriations-2025r1-hb5027"
+  },
+  {
+   "from": "join-2025r1-hb5027-agency-255",
+   "type": "related",
+   "to": "expenditures-255-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb5029-agency-257",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 5029"
+  },
+  {
+   "from": "join-2025r1-hb5029-agency-257",
+   "type": "related",
+   "to": "appropriations-2025r1-hb5029"
+  },
+  {
+   "from": "join-2025r1-hb5029-agency-257",
+   "type": "related",
+   "to": "expenditures-257-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb5030-agency-399",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 5030"
+  },
+  {
+   "from": "join-2025r1-hb5030-agency-399",
+   "type": "related",
+   "to": "appropriations-2025r1-hb5030"
+  },
+  {
+   "from": "join-2025r1-hb5030-agency-399",
+   "type": "related",
+   "to": "expenditures-399-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb5032-agency-259",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 5032"
+  },
+  {
+   "from": "join-2025r1-hb5032-agency-259",
+   "type": "related",
+   "to": "appropriations-2025r1-hb5032"
+  },
+  {
+   "from": "join-2025r1-hb5032-agency-259",
+   "type": "related",
+   "to": "expenditures-259-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb5037-agency-584",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 5037"
+  },
+  {
+   "from": "join-2025r1-hb5037-agency-584",
+   "type": "related",
+   "to": "appropriations-2025r1-hb5037"
+  },
+  {
+   "from": "join-2025r1-hb5037-agency-584",
+   "type": "related",
+   "to": "expenditures-584-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb5038-agency-274",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 5038"
+  },
+  {
+   "from": "join-2025r1-hb5038-agency-274",
+   "type": "related",
+   "to": "appropriations-2025r1-hb5038"
+  },
+  {
+   "from": "join-2025r1-hb5038-agency-274",
+   "type": "related",
+   "to": "expenditures-274-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb5039-agency-691",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 5039"
+  },
+  {
+   "from": "join-2025r1-hb5039-agency-691",
+   "type": "related",
+   "to": "appropriations-2025r1-hb5039"
+  },
+  {
+   "from": "join-2025r1-hb5039-agency-691",
+   "type": "related",
+   "to": "expenditures-691-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb5041-agency-415",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 5041"
+  },
+  {
+   "from": "join-2025r1-hb5041-agency-415",
+   "type": "related",
+   "to": "appropriations-2025r1-hb5041"
+  },
+  {
+   "from": "join-2025r1-hb5041-agency-415",
+   "type": "related",
+   "to": "expenditures-415-fy2026"
+  },
+  {
    "from": "join-2025r1-hb5047-agency-581",
    "type": "references_external",
    "to": "2025 Regular Session House Bill 5047"
@@ -34166,6 +36974,801 @@
    "to": "expenditures-581-fy2025"
   },
   {
+   "from": "join-2025r1-sb1000-agency-107",
+   "type": "references_external",
+   "to": "2025 Regular Session Senate Bill 1000"
+  },
+  {
+   "from": "join-2025r1-sb1000-agency-107",
+   "type": "related",
+   "to": "appropriations-2025r1-sb1000"
+  },
+  {
+   "from": "join-2025r1-sb1000-agency-107",
+   "type": "related",
+   "to": "expenditures-107-fy2026"
+  },
+  {
+   "from": "join-2025r1-sb1001-agency-107",
+   "type": "references_external",
+   "to": "2025 Regular Session Senate Bill 1001"
+  },
+  {
+   "from": "join-2025r1-sb1001-agency-107",
+   "type": "related",
+   "to": "appropriations-2025r1-sb1001"
+  },
+  {
+   "from": "join-2025r1-sb1001-agency-107",
+   "type": "related",
+   "to": "expenditures-107-fy2026"
+  },
+  {
+   "from": "join-2025r1-sb1013-agency-137",
+   "type": "references_external",
+   "to": "2025 Regular Session Senate Bill 1013"
+  },
+  {
+   "from": "join-2025r1-sb1013-agency-137",
+   "type": "related",
+   "to": "appropriations-2025r1-sb1013"
+  },
+  {
+   "from": "join-2025r1-sb1013-agency-137",
+   "type": "related",
+   "to": "expenditures-137-fy2026"
+  },
+  {
+   "from": "join-2025r1-sb1050-agency-107",
+   "type": "references_external",
+   "to": "2025 Regular Session Senate Bill 1050"
+  },
+  {
+   "from": "join-2025r1-sb1050-agency-107",
+   "type": "related",
+   "to": "appropriations-2025r1-sb1050"
+  },
+  {
+   "from": "join-2025r1-sb1050-agency-107",
+   "type": "related",
+   "to": "expenditures-107-fy2026"
+  },
+  {
+   "from": "join-2025r1-sb1079-agency-914",
+   "type": "references_external",
+   "to": "2025 Regular Session Senate Bill 1079"
+  },
+  {
+   "from": "join-2025r1-sb1079-agency-914",
+   "type": "related",
+   "to": "appropriations-2025r1-sb1079"
+  },
+  {
+   "from": "join-2025r1-sb1079-agency-914",
+   "type": "related",
+   "to": "expenditures-914-fy2026"
+  },
+  {
+   "from": "join-2025r1-sb1167-agency-107",
+   "type": "references_external",
+   "to": "2025 Regular Session Senate Bill 1167"
+  },
+  {
+   "from": "join-2025r1-sb1167-agency-107",
+   "type": "related",
+   "to": "appropriations-2025r1-sb1167"
+  },
+  {
+   "from": "join-2025r1-sb1167-agency-107",
+   "type": "related",
+   "to": "expenditures-107-fy2026"
+  },
+  {
+   "from": "join-2025r1-sb1183-agency-260",
+   "type": "references_external",
+   "to": "2025 Regular Session Senate Bill 1183"
+  },
+  {
+   "from": "join-2025r1-sb1183-agency-260",
+   "type": "related",
+   "to": "appropriations-2025r1-sb1183"
+  },
+  {
+   "from": "join-2025r1-sb1183-agency-260",
+   "type": "related",
+   "to": "expenditures-260-fy2026"
+  },
+  {
+   "from": "join-2025r1-sb1184-agency-155",
+   "type": "references_external",
+   "to": "2025 Regular Session Senate Bill 1184"
+  },
+  {
+   "from": "join-2025r1-sb1184-agency-155",
+   "type": "related",
+   "to": "appropriations-2025r1-sb1184"
+  },
+  {
+   "from": "join-2025r1-sb1184-agency-155",
+   "type": "related",
+   "to": "expenditures-155-fy2026"
+  },
+  {
+   "from": "join-2025r1-sb1207-agency-107",
+   "type": "references_external",
+   "to": "2025 Regular Session Senate Bill 1207"
+  },
+  {
+   "from": "join-2025r1-sb1207-agency-107",
+   "type": "related",
+   "to": "appropriations-2025r1-sb1207"
+  },
+  {
+   "from": "join-2025r1-sb1207-agency-107",
+   "type": "related",
+   "to": "expenditures-107-fy2026"
+  },
+  {
+   "from": "join-2025r1-sb2-agency-107",
+   "type": "references_external",
+   "to": "2025 Regular Session Senate Bill 2"
+  },
+  {
+   "from": "join-2025r1-sb2-agency-107",
+   "type": "related",
+   "to": "appropriations-2025r1-sb2"
+  },
+  {
+   "from": "join-2025r1-sb2-agency-107",
+   "type": "related",
+   "to": "expenditures-107-fy2026"
+  },
+  {
+   "from": "join-2025r1-sb231-agency-525",
+   "type": "references_external",
+   "to": "2025 Regular Session Senate Bill 231"
+  },
+  {
+   "from": "join-2025r1-sb231-agency-525",
+   "type": "related",
+   "to": "appropriations-2025r1-sb231"
+  },
+  {
+   "from": "join-2025r1-sb231-agency-525",
+   "type": "related",
+   "to": "expenditures-525-fy2026"
+  },
+  {
+   "from": "join-2025r1-sb297-agency-730",
+   "type": "references_external",
+   "to": "2025 Regular Session Senate Bill 297"
+  },
+  {
+   "from": "join-2025r1-sb297-agency-730",
+   "type": "related",
+   "to": "appropriations-2025r1-sb297"
+  },
+  {
+   "from": "join-2025r1-sb297-agency-730",
+   "type": "related",
+   "to": "expenditures-730-fy2026"
+  },
+  {
+   "from": "join-2025r1-sb336-agency-603",
+   "type": "references_external",
+   "to": "2025 Regular Session Senate Bill 336"
+  },
+  {
+   "from": "join-2025r1-sb336-agency-603",
+   "type": "related",
+   "to": "appropriations-2025r1-sb336"
+  },
+  {
+   "from": "join-2025r1-sb336-agency-603",
+   "type": "related",
+   "to": "expenditures-603-fy2026"
+  },
+  {
+   "from": "join-2025r1-sb339-agency-629",
+   "type": "references_external",
+   "to": "2025 Regular Session Senate Bill 339"
+  },
+  {
+   "from": "join-2025r1-sb339-agency-629",
+   "type": "related",
+   "to": "appropriations-2025r1-sb339"
+  },
+  {
+   "from": "join-2025r1-sb339-agency-629",
+   "type": "related",
+   "to": "expenditures-629-fy2026"
+  },
+  {
+   "from": "join-2025r1-sb351-agency-635",
+   "type": "references_external",
+   "to": "2025 Regular Session Senate Bill 351"
+  },
+  {
+   "from": "join-2025r1-sb351-agency-635",
+   "type": "related",
+   "to": "appropriations-2025r1-sb351"
+  },
+  {
+   "from": "join-2025r1-sb351-agency-635",
+   "type": "related",
+   "to": "expenditures-635-fy2026"
+  },
+  {
+   "from": "join-2025r1-sb353-agency-603",
+   "type": "references_external",
+   "to": "2025 Regular Session Senate Bill 353"
+  },
+  {
+   "from": "join-2025r1-sb353-agency-603",
+   "type": "related",
+   "to": "appropriations-2025r1-sb353"
+  },
+  {
+   "from": "join-2025r1-sb353-agency-603",
+   "type": "related",
+   "to": "expenditures-603-fy2026"
+  },
+  {
+   "from": "join-2025r1-sb361-agency-107",
+   "type": "references_external",
+   "to": "2025 Regular Session Senate Bill 361"
+  },
+  {
+   "from": "join-2025r1-sb361-agency-107",
+   "type": "related",
+   "to": "appropriations-2025r1-sb361"
+  },
+  {
+   "from": "join-2025r1-sb361-agency-107",
+   "type": "related",
+   "to": "expenditures-107-fy2026"
+  },
+  {
+   "from": "join-2025r1-sb363-agency-603",
+   "type": "references_external",
+   "to": "2025 Regular Session Senate Bill 363"
+  },
+  {
+   "from": "join-2025r1-sb363-agency-603",
+   "type": "related",
+   "to": "appropriations-2025r1-sb363"
+  },
+  {
+   "from": "join-2025r1-sb363-agency-603",
+   "type": "related",
+   "to": "expenditures-603-fy2026"
+  },
+  {
+   "from": "join-2025r1-sb420-agency-588",
+   "type": "references_external",
+   "to": "2025 Regular Session Senate Bill 420"
+  },
+  {
+   "from": "join-2025r1-sb420-agency-588",
+   "type": "related",
+   "to": "appropriations-2025r1-sb420"
+  },
+  {
+   "from": "join-2025r1-sb420-agency-588",
+   "type": "related",
+   "to": "expenditures-588-fy2026"
+  },
+  {
+   "from": "join-2025r1-sb424-agency-443",
+   "type": "references_external",
+   "to": "2025 Regular Session Senate Bill 424"
+  },
+  {
+   "from": "join-2025r1-sb424-agency-443",
+   "type": "related",
+   "to": "appropriations-2025r1-sb424"
+  },
+  {
+   "from": "join-2025r1-sb424-agency-443",
+   "type": "related",
+   "to": "expenditures-443-fy2026"
+  },
+  {
+   "from": "join-2025r1-sb443-agency-525",
+   "type": "references_external",
+   "to": "2025 Regular Session Senate Bill 443"
+  },
+  {
+   "from": "join-2025r1-sb443-agency-525",
+   "type": "related",
+   "to": "appropriations-2025r1-sb443"
+  },
+  {
+   "from": "join-2025r1-sb443-agency-525",
+   "type": "related",
+   "to": "expenditures-525-fy2026"
+  },
+  {
+   "from": "join-2025r1-sb452-agency-107",
+   "type": "references_external",
+   "to": "2025 Regular Session Senate Bill 452"
+  },
+  {
+   "from": "join-2025r1-sb452-agency-107",
+   "type": "related",
+   "to": "appropriations-2025r1-sb452"
+  },
+  {
+   "from": "join-2025r1-sb452-agency-107",
+   "type": "related",
+   "to": "expenditures-107-fy2026"
+  },
+  {
+   "from": "join-2025r1-sb456-agency-581",
+   "type": "references_external",
+   "to": "2025 Regular Session Senate Bill 456"
+  },
+  {
+   "from": "join-2025r1-sb456-agency-581",
+   "type": "related",
+   "to": "appropriations-2025r1-sb456"
+  },
+  {
+   "from": "join-2025r1-sb456-agency-581",
+   "type": "related",
+   "to": "expenditures-581-fy2026"
+  },
+  {
+   "from": "join-2025r1-sb466-agency-107",
+   "type": "references_external",
+   "to": "2025 Regular Session Senate Bill 466"
+  },
+  {
+   "from": "join-2025r1-sb466-agency-107",
+   "type": "related",
+   "to": "appropriations-2025r1-sb466"
+  },
+  {
+   "from": "join-2025r1-sb466-agency-107",
+   "type": "related",
+   "to": "expenditures-107-fy2026"
+  },
+  {
+   "from": "join-2025r1-sb477-agency-213",
+   "type": "references_external",
+   "to": "2025 Regular Session Senate Bill 477"
+  },
+  {
+   "from": "join-2025r1-sb477-agency-213",
+   "type": "related",
+   "to": "appropriations-2025r1-sb477"
+  },
+  {
+   "from": "join-2025r1-sb477-agency-213",
+   "type": "related",
+   "to": "expenditures-213-fy2026"
+  },
+  {
+   "from": "join-2025r1-sb499-agency-914",
+   "type": "references_external",
+   "to": "2025 Regular Session Senate Bill 499"
+  },
+  {
+   "from": "join-2025r1-sb499-agency-914",
+   "type": "related",
+   "to": "appropriations-2025r1-sb499"
+  },
+  {
+   "from": "join-2025r1-sb499-agency-914",
+   "type": "related",
+   "to": "expenditures-914-fy2026"
+  },
+  {
+   "from": "join-2025r1-sb515-agency-107",
+   "type": "references_external",
+   "to": "2025 Regular Session Senate Bill 515"
+  },
+  {
+   "from": "join-2025r1-sb515-agency-107",
+   "type": "related",
+   "to": "appropriations-2025r1-sb515"
+  },
+  {
+   "from": "join-2025r1-sb515-agency-107",
+   "type": "related",
+   "to": "expenditures-107-fy2026"
+  },
+  {
+   "from": "join-2025r1-sb516-agency-603",
+   "type": "references_external",
+   "to": "2025 Regular Session Senate Bill 516"
+  },
+  {
+   "from": "join-2025r1-sb516-agency-603",
+   "type": "related",
+   "to": "appropriations-2025r1-sb516"
+  },
+  {
+   "from": "join-2025r1-sb516-agency-603",
+   "type": "related",
+   "to": "expenditures-603-fy2026"
+  },
+  {
+   "from": "join-2025r1-sb520-agency-107",
+   "type": "references_external",
+   "to": "2025 Regular Session Senate Bill 520"
+  },
+  {
+   "from": "join-2025r1-sb520-agency-107",
+   "type": "related",
+   "to": "appropriations-2025r1-sb520"
+  },
+  {
+   "from": "join-2025r1-sb520-agency-107",
+   "type": "related",
+   "to": "expenditures-107-fy2026"
+  },
+  {
+   "from": "join-2025r1-sb528-agency-443",
+   "type": "references_external",
+   "to": "2025 Regular Session Senate Bill 528"
+  },
+  {
+   "from": "join-2025r1-sb528-agency-443",
+   "type": "related",
+   "to": "appropriations-2025r1-sb528"
+  },
+  {
+   "from": "join-2025r1-sb528-agency-443",
+   "type": "related",
+   "to": "expenditures-443-fy2026"
+  },
+  {
+   "from": "join-2025r1-sb5501-agency-131",
+   "type": "references_external",
+   "to": "2025 Regular Session Senate Bill 5501"
+  },
+  {
+   "from": "join-2025r1-sb5501-agency-131",
+   "type": "related",
+   "to": "appropriations-2025r1-sb5501"
+  },
+  {
+   "from": "join-2025r1-sb5501-agency-131",
+   "type": "related",
+   "to": "expenditures-131-fy2026"
+  },
+  {
+   "from": "join-2025r1-sb5502-agency-603",
+   "type": "references_external",
+   "to": "2025 Regular Session Senate Bill 5502"
+  },
+  {
+   "from": "join-2025r1-sb5502-agency-603",
+   "type": "related",
+   "to": "appropriations-2025r1-sb5502"
+  },
+  {
+   "from": "join-2025r1-sb5502-agency-603",
+   "type": "related",
+   "to": "expenditures-603-fy2026"
+  },
+  {
+   "from": "join-2025r1-sb5508-agency-350",
+   "type": "references_external",
+   "to": "2025 Regular Session Senate Bill 5508"
+  },
+  {
+   "from": "join-2025r1-sb5508-agency-350",
+   "type": "related",
+   "to": "appropriations-2025r1-sb5508"
+  },
+  {
+   "from": "join-2025r1-sb5508-agency-350",
+   "type": "related",
+   "to": "expenditures-350-fy2026"
+  },
+  {
+   "from": "join-2025r1-sb5511-agency-440",
+   "type": "references_external",
+   "to": "2025 Regular Session Senate Bill 5511"
+  },
+  {
+   "from": "join-2025r1-sb5511-agency-440",
+   "type": "related",
+   "to": "appropriations-2025r1-sb5511"
+  },
+  {
+   "from": "join-2025r1-sb5511-agency-440",
+   "type": "related",
+   "to": "expenditures-440-fy2026"
+  },
+  {
+   "from": "join-2025r1-sb5513-agency-137",
+   "type": "references_external",
+   "to": "2025 Regular Session Senate Bill 5513"
+  },
+  {
+   "from": "join-2025r1-sb5513-agency-137",
+   "type": "related",
+   "to": "appropriations-2025r1-sb5513"
+  },
+  {
+   "from": "join-2025r1-sb5513-agency-137",
+   "type": "related",
+   "to": "expenditures-137-fy2026"
+  },
+  {
+   "from": "join-2025r1-sb5514-agency-588",
+   "type": "references_external",
+   "to": "2025 Regular Session Senate Bill 5514"
+  },
+  {
+   "from": "join-2025r1-sb5514-agency-588",
+   "type": "related",
+   "to": "appropriations-2025r1-sb5514"
+  },
+  {
+   "from": "join-2025r1-sb5514-agency-588",
+   "type": "related",
+   "to": "expenditures-588-fy2026"
+  },
+  {
+   "from": "join-2025r1-sb5515-agency-581",
+   "type": "references_external",
+   "to": "2025 Regular Session Senate Bill 5515"
+  },
+  {
+   "from": "join-2025r1-sb5515-agency-581",
+   "type": "related",
+   "to": "appropriations-2025r1-sb5515"
+  },
+  {
+   "from": "join-2025r1-sb5515-agency-581",
+   "type": "related",
+   "to": "expenditures-581-fy2026"
+  },
+  {
+   "from": "join-2025r1-sb5516-agency-581",
+   "type": "references_external",
+   "to": "2025 Regular Session Senate Bill 5516"
+  },
+  {
+   "from": "join-2025r1-sb5516-agency-581",
+   "type": "related",
+   "to": "appropriations-2025r1-sb5516"
+  },
+  {
+   "from": "join-2025r1-sb5516-agency-581",
+   "type": "related",
+   "to": "expenditures-581-fy2026"
+  },
+  {
+   "from": "join-2025r1-sb5517-agency-258",
+   "type": "references_external",
+   "to": "2025 Regular Session Senate Bill 5517"
+  },
+  {
+   "from": "join-2025r1-sb5517-agency-258",
+   "type": "related",
+   "to": "appropriations-2025r1-sb5517"
+  },
+  {
+   "from": "join-2025r1-sb5517-agency-258",
+   "type": "related",
+   "to": "expenditures-258-fy2026"
+  },
+  {
+   "from": "join-2025r1-sb5518-agency-330",
+   "type": "references_external",
+   "to": "2025 Regular Session Senate Bill 5518"
+  },
+  {
+   "from": "join-2025r1-sb5518-agency-330",
+   "type": "related",
+   "to": "appropriations-2025r1-sb5518"
+  },
+  {
+   "from": "join-2025r1-sb5518-agency-330",
+   "type": "related",
+   "to": "expenditures-330-fy2026"
+  },
+  {
+   "from": "join-2025r1-sb5520-agency-340",
+   "type": "references_external",
+   "to": "2025 Regular Session Senate Bill 5520"
+  },
+  {
+   "from": "join-2025r1-sb5520-agency-340",
+   "type": "related",
+   "to": "appropriations-2025r1-sb5520"
+  },
+  {
+   "from": "join-2025r1-sb5520-agency-340",
+   "type": "related",
+   "to": "expenditures-340-fy2026"
+  },
+  {
+   "from": "join-2025r1-sb5521-agency-629",
+   "type": "references_external",
+   "to": "2025 Regular Session Senate Bill 5521"
+  },
+  {
+   "from": "join-2025r1-sb5521-agency-629",
+   "type": "related",
+   "to": "appropriations-2025r1-sb5521"
+  },
+  {
+   "from": "join-2025r1-sb5521-agency-629",
+   "type": "related",
+   "to": "expenditures-629-fy2026"
+  },
+  {
+   "from": "join-2025r1-sb5523-agency-121",
+   "type": "references_external",
+   "to": "2025 Regular Session Senate Bill 5523"
+  },
+  {
+   "from": "join-2025r1-sb5523-agency-121",
+   "type": "related",
+   "to": "appropriations-2025r1-sb5523"
+  },
+  {
+   "from": "join-2025r1-sb5523-agency-121",
+   "type": "related",
+   "to": "expenditures-121-fy2026"
+  },
+  {
+   "from": "join-2025r1-sb5525-agency-525",
+   "type": "references_external",
+   "to": "2025 Regular Session Senate Bill 5525"
+  },
+  {
+   "from": "join-2025r1-sb5525-agency-525",
+   "type": "related",
+   "to": "appropriations-2025r1-sb5525"
+  },
+  {
+   "from": "join-2025r1-sb5525-agency-525",
+   "type": "related",
+   "to": "expenditures-525-fy2026"
+  },
+  {
+   "from": "join-2025r1-sb5526-agency-100",
+   "type": "references_external",
+   "to": "2025 Regular Session Senate Bill 5526"
+  },
+  {
+   "from": "join-2025r1-sb5526-agency-100",
+   "type": "related",
+   "to": "appropriations-2025r1-sb5526"
+  },
+  {
+   "from": "join-2025r1-sb5526-agency-100",
+   "type": "related",
+   "to": "expenditures-100-fy2026"
+  },
+  {
+   "from": "join-2025r1-sb5528-agency-660",
+   "type": "references_external",
+   "to": "2025 Regular Session Senate Bill 5528"
+  },
+  {
+   "from": "join-2025r1-sb5528-agency-660",
+   "type": "related",
+   "to": "appropriations-2025r1-sb5528"
+  },
+  {
+   "from": "join-2025r1-sb5528-agency-660",
+   "type": "related",
+   "to": "expenditures-660-fy2026"
+  },
+  {
+   "from": "join-2025r1-sb5529-agency-662",
+   "type": "references_external",
+   "to": "2025 Regular Session Senate Bill 5529"
+  },
+  {
+   "from": "join-2025r1-sb5529-agency-662",
+   "type": "related",
+   "to": "appropriations-2025r1-sb5529"
+  },
+  {
+   "from": "join-2025r1-sb5529-agency-662",
+   "type": "related",
+   "to": "expenditures-662-fy2026"
+  },
+  {
+   "from": "join-2025r1-sb5533-agency-248",
+   "type": "references_external",
+   "to": "2025 Regular Session Senate Bill 5533"
+  },
+  {
+   "from": "join-2025r1-sb5533-agency-248",
+   "type": "related",
+   "to": "appropriations-2025r1-sb5533"
+  },
+  {
+   "from": "join-2025r1-sb5533-agency-248",
+   "type": "related",
+   "to": "expenditures-248-fy2026"
+  },
+  {
+   "from": "join-2025r1-sb5536-agency-150",
+   "type": "references_external",
+   "to": "2025 Regular Session Senate Bill 5536"
+  },
+  {
+   "from": "join-2025r1-sb5536-agency-150",
+   "type": "related",
+   "to": "appropriations-2025r1-sb5536"
+  },
+  {
+   "from": "join-2025r1-sb5536-agency-150",
+   "type": "related",
+   "to": "expenditures-150-fy2026"
+  },
+  {
+   "from": "join-2025r1-sb5537-agency-165",
+   "type": "references_external",
+   "to": "2025 Regular Session Senate Bill 5537"
+  },
+  {
+   "from": "join-2025r1-sb5537-agency-165",
+   "type": "related",
+   "to": "appropriations-2025r1-sb5537"
+  },
+  {
+   "from": "join-2025r1-sb5537-agency-165",
+   "type": "related",
+   "to": "expenditures-165-fy2026"
+  },
+  {
+   "from": "join-2025r1-sb5538-agency-260",
+   "type": "references_external",
+   "to": "2025 Regular Session Senate Bill 5538"
+  },
+  {
+   "from": "join-2025r1-sb5538-agency-260",
+   "type": "related",
+   "to": "appropriations-2025r1-sb5538"
+  },
+  {
+   "from": "join-2025r1-sb5538-agency-260",
+   "type": "related",
+   "to": "expenditures-260-fy2026"
+  },
+  {
+   "from": "join-2025r1-sb5541-agency-730",
+   "type": "references_external",
+   "to": "2025 Regular Session Senate Bill 5541"
+  },
+  {
+   "from": "join-2025r1-sb5541-agency-730",
+   "type": "related",
+   "to": "appropriations-2025r1-sb5541"
+  },
+  {
+   "from": "join-2025r1-sb5541-agency-730",
+   "type": "related",
+   "to": "expenditures-730-fy2026"
+  },
+  {
+   "from": "join-2025r1-sb5543-agency-690",
+   "type": "references_external",
+   "to": "2025 Regular Session Senate Bill 5543"
+  },
+  {
+   "from": "join-2025r1-sb5543-agency-690",
+   "type": "related",
+   "to": "appropriations-2025r1-sb5543"
+  },
+  {
+   "from": "join-2025r1-sb5543-agency-690",
+   "type": "related",
+   "to": "expenditures-690-fy2026"
+  },
+  {
    "from": "join-2025r1-sb5550-agency-123",
    "type": "references_external",
    "to": "2025 Regular Session Senate Bill 5550"
@@ -34184,6 +37787,231 @@
    "from": "join-2025r1-sb5550-agency-123",
    "type": "related",
    "to": "expenditures-123-fy2025"
+  },
+  {
+   "from": "join-2025r1-sb576-agency-603",
+   "type": "references_external",
+   "to": "2025 Regular Session Senate Bill 576"
+  },
+  {
+   "from": "join-2025r1-sb576-agency-603",
+   "type": "related",
+   "to": "appropriations-2025r1-sb576"
+  },
+  {
+   "from": "join-2025r1-sb576-agency-603",
+   "type": "related",
+   "to": "expenditures-603-fy2026"
+  },
+  {
+   "from": "join-2025r1-sb579-agency-260",
+   "type": "references_external",
+   "to": "2025 Regular Session Senate Bill 579"
+  },
+  {
+   "from": "join-2025r1-sb579-agency-260",
+   "type": "related",
+   "to": "appropriations-2025r1-sb579"
+  },
+  {
+   "from": "join-2025r1-sb579-agency-260",
+   "type": "related",
+   "to": "expenditures-260-fy2026"
+  },
+  {
+   "from": "join-2025r1-sb642-agency-257",
+   "type": "references_external",
+   "to": "2025 Regular Session Senate Bill 642"
+  },
+  {
+   "from": "join-2025r1-sb642-agency-257",
+   "type": "related",
+   "to": "appropriations-2025r1-sb642"
+  },
+  {
+   "from": "join-2025r1-sb642-agency-257",
+   "type": "related",
+   "to": "expenditures-257-fy2026"
+  },
+  {
+   "from": "join-2025r1-sb720-agency-107",
+   "type": "references_external",
+   "to": "2025 Regular Session Senate Bill 720"
+  },
+  {
+   "from": "join-2025r1-sb720-agency-107",
+   "type": "related",
+   "to": "appropriations-2025r1-sb720"
+  },
+  {
+   "from": "join-2025r1-sb720-agency-107",
+   "type": "related",
+   "to": "expenditures-107-fy2026"
+  },
+  {
+   "from": "join-2025r1-sb779-agency-525",
+   "type": "references_external",
+   "to": "2025 Regular Session Senate Bill 779"
+  },
+  {
+   "from": "join-2025r1-sb779-agency-525",
+   "type": "related",
+   "to": "appropriations-2025r1-sb779"
+  },
+  {
+   "from": "join-2025r1-sb779-agency-525",
+   "type": "related",
+   "to": "expenditures-525-fy2026"
+  },
+  {
+   "from": "join-2025r1-sb850-agency-443",
+   "type": "references_external",
+   "to": "2025 Regular Session Senate Bill 850"
+  },
+  {
+   "from": "join-2025r1-sb850-agency-443",
+   "type": "related",
+   "to": "appropriations-2025r1-sb850"
+  },
+  {
+   "from": "join-2025r1-sb850-agency-443",
+   "type": "related",
+   "to": "expenditures-443-fy2026"
+  },
+  {
+   "from": "join-2025r1-sb923-agency-123",
+   "type": "references_external",
+   "to": "2025 Regular Session Senate Bill 923"
+  },
+  {
+   "from": "join-2025r1-sb923-agency-123",
+   "type": "related",
+   "to": "appropriations-2025r1-sb923"
+  },
+  {
+   "from": "join-2025r1-sb923-agency-123",
+   "type": "related",
+   "to": "expenditures-123-fy2026"
+  },
+  {
+   "from": "join-2025r1-sb929-agency-634",
+   "type": "references_external",
+   "to": "2025 Regular Session Senate Bill 929"
+  },
+  {
+   "from": "join-2025r1-sb929-agency-634",
+   "type": "related",
+   "to": "appropriations-2025r1-sb929"
+  },
+  {
+   "from": "join-2025r1-sb929-agency-634",
+   "type": "related",
+   "to": "expenditures-634-fy2026"
+  },
+  {
+   "from": "join-2025r1-sb956-agency-107",
+   "type": "references_external",
+   "to": "2025 Regular Session Senate Bill 956"
+  },
+  {
+   "from": "join-2025r1-sb956-agency-107",
+   "type": "related",
+   "to": "appropriations-2025r1-sb956"
+  },
+  {
+   "from": "join-2025r1-sb956-agency-107",
+   "type": "related",
+   "to": "expenditures-107-fy2026"
+  },
+  {
+   "from": "join-2025r1-sb985-agency-603",
+   "type": "references_external",
+   "to": "2025 Regular Session Senate Bill 985"
+  },
+  {
+   "from": "join-2025r1-sb985-agency-603",
+   "type": "related",
+   "to": "appropriations-2025r1-sb985"
+  },
+  {
+   "from": "join-2025r1-sb985-agency-603",
+   "type": "related",
+   "to": "expenditures-603-fy2026"
+  },
+  {
+   "from": "join-2025r1-sb986-agency-603",
+   "type": "references_external",
+   "to": "2025 Regular Session Senate Bill 986"
+  },
+  {
+   "from": "join-2025r1-sb986-agency-603",
+   "type": "related",
+   "to": "appropriations-2025r1-sb986"
+  },
+  {
+   "from": "join-2025r1-sb986-agency-603",
+   "type": "related",
+   "to": "expenditures-603-fy2026"
+  },
+  {
+   "from": "join-2025s1-hb3992-agency-143",
+   "type": "references_external",
+   "to": "2025 1st Special Session House Bill 3992"
+  },
+  {
+   "from": "join-2025s1-hb3992-agency-143",
+   "type": "related",
+   "to": "appropriations-2025s1-hb3992"
+  },
+  {
+   "from": "join-2025s1-hb3992-agency-143",
+   "type": "related",
+   "to": "expenditures-143-fy2026"
+  },
+  {
+   "from": "join-2026r1-hb4056-agency-629",
+   "type": "references_external",
+   "to": "2026 Regular Session House Bill 4056"
+  },
+  {
+   "from": "join-2026r1-hb4056-agency-629",
+   "type": "related",
+   "to": "appropriations-2026r1-hb4056"
+  },
+  {
+   "from": "join-2026r1-hb4056-agency-629",
+   "type": "related",
+   "to": "expenditures-629-fy2026"
+  },
+  {
+   "from": "join-2026r1-hb4117-agency-107",
+   "type": "references_external",
+   "to": "2026 Regular Session House Bill 4117"
+  },
+  {
+   "from": "join-2026r1-hb4117-agency-107",
+   "type": "related",
+   "to": "appropriations-2026r1-hb4117"
+  },
+  {
+   "from": "join-2026r1-hb4117-agency-107",
+   "type": "related",
+   "to": "expenditures-107-fy2026"
+  },
+  {
+   "from": "join-2026r1-hb5204-agency-107",
+   "type": "references_external",
+   "to": "2026 Regular Session House Bill 5204"
+  },
+  {
+   "from": "join-2026r1-hb5204-agency-107",
+   "type": "related",
+   "to": "appropriations-2026r1-hb5204"
+  },
+  {
+   "from": "join-2026r1-hb5204-agency-107",
+   "type": "related",
+   "to": "expenditures-107-fy2026"
   }
  ]
 }
