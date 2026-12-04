@@ -6,6 +6,27 @@ Repo-curation dates only — official effective dates live in frontmatter.
 
 ## [Unreleased]
 
+### Changed
+- 2026-12-03 — **ERF registry pin bumped 34930fcd → 6f139e5d, joins regenerated (#86).** The
+  registry now resolves the current names of DAS 588, 260, 258 and 404 (executive-regulatory-
+  frameworks#466). Against the 260 joins on main: **1 added** (`join-2025r1-hb5031-agency-404`,
+  HB 5031 "Oregon Public Defense Commission"; the issue expected two, but the other bill,
+  SB 1165, has no Enrolled document on file and so gets no join), **70 modified, name only**
+  (the `appropriates to **...**` name is the registry's `name`, which ERF changed to the
+  statutory name for 18 coded bodies, e.g. "Department of Forestry" -> "State Forestry
+  Department"; slugs, codes, keys and every other line are unchanged), **0 deleted**. Unresolved
+  report: 9 -> 8 appropriations (HB 5031 now joins; SB 1165, in section 0, now resolves in
+  the registry). Crosswalk: no entry moved; `--verify-registry` passes against ERF 6f139e5.
+  - **A registry change that would have deleted 12 joins.** ERF moved "State Forestry
+    Department" and "Department of Land Conservation and Development" out of `aliases` and
+    into `name`, so with the generator keyed on `oar_name` and aliases only, those 12 joins
+    (6 Forestry, 6 DLCD) stopped being produced although no bill's wording changed. The
+    resolver now also reads the registry's `name`, last and never over another body's key
+    (no collisions in the registry). That reverses the earlier rule "`name` must not be a
+    join key" (`test_statutory_name_is_not_the_join_key`); owner to confirm. The alternative
+    is for ERF to keep those names as aliases.
+  - `pinned_by` was left as it was; see the comment in `_meta/erf-registry-pin.yml`.
+
 ### Removed
 - 2026-12-03 — **388 joins retired: a join is built only for a bill with an Enrolled document
   on file (#84).** Of the 648 join documents, 388 rested on a bill whose sibling measure

@@ -63,7 +63,7 @@ biennium_to_fiscal_year_assumption: Oregon's fiscal year runs 1 July to 30 June 
 
 ## At a glance
 
-2021 Regular Session House Bill 5026 appropriates to **Board of Parole and Post-Prison Supervision** (budget agency code `255`, registry slug `board-of-parole-and-post-prison-supervision`) for the **biennium beginning 2021**, which on the stated fiscal-year convention covers **FY2022–FY2023**.
+2021 Regular Session House Bill 5026 appropriates to **State Board of Parole and Post-Prison Supervision** (budget agency code `255`, registry slug `board-of-parole-and-post-prison-supervision`) for the **biennium beginning 2021**, which on the stated fiscal-year convention covers **FY2022–FY2023**.
 
 In those fiscal years that agency recorded **$2,953,559.02** of spending across 184 transactions and 65 distinct payees.
 

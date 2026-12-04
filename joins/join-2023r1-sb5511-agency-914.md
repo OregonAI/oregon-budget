@@ -63,7 +63,7 @@ biennium_to_fiscal_year_assumption: Oregon's fiscal year runs 1 July to 30 June 
 
 ## At a glance
 
-2023 Regular Session Senate Bill 5511 appropriates to **Oregon Housing and Community Services Department** (budget agency code `914`, registry slug `oregon-housing-and-community-services-department`) for the **biennium beginning 2023**, which on the stated fiscal-year convention covers **FY2024–FY2025**.
+2023 Regular Session Senate Bill 5511 appropriates to **Housing and Community Services Department** (budget agency code `914`, registry slug `oregon-housing-and-community-services-department`) for the **biennium beginning 2023**, which on the stated fiscal-year convention covers **FY2024–FY2025**.
 
 In those fiscal years that agency recorded **$1,892,317,477.32** of spending across 2,828 transactions and 1,190 distinct payees.
 

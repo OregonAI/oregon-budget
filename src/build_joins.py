@@ -54,16 +54,15 @@ counted a mirror that stopped at FY2025, and neither survives FY2026 being mirro
 
 The window is the manifest's (see `mirrored_years`), not a literal, so a refresh that adds
 FY2027 widens it with no edit here. Of the 269 enrolled bills inside, a recipient that
-resolves to an agency code gets a join document (260 documents, 419 entries at the time of
-writing, every one checked by `--check`); the other 9 are recorded as unresolved with a
+resolves to an agency code gets a join document (261 documents, 420 entries at the time of
+writing, every one checked by `--check`); the other 8 are recorded as unresolved with a
 stated reason rather than guessed -- `--unresolved-report` writes
 _meta/unresolved-agencies.md with the breakdown (6 name the Emergency Board, which has no
-registry counterpart; 1 names another body with none; 1 only modifies prior session laws; 1
-is a probable name variant awaiting a human).
+registry counterpart; 1 names another body with none; 1 only modifies prior session laws).
 
 PARTIAL BIENNIUMS. A biennium is two fiscal years and the mirror may hold only one of them:
-2025-27 has FY2026 and no FY2027; 2017-19 has FY2019 and no FY2018. 101 of the 260 joins
-are such (51 and 50). They are joined to the year the mirror has and say so three ways --
+2025-27 has FY2026 and no FY2027; 2017-19 has FY2019 and no FY2018. 102 of the 261 joins
+are such (52 and 50). They are joined to the year the mirror has and say so three ways --
 a PARTIAL BIENNIUM banner at the top of the document, the title ("FY2026 only (partial
 biennium FY2026-FY2027)"), and the frontmatter fields `biennium_coverage: partial`,
 `biennium_fiscal_years` (the whole biennium) and `fiscal_years_not_mirrored`. Those fields
@@ -210,15 +209,15 @@ def erf_agencies(registry: Path) -> dict:
     corpus consumes them; it does not re-derive them, because a second fuzzy name match
     would reintroduce exactly the errors that review caught.
 
-    KEYED ON `oar_name`, NOT `name`. ERF's ADR 0003 splits the registry's one name field in
-    two: `name` becomes the body's STATUTORY name, while `oar_name` keeps the OAR chapter
-    title and "remains the string OAR-derived joins must match". The strings this corpus
-    resolves are `appropriated_to` lines lifted out of appropriation bills, which spell
-    agencies the way the rules index does, so this join belongs on the `oar_name` side of
-    that split. The two fields are identical in the registry today, so this changes nothing
-    now — and that is the point: it is changed BEFORE the values diverge, because a join
-    that silently keeps matching on a string that has quietly come to mean something else
-    is the exact failure this crosswalk exists to prevent.
+    KEYED ON `oar_name` AND ALIASES FIRST, `name` LAST (see the end of this function).
+    ERF's ADR 0003 splits the registry's one name field in two: `name` becomes the body's
+    STATUTORY name, while `oar_name` keeps the OAR chapter title and "remains the string
+    OAR-derived joins must match". The strings this corpus resolves are `appropriated_to`
+    lines lifted out of appropriation bills, which spell agencies the way the rules index
+    does, so the join belongs on the `oar_name` side of that split. The two fields now
+    differ for 18 coded bodies (measured against ERF 6f139e5, 2026-12-03), and a body whose
+    former alias became its `name` must still resolve (oregon-budget#86), hence `name` as
+    the key of last resort, never displacing another body's key.
     """
     if not registry.is_file():
         return {}
@@ -255,6 +254,14 @@ def erf_agencies(registry: Path) -> dict:
         # resolving after a body is renamed.
         for alias in o.get("aliases") or []:
             out[alias.lower()] = o
+    # The STATUTORY `name` comes LAST and never displaces a key already held (oregon-budget
+    # #86). The registry moved two former aliases ("State Forestry Department", "Department
+    # of Land Conservation and Development") into `name`, so without this their 12 joins
+    # vanished on the pin bump although the bills' wording had not changed. An exact match
+    # to a name the registry records for the body is still not a guess.
+    for o in orgs:
+        if o.get("das_agency_number") and o.get("name"):
+            out.setdefault(o["name"].lower(), o)
     return out
 
 

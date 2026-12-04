@@ -63,7 +63,7 @@ biennium_to_fiscal_year_assumption: Oregon's fiscal year runs 1 July to 30 June 
 
 ## At a glance
 
-2021 Regular Session Senate Bill 5515 appropriates to **Department of Energy** (budget agency code `330`, registry slug `department-of-energy`) for the **biennium beginning 2021**, which on the stated fiscal-year convention covers **FY2022–FY2023**.
+2021 Regular Session Senate Bill 5515 appropriates to **State Department of Energy** (budget agency code `330`, registry slug `department-of-energy`) for the **biennium beginning 2021**, which on the stated fiscal-year convention covers **FY2022–FY2023**.
 
 In those fiscal years that agency recorded **$51,859,710.14** of spending across 595 transactions and 269 distinct payees.
 

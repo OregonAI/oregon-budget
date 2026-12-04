@@ -63,7 +63,7 @@ biennium_to_fiscal_year_assumption: Oregon's fiscal year runs 1 July to 30 June 
 
 ## At a glance
 
-2021 Regular Session Senate Bill 5513 appropriates to **Oregon Department of Education** (budget agency code `581`, registry slug `oregon-department-of-education`) for the **biennium beginning 2021**, which on the stated fiscal-year convention covers **FY2022–FY2023**.
+2021 Regular Session Senate Bill 5513 appropriates to **Department of Education** (budget agency code `581`, registry slug `oregon-department-of-education`) for the **biennium beginning 2021**, which on the stated fiscal-year convention covers **FY2022–FY2023**.
 
 In those fiscal years that agency recorded **$24,046,343,779.24** of spending across 6,379 transactions and 2,917 distinct payees.
 

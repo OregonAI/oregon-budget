@@ -63,7 +63,7 @@ biennium_to_fiscal_year_assumption: Oregon's fiscal year runs 1 July to 30 June 
 
 ## At a glance
 
-2023 Regular Session Senate Bill 5527 appropriates to **Parks and Recreation Department** (budget agency code `634`, registry slug `parks-and-recreation-department`) for the **biennium beginning 2023**, which on the stated fiscal-year convention covers **FY2024–FY2025**.
+2023 Regular Session Senate Bill 5527 appropriates to **State Parks and Recreation Department** (budget agency code `634`, registry slug `parks-and-recreation-department`) for the **biennium beginning 2023**, which on the stated fiscal-year convention covers **FY2024–FY2025**.
 
 In those fiscal years that agency recorded **$168,094,159.87** of spending across 5,747 transactions and 2,276 distinct payees.
 

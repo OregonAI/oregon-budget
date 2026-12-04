@@ -1,8 +1,8 @@
 {
  "corpus": "oregon-budget",
- "n_nodes": 1628,
- "n_edges": 3394,
- "n_edges_external": 1000,
+ "n_nodes": 1629,
+ "n_edges": 3397,
+ "n_edges_external": 1001,
  "nodes": [
   {
    "id": "expenditures-100-fy2019",
@@ -11175,6 +11175,13 @@
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2025r1-hb5030-agency-399.md"
+  },
+  {
+   "id": "join-2025r1-hb5031-agency-404",
+   "title": "2025 Regular Session House Bill 5031 → agency 404 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb5031-agency-404.md"
   },
   {
    "id": "join-2025r1-hb5032-agency-259",
@@ -27881,6 +27888,21 @@
    "from": "join-2025r1-hb5030-agency-399",
    "type": "related",
    "to": "expenditures-399-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb5031-agency-404",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 5031"
+  },
+  {
+   "from": "join-2025r1-hb5031-agency-404",
+   "type": "related",
+   "to": "appropriations-2025r1-hb5031"
+  },
+  {
+   "from": "join-2025r1-hb5031-agency-404",
+   "type": "related",
+   "to": "expenditures-404-fy2026"
   },
   {
    "from": "join-2025r1-hb5032-agency-259",

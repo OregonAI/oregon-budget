@@ -63,7 +63,7 @@ biennium_to_fiscal_year_assumption: Oregon's fiscal year runs 1 July to 30 June 
 
 ## At a glance
 
-2019 Regular Session House Bill 5019 appropriates to **Department of Forestry** (budget agency code `629`, registry slug `department-of-forestry`) for the **biennium beginning 2019**, which on the stated fiscal-year convention covers **FY2020–FY2021**.
+2019 Regular Session House Bill 5019 appropriates to **State Forestry Department** (budget agency code `629`, registry slug `department-of-forestry`) for the **biennium beginning 2019**, which on the stated fiscal-year convention covers **FY2020–FY2021**.
 
 In those fiscal years that agency recorded **$253,597,284.22** of spending across 6,205 transactions and 3,002 distinct payees.
 

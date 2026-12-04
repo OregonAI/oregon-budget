@@ -63,7 +63,7 @@ biennium_to_fiscal_year_assumption: Oregon's fiscal year runs 1 July to 30 June 
 
 ## At a glance
 
-2023 Regular Session House Bill 5027 appropriates to **Land Conservation and Development Department** (budget agency code `660`, registry slug `land-conservation-and-development-department`) for the **biennium beginning 2023**, which on the stated fiscal-year convention covers **FY2024–FY2025**.
+2023 Regular Session House Bill 5027 appropriates to **Department of Land Conservation and Development** (budget agency code `660`, registry slug `land-conservation-and-development-department`) for the **biennium beginning 2023**, which on the stated fiscal-year convention covers **FY2024–FY2025**.
 
 In those fiscal years that agency recorded **$19,521,909.59** of spending across 819 transactions and 316 distinct payees.
 

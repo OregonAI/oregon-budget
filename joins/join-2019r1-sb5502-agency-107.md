@@ -63,7 +63,7 @@ biennium_to_fiscal_year_assumption: Oregon's fiscal year runs 1 July to 30 June 
 
 ## At a glance
 
-2019 Regular Session Senate Bill 5502 appropriates to **Department of Administrative Services** (budget agency code `107`, registry slug `department-of-administrative-services`) for the **biennium beginning 2019**, which on the stated fiscal-year convention covers **FY2020–FY2021**.
+2019 Regular Session Senate Bill 5502 appropriates to **Oregon Department of Administrative Services** (budget agency code `107`, registry slug `department-of-administrative-services`) for the **biennium beginning 2019**, which on the stated fiscal-year convention covers **FY2020–FY2021**.
 
 In those fiscal years that agency recorded **$2,573,717,275.89** of spending across 5,187 transactions and 2,576 distinct payees.
 

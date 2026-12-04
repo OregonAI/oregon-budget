@@ -63,7 +63,7 @@ biennium_to_fiscal_year_assumption: Oregon's fiscal year runs 1 July to 30 June 
 
 ## At a glance
 
-2023 Regular Session House Bill 5002 appropriates to **Department of Agriculture** (budget agency code `603`, registry slug `department-of-agriculture`) for the **biennium beginning 2023**, which on the stated fiscal-year convention covers **FY2024–FY2025**.
+2023 Regular Session House Bill 5002 appropriates to **State Department of Agriculture** (budget agency code `603`, registry slug `department-of-agriculture`) for the **biennium beginning 2023**, which on the stated fiscal-year convention covers **FY2024–FY2025**.
 
 In those fiscal years that agency recorded **$63,590,406.88** of spending across 3,205 transactions and 1,124 distinct payees.
 

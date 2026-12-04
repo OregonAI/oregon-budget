@@ -65,11 +65,31 @@ def test_bill_spelling_resolves_via_oar_name(split_registry):
     assert hit is not None and hit["slug"] == "department-of-forestry"
 
 
-def test_statutory_name_is_not_the_join_key(split_registry):
-    """`name` must NOT silently keep working, or ERF#168 changes what this corpus matches
-    with no commit here. It resolves only if someone records it as an alias."""
+def test_statutory_name_is_a_lookup_key_of_last_resort(split_registry):
+    """The bill's spelling can be the registry's STATUTORY `name` (oregon-budget#86).
+
+    Before ERF#168-era data this test pinned the opposite (`name` must not match), to stop a
+    registry change silently altering what this corpus matches. The registry then did the
+    change anyway: it moved "State Forestry Department" and "Department of Land
+    Conservation and Development" out of `aliases` and into `name` (they are the bodies'
+    statutory names), and 12 joins vanished on the pin bump with no corresponding fact
+    about the bills. A bill that spells a registry-recorded name exactly is still an exact
+    match, not a guess, so `name` is consulted LAST: after `oar_name` and every alias, and
+    never over a key another body already holds."""
     by_name = build_joins.erf_agencies(split_registry)
-    assert build_joins.resolve_agency("Oregon Department of Forestry", by_name) is None
+    hit = build_joins.resolve_agency("Oregon Department of Forestry", by_name)
+    assert hit is not None and hit["slug"] == "department-of-forestry"
+
+
+def test_statutory_name_never_overrides_another_bodys_key(tmp_path):
+    p = tmp_path / "agencies.yml"
+    p.write_text(yaml.safe_dump({"organizations": [
+        {"slug": "a", "name": "Shared Name", "oar_name": "A OAR", "das_agency_number": "1"},
+        {"slug": "b", "name": "B Statutory", "oar_name": "B OAR", "das_agency_number": "2",
+         "aliases": ["Shared Name"]},
+    ]}), encoding="utf-8")
+    by_name = build_joins.erf_agencies(p)
+    assert build_joins.resolve_agency("Shared Name", by_name)["slug"] == "b"
 
 
 def test_row_without_oar_name_is_not_oar_joinable(tmp_path):
@@ -82,7 +102,9 @@ def test_row_without_oar_name_is_not_oar_joinable(tmp_path):
          "das_agency_number": "100", "aliases": ["Governor's Office"]},
     ]}), encoding="utf-8")
     by_name = build_joins.erf_agencies(p)
-    assert build_joins.resolve_agency("Office of the Governor", by_name) is None
+    # Not reachable by an OAR chapter title (there is none); reachable by the registry's
+    # recorded name, the last-resort key (#86), and by alias.
+    assert "office of the governor" in by_name
     hit = build_joins.resolve_agency("Governor's Office", by_name)
     assert hit is not None and hit["slug"] == "governors-office"
 

@@ -63,7 +63,7 @@ biennium_to_fiscal_year_assumption: Oregon's fiscal year runs 1 July to 30 June 
 
 ## At a glance
 
-2019 Regular Session Senate Bill 5510 appropriates to **Department of Fish and Wildlife** (budget agency code `635`, registry slug `department-of-fish-and-wildlife`) for the **biennium beginning 2019**, which on the stated fiscal-year convention covers **FY2020–FY2021**.
+2019 Regular Session Senate Bill 5510 appropriates to **State Department of Fish and Wildlife** (budget agency code `635`, registry slug `department-of-fish-and-wildlife`) for the **biennium beginning 2019**, which on the stated fiscal-year convention covers **FY2020–FY2021**.
 
 In those fiscal years that agency recorded **$142,875,917.90** of spending across 6,927 transactions and 2,860 distinct payees.
 

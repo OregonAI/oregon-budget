@@ -66,7 +66,7 @@ biennium_to_fiscal_year_assumption: Oregon's fiscal year runs 1 July to 30 June 
 
 ## At a glance
 
-2025 Regular Session Senate Bill 5502 appropriates to **Department of Agriculture** (budget agency code `603`, registry slug `department-of-agriculture`) for the **biennium beginning 2025**, which on the stated fiscal-year convention covers **FY2026–FY2027**.
+2025 Regular Session Senate Bill 5502 appropriates to **State Department of Agriculture** (budget agency code `603`, registry slug `department-of-agriculture`) for the **biennium beginning 2025**, which on the stated fiscal-year convention covers **FY2026–FY2027**.
 
 **The spending mirror holds FY2026 only** — 1 of the biennium's 2 fiscal years. FY2027 is not in the mirror.
 

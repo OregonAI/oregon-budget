@@ -63,7 +63,7 @@ biennium_to_fiscal_year_assumption: Oregon's fiscal year runs 1 July to 30 June 
 
 ## At a glance
 
-2024 1st Special Session Senate Bill 5801 appropriates to **Department of Forestry** (budget agency code `629`, registry slug `department-of-forestry`) for the **biennium ending 2025**, which on the stated fiscal-year convention covers **FY2024–FY2025**.
+2024 1st Special Session Senate Bill 5801 appropriates to **State Forestry Department** (budget agency code `629`, registry slug `department-of-forestry`) for the **biennium ending 2025**, which on the stated fiscal-year convention covers **FY2024–FY2025**.
 
 In those fiscal years that agency recorded **$590,866,608.54** of spending across 8,644 transactions and 3,420 distinct payees.
 

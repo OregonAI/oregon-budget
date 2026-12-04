@@ -2,7 +2,7 @@
 
 _Generated 2026-12-04 by `python3 src/build_joins.py --unresolved-report`. Do not edit by hand._
 
-**9 appropriations** across **4 distinct names** overlap the FY2019–FY2026 expenditure mirror (wholly or in part — a biennium the mirror holds only one fiscal year of counts) and have an Enrolled document on file, but name an agency that does not resolve against the sibling registry's `das_agency_number`, so no join was built. Sections 1-4 below list ONLY such bills; a bill with no Enrolled document on file is listed in section 0 and never here, because no agency mapping would give it a join.
+**8 appropriations** across **3 distinct names** overlap the FY2019–FY2026 expenditure mirror (wholly or in part — a biennium the mirror holds only one fiscal year of counts) and have an Enrolled document on file, but name an agency that does not resolve against the sibling registry's `das_agency_number`, so no join was built. Sections 1-4 below list ONLY such bills; a bill with no Enrolled document on file is listed in section 0 and never here, because no agency mapping would give it a join.
 
 Resolution is deliberately exact-only. A near-match attaches an appropriation to the wrong agency and the result reads as a finding — which is how the *Legislative* Revenue Office once got matched to the Department of Revenue. Everything below stays unjoined until a human confirms it.
 
@@ -430,7 +430,7 @@ Resolution is deliberately exact-only. A near-match attaches an appropriation to
 | `appropriations-2025r1-sb1013` | Department of Justice | Introduced | yes |
 | `appropriations-2025r1-sb1050` | Oregon Department of Administrative Services | Introduced | yes |
 | `appropriations-2025r1-sb1079` | Housing and Community Services Department | Introduced | yes |
-| `appropriations-2025r1-sb1165` | Oregon Public Defense Commission | Introduced | no |
+| `appropriations-2025r1-sb1165` | Oregon Public Defense Commission | Introduced | yes |
 | `appropriations-2025r1-sb1167` | Oregon Department of Administrative Services | Introduced | yes |
 | `appropriations-2025r1-sb1183` | State Fire Marshal | Introduced | yes |
 | `appropriations-2025r1-sb1184` | Legislative Assembly | Introduced | yes |
@@ -513,11 +513,10 @@ _None._
 
 ## 2. Probable name variant — needs a human to confirm
 
-**1 appropriations.** A registry entry with a `das_agency_number` looks like the same body, usually differing only in word order ("State Forestry Department" vs "Department of Forestry"). **Suggestions are unverified** and were produced by exactly the fuzzy matching `resolve_agency` refuses to apply. Confirm one by recording it in the sibling's registry, not by loosening the matcher.
+**0 appropriations.** A registry entry with a `das_agency_number` looks like the same body, usually differing only in word order ("State Forestry Department" vs "Department of Forestry"). **Suggestions are unverified** and were produced by exactly the fuzzy matching `resolve_agency` refuses to apply. Confirm one by recording it in the sibling's registry, not by loosening the matcher.
 
 | bill says | appropriations | suggested registry entry | code | overlap |
 |---|---:|---|---:|---:|
-| Oregon Public Defense Commission | 1 | `office-of-public-defense-services` | 404 | 0.67 |
 
 ## 3. In the registry, but no `das_agency_number` — cannot join
 

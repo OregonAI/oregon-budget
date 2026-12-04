@@ -63,7 +63,7 @@ biennium_to_fiscal_year_assumption: Oregon's fiscal year runs 1 July to 30 June 
 
 ## At a glance
 
-2021 Regular Session House Bill 5036 appropriates to **Department of Veterans' Affairs** (budget agency code `274`, registry slug `department-of-veterans-affairs`) for the **biennium beginning 2021**, which on the stated fiscal-year convention covers **FY2022–FY2023**.
+2021 Regular Session House Bill 5036 appropriates to **Department of Veterans’ Affairs** (budget agency code `274`, registry slug `department-of-veterans-affairs`) for the **biennium beginning 2021**, which on the stated fiscal-year convention covers **FY2022–FY2023**.
 
 In those fiscal years that agency recorded **$297,305,972.76** of spending across 1,074 transactions and 511 distinct payees.
 
