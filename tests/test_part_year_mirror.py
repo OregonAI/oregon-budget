@@ -60,6 +60,35 @@ def test_the_margin_is_a_named_constant_and_the_boundary_is_inclusive(tmp_path):
     assert build_joins.mirrored_years(manifest(tmp_path, {2026: LATE, 2027: on})) == {2026, 2027}
 
 
+def test_the_90_day_margin_is_pinned_at_89_and_at_a_few_weeks(tmp_path):
+    """The relative test above only says the boundary is inclusive WHEREVER the constant
+    is. These pin the chosen figure: FY2026 closed 30 June 2026; a file fetched 89 days later
+    (27 Sept) is still in progress, one fetched 90 days later (28 Sept) is complete, and one
+    fetched three weeks after the close is in progress. 90 is a margin the owner chose, not one
+    derived from the data: changing it is a decision, and must fail here."""
+    assert build_joins.YEAR_CLOSE_MARGIN_DAYS == 90
+    def state(fetched):
+        p = manifest(tmp_path, {2025: LATE, 2026: fetched})
+        return build_joins.in_progress_years(p)
+    assert state("2026-07-21T00:00:00Z") == {2026}          # 21 days after the close
+    assert state("2026-09-27T00:00:00Z") == {2026}          # 89 days
+    assert state("2026-09-28T00:00:00Z") == frozenset()     # 90 days: complete
+    assert state("2026-09-29T00:00:00Z") == frozenset()     # 91 days
+
+
+def test_a_year_with_no_date_of_its_own_takes_the_manifests_top_level_date(tmp_path):
+    """An entry with no `mirrored_at` stands on the manifest's own date: that run reconciled
+    the file's count and sum against live data. Without the fallback the year is never
+    complete, and the window would be empty."""
+    def manifest_with(top):
+        p = tmp_path / f"m-{top[:4]}.json"
+        p.write_text(json.dumps({"files": [{"fiscal_year": "2026", "file": "x.parquet"}],
+                                 "mirrored_at": top}))
+        return p
+    assert build_joins.mirrored_years(manifest_with("2026-12-02T00:00:00Z")) == {2026}
+    assert build_joins.in_progress_years(manifest_with("2026-08-01T00:00:00Z")) == {2026}
+
+
 def test_an_explicit_complete_flag_beats_the_date_inference(tmp_path):
     p = manifest(tmp_path, {2026: LATE, 2027: {"mirrored_at": LATE, "complete": False},
                             2025: {"mirrored_at": "2025-01-01T00:00:00Z", "complete": True}})
@@ -211,4 +240,22 @@ def test_check_fails_an_in_progress_claim_the_manifest_does_not_support(
 def test_check_fails_a_coverage_field_of_the_wrong_type(tmp_path, monkeypatch, capsys):
     p, fm = write_join(tmp_path, monkeypatch, {"biennium_fiscal_years": ["2026", "2027"]})
     assert build_joins.check_coverage(p, fm, COMPLETE) >= 1
-    assert "biennium_fiscal_years" in capsys.readouterr().out
+    out = capsys.readouterr().out
+    assert "biennium_fiscal_years" in out
+    # The TYPE check itself, not the later equality check that also names the field:
+    assert "must be a list of integers" in out
+
+
+def test_check_accepts_a_list_of_integers_and_refuses_booleans_and_strings():
+    assert build_joins._is_int_list([2026, 2027]) and build_joins._is_int_list([])
+    assert not build_joins._is_int_list(["2026"]) and not build_joins._is_int_list([True])
+    assert not build_joins._is_int_list(2026) and not build_joins._is_int_list((2026,))
+
+
+def test_check_fails_a_biennium_coverage_value_that_is_not_partial(
+        tmp_path, monkeypatch, capsys):
+    """`biennium_coverage` is "partial" or absent. A join saying "full" is a claim the
+    builder never writes, and the check must not let it stand."""
+    p, fm = write_join(tmp_path, monkeypatch, {"biennium_coverage": "full"})
+    assert build_joins.check_coverage(p, fm, COMPLETE) >= 1
+    assert "biennium_coverage must be 'partial' or absent" in capsys.readouterr().out

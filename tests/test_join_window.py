@@ -263,7 +263,10 @@ def test_every_committed_join_over_part_of_a_biennium_says_so():
         fm = yaml.safe_load(p.read_text().split("---\n", 2)[1])
         b = yaml.safe_load((ROOT / "bills" / f"{fm['appropriation_document']}.md")
                            .read_text().split("---\n", 2)[1])
-        _, missing, kind = build_joins.biennium_coverage(b["biennium_fiscal_years"], mirror)
+        # The biennium of the join is the one its recipient's own sections state, not the
+        # bill's first (oregon-budget#85 review, finding 2).
+        _, missing, kind = build_joins.biennium_coverage(
+            build_joins.join_bill_years(b, fm), mirror)
         assert kind in ("full", "partial"), p.name
         if kind == "partial":
             n_partial += 1

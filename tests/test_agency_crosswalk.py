@@ -209,6 +209,38 @@ def test_a_bill_appropriated_to_string_is_permitted_but_not_required():
     assert any("Emergency Board" in p for p in lar.check(cw, NAMES, {}, STAMPED))
 
 
+SECTION_3 = """
+## 3. In the registry, but no `das_agency_number` — cannot join
+
+**1 appropriations.** text
+
+| bill says | appropriations | registry entry (no `das_agency_number`) |
+|---|---:|---|
+| Oregon Board of Psychology | 1 | `mental-health-regulatory-agency-oregon-board-of-psychology` |
+
+## 4. No registry counterpart
+"""
+
+
+def test_the_report_section_3_bodies_are_read_from_the_committed_report():
+    assert lar.nocode_bodies(SECTION_3) == ["Oregon Board of Psychology"]
+
+
+def test_a_body_in_the_registry_with_no_das_number_may_keep_its_crosswalk_entry():
+    """Oregon Board of Psychology: the registry has the row (exact name) and it carries no
+    das_agency_number, so the report lists it in section 3, not 4. Its crosswalk entry says
+    what the registry records; it is not an orphan merely because the body is in section 3."""
+    cw = good()
+    cw["unmapped"]["Oregon Board of Psychology"] = {
+        "basis": "not-reviewed", "checked": "the registry row has no das_agency_number",
+        "reason": "NOT REVIEWED - the registry row carries no das_agency_number."}
+    bills = {"Oregon Board of Psychology": 1}
+    assert any("Oregon Board of Psychology" in p
+               for p in lar.check(cw, NAMES, bills, STAMPED, section_4_bodies=["SECRETARY OF STATE"]))
+    assert lar.check(cw, NAMES, bills, STAMPED, section_4_bodies=["SECRETARY OF STATE"],
+                     nocode_bodies=["Oregon Board of Psychology"]) == []
+
+
 def test_check_rejects_a_string_that_is_both_mapped_and_unmapped():
     """A name cannot be both resolved and recorded as resolving to nothing."""
     cw = good()

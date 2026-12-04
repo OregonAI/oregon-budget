@@ -51,9 +51,11 @@ def recipients(text):
 def test_each_recipient_the_text_names_is_captured_with_its_section_and_amount():
     assert recipients(HB3992) == [
         {"name": "Legislative Policy and Research Committee", "sections": ["9"],
-         "stated_amounts": [300000], "shared_sections": []},
+         "stated_amounts": [300000], "shared_sections": [],
+         "biennium": "ending 2027", "biennium_fiscal_years": [2026, 2027]},
         {"name": "Oregon Department of Administrative Services", "sections": ["10"],
-         "stated_amounts": [500000], "shared_sections": []},
+         "stated_amounts": [500000], "shared_sections": [],
+         "biennium": "ending 2027", "biennium_fiscal_years": [2026, 2027]},
     ]
 
 
@@ -110,6 +112,26 @@ def test_each_section_names_its_own_recipient_so_amounts_are_not_read_under_the_
     assert "Legislative Policy and Research Committee" in s9
     assert "Oregon Department of Administrative Services" not in s9
     assert "Oregon Department of Administrative Services" in s10.split("## Curator")[0]
+
+
+def test_the_section_says_who_it_names_in_a_line_of_its_own():
+    """The recipient's name also sits inside the verbatim quotation, so a looser assertion
+    cannot tell the per-section line from the quote."""
+    _, body = make_doc(HB3992)
+    s9 = body.split("## Section 9")[1].split("## Section 10")[0]
+    s10 = body.split("## Section 10")[1].split("## Curator")[0]
+    assert "Recipient named in this section: **Legislative Policy and Research Committee**." \
+        in s9
+    assert "Recipient named in this section: **Oregon Department of Administrative " \
+        "Services**." in s10
+
+
+def test_a_section_naming_two_bodies_says_so_and_that_it_does_not_divide_the_amounts():
+    _, body = make_doc(SHARED)
+    s2 = body.split("## Section 2")[1].split("## Curator")[0]
+    assert "Recipients named in this section: **Oregon Watershed Enhancement Board**; " \
+        "**Water Resources Department**." in s2
+    assert "does not divide the amounts below between them" in s2
 
 
 def test_the_summary_says_the_bill_names_several_recipients_and_only_what_it_records():
@@ -314,7 +336,11 @@ def test_a_multi_recipient_bill_says_who_else_it_names(mirror_glob):
     other = rec("Emergency Board", ["6"], [6000000])
     fm, text = join_for([mine], all_recipients=[mine, other])
     assert fm["bill_recipient_count"] == 2
-    assert "names 2 recipients" in text and "Emergency Board" in text
+    assert "name 2 recipients" in text and "Emergency Board" in text
+    # Not "the bill names 2 recipients in all": only appropriation sentences are read, and
+    # the text says which form (oregon-budget#85 review, finding 4).
+    assert "recipients in all" not in text
+    assert "there is appropriated to <body>" in text
 
 
 def test_a_single_recipient_bill_does_not_claim_to_have_other_recipients(mirror_glob):

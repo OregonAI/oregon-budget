@@ -104,6 +104,18 @@ BLANK_RECIPIENT = re.compile(r"appropriat(?:ed|ion)\s+to\s+_{2,}", re.I)
 # which it is.
 MODIFIES_PRIOR = re.compile(r"is\s+(?:increased|decreased)\s+by", re.I)
 AMENDS_PRIOR = re.compile(r"chapter\s+\d+,\s+Oregon\s+Laws\s+\d{4},\s+is\s+amended", re.I)
+# A SECTION THAT AMENDS AN EARLIER ACT'S SECTION is not a new appropriation by this bill
+# (oregon-budget#85 review, finding 3). "SECTION 165. Section 275, chapter 669, Oregon Laws
+# 2021, is amended to read: Sec. 275. ... there is appropriated to the Housing and Community
+# Services Department, for the biennium beginning July 1, 2021 ... $3,000,000" rewords a 2021
+# grant; the money, the recipient and the biennium are the 2021 Act's. Only a section that
+# OPENS this way is read as one: the phrase must be the first words of the section. The cited
+# section may itself have been amended before ("as amended by section 122, chapter 21, Oregon
+# Laws 2023 (Enrolled House Bill 5045), is amended to read"), so what lies between is
+# unconstrained but may not cross a sentence end.
+AMENDS_HEAD = re.compile(
+    r"SECTION\s+\d+[a-z]?\.\s+(?P<amends>Sections?\s+[^.]{0,400}?chapter\s+\d+,\s+Oregon\s+"
+    r"Laws\s+\d{4}[^.]{0,300}?\bis\s+amended\s+to\s+read)", re.I)
 
 # The MULTI-RECIPIENT construction (2023R1 HB 2983): "there is appropriated: (1) To the
 # Housing and Community Services Department: (a) $35,000,000 for deposit ...". A colon,
@@ -119,9 +131,38 @@ AMENDS_PRIOR = re.compile(r"chapter\s+\d+,\s+Oregon\s+Laws\s+\d{4},\s+is\s+amend
 # amount of").
 RECIPIENT_ITEM = re.compile(r"\(\d+\)\s+To\s+(?:the\s+)?([A-Z][A-Za-z’'&/.\- ]{3,70}?)[:,]")
 AMOUNT_OF = re.compile(r"the\s+amount\s+of\s+\$\s?(\d[\d,]*(?:\.\d{2})?)")
+# An EXPENDITURE LIMITATION is not an appropriation (oregon-budget#85 review, finding 1).
+# "Notwithstanding any other law limiting expenditures, the amount of $17,942,354 is
+# established for the biennium beginning July 1, 2017, as the maximum limit for payment of
+# expenses from fees, moneys or other revenues ..." caps what an agency may spend of money it
+# collects; no money is appropriated to anyone by it. It reads exactly like an appropriation to
+# a parser that looks for "the amount of $N", so the sentence that FOLLOWS the figure decides:
+# "is established" after it makes the figure a limitation. Measured over the 740 documents: 680
+# such figures in 205 bills.
+LIMITATION_AFTER = re.compile(r"\s*is\s+established\b")
+# The itemized form: "the following amounts are established for the biennium beginning July 1,
+# 2017, as the maximum limits for payment of expenses from fees ..., for the following
+# purposes: (1) Chief Operating Office .... $ 19,412,859". 408 sections, whose line items are
+# limits too.
+LIMITATION_SECTION = re.compile(r"\b(?:is|are)\s+established\b[^.]{0,200}?\bmaximum\s+limits?\b",
+                                re.I)
+# An ADJUSTMENT to an earlier appropriation or limitation, which this extractor does NOT read:
+# "the General Fund appropriation made to the Oregon Health Authority by section 1 (7), chapter
+# 591, Oregon Laws 2023, for the biennium ending June 30, 2025, ..., is increased by $N".
+# The recipient is named, but the figure changes an amount another Act appropriated, so it is
+# neither a new appropriation nor something this parser attributes. Counted per bill so the
+# unread part is measurable (oregon-budget#85 review, finding 4): `adjustment_sections` counts
+# every section with "is increased by $" / "is decreased by $", and
+# `appropriation_adjustment_sections` those that adjust an "appropriation made to" a body (the
+# rest adjust a limitation on expenditures).
+ADJUSTMENT = re.compile(r"is\s+(?:increased|decreased)\s+by\s+(?:\$|the\s+following)")
+APPROPRIATION_ADJUSTMENT = re.compile(
+    r"appropriation\s+made\s+to\b[^$]{0,600}?is\s+(?:increased|decreased)\s+by\s+\$")
 SUBITEM = re.compile(r"\((\d+)\)\s*([^$]{0,160}?)\$\s?(\d[\d,]*(?:\.\d{2})?)")
 FUND = re.compile(r"out\s+of\s+the\s+([A-Z][A-Za-z ]{2,40}?\s+Fund)", re.I)
-BIENNIUM = re.compile(r"biennium\s+(beginning|ending)\s+\w+\s+\d{1,2},\s*(\d{4})", re.I)
+# "beginning on July 1, 2021" (2021R1 HB 3281) as well as "beginning July 1, 2021".
+BIENNIUM = re.compile(r"biennium\s+(beginning|ending)\s+(?:on\s+)?\w+\s+\d{1,2},\s*(\d{4})",
+                      re.I)
 
 # An APPROPRIATION WITH NO FIGURE YET. 2019R1 HB2020 reads, verbatim, "out of the General
 # Fund, the amount of $ , which may be expended for compensation" — an introduced bill with
@@ -243,6 +284,11 @@ PAGE_FURNITURE = re.compile(
     r"NOTE:\s+Matter\s+in\s+boldfaced.*"
     r"|New\s+sections\s+are\s+in\s+boldfaced.*"
     r"|LC\s+\d{1,5}"
+    # The Enrolled footer, "Enrolled Senate Bill 5506 (SB 5506-A) Page 9". It lands inside a
+    # sentence as often as between two: 2023R1 SB 5506 section 76 reads "for the biennium
+    # beginning / Enrolled Senate Bill 5506 (SB 5506-A) Page 9 / July 1, 2023", and with the
+    # footer left in, the biennium of the appropriation was not found at all.
+    r"|Enrolled\s+(?:House|Senate)\s+[A-Za-z ]+?\s+\d{1,4}\s+\([^)]*\)\s+Page\s+\d+"
     r"|(?:HB|SB|HJR|SJR|HCR|SCR|HJM|SJM|HR|SR)\s+\d{1,4}[A-Z]?")
 
 
@@ -301,7 +347,12 @@ def _with_continuation(i: int, lines: list[str]) -> str:
     return quote
 
 
-SECTION_SPLIT = re.compile(r"(?=SECTION\s+\d+\.)")
+# `\d+[a-z]?`: a bill inserts "SECTION 121a." after section 121 and the two are separate
+# sections with their own biennium and recipient. With `\d+\.` alone 121a was absorbed into
+# 121 (2024R1 SB 5701), and a limitation or an amended restatement could ride in on the
+# section before it (oregon-budget#85 review, finding 12).
+SECTION_LABEL = r"SECTION\s+(\d+[a-z]?)\."
+SECTION_SPLIT = re.compile(r"(?=SECTION\s+\d+[a-z]?\.)")
 
 # A bill only has an ITEMIZATION where it says it does. This is the lead-in that announces
 # one, and sub-items are read only from AFTER it, inside the same section.
@@ -338,47 +389,88 @@ def split_sections(flowed: str) -> list[str]:
     return parts or [flowed]
 
 
-def recipients_by_section(seen: list[tuple[str, list[str], list]]) -> list[dict]:
-    """Every body the bill appropriates to, in order of first appearance (oregon-budget#85).
+def recipients_by_section(seen: list[tuple]) -> list[dict]:
+    """Every body the bill appropriates to, per biennium, in order of first appearance
+    (oregon-budget#85, #86 review).
 
-    `seen` is (section label, the names that section appropriates to, that section's stated
-    totals). A recipient's `stated_amounts` are the stated totals of the sections that name
-    ONLY it. A section naming two or more recipients is `shared_sections` for each, and its
-    figures go to NEITHER: the parsed text does not say how the amount divides, and giving
-    each the first figure, or all of them, would be an allocation the bill does not state.
+    `seen` is (section label, the names that section appropriates to, that section's
+    appropriation figures as (amount, biennium) pairs, the biennium the section states when it
+    has no figure). A BIENNIUM is None when the section states none, otherwise
+    (text, fiscal years), e.g. ("beginning 2023", [2024, 2025]).
+
+    There is one entry per (recipient, fiscal years). The biennium of an amount is the one its
+    own section states, never the bill's first one: 2023R1 HB 5019 appropriates to the
+    Department of Human Services only "for the biennium beginning July 1, 2023" although its
+    first biennium is "ending June 30, 2023". An entry whose sections state no biennium has
+    `biennium: None` and gets no join.
+
+    A recipient's `stated_amounts` are the figures of the sections that name ONLY it. A section
+    naming two or more recipients is `shared_sections` for each, and its figures go to NEITHER:
+    the parsed text does not say how the amount divides, and giving each the first figure, or
+    all of them, would be an allocation the bill does not state.
     """
-    out: dict[str, dict] = {}
-    for label, names, amounts in seen:
+    out: dict[tuple, dict] = {}
+    for label, names, amounts, section_bien in seen:
+        biens = list(dict.fromkeys(b for _, b in amounts)) or [section_bien]
         for name in names:
-            e = out.setdefault(name, {"name": name, "sections": [], "stated_amounts": [],
-                                      "shared_sections": []})
-            if label not in e["sections"]:
-                e["sections"].append(label)
-            if len(names) > 1:
-                e["shared_sections"].append(label)
-            else:
-                e["stated_amounts"] += amounts
+            for bien in biens:
+                key = (name, tuple(bien[1]) if bien else None)
+                e = out.setdefault(key, {
+                    "name": name, "sections": [], "stated_amounts": [], "shared_sections": [],
+                    "biennium": bien[0] if bien else None,
+                    "biennium_fiscal_years": list(bien[1]) if bien else None})
+                if label not in e["sections"]:
+                    e["sections"].append(label)
+                if len(names) > 1:
+                    e["shared_sections"].append(label)
+                else:
+                    e["stated_amounts"] += [a for a, b in amounts if b == bien]
     return list(out.values())
+
+
+def biennium_at(chunk: str, pos: int):
+    """The biennium that governs the figure at `pos` in a section: the nearest one stated
+    BEFORE it ("for the biennium beginning July 1, 2023, out of the General Fund, the amount
+    of $N"), else the nearest after it. None when the section states none ("for the period
+    beginning on the effective date of this 2022 Act and ending January 1, 2023" is a period,
+    not a biennium). Returns (text, fiscal years)."""
+    found = [(m.start(), m) for m in BIENNIUM.finditer(chunk)]
+    before = [m for at, m in found if at < pos]
+    m = before[-1] if before else (found[0][1] if found else None)
+    if m is None:
+        return None
+    return (f"{m.group(1).lower()} {m.group(2)}", tuple(biennium_fiscal_years(*m.groups())))
 
 
 def parse_bill(flowed: str, raw_lines: list[str]) -> dict:
     """Candidate appropriations from one bill. Structure only — no judgement."""
-    body = APPROPRIATED_TO.search(flowed)
     fund = FUND.search(flowed)
-    bien = BIENNIUM.search(flowed)
-    fys = biennium_fiscal_years(*bien.groups()) if bien else None
+    chunks = split_sections(flowed)
+    has_sections = any(re.match(SECTION_LABEL, c) for c in chunks)
 
     sections = []
-    seen = []                      # (section label, names the section appropriates to)
-    for n, chunk in enumerate(split_sections(flowed), 1):
-        label = re.match(r"SECTION\s+(\d+)\.", chunk)
+    seen = []                      # (section label, names, figures, biennium of the section)
+    amended = []                   # sections that only restate an earlier Act's appropriation
+    bien = None                    # the first biennium a section of the bill itself states
+    adjustments = appropriation_adjustments = 0
+    for n, chunk in enumerate(chunks, 1):
+        label = re.match(SECTION_LABEL, chunk)
+        amends = AMENDS_HEAD.match(chunk)
+        if not amends:
+            bien = bien or BIENNIUM.search(chunk)
+            if ADJUSTMENT.search(chunk):
+                adjustments += 1
+                appropriation_adjustments += bool(APPROPRIATION_ADJUSTMENT.search(chunk))
         names = list(dict.fromkeys(m.group(1).strip()
                                    for m in APPROPRIATED_TO.finditer(chunk)))
         totals = []
         for m in AMOUNT_OF.finditer(chunk):
             quote, ambiguous = verbatim_for(m.group(0)[m.group(0).index("$"):], raw_lines)
             totals.append({"amount": money(m.group(1)), "source_line": quote,
-                           "ambiguous_source": ambiguous})
+                           "ambiguous_source": ambiguous,
+                           "_biennium": biennium_at(chunk, m.start()),
+                           "kind": ("limitation" if LIMITATION_AFTER.match(chunk, m.end())
+                                    else "appropriation")})
         # ONLY read sub-items after an explicit itemization lead-in. Without this, "(1)"
         # and "(2)" statutory subsections were parsed as addends: HB3837's (1) IS the
         # appropriation and its (2) caps administration at $200,000 out of that same money;
@@ -406,21 +498,52 @@ def parse_bill(flowed: str, raw_lines: list[str]) -> dict:
             is_item = bool(lead) and m.start() >= lead.end() \
                 and not SUBSECTION_PROSE.search(m.group(2))
             (items if is_item else subsections).append(entry)
-        if names:
+        # A section CREDITS a recipient only if it appropriates: it carries an appropriation
+        # figure, or no figure at all. One whose every figure is an expenditure limitation
+        # only mentions the body (oregon-budget#85 review, finding 1).
+        approp_totals = [t for t in totals if t["kind"] == "appropriation"]
+        limits_only = ((bool(totals) and not approp_totals)
+                       or (not approp_totals and bool(LIMITATION_SECTION.search(chunk))))
+        # "adjustment": the section only raises or lowers an earlier amount ("is increased by the
+        # following amounts"), and carries no appropriation figure of its own.
+        kind = ("amends" if amends else "limitation" if limits_only else
+                "adjustment" if not approp_totals and ADJUSTMENT.search(chunk)
+                else "appropriation")
+        # Text ahead of "SECTION 1." is the digest and the title, not law: a body named there
+        # is a body the bill's SUMMARY mentions (2019R1 SB 894's digest, 2017R1 HB 2705's
+        # "to measure amount").
+        if has_sections and not label:
+            names = []
+        if names and amends:
+            # The names are the EARLIER Act's recipients, kept so the bill's page can say so.
+            amended.append({"section": label.group(1), "amends": " ".join(
+                amends.group("amends").split()), "names": names})
+        elif names and not limits_only:
             seen.append((label.group(1) if label else str(n), names,
-                         [t["amount"] for t in totals]))
+                         [(t["amount"], t["_biennium"]) for t in totals
+                          if t["kind"] == "appropriation"],
+                         biennium_at(chunk, 0)))
         if totals or items or subsections:
             sections.append({"section": label.group(1) if label else str(n),
+                             "kind": kind,
+                             "amends": " ".join(amends.group("amends").split())
+                             if amends else None,
                              "stated_totals": totals, "line_items": items,
                              "subsections": subsections})
 
+    recipients = recipients_by_section(seen)
     return {
-        "appropriated_to": body.group(1).strip() if body else None,
+        # The first body a section of THIS bill appropriates to (an amending or limitation-only
+        # section does not count); null when there is none.
+        "appropriated_to": recipients[0]["name"] if recipients else None,
         "fund": fund.group(1) if fund else None,
         "biennium": (f"{bien.group(1).lower()} {bien.group(2)}" if bien else None),
-        "biennium_fiscal_years": fys,
+        "biennium_fiscal_years": (biennium_fiscal_years(*bien.groups()) if bien else None),
         "sections": sections,
-        "recipients": recipients_by_section(seen),
+        "recipients": recipients,
+        "amended_sections": amended,
+        "adjustment_sections": adjustments,
+        "appropriation_adjustment_sections": appropriation_adjustments,
         "stated_totals": [t for s in sections for t in s["stated_totals"]],
         "line_items": [i for s in sections for i in s["line_items"]],
         "subsections": [x for s in sections for x in s["subsections"]],
@@ -492,17 +615,37 @@ def _tables(L: list, sec: dict, e: dict) -> None:
     layout that invites adding them together reintroduces the double-count this whole
     reconciliation exists to catch, so they never share a table.
     """
-    if sec["stated_totals"]:
+    # An expenditure limitation is NOT an appropriation (oregon-budget#85 review, finding 1):
+    # shown apart, labelled, and in the bill's own words (the verbatim line).
+    approp = [t for t in sec["stated_totals"] if t.get("kind", "appropriation") == "appropriation"]
+    limits = [t for t in sec["stated_totals"] if t.get("kind") == "limitation"]
+    if approp:
         L.append("**Stated appropriation**")
         L.append("")
         L.append("| Amount | Verbatim source line |")
         L.append("|---:|---|")
-        for t in sec["stated_totals"]:
+        for t in approp:
+            q = t["source_line"].replace("\n", " ").replace("|", "\\|")
+            flag = " ⚠ this amount appears more than once in the bill" if t["ambiguous_source"] else ""
+            L.append(f"| ${t['amount']:,} | {q}{flag} |")
+        L.append("")
+    if limits:
+        L.append("**Expenditure limitation** — not an appropriation. The bill sets each amount "
+                 "below as \"the maximum limit for payment of expenses\" from other revenue; "
+                 "it appropriates no money, and the figure is counted in no recipient's total.")
+        L.append("")
+        L.append("| Amount | Verbatim source line |")
+        L.append("|---:|---|")
+        for t in limits:
             q = t["source_line"].replace("\n", " ").replace("|", "\\|")
             flag = " ⚠ this amount appears more than once in the bill" if t["ambiguous_source"] else ""
             L.append(f"| ${t['amount']:,} | {q}{flag} |")
         L.append("")
     if sec["line_items"]:
+        if sec.get("kind") == "limitation":
+            L.append("These line items are expenditure limitations, not appropriations: the "
+                     "section sets them as \"maximum limits for payment of expenses\".")
+            L.append("")
         L.append("**Line items**")
         L.append("")
         L.append("| # | Purpose (parsed) | Amount | Verbatim source line |")
@@ -513,12 +656,26 @@ def _tables(L: list, sec: dict, e: dict) -> None:
             L.append(f"| {it['item']} | {it['purpose']} | ${it['amount']:,} | {q}{flag} |")
         L.append("")
         if e.get("items_sum") is not None:
-            verdict = ("and that matches the stated appropriation above"
+            what = "expenditure limitation" if sec.get("kind") == "limitation" \
+                else "appropriation"
+            verdict = (f"and that matches the stated {what} above"
                        if e.get("reconciles") else
-                       "which matches NO stated appropriation in this section")
+                       f"which matches NO stated {what} in this section")
             L.append(f"Line items sum to **${e['items_sum']:,}** — {verdict}.")
             L.append("")
-    if sec.get("subsections"):
+    if sec.get("subsections") and sec.get("kind") == "limitation":
+        L.append("**Amounts in this section are expenditure limitations, not appropriations** "
+                 "— the section sets them as \"maximum limits for payment of expenses\". "
+                 "They are counted in no recipient's total and must never be summed with an "
+                 "appropriation or with each other.")
+        L.append("")
+        L.append("| Subsection | Text (parsed) | Amount | Verbatim source line |")
+        L.append("|---|---|---:|---|")
+        for it in sec["subsections"]:
+            q = it["source_line"].replace("\n", " ").replace("|", "\\|")
+            L.append(f"| ({it['item']}) | {it['purpose']} | ${it['amount']:,} | {q} |")
+        L.append("")
+    elif sec.get("subsections"):
         L.append("**Other amounts in this section** — separate statutory provisions "
                  "(a further appropriation, a spending cap, an expenditure limitation). "
                  "They are **not** components of the appropriation above and must never "
@@ -590,6 +747,22 @@ def build_doc(measure: dict, parsed: dict, rec: dict, sibling_sha: str, today: s
         # above stays the first of them. build_joins.py builds one join per recipient from
         # this, and says so where the bill states no per-recipient amount.
         "appropriation_recipients": parsed.get("recipients", []),
+        # Sections that open "Section N, chapter M, Oregon Laws YYYY, is amended to read": they
+        # restate an EARLIER Act's appropriation, so the bill appropriates nothing new by them
+        # and they credit no recipient (oregon-budget#85 review, finding 3). The bodies they
+        # name are kept here, not in `appropriation_recipients`.
+        "amended_sections": parsed.get("amended_sections", []),
+        # Which sections that carry figures are NOT appropriations, by kind: "amends" (restates
+        # an earlier Act), "limitation" (an expenditure limitation) or "adjustment" (raises or
+        # lowers an earlier amount). Absent from the map = an appropriation section. Read by
+        # the line-items export, so a line item says what kind of section it sits in.
+        "non_appropriation_sections": {
+            sec["section"]: sec["kind"] for sec in parsed["sections"]
+            if sec.get("kind", "appropriation") != "appropriation"},
+        # Sections this extractor does NOT read ("the General Fund appropriation made to X ...
+        # is increased by $N"), counted so the gap is measurable (review, finding 4).
+        "adjustment_sections": parsed.get("adjustment_sections", 0),
+        "appropriation_adjustment_sections": parsed.get("appropriation_adjustment_sections", 0),
     }
     if fm["enrolled"] is None:
         # Present ONLY when unknown, so build_joins (offline) can report the reason.
@@ -644,17 +817,25 @@ def build_doc(measure: dict, parsed: dict, rec: dict, sibling_sha: str, today: s
     L.append("")
     bits = []
     recips = parsed.get("recipients") or []
-    if parsed["appropriated_to"] and len(recips) > 1:
+    distinct = list(dict.fromkeys(r["name"] for r in recips))
+    if parsed["appropriated_to"] and len(distinct) > 1:
         # Not "appropriated to X": that would put the whole bill under the first recipient,
         # which is what oregon-budget#85 found.
-        bits.append(f"first of {len(recips)} recipients named: **{parsed['appropriated_to']}**")
+        bits.append(f"first of {len(distinct)} recipients named: **{parsed['appropriated_to']}**")
     elif parsed["appropriated_to"]:
         bits.append(f"appropriated to **{parsed['appropriated_to']}**" if enrolled is True
                     else f"recipient parsed from the captured text: "
                          f"**{parsed['appropriated_to']}**")
     if parsed["fund"]:
         bits.append(f"out of the **{parsed['fund']}**")
-    if parsed["biennium"]:
+    stated = list(dict.fromkeys((r["biennium"], tuple(r["biennium_fiscal_years"]))
+                                for r in recips if r.get("biennium_fiscal_years")))
+    if len(stated) > 1:
+        # The bill's sections state more than one biennium: naming one would be the bill's
+        # first, which is not what each section says (oregon-budget#85 review, finding 2).
+        bits.append("its sections state more than one biennium: " + "; ".join(
+            f"**{b}** (fiscal years {fy[0]}\u2013{fy[1]})" for b, fy in stated))
+    elif parsed["biennium"]:
         fy = parsed["biennium_fiscal_years"]
         bits.append(f"for the biennium **{parsed['biennium']}** (fiscal years "
                     f"{fy[0]}\u2013{fy[1]})")
@@ -667,13 +848,15 @@ def build_doc(measure: dict, parsed: dict, rec: dict, sibling_sha: str, today: s
                                    "no itemization to check it against.",
               }.get(rec["status"], "No itemization to reconcile against.")
     L.append(f"Extraction status: **{rec['status']}**. {detail}")
-    if len(recips) > 1:
+    if len(distinct) > 1:
         L.append("")
         lead = ("This bill names" if enrolled is True else "The mirrored text names")
         where = "; ".join(
             f"**{r['name']}** (section{'s' if len(r['sections']) > 1 else ''} "
-            f"{', '.join(r['sections'])})" for r in recips)
-        L.append(f"{lead} **{len(recips)} recipients** in separate sections: {where}. Each "
+            f"{', '.join(r['sections'])}"
+            + (f", biennium {r['biennium']}" if r.get("biennium") else
+               ", no biennium stated" if "biennium" in r else "") + ")" for r in recips)
+        L.append(f"{lead} **{len(distinct)} recipients** in separate sections: {where}. Each "
                  f"section below says which. Where one section names more than one "
                  f"recipient, the parsed text does not divide its amounts between them.")
     if len(parsed["sections"]) > 1:
@@ -693,19 +876,33 @@ def build_doc(measure: dict, parsed: dict, rec: dict, sibling_sha: str, today: s
     by_section = {e["section"]: e for e in rec["sections"]}
     for sec in parsed["sections"]:
         e = by_section.get(sec["section"], {})
-        if len(parsed["sections"]) > 1:
-            L.append(f"## Section {sec['section']} — {e.get('status','')}")
+        # Every section gets its heading, even a bill's only one: the line-items export reads
+        # the section a table sits under (oregon-budget#85 review, finding 5).
+        L.append(f"## Section {sec['section']} — {e.get('status','')}")
+        L.append("")
+        named = list(dict.fromkeys(r["name"] for r in recips
+                                   if sec["section"] in r["sections"]))
+        if len(named) == 1:
+            L.append(f"Recipient named in this section: **{named[0]}**.")
             L.append("")
-            named = [r["name"] for r in recips if sec["section"] in r["sections"]]
-            if len(named) == 1:
-                L.append(f"Recipient named in this section: **{named[0]}**.")
-                L.append("")
-            elif named:
-                L.append("Recipients named in this section: "
-                         + "; ".join(f"**{n}**" for n in named)
-                         + ". The parsed text does not divide the amounts below between "
-                           "them.")
-                L.append("")
+        elif named:
+            L.append("Recipients named in this section: "
+                     + "; ".join(f"**{n}**" for n in named)
+                     + ". The parsed text does not divide the amounts below between "
+                       "them.")
+            L.append("")
+        if sec.get("amends"):
+            L.append(f"This section opens \"{sec['amends']}\": it restates an earlier Act's "
+                     f"section, so what it says is that Act's appropriation, not an "
+                     f"appropriation by this bill. Its recipient, amounts and biennium are "
+                     f"counted for no recipient of this bill.")
+            L.append("")
+        elif sec.get("kind") == "adjustment":
+            L.append("This section raises or lowers an earlier appropriation or limitation "
+                     "(\"is increased by\" / \"is decreased by\"). The amounts below are "
+                     "adjustments to an amount another Act set, not an appropriation by this "
+                     "bill, and are counted for no recipient.")
+            L.append("")
         _tables(L, sec, e)
 
     L.append("## Curator notes")

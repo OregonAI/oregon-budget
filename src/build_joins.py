@@ -55,23 +55,29 @@ counted a mirror that stopped at FY2025, and neither survives FY2026 being mirro
 The window is the manifest's (see `mirrored_years`), not a literal, so a refresh that adds
 FY2027 widens it with no edit here. Of the 269 enrolled bills inside, a recipient that
 resolves to an agency code gets a join document. A bill that appropriates to several bodies
-gets one per body (oregon-budget#85): 267 of the 269 bills have at least one, 433 documents
-and 717 entries at the time of writing, every one checked by `--check`. The other 2 bills get
-none (1 names a body with no registry counterpart; 1 only modifies prior session laws), and 49
+gets one per body and biennium (oregon-budget#85): 267 of the 269 bills have at least one, 432
+documents and 715 entries at the time of writing, every one checked by `--check`. The other 2
+bills get none (1 names a body with no registry counterpart; 1 only restates earlier Acts), and 49
 bill/recipient pairs name a body that does not resolve, 47 of them on a bill that was joined
 to its other recipients -- all recorded with a stated reason rather than guessed:
 `--unresolved-report` writes _meta/unresolved-agencies.md with the breakdown (29 name the
 Emergency Board, which has no registry counterpart; 16 are probable name variants awaiting a
-human; 3 others have none; 1 only modifies prior session laws).
+human; 2 are in the registry by name with no das_agency_number; 1 has no counterpart; 1 only
+restates earlier session laws).
+
+WHAT IS READ. Only "there is appropriated to <body> ... the amount of $N" sections credit a
+recipient. An expenditure limitation, a section that "is amended to read" an earlier Act's
+section, and an adjustment ("is increased by", "is decreased by") credit none; adjustments are
+NOT read at all and are counted per bill in report section 5.
 
 PARTIAL BIENNIUMS. A biennium is two fiscal years and the mirror may hold only one of them:
-2025-27 has FY2026 and no FY2027; 2017-19 has FY2019 and no FY2018. 147 of the 433 joins
+2025-27 has FY2026 and no FY2027; 2017-19 has FY2019 and no FY2018. 147 of the 432 joins
 are such (79 and 68). They are joined to the year the mirror has and say so three ways --
 a PARTIAL BIENNIUM banner at the top of the document, the title ("FY2026 only (partial
 biennium FY2026-FY2027)"), and the frontmatter fields `biennium_coverage: partial`,
 `biennium_fiscal_years` (the whole biennium) and `fiscal_years_not_mirrored`. Those fields
 appear ONLY on a partial join; a join over a whole biennium carries none of them, which is
-what keeps the 286 other documents free of them. `--check` re-derives the coverage from
+what keeps the 285 other documents free of them. `--check` re-derives the coverage from
 the bill and the manifest and fails a join that is partial and does not say so, or says so
 and is not. No document, here or in the MCP tool, offers a spent-to-appropriated ratio.
 
@@ -162,9 +168,13 @@ MANIFEST = ROOT / "data" / "expenditures" / "manifest.json"
 # A fiscal year ends 30 June of the year it is named for. The mirror's file for it counts as
 # COMPLETE only when it was fetched at least this long after that (oregon-budget#87): the
 # agencies keep posting to a year after it closes, and the dataset may carry a year in
-# progress. 90 days is a conservative judgement, not a measured fact -- the dataset does not
-# say when a year is final, and FY2026 was mirrored 155 days after it closed. A manifest
-# entry may say `complete: true|false` itself, which beats this inference.
+# progress. 90 days is a CHOSEN margin, not a derived one: nothing in the data gives it (the
+# dataset does not say when a year is final, no measurement of how late agencies keep posting
+# was made, and FY2026 happened to be mirrored 155 days after it closed). It is a conservative
+# round figure, one quarter, and changing it is a decision for the owner -- tests/
+# test_part_year_mirror.py pins it at 89 / 90 days so a change cannot slip in as a tidy-up. This
+# is the ONE place it is written. A manifest entry may say `complete: true|false` itself, which
+# beats this inference.
 YEAR_CLOSE_MARGIN_DAYS = 90
 
 
@@ -394,6 +404,9 @@ def resolve_agency(name: str, by_name: dict):
       registry ALIASES        the sibling's curated identity assertions, consulted first
                               via erf_agencies(); this is where a name variant SHOULD be
                               recorded rather than encoded as a rule here
+      registry NAME           last resort, after oar_name and aliases. Collisions with another
+                              row's key are gated by `link_agency_registry.py --verify-registry`
+                              (CI runs it on every pin bump), not assumed away here
       "oregon X" / "X"        the registry is inconsistent about the prefix
       leading "State "        bills write "State Department of Agriculture" where the
                               registry writes "Department of Agriculture"; 38 appropriations
@@ -437,6 +450,25 @@ def enrollment_of(fm: dict) -> bool | None:
     return v if isinstance(v, bool) else None
 
 
+def recipient_years(fm: dict, r: dict | None = None):
+    """The fiscal years of a recipient entry's biennium: the one its OWN sections state
+    (`biennium_fiscal_years` on the entry, oregon-budget#85 review finding 2), else -- a
+    document written before the field -- the bill's. None when the entry's sections state no
+    biennium."""
+    if r is not None and "biennium_fiscal_years" in r:
+        return r["biennium_fiscal_years"]
+    return fm.get("biennium_fiscal_years")
+
+
+def bill_bienniums(fm: dict) -> list:
+    """Every biennium (as fiscal years) the bill's recipients are named for. A bill with no
+    recipient entries has only its own `biennium_fiscal_years`."""
+    recs = fm.get("appropriation_recipients") or []
+    years = [recipient_years(fm, r) for r in recs]
+    years = [y for y in years if y]
+    return list(dict.fromkeys(tuple(y) for y in years)) or [fm.get("biennium_fiscal_years")]
+
+
 def plan_joins(bills: list[dict], by_name: dict, mirror=None) -> dict:
     """Sort every appropriation into exactly one outcome. The one place that decides.
 
@@ -444,7 +476,7 @@ def plan_joins(bills: list[dict], by_name: dict, mirror=None) -> dict:
     oregon-budget#84): "HB 2408 appropriates to X" beside real spending states a law the
     mirror gives no sign was passed. Order matters and is the point:
 
-      out_of_range    no fiscal year of its biennium is in the mirror (unchanged)
+      out_of_range    no fiscal year of any biennium it names is in the mirror
       no_enrolled     a closed session, no Enrolled document on file -> no join
       unknown         no version list, or a session not confirmed closed -> no join
       unresolved      enrolled, but the agency does not resolve exactly
@@ -455,8 +487,10 @@ def plan_joins(bills: list[dict], by_name: dict, mirror=None) -> dict:
     reported apart, because "a closed session's mirror has no Enrolled document" and "we have
     no usable record" must not be one state.
 
-    A bill that names several recipients yields a join per registry body it names, and one
-    unresolved entry per recipient that does not resolve (see `plan_recipients`).
+    A bill that names several recipients yields a join per registry body AND biennium it
+    names, and one unresolved entry per recipient that does not resolve (see
+    `plan_recipients`). The biennium is the one the recipient's own sections state, so a bill
+    can be in range for one recipient and out of it for another.
 
     Enrollment is tested BEFORE the agency, so a bill that would be dropped either way is
     counted under the reason that does not depend on the registry. That keeps the unresolved
@@ -465,7 +499,14 @@ def plan_joins(bills: list[dict], by_name: dict, mirror=None) -> dict:
     out = {"joins": [], "no_enrolled": [], "unknown": [], "unresolved": [],
            "out_of_range": []}
     for fm in bills:
-        if biennium_coverage(fm.get("biennium_fiscal_years"), mirror)[2] == "none":
+        # A bill that states no biennium of its own (every section an amended earlier Act's)
+        # is not "outside the mirror": no biennium was stated to be outside it. An Enrolled
+        # one goes on to be reported as what it is (an accurate null: it only modifies prior
+        # session laws); any other keeps the reason it always had.
+        states_none = (not fm.get("appropriation_recipients")
+                       and not fm.get("biennium_fiscal_years") and enrollment_of(fm) is True)
+        if not states_none and all(biennium_coverage(y, mirror)[2] == "none"
+                                   for y in bill_bienniums(fm)):
             out["out_of_range"].append(fm)
             continue
         state = enrollment_of(fm)
@@ -474,26 +515,32 @@ def plan_joins(bills: list[dict], by_name: dict, mirror=None) -> dict:
         elif state is None:
             out["unknown"].append(fm)
         else:
-            joined, unresolved = plan_recipients(fm, by_name)
+            joined, unresolved = plan_recipients(fm, by_name, mirror)
             out["joins"] += joined
             out["unresolved"] += unresolved
     return out
 
 
-def plan_recipients(fm: dict, by_name: dict) -> tuple[list, list]:
-    """(joins, unresolved) for ONE enrolled bill: a join per registry body it names.
+def plan_recipients(fm: dict, by_name: dict, mirror=None) -> tuple[list, list]:
+    """(joins, unresolved) for ONE enrolled bill: a join per registry body and biennium it
+    names.
 
-    A bill that appropriates to several bodies used to be joined to the first only
-    (oregon-budget#85). Each recipient in `appropriation_recipients` is resolved on its own;
-    those that resolve to the same registry body (two spellings of one name) share ONE join
-    document, since a join is keyed on (bill, agency). A joins entry is `(view, org)` where
-    `view` is the bill's frontmatter plus `_join_recipients`: only the recipient entries
-    that resolved to that org. An unresolved recipient is a view with `appropriated_to` set
-    to the name the bill uses for it, so the report groups it as it always grouped a name,
-    and `_joined_elsewhere` counting the joins the same bill did get.
+    Each recipient in `appropriation_recipients` is resolved on its own; those that resolve to
+    the same registry body (two spellings of one name) AND the same biennium share ONE join
+    document, since a join is keyed on (bill, agency, biennium). A joins entry is
+    `(view, org)` where `view` is the bill's frontmatter plus `_join_recipients`: only the
+    recipient entries that resolved to that org in that biennium; `_biennium` (text, fiscal
+    years) and `_plain_id` (the join keeps the unsuffixed id: it is the body's only biennium
+    in the bill, or the bill's first one); `_unplaced`, the entries of the same body whose
+    sections state no biennium (named, credited with no amount, never joined).
+
+    An unresolved recipient is a view with `appropriated_to` set to the name the bill uses
+    for it, so the report groups it as it always grouped a name, and `_joined_elsewhere`
+    counting the joins the same bill did get.
 
     A document written before `appropriation_recipients` existed has one recipient, the
-    `appropriated_to` it already had, and behaves exactly as it did.
+    `appropriated_to` it already had, and behaves exactly as it did; an entry written before
+    `biennium_fiscal_years` takes the bill's.
     """
     recs = fm.get("appropriation_recipients")
     if recs is None:
@@ -505,21 +552,46 @@ def plan_recipients(fm: dict, by_name: dict) -> tuple[list, list]:
                 if org else []), ([] if org else [fm])
     if not recs:
         return [], [fm]
-    by_org: dict[str, tuple[dict, list]] = {}
+    by_org: dict[str, dict] = {}
     bad = []
     for r in recs:
         org = resolve_agency(r["name"], by_name)
-        if org:
-            by_org.setdefault(str(org["das_agency_number"]), (org, []))[1].append(r)
-        else:
+        if not org:
             bad.append(r)
-    joined = [(dict(fm, appropriated_to=rs[0]["name"], _join_recipients=rs), org)
-              for org, rs in by_org.values()]
+            continue
+        e = by_org.setdefault(str(org["das_agency_number"]),
+                              {"org": org, "groups": {}, "unplaced": []})
+        years = recipient_years(fm, r)
+        if years:
+            e["groups"].setdefault(tuple(years), []).append(r)
+        else:
+            e["unplaced"].append(r)
+    headline = tuple(fm.get("biennium_fiscal_years") or ())
+    joined = []
+    for e in by_org.values():
+        for years, rs in e["groups"].items():
+            if biennium_coverage(list(years), mirror)[2] == "none":
+                continue                       # outside the mirror: nothing to join to
+            text = rs[0].get("biennium") or fm.get("biennium")
+            joined.append((dict(fm, appropriated_to=rs[0]["name"], _join_recipients=rs,
+                                _biennium=(text, list(years)),
+                                _plain_id=len(e["groups"]) == 1 or years == headline,
+                                _unplaced=e["unplaced"],
+                                _other_bienniums=[(g[0].get("biennium"), list(y))
+                                                  for y, g in e["groups"].items()
+                                                  if y != years]), e["org"]))
+    # One unresolved row per NAME: a body named for two bienniums is one unresolved body.
+    first_by_name: dict[str, dict] = {}
+    for r in bad:
+        first_by_name.setdefault(r["name"], r)
+    bad = list(first_by_name.values())
     return joined, [dict(fm, appropriated_to=r["name"], _joined_elsewhere=len(joined))
                     for r in bad]
 
 
-JOIN_ID = re.compile(r"^join-\d{4}[a-z]\d+-[a-z]+\d+-agency-\d+$")
+# A recipient named for two bienniums in one bill has a join for each: the bill's first keeps the
+# plain id and the other carries its first fiscal year ("-fy2024").
+JOIN_ID = re.compile(r"^join-\d{4}[a-z]\d+-[a-z]+\d+-agency-\d+(?:-fy\d{4})?$")
 # A run that would retire more than this share of the joins on disk (and more than the
 # floor) stops. Before #84 this generator retired ZERO joins in any run; #84 itself retired
 # 388 of 648 (60%) on purpose. 10% is far above any registry or curation edit (a handful of
@@ -630,12 +702,14 @@ def match_sentence(m: dict) -> str:
                     f"the bill's wording."}[m["matched_on"]]
 
 
-def stated_for_recipients(recs: list[dict], bill_id: str) -> list[str]:
+def stated_for_recipients(recs: list[dict], bill_id: str, unplaced=()) -> list[str]:
     """What the bill states for the recipient(s) of one join, as prose lines (#85).
 
     Only figures the bill's own sections state for THIS recipient alone. A section that names
     more than one recipient is never split between them, and a recipient with no stated total
-    says so; an allocation the bill does not state is not invented here.
+    says so; an allocation the bill does not state is not invented here. `unplaced` are the
+    entries of the same body whose sections state no biennium: named here, credited with no
+    amount, because a figure with no stated biennium cannot be set under one.
     """
     out = []
     for r in recs:
@@ -656,6 +730,11 @@ def stated_for_recipients(recs: list[dict], bill_id: str) -> list[str]:
         if not r.get("stated_amounts") and not r.get("shared_sections"):
             out.append(f"- {label}: the bill states no total amount for this recipient in "
                        f"the sections that name it (it may itemize; see `{bill_id}`).")
+    for r in unplaced:
+        out.append(f"- Section{'s' if len(r['sections']) > 1 else ''} "
+                   f"{', '.join(r['sections'])} name{'' if len(r['sections']) > 1 else 's'} "
+                   f"this recipient but state no biennium, so no amount from "
+                   f"{'them' if len(r['sections']) > 1 else 'it'} is printed here.")
     return out
 
 
@@ -663,10 +742,14 @@ def build(fm: dict, org: dict, con, today: str, cw: dict,
           mirror=None, in_progress=None) -> tuple[str, str]:
     code = org["das_agency_number"]
     basis, basis_key = basis_provenance(code, cw)
-    years, not_mirrored, coverage = biennium_coverage(fm["biennium_fiscal_years"], mirror)
+    # The biennium of THIS join: the one its recipient's own sections state (`_biennium`, set
+    # by plan_recipients), else the bill's -- a view built without plan_recipients.
+    bien_text, bfys_ = fm.get("_biennium") or (fm.get("biennium"), fm["biennium_fiscal_years"])
+    bfys = list(bfys_)
+    years, not_mirrored, coverage = biennium_coverage(bfys, mirror)
     if coverage == "none":
         raise ValueError(f"{fm['id']}: no fiscal year of its biennium "
-                         f"{fm['biennium_fiscal_years']} is in the mirror; nothing to join")
+                         f"{bfys} is in the mirror; nothing to join")
     partial = coverage == "partial"
     # Of the years the mirror does not count, the ones it holds PART of (oregon-budget#87).
     in_prog = sorted(y for y in not_mirrored
@@ -676,10 +759,12 @@ def build(fm: dict, org: dict, con, today: str, cw: dict,
     recipients = fm.get("_join_recipients") or [
         {"name": fm.get("appropriated_to") or org["name"], "sections": None,
          "stated_amounts": None, "shared_sections": []}]
-    bspan = fy_span(fm["biennium_fiscal_years"])      # the whole biennium
+    bspan = fy_span(bfys)                             # the whole biennium
     cspan = fy_span(years)                            # the part the mirror holds
     sp = spending(con, code, years)
     doc_id = f"join-{fm['id'].replace('appropriations-', '')}-agency-{code}"
+    if not fm.get("_plain_id", True):
+        doc_id += f"-fy{bfys[0]}"
 
     # The join entries. Every one is checked by --check: the document must exist here,
     # and the {dataset, key} must return rows from the mirror.
@@ -731,11 +816,11 @@ def build(fm: dict, org: dict, con, today: str, cw: dict,
         # The registry's name for the body, kept apart from the bill's own wording
         # (`bill_recipients[].name`) -- the two are different facts (oregon-budget#86).
         "agency_registry_name": org["name"],
-        "bill_recipient_count": len(fm.get("appropriation_recipients") or [])
+        "bill_recipient_count": len({r["name"] for r in fm.get("appropriation_recipients") or []})
                                 or len(recipients),
         "bill_recipients": [dict(r, registry_match=registry_match(r["name"], org))
                             for r in recipients],
-        "biennium": fm.get("biennium"),
+        "biennium": bien_text,
         "fiscal_years": years,
         # PARTIAL BIENNIUM, machine-readable. Present ONLY when the mirror holds some but
         # not all of the appropriation's fiscal years, so a join over a full biennium is
@@ -743,7 +828,7 @@ def build(fm: dict, org: dict, con, today: str, cw: dict,
         # A tool that sets the appropriation against `fiscal_years` spending must read
         # `biennium_coverage` first -- see the banner and "At a glance" in the body.
         **({"biennium_coverage": "partial",
-            "biennium_fiscal_years": list(fm["biennium_fiscal_years"]),
+            "biennium_fiscal_years": bfys,
             "fiscal_years_not_mirrored": not_mirrored,
             **({"fiscal_years_in_progress": in_prog} if in_prog else {})}
            if partial else {}),
@@ -778,20 +863,44 @@ def build(fm: dict, org: dict, con, today: str, cw: dict,
     L.append("")
     wording = " and ".join(f"**{r['name']}**" for r in recipients)
     L.append(f"{fm['citation']} appropriates to {wording}, the recipient as the bill words "
-             f"it, for the **biennium {fm.get('biennium')}**, which on the stated "
+             f"it, for the **biennium {bien_text}**, which on the stated "
              f"fiscal-year convention covers **{bspan}**.")
+    others = fm.get("_other_bienniums") or []
+    if others:
+        L.append("")
+        L.append("The bill's sections also name this recipient for "
+                 + ("another biennium: " if len(others) == 1 else "other bienniums: ")
+                 + "; ".join(f"{b} ({fy_span(y)})" for b, y in others)
+                 + ". Each biennium has its own join document, and no figure from one is "
+                   "printed under another.")
     L.append("")
     L.append(f"The registry body this resolved to is **{org['name']}** (budget agency code "
              f"`{code}`, registry slug `{org['slug']}`). "
              + " ".join(match_sentence(registry_match(r["name"], org)) for r in recipients))
     L.append("")
     every = fm.get("appropriation_recipients") or []
-    if len(every) > 1:
-        L.append(f"The bill names {len(every)} recipients in all: "
-                 + "; ".join(f"{r['name']} (section{'s' if len(r['sections']) > 1 else ''} "
-                             f"{', '.join(r['sections'])})" for r in every)
+    names = list(dict.fromkeys(r["name"] for r in every))
+    if len(names) > 1:
+        # NOT "the bill names N recipients in all": only the sections that read "there is
+        # appropriated to <body>" are read (oregon-budget#85 review, finding 4).
+        L.append(f"Read as \"there is appropriated to <body>\" sentences, the bill's sections "
+                 f"name {len(names)} recipients: "
+                 + "; ".join(f"{n} (section"
+                             f"{'s' if len({x for r in every if r['name'] == n for x in r['sections']}) > 1 else ''} "
+                             f"{', '.join(dict.fromkeys(x for r in every if r['name'] == n for x in r['sections']))})"
+                             for n in names)
                  + ". Each one that resolves to a registry body has its own join document; "
                    "those that do not are listed in `_meta/unresolved-agencies.md`.")
+        L.append("")
+    if fm.get("adjustment_sections"):
+        n = fm["adjustment_sections"]
+        L.append(f"The bill also has {n} section{'s' if n > 1 else ''} that raise"
+                 f"{'' if n > 1 else 's'} or lower"
+                 f"{'' if n > 1 else 's'} an earlier appropriation or limitation (\"is increased "
+                 f"by\", \"is decreased by\"). Those forms are not read, so this document "
+                 f"says nothing about them: a body the bill names only that way has no join "
+                 f"here, and one it names both ways has the amounts of the appropriation "
+                 f"sections only (`_meta/unresolved-agencies.md`, section 5).")
         L.append("")
     if partial:
         L.append(f"**The spending mirror holds {cspan} only** — {len(years)} of the "
@@ -820,13 +929,16 @@ def build(fm: dict, org: dict, con, today: str, cw: dict,
                  f"{cspan}. That is a finding, not an error: it means "
                  f"this agency recorded no expenditures in {'that year' if len(years) == 1 else 'those years'}.")
     L.append("")
-    stated = stated_for_recipients(recipients, fm["id"])
+    stated = stated_for_recipients(recipients, fm["id"], fm.get("_unplaced") or [])
     if stated:
         L.append("## What the bill states for this recipient")
         L.append("")
         L.append(f"Read out of the bill's sections by a parser (`{fm['id']}`, not "
                  f"human-reviewed). These are appropriation figures, not spending, and they "
-                 f"are not set against the spending below.")
+                 f"are not set against the spending below. Only sections that appropriate are "
+                 f"read: a section that opens \"... is amended to read\" restates an earlier "
+                 f"Act's appropriation, and an expenditure limitation (\"the maximum limit for "
+                 f"payment of expenses\") appropriates nothing; neither is counted here.")
         L.append("")
         L += stated
         L.append("")
@@ -886,6 +998,52 @@ def _is_int_list(v) -> bool:
                                        for x in v)
 
 
+def _bare(r: dict) -> dict:
+    """A bill_recipients entry as the BILL has it: without the join's `registry_match`."""
+    return {k: v for k, v in r.items() if k != "registry_match"}
+
+
+def join_bill_years(bill: dict, fm: dict):
+    """The fiscal years of the biennium this join is for, taken from the BILL's recipient
+    entries the join cites (never from what the join says about itself). Falls back to the
+    bill's own years for a join with no recipient entries (a document from before #85)."""
+    by_key = {(e.get("name"), tuple(e.get("sections") or ())): e
+              for e in bill.get("appropriation_recipients") or []}
+    years = []
+    for r in fm.get("bill_recipients") or []:
+        e = by_key.get((r.get("name"), tuple(r.get("sections") or ())))
+        if e is not None and "biennium_fiscal_years" in e:
+            years.append(e["biennium_fiscal_years"])
+    return years[0] if years else bill.get("biennium_fiscal_years")
+
+
+def check_recipients(p: Path, fm: dict) -> int:
+    """Every recipient entry a join carries must be one the bill's own document has, figures
+    and biennium included (oregon-budget#85 review, findings 1-3).
+
+    A join states that the named bill appropriated those amounts to that recipient for that
+    biennium. The bill document is where an expenditure limitation, an amending section and a
+    section's own biennium were decided, so a join whose entry differs from the bill's -- an
+    amount a limitation supplied, a figure of another biennium -- fails here instead of being
+    believed. A join with no `bill_recipients` (written before #85) has nothing to compare."""
+    bill_path = BILLS / f"{fm.get('appropriation_document')}.md"
+    if not bill_path.is_file() or not fm.get("bill_recipients"):
+        return 0
+    bill = yaml.safe_load(bill_path.read_text().split("---\n", 2)[1])
+    have = [e for e in bill.get("appropriation_recipients") or []]
+    bad = 0
+    for r in fm["bill_recipients"]:
+        if r.get("sections") is None:
+            continue                        # a legacy entry: the bare `appropriated_to`
+        if _bare(r) not in have:
+            print(f"  FAIL {p.name}: recipient entry {r.get('name')!r} (sections "
+                  f"{r.get('sections')}, amounts {r.get('stated_amounts')}, biennium "
+                  f"{r.get('biennium')!r}) is not in {fm['appropriation_document']}'s "
+                  f"appropriation_recipients")
+            bad += 1
+    return bad
+
+
 def check_coverage(p: Path, fm: dict, mirror, in_progress=None) -> int:
     """Problems with one join's statement of how much of its biennium it covers.
 
@@ -898,7 +1056,8 @@ def check_coverage(p: Path, fm: dict, mirror, in_progress=None) -> int:
     if not bill_path.is_file():
         return 0                      # the dangling reference is reported by the caller
     bill = yaml.safe_load(bill_path.read_text().split("---\n", 2)[1])
-    covered, missing, kind = biennium_coverage(bill.get("biennium_fiscal_years"), mirror)
+    bill_years = join_bill_years(bill, fm)
+    covered, missing, kind = biennium_coverage(bill_years, mirror)
     in_prog = sorted(y for y in missing
                      if y in (MIRROR_IN_PROGRESS if in_progress is None else in_progress))
     bad = 0
@@ -926,10 +1085,9 @@ def check_coverage(p: Path, fm: dict, mirror, in_progress=None) -> int:
     if kind == "partial":
         if (fm.get("biennium_coverage") != "partial"
                 or list(fm.get("fiscal_years_not_mirrored") or []) != missing
-                or list(fm.get("biennium_fiscal_years") or []) != list(
-                    bill["biennium_fiscal_years"])
+                or list(fm.get("biennium_fiscal_years") or []) != list(bill_years)
                 or "PARTIAL BIENNIUM" not in p.read_text()):
-            print(f"  FAIL {p.name}: covers {covered} of {bill['biennium_fiscal_years']} "
+            print(f"  FAIL {p.name}: covers {covered} of {bill_years} "
                   f"but does not say so (needs biennium_coverage: partial, "
                   f"biennium_fiscal_years, fiscal_years_not_mirrored: {missing}, and the "
                   f"PARTIAL BIENNIUM banner)")
@@ -994,6 +1152,7 @@ def check(con) -> int:
                 print(f"  FAIL {p.name}: {ref} {fm[ref]!r} resolves nowhere")
                 bad += 1
         bad += check_coverage(p, fm, mirror, in_progress)
+        bad += check_recipients(p, fm)
         bad += check_enrolled(p, fm)
     print(f"\n{len(files)} join document(s), {entries} join entries checked")
     print("every document_id resolves and every key matches rows" if not bad
@@ -1096,20 +1255,25 @@ def unresolved_report(registry: Path) -> int:
         """Closest registry entry by content-word overlap. A SUGGESTION for a human, never
         applied — this is exactly the fuzzy matching resolve_agency refuses to do.
 
-        Scored against `oar_name` for the same reason erf_agencies() keys on it: a
-        suggestion is only actionable if it is computed over the string the join would
-        actually have to match."""
+        Scored against every string the registry records for a body -- `oar_name`, each
+        alias and `name` -- because those are what the registry's own row says about it. It
+        used to score `oar_name` alone, and a body whose bill wording equals a row's
+        statutory `name` exactly (Oregon Board of Psychology: oar_name "Mental Health
+        Regulatory Agency, Oregon Board of Psychology") scored 0.43 and was filed under "No
+        registry counterpart", although the registry has it. Row-level: the best score of
+        any of its strings."""
         t = toks(name)
         if not t:
             return None, 0.0
         best, score = None, 0.0
         for o in reg:
-            ot = toks(o.get("oar_name") or "")
-            if not ot:
-                continue
-            j = len(t & ot) / len(t | ot)
-            if j > score:
-                best, score = o, j
+            for text in [o.get("oar_name"), o.get("name"), *(o.get("aliases") or [])]:
+                ot = toks(text or "")
+                if not ot:
+                    continue
+                j = len(t & ot) / len(t | ot)
+                if j > score:
+                    best, score = o, j
         return best, score
 
     plan = plan_joins(load_bills(), by_name)
@@ -1297,11 +1461,11 @@ def unresolved_report(registry: Path) -> int:
 
     L += ["", "## 3. In the registry, but no `das_agency_number` — cannot join", "",
           f"**{sum(len(d) for _, d, _, _ in nocode)} appropriations.** The body has a "
-          f"registry entry, so this is NOT a missing agency. It carries no "
-          f"`das_agency_number` — ERF does not track it as a distinct body in the state's "
-          f"financial administration, typically because it is a sub-unit funded through "
-          f"its parent rather than because it fails to appear in the expenditure mirror. "
-          f"Nothing to join to; adding one would mean inventing it.", "",
+          f"registry entry (the bill's wording equals, or closely matches, a string the row "
+          f"records), so this is NOT a missing agency. The row carries no "
+          f"`das_agency_number`, so there is no number to join spending through; whether its "
+          f"spending is recorded under a parent body's number has not been established here. "
+          f"Nothing to join to; adding a number would mean inventing it.", "",
           "| bill says | appropriations | registry entry (no `das_agency_number`) |",
           "|---|---:|---|"]
     for name, docs, best, score in sorted(nocode, key=lambda x: -len(x[1])):
@@ -1326,6 +1490,71 @@ def unresolved_report(registry: Path) -> int:
         near = f"`{best['slug']}` ({score:.2f})" if best and score >= 0.4 else "—"
         L.append(f"| {name} | {len(docs)} | {near} | "
                  f"{crosswalk_decision(name, cw).replace('|', chr(92) + '|')} |")
+
+    # ---- what this corpus does not read, and what it excluded, countable -----------------
+    def seq(sections):
+        return ", ".join(sections)
+
+    in_scope = [fm for fm in load_bills() if enrollment_of(fm) is True
+                and fm not in plan["out_of_range"]]
+    joins_by_bill = collections.Counter(v["id"] for v, _ in plan["joins"])
+
+    adj = [(fm, fm.get("adjustment_sections") or 0,
+            fm.get("appropriation_adjustment_sections") or 0) for fm in in_scope
+           if fm.get("adjustment_sections")]
+    L += ["", "## 5. Adjustments to earlier appropriations -- not read", "",
+          f"**{sum(a for _, a, _ in adj)} sections in {len(adj)} Enrolled bills** say that an "
+          f"amount \"is increased by $N\" or \"is decreased by $N\" (for example \"the General "
+          f"Fund appropriation made to the Oregon Health Authority by section 1 (7), chapter "
+          f"591, Oregon Laws 2023, ... is increased by\"). The extractor does NOT read this "
+          f"form: it names a body, but the figure changes an amount another Act appropriated, "
+          f"so it is neither a new appropriation nor attributed to a recipient. A body whose "
+          f"money in a bill comes only this way has **no join and no row in sections 1-4**; "
+          f"one the bill also names in a \"there is appropriated to\" sentence has a join that "
+          f"counts the appropriation sections only. `appropriation adjustments` is the part "
+          f"that adjusts an \"appropriation made to\" a body; the rest adjust a limitation on "
+          f"expenditures. Bills with a join are counted over the bills inside the "
+          f"{mirror_span()} mirror that have an Enrolled document on file.", "",
+          "| appropriation document | sections with an adjustment | appropriation adjustments "
+          "| join documents built from the bill |", "|---|---:|---:|---:|"]
+    for fm, a, b in sorted(adj, key=lambda x: x[0]["id"]):
+        L.append(f"| `{fm['id']}` | {a} | {b} | {joins_by_bill.get(fm['id'], 0)} |")
+    if not adj:
+        L.append("| _none_ | 0 | 0 | 0 |")
+
+    am = [(fm, e) for fm in in_scope for e in fm.get("amended_sections") or []]
+    L += ["", "## 6. Sections that restate an earlier Act -- excluded", "",
+          f"**{len(am)} sections in {len({fm['id'] for fm, _ in am})} Enrolled bills** open "
+          f"\"Section N, chapter M, Oregon Laws YYYY, is amended to read\" and restate that "
+          f"Act's appropriation. The recipient, amount and biennium are the earlier Act's, so "
+          f"this bill is not credited with them: the body is no recipient of the bill and "
+          f"no join rests on the section. The wording is the bill's own.", "",
+          "| appropriation document | section | the section opens | body it names |",
+          "|---|---|---|---|"]
+    for fm, e in sorted(am, key=lambda x: (x[0]["id"], x[1]["section"])):
+        L.append(f"| `{fm['id']}` | {e['section']} | {e['amends']} | "
+                 f"{'; '.join(e['names'])} |")
+    if not am:
+        L.append("| _none_ | | | |")
+
+    nb = [(fm, r) for fm in in_scope for r in fm.get("appropriation_recipients") or []
+          if "biennium_fiscal_years" in r and not r["biennium_fiscal_years"]]
+    L += ["", "## 7. Recipient sections that state no biennium -- no join", "",
+          f"**{len(nb)} recipient entries in {len({fm['id'] for fm, _ in nb})} Enrolled "
+          f"bills.** The sections name the body but state no \"biennium beginning/ending\" "
+          f"(a continuing appropriation, or a \"period\" such as \"beginning on the effective "
+          f"date of this 2022 Act and ending January 1, 2023\"). A join needs the fiscal years "
+          f"the appropriation is for, and this corpus takes them from the section's own "
+          f"biennium, never from the bill's first one, so no join is built from these sections "
+          f"and none of their amounts is printed. A body that the bill also names in a section "
+          f"with a biennium keeps its join, which says so.", "",
+          "| appropriation document | recipient the bill names | sections | amounts stated "
+          "(not attributed) |", "|---|---|---|---|"]
+    for fm, r in sorted(nb, key=lambda x: (x[0]["id"], x[1]["name"])):
+        amts = ", ".join(f"${a:,}" for a in r.get("stated_amounts") or []) or "none"
+        L.append(f"| `{fm['id']}` | {r['name']} | {seq(r['sections'])} | {amts} |")
+    if not nb:
+        L.append("| _none_ | | | |")
 
     L += ["", "---", "",
           f"Appropriations whose biennium falls OUTSIDE {mirror_span()} are not listed here — "
