@@ -60,6 +60,17 @@ appropriation_recipients:
   - 3900000
   - 2000000
   shared_sections: []
+  biennium: beginning 2025
+  biennium_fiscal_years:
+  - 2026
+  - 2027
+amended_sections: []
+non_appropriation_sections:
+  '2': limitation
+  '3': limitation
+  '4': limitation
+adjustment_sections: 0
+appropriation_adjustment_sections: 0
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -101,21 +112,21 @@ Line items sum to **$723,564,628** — which matches NO stated appropriation in 
 
 ## Section 2 — subsections-not-itemized
 
-**Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
+**Amounts in this section are expenditure limitations, not appropriations** — the section sets them as "maximum limits for payment of expenses". They are counted in no recipient's total and must never be summed with an appropriation or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|
 | (1) | Housing Stabilization Programs | $226,785,240 | Programs .................................. $226,785,240 (2) Project-Based Rental |
 | (2) | Project-Based Rental Housing Assistance | $8,642,988 | Housing Assistance ................... $ 8,642,988 (3) Multifamily Rental |
 | (3) | Multifamily Rental Housing Programs | $331,256,659 | Housing Programs .................... $331,256,659 (4) Single Family Housing |
-| (4) | Single Family Housing Enrolled House Bill 5011 (HB 5011-A) Page 1 Programs | $26,934,194 | Programs .................................. $ 26,934,194 (5) Disaster Recovery and |
+| (4) | Single Family Housing Programs | $26,934,194 | Programs .................................. $ 26,934,194 (5) Disaster Recovery and |
 | (5) | Disaster Recovery and Resilience | $8,000,000 | Resilience.................................. $ 8,000,000 (6) Central Services ........................ $ 46,176,352 |
 | (6) | Central Services | $46,176,352 | (6) Central Services ........................ $ 46,176,352 (7) Bond Activities ......................... $ 6,721,380 |
 | (7) | Bond Activities | $6,721,380 | (7) Bond Activities ......................... $ 6,721,380 SECTION 3. Notwithstanding any  other law limiting expenditures, the amount of |
 
 ## Section 3 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -123,7 +134,7 @@ Line items sum to **$723,564,628** — which matches NO stated appropriation in 
 
 ## Section 4 — subsections-not-itemized
 
-**Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
+**Amounts in this section are expenditure limitations, not appropriations** — the section sets them as "maximum limits for payment of expenses". They are counted in no recipient's total and must never be summed with an appropriation or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|

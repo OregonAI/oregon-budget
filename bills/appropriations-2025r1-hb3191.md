@@ -54,15 +54,32 @@ appropriation_recipients:
   stated_amounts:
   - 8875000
   shared_sections: []
+  biennium: beginning 2025
+  biennium_fiscal_years:
+  - 2026
+  - 2027
 - name: Oregon Business Development Department
   sections:
   - '3'
-  - '4'
   - '5'
   stated_amounts:
   - 400000
   - 50000
   shared_sections: []
+  biennium: beginning 2025
+  biennium_fiscal_years:
+  - 2026
+  - 2027
+amended_sections:
+- section: '4'
+  amends: Section 6, chapter 786, Oregon Laws 2013, as amended by section 27, chapter 812, Oregon Laws
+    2015, section 23, chapter 748, Oregon Laws 2017, section 36, chapter 671, Oregon Laws 2019, section
+    45, chapter 682, Oregon Laws 2021, and section 41, chapter 599, Oregon Laws 2023, is amended to read
+  names:
+  - Oregon Business Development Department
+non_appropriation_sections: {}
+adjustment_sections: 0
+appropriation_adjustment_sections: 0
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -84,7 +101,7 @@ Parsed context: first of 2 recipients named: **Oregon Department of Administrati
 
 Extraction status: **single-appropriation**. No itemization to reconcile against.
 
-The mirrored text names **2 recipients** in separate sections: **Oregon Department of Administrative Services** (section 1); **Oregon Business Development Department** (sections 3, 4, 5). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
+The mirrored text names **2 recipients** in separate sections: **Oregon Department of Administrative Services** (section 1, biennium beginning 2025); **Oregon Business Development Department** (sections 3, 5, biennium beginning 2025). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 The mirrored text has dollar amounts in **3 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 

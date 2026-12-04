@@ -68,6 +68,10 @@ bill_recipients:
   - 14000000
   - 5000000
   shared_sections: []
+  biennium: ending 2023
+  biennium_fiscal_years:
+  - 2022
+  - 2023
   registry_match:
     matched_on: name
     registry_string: Oregon Department of Administrative Services
@@ -93,13 +97,15 @@ biennium_to_fiscal_year_assumption: Oregon's fiscal year runs 1 July to 30 June 
 
 The registry body this resolved to is **Oregon Department of Administrative Services** (budget agency code `107`, registry slug `department-of-administrative-services`). The registry's name for this body is "Oregon Department of Administrative Services", the bill's wording.
 
-The bill names 8 recipients in all: Housing and Community Services Department (section 4); State Department of Agriculture (sections 5, 7); Oregon Department of Administrative Services (sections 9, 10, 11, 12, 13, 14, 15, 32, 35); Water Resources Department (sections 18, 23, 26); Oregon Watershed Enhancement Board (sections 19, 20, 21, 22, 23); Oregon Criminal Justice Commission (section 24); Oregon Business Development Department (section 30); Department of Education (section 31). Each one that resolves to a registry body has its own join document; those that do not are listed in `_meta/unresolved-agencies.md`.
+Read as "there is appropriated to <body>" sentences, the bill's sections name 8 recipients: Housing and Community Services Department (section 4a); State Department of Agriculture (sections 5, 7); Oregon Department of Administrative Services (sections 9, 10, 11, 12, 13, 14, 15, 32, 35); Water Resources Department (sections 18, 23a, 26); Oregon Watershed Enhancement Board (sections 19, 19a, 20, 21, 22, 23); Oregon Criminal Justice Commission (section 24); Oregon Business Development Department (section 30); Department of Education (section 31). Each one that resolves to a registry body has its own join document; those that do not are listed in `_meta/unresolved-agencies.md`.
+
+The bill also has 13 sections that raise or lower an earlier appropriation or limitation ("is increased by", "is decreased by"). Those forms are not read, so this document says nothing about them: a body the bill names only that way has no join here, and one it names both ways has the amounts of the appropriation sections only (`_meta/unresolved-agencies.md`, section 5).
 
 In those fiscal years that agency recorded **$4,981,678,029.94** of spending across 4,779 transactions and 2,281 distinct payees.
 
 ## What the bill states for this recipient
 
-Read out of the bill's sections by a parser (`appropriations-2021s2-sb5561`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below.
+Read out of the bill's sections by a parser (`appropriations-2021s2-sb5561`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below. Only sections that appropriate are read: a section that opens "... is amended to read" restates an earlier Act's appropriation, and an expenditure limitation ("the maximum limit for payment of expenses") appropriates nothing; neither is counted here.
 
 - Sections 9, 10, 11, 12, 13, 14, 15, 32, 35 ("Oregon Department of Administrative Services"): the bill states $4,000,000 and $4,000,000 and $10,000,000 and $1,500,000 and $14,000,000 and $5,000,000 for this recipient alone.
 

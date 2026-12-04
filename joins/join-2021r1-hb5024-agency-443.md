@@ -54,6 +54,10 @@ bill_recipients:
   - '1'
   stated_amounts: []
   shared_sections: []
+  biennium: beginning 2021
+  biennium_fiscal_years:
+  - 2022
+  - 2023
   registry_match:
     matched_on: oar_name
     registry_string: Oregon Health Authority
@@ -79,13 +83,13 @@ biennium_to_fiscal_year_assumption: Oregon's fiscal year runs 1 July to 30 June 
 
 The registry body this resolved to is **Oregon Health Authority** (budget agency code `443`, registry slug `oregon-health-authority`). The bill's wording is the registry's OAR name for this body.
 
-The bill names 2 recipients in all: Oregon Health Authority (section 1); Emergency Board (sections 10, 11). Each one that resolves to a registry body has its own join document; those that do not are listed in `_meta/unresolved-agencies.md`.
+Read as "there is appropriated to <body>" sentences, the bill's sections name 2 recipients: Oregon Health Authority (section 1); Emergency Board (sections 10, 11). Each one that resolves to a registry body has its own join document; those that do not are listed in `_meta/unresolved-agencies.md`.
 
 In those fiscal years that agency recorded **$8,656,898,812.07** of spending across 12,811 transactions and 4,451 distinct payees.
 
 ## What the bill states for this recipient
 
-Read out of the bill's sections by a parser (`appropriations-2021r1-hb5024`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below.
+Read out of the bill's sections by a parser (`appropriations-2021r1-hb5024`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below. Only sections that appropriate are read: a section that opens "... is amended to read" restates an earlier Act's appropriation, and an expenditure limitation ("the maximum limit for payment of expenses") appropriates nothing; neither is counted here.
 
 - Section 1 ("Oregon Health Authority"): the bill states no total amount for this recipient in the sections that name it (it may itemize; see `appropriations-2021r1-hb5024`).
 

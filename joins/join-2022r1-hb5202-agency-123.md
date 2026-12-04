@@ -69,6 +69,10 @@ bill_recipients:
   - 6000000
   - 1500000
   shared_sections: []
+  biennium: ending 2023
+  biennium_fiscal_years:
+  - 2022
+  - 2023
   registry_match:
     matched_on: oar_name
     registry_string: Oregon Business Development Department
@@ -94,13 +98,15 @@ biennium_to_fiscal_year_assumption: Oregon's fiscal year runs 1 July to 30 June 
 
 The registry body this resolved to is **Oregon Business Development Department** (budget agency code `123`, registry slug `oregon-business-development-department`). The bill's wording is the registry's OAR name for this body.
 
-The bill names 25 recipients in all: Public Defense Services Commission (sections 28, 122, 188); Judicial Department (sections 79, 293, 294, 336); Oregon Business Development Department (sections 82, 296, 297, 298, 299, 321, 415, 418); Oregon Board of Licensed Professional Counselors and Therapists (section 92); Oregon Board of Psychology (section 93); Department of Justice (sections 105, 216, 225, 226, 320); State Department of Energy (sections 135, 393); Water Resources Department (section 140); Department of Transportation (sections 144, 342, 404); Emergency Board (sections 148, 312, 385, 447, 455); Public Employees Retirement System (section 193); Oregon Department of Administrative Services (sections 221, 223, 323, 324, 325, 334, 343, 344, 345, 346, 379, 380, 381, 382, 383, 384, 423, 425, 445, 446, 451); Oregon Department of Emergency Management (sections 233, 236, 241, 390); Housing and Community Services Department (sections 246, 248, 250, 352, 353, 354, 355, 356, 357, 392); State Department of Agriculture (section 253); Department of State Lands (section 286); Department of State Police (section 291); Oregon Watershed Enhancement Board (sections 302, 303, 304, 306); Department of Education (sections 358, 359, 360); Oregon Health Authority (sections 364, 368); Department of Environmental Quality (sections 395, 397); State Department of Fish and Wildlife (section 401); Higher Education Coordinating Commission (section 412); Department of Revenue (section 449); Oregon Department of Aviation (sections 456, 457, 458). Each one that resolves to a registry body has its own join document; those that do not are listed in `_meta/unresolved-agencies.md`.
+Read as "there is appropriated to <body>" sentences, the bill's sections name 25 recipients: Public Defense Services Commission (sections 28, 122, 188); Judicial Department (sections 79, 293, 294, 336); Oregon Business Development Department (sections 82, 296, 297, 298, 299, 321, 415, 418); Oregon Board of Licensed Professional Counselors and Therapists (section 92); Oregon Board of Psychology (section 93); Department of Justice (sections 105, 216, 225, 226, 320); State Department of Energy (sections 135, 393); Water Resources Department (section 140); Department of Transportation (sections 144, 342, 404); Emergency Board (sections 148, 312, 385, 447, 455); Public Employees Retirement System (section 193); Oregon Department of Administrative Services (sections 221, 223, 323, 324, 325, 334, 343, 344, 345, 346, 379, 380, 381, 382, 383, 384, 423, 425, 445, 446, 451); Oregon Department of Emergency Management (sections 233, 236, 241, 390); Housing and Community Services Department (sections 246, 248, 250, 352, 353, 354, 355, 356, 357, 392); State Department of Agriculture (section 253); Department of State Lands (section 286); Department of State Police (section 291); Oregon Watershed Enhancement Board (sections 302, 303, 304, 306); Department of Education (sections 358, 359, 360); Oregon Health Authority (sections 364, 368); Department of Environmental Quality (sections 395, 397); State Department of Fish and Wildlife (section 401); Higher Education Coordinating Commission (section 412); Department of Revenue (section 449); Oregon Department of Aviation (sections 456, 457, 458). Each one that resolves to a registry body has its own join document; those that do not are listed in `_meta/unresolved-agencies.md`.
+
+The bill also has 331 sections that raise or lower an earlier appropriation or limitation ("is increased by", "is decreased by"). Those forms are not read, so this document says nothing about them: a body the bill names only that way has no join here, and one it names both ways has the amounts of the appropriation sections only (`_meta/unresolved-agencies.md`, section 5).
 
 In those fiscal years that agency recorded **$597,706,798.71** of spending across 2,740 transactions and 1,514 distinct payees.
 
 ## What the bill states for this recipient
 
-Read out of the bill's sections by a parser (`appropriations-2022r1-hb5202`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below.
+Read out of the bill's sections by a parser (`appropriations-2022r1-hb5202`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below. Only sections that appropriate are read: a section that opens "... is amended to read" restates an earlier Act's appropriation, and an expenditure limitation ("the maximum limit for payment of expenses") appropriates nothing; neither is counted here.
 
 - Sections 82, 296, 297, 298, 299, 321, 415, 418 ("Oregon Business Development Department"): the bill states $89,479 and $600,000 and $984,000 and $2,000,000 and $15,000,000 and $835,000 and $6,000,000 and $1,500,000 for this recipient alone.
 

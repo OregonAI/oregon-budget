@@ -53,6 +53,14 @@ appropriation_recipients:
   - '3'
   stated_amounts: []
   shared_sections: []
+  biennium: beginning 2021
+  biennium_fiscal_years:
+  - 2022
+  - 2023
+amended_sections: []
+non_appropriation_sections: {}
+adjustment_sections: 0
+appropriation_adjustment_sections: 0
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this

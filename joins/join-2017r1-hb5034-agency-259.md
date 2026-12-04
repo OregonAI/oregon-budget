@@ -51,6 +51,10 @@ bill_recipients:
   stated_amounts:
   - 9795963
   shared_sections: []
+  biennium: beginning 2017
+  biennium_fiscal_years:
+  - 2018
+  - 2019
   registry_match:
     matched_on: oar_name
     registry_string: Department of Public Safety Standards and Training
@@ -89,7 +93,7 @@ In FY2019 that agency recorded **$17,211,766.25** of spending across 575 transac
 
 ## What the bill states for this recipient
 
-Read out of the bill's sections by a parser (`appropriations-2017r1-hb5034`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below.
+Read out of the bill's sections by a parser (`appropriations-2017r1-hb5034`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below. Only sections that appropriate are read: a section that opens "... is amended to read" restates an earlier Act's appropriation, and an expenditure limitation ("the maximum limit for payment of expenses") appropriates nothing; neither is counted here.
 
 - Section 1 ("Department of Public Safety Standards and Training"): the bill states $9,795,963 for this recipient alone.
 

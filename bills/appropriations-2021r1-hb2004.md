@@ -55,6 +55,14 @@ appropriation_recipients:
   stated_amounts:
   - 9700000
   shared_sections: []
+  biennium: ending 2021
+  biennium_fiscal_years:
+  - 2020
+  - 2021
+amended_sections: []
+non_appropriation_sections: {}
+adjustment_sections: 0
+appropriation_adjustment_sections: 0
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -73,6 +81,10 @@ Parsed context: appropriated to **Oregon Department of Administrative Services**
 Extraction status: **single-appropriation**. No itemization to reconcile against.
 
 The full text of this bill lives in the `oregon-legislature` corpus as `measure-2021r1-hb2004` and is referenced, not copied.
+
+## Section 1 — single-appropriation
+
+Recipient named in this section: **Oregon Department of Administrative Services**.
 
 **Stated appropriation**
 

@@ -54,6 +54,17 @@ appropriation_recipients:
   - '1'
   stated_amounts: []
   shared_sections: []
+  biennium: beginning 2021
+  biennium_fiscal_years:
+  - 2022
+  - 2023
+amended_sections: []
+non_appropriation_sections:
+  '2': limitation
+  '3': limitation
+  '4': limitation
+adjustment_sections: 0
+appropriation_adjustment_sections: 0
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -95,7 +106,7 @@ Line items sum to **$44,843,599** — which matches NO stated appropriation in t
 
 ## Section 2 — subsections-not-itemized
 
-**Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
+**Amounts in this section are expenditure limitations, not appropriations** — the section sets them as "maximum limits for payment of expenses". They are counted in no recipient's total and must never be summed with an appropriation or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|
@@ -110,7 +121,7 @@ Line items sum to **$44,843,599** — which matches NO stated appropriation in t
 
 ## Section 3 — subsections-not-itemized
 
-**Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
+**Amounts in this section are expenditure limitations, not appropriations** — the section sets them as "maximum limits for payment of expenses". They are counted in no recipient's total and must never be summed with an appropriation or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|
@@ -120,7 +131,7 @@ Line items sum to **$44,843,599** — which matches NO stated appropriation in t
 
 ## Section 4 — subsections-not-itemized
 
-**Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
+**Amounts in this section are expenditure limitations, not appropriations** — the section sets them as "maximum limits for payment of expenses". They are counted in no recipient's total and must never be summed with an appropriation or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|

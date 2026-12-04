@@ -55,6 +55,17 @@ appropriation_recipients:
   stated_amounts:
   - 5421047
   shared_sections: []
+  biennium: beginning 2025
+  biennium_fiscal_years:
+  - 2026
+  - 2027
+amended_sections: []
+non_appropriation_sections:
+  '2': limitation
+  '3': limitation
+  '4': limitation
+adjustment_sections: 0
+appropriation_adjustment_sections: 0
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -88,7 +99,7 @@ Recipient named in this section: **State Library**.
 
 ## Section 2 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -96,7 +107,7 @@ Recipient named in this section: **State Library**.
 
 ## Section 3 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -104,7 +115,7 @@ Recipient named in this section: **State Library**.
 
 ## Section 4 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|

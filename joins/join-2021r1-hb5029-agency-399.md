@@ -55,6 +55,10 @@ bill_recipients:
   stated_amounts:
   - 3987793
   shared_sections: []
+  biennium: beginning 2021
+  biennium_fiscal_years:
+  - 2022
+  - 2023
   registry_match:
     matched_on: oar_name
     registry_string: Psychiatric Security Review Board
@@ -84,7 +88,7 @@ In those fiscal years that agency recorded **$849,870.64** of spending across 55
 
 ## What the bill states for this recipient
 
-Read out of the bill's sections by a parser (`appropriations-2021r1-hb5029`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below.
+Read out of the bill's sections by a parser (`appropriations-2021r1-hb5029`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below. Only sections that appropriate are read: a section that opens "... is amended to read" restates an earlier Act's appropriation, and an expenditure limitation ("the maximum limit for payment of expenses") appropriates nothing; neither is counted here.
 
 - Section 1 ("Psychiatric Security Review Board"): the bill states $3,987,793 for this recipient alone.
 

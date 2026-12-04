@@ -51,6 +51,10 @@ bill_recipients:
   stated_amounts:
   - 4022118
   shared_sections: []
+  biennium: beginning 2017
+  biennium_fiscal_years:
+  - 2018
+  - 2019
   registry_match:
     matched_on: oar_name
     registry_string: Chief Education Office
@@ -83,7 +87,7 @@ biennium_to_fiscal_year_assumption: Oregon's fiscal year runs 1 July to 30 June 
 
 The registry body this resolved to is **Chief Education Office** (budget agency code `524`, registry slug `chief-education-office`). The bill's wording is the registry's OAR name for this body.
 
-The bill names 2 recipients in all: Chief Education Office (section 1); Emergency Board (section 2). Each one that resolves to a registry body has its own join document; those that do not are listed in `_meta/unresolved-agencies.md`.
+Read as "there is appropriated to <body>" sentences, the bill's sections name 2 recipients: Chief Education Office (section 1); Emergency Board (section 2). Each one that resolves to a registry body has its own join document; those that do not are listed in `_meta/unresolved-agencies.md`.
 
 **The spending mirror holds FY2019 only** — 1 of the biennium's 2 fiscal years. FY2018 is not in the mirror.
 
@@ -91,7 +95,7 @@ In FY2019 that agency recorded **$1,902,400.10** of spending across 116 transact
 
 ## What the bill states for this recipient
 
-Read out of the bill's sections by a parser (`appropriations-2017r1-sb5522`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below.
+Read out of the bill's sections by a parser (`appropriations-2017r1-sb5522`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below. Only sections that appropriate are read: a section that opens "... is amended to read" restates an earlier Act's appropriation, and an expenditure limitation ("the maximum limit for payment of expenses") appropriates nothing; neither is counted here.
 
 - Section 1 ("Chief Education Office"): the bill states $4,022,118 for this recipient alone.
 

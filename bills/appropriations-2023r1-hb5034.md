@@ -54,6 +54,15 @@ appropriation_recipients:
   - '1'
   stated_amounts: []
   shared_sections: []
+  biennium: beginning 2023
+  biennium_fiscal_years:
+  - 2024
+  - 2025
+amended_sections: []
+non_appropriation_sections:
+  '2': limitation
+adjustment_sections: 0
+appropriation_adjustment_sections: 0
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -96,7 +105,7 @@ Line items sum to **$229,885,003** — which matches NO stated appropriation in 
 
 ## Section 2 — subsections-not-itemized
 
-**Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
+**Amounts in this section are expenditure limitations, not appropriations** — the section sets them as "maximum limits for payment of expenses". They are counted in no recipient's total and must never be summed with an appropriation or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|
@@ -108,7 +117,7 @@ Line items sum to **$229,885,003** — which matches NO stated appropriation in 
 | (6) | Corporate Division | $16,470,283 | (6) Corporate Division .................... $ 16,470,283 (7) Information Technology |
 | (7) | Information Technology Services Division | $13,750,320 | Services Division....................... $ 13,750,320 (8) Marijuana program ................... $ 4,066,450 |
 | (8) | Marijuana program | $4,066,450 | (8) Marijuana program ................... $ 4,066,450 (9) Senior Property Tax |
-| (9) | Senior Property Tax Enrolled House Bill 5034 (HB 5034-A) Page 1 Deferral program | $37,001,201 | Deferral program...................... $ 37,001,201 (10) Debt service and |
+| (9) | Senior Property Tax Deferral program | $37,001,201 | Deferral program...................... $ 37,001,201 (10) Debt service and |
 | (10) | Debt service and related costs | $113,110 | related costs ............................. $ 113,110 SECTION 3. This 2023 Act being necessary for the immediate preservation of the public |
 
 ## Curator notes

@@ -55,12 +55,24 @@ appropriation_recipients:
   stated_amounts:
   - 3000000
   shared_sections: []
+  biennium: beginning 2019
+  biennium_fiscal_years:
+  - 2020
+  - 2021
 - name: Department of Justice
   sections:
   - '7'
   stated_amounts:
   - 3000000
   shared_sections: []
+  biennium: beginning 2019
+  biennium_fiscal_years:
+  - 2020
+  - 2021
+amended_sections: []
+non_appropriation_sections: {}
+adjustment_sections: 0
+appropriation_adjustment_sections: 0
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -78,7 +90,7 @@ Parsed context: first of 2 recipients named: **Housing and Community Services De
 
 Extraction status: **single-appropriation**. No itemization to reconcile against.
 
-This bill names **2 recipients** in separate sections: **Housing and Community Services Department** (section 6); **Department of Justice** (section 7). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
+This bill names **2 recipients** in separate sections: **Housing and Community Services Department** (section 6, biennium beginning 2019); **Department of Justice** (section 7, biennium beginning 2019). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 This bill appropriates in **2 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 

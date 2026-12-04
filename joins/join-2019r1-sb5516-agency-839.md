@@ -55,6 +55,10 @@ bill_recipients:
   stated_amounts:
   - 15080204
   shared_sections: []
+  biennium: beginning 2019
+  biennium_fiscal_years:
+  - 2020
+  - 2021
   registry_match:
     matched_on: oar_name
     registry_string: Bureau of Labor and Industries
@@ -84,7 +88,7 @@ In those fiscal years that agency recorded **$6,732,802.57** of spending across 
 
 ## What the bill states for this recipient
 
-Read out of the bill's sections by a parser (`appropriations-2019r1-sb5516`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below.
+Read out of the bill's sections by a parser (`appropriations-2019r1-sb5516`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below. Only sections that appropriate are read: a section that opens "... is amended to read" restates an earlier Act's appropriation, and an expenditure limitation ("the maximum limit for payment of expenses") appropriates nothing; neither is counted here.
 
 - Section 1 ("Bureau of Labor and Industries"): the bill states $15,080,204 for this recipient alone.
 

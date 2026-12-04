@@ -55,6 +55,10 @@ bill_recipients:
   stated_amounts:
   - 5757349
   shared_sections: []
+  biennium: beginning 2019
+  biennium_fiscal_years:
+  - 2020
+  - 2021
   registry_match:
     matched_on: oar_name
     registry_string: Department of Human Services
@@ -80,13 +84,15 @@ biennium_to_fiscal_year_assumption: Oregon's fiscal year runs 1 July to 30 June 
 
 The registry body this resolved to is **Department of Human Services** (budget agency code `100`, registry slug `department-of-human-services`). The bill's wording is the registry's OAR name for this body.
 
-The bill names 12 recipients in all: Emergency Board (sections 1, 2, 3, 4, 75, 76, 121, 122); Department of Corrections (section 16); Oregon Business Development Department (section 35); Judicial Department (section 54); Legislative Administration Committee (section 56); Office of the Governor (section 57); Higher Education Coordinating Commission (section 72); State Forestry Department (sections 87, 88); Department of Human Services (section 106); Oregon Department of Administrative Services (section 115); Department of Land Conservation and Development (section 136); State Department of Energy (section 157). Each one that resolves to a registry body has its own join document; those that do not are listed in `_meta/unresolved-agencies.md`.
+Read as "there is appropriated to <body>" sentences, the bill's sections name 12 recipients: Emergency Board (sections 1, 2, 3, 4, 75, 76, 121, 122); Department of Corrections (section 16); Oregon Business Development Department (section 35); Judicial Department (section 54); Legislative Administration Committee (section 56); Office of the Governor (section 57); Higher Education Coordinating Commission (section 72); State Forestry Department (sections 87, 88); Department of Human Services (section 106); Oregon Department of Administrative Services (section 115); Department of Land Conservation and Development (section 136); State Department of Energy (section 157). Each one that resolves to a registry body has its own join document; those that do not are listed in `_meta/unresolved-agencies.md`.
+
+The bill also has 112 sections that raise or lower an earlier appropriation or limitation ("is increased by", "is decreased by"). Those forms are not read, so this document says nothing about them: a body the bill names only that way has no join here, and one it names both ways has the amounts of the appropriation sections only (`_meta/unresolved-agencies.md`, section 5).
 
 In those fiscal years that agency recorded **$4,079,400,297.28** of spending across 27,084 transactions and 10,690 distinct payees.
 
 ## What the bill states for this recipient
 
-Read out of the bill's sections by a parser (`appropriations-2019r1-hb5050`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below.
+Read out of the bill's sections by a parser (`appropriations-2019r1-hb5050`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below. Only sections that appropriate are read: a section that opens "... is amended to read" restates an earlier Act's appropriation, and an expenditure limitation ("the maximum limit for payment of expenses") appropriates nothing; neither is counted here.
 
 - Section 106 ("Department of Human Services"): the bill states $5,757,349 for this recipient alone.
 

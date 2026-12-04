@@ -52,6 +52,10 @@ bill_recipients:
   stated_amounts:
   - 652707
   shared_sections: []
+  biennium: beginning 2025
+  biennium_fiscal_years:
+  - 2026
+  - 2027
   registry_match:
     matched_on: alias
     registry_string: Department of Early Learning and Care
@@ -90,7 +94,7 @@ In FY2026 that agency recorded **$673,607,741.75** of spending across 920 transa
 
 ## What the bill states for this recipient
 
-Read out of the bill's sections by a parser (`appropriations-2025r1-sb5514`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below.
+Read out of the bill's sections by a parser (`appropriations-2025r1-sb5514`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below. Only sections that appropriate are read: a section that opens "... is amended to read" restates an earlier Act's appropriation, and an expenditure limitation ("the maximum limit for payment of expenses") appropriates nothing; neither is counted here.
 
 - Sections 1, 2 ("Department of Early Learning and Care"): the bill states $652,707 for this recipient alone.
 

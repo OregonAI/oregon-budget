@@ -54,12 +54,25 @@ appropriation_recipients:
   - '1'
   stated_amounts: []
   shared_sections: []
+  biennium: beginning 2019
+  biennium_fiscal_years:
+  - 2020
+  - 2021
 - name: Emergency Board
   sections:
   - '3'
   stated_amounts:
   - 2000000
   shared_sections: []
+  biennium: beginning 2019
+  biennium_fiscal_years:
+  - 2020
+  - 2021
+amended_sections: []
+non_appropriation_sections:
+  '2': limitation
+adjustment_sections: 0
+appropriation_adjustment_sections: 0
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -77,7 +90,7 @@ Parsed context: first of 2 recipients named: **Public Defense Services Commissio
 
 Extraction status: **items-without-stated-total**. No itemization to reconcile against.
 
-This bill names **2 recipients** in separate sections: **Public Defense Services Commission** (section 1); **Emergency Board** (section 3). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
+This bill names **2 recipients** in separate sections: **Public Defense Services Commission** (section 1, biennium beginning 2019); **Emergency Board** (section 3, biennium beginning 2019). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 This bill appropriates in **3 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 
@@ -99,7 +112,7 @@ Line items sum to **$338,924,266** — which matches NO stated appropriation in 
 
 ## Section 2 — subsections-not-itemized
 
-**Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
+**Amounts in this section are expenditure limitations, not appropriations** — the section sets them as "maximum limits for payment of expenses". They are counted in no recipient's total and must never be summed with an appropriation or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|

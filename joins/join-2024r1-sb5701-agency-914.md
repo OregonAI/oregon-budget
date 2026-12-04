@@ -55,6 +55,10 @@ bill_recipients:
   stated_amounts:
   - 39000000
   shared_sections: []
+  biennium: ending 2025
+  biennium_fiscal_years:
+  - 2024
+  - 2025
   registry_match:
     matched_on: name
     registry_string: Housing and Community Services Department
@@ -80,13 +84,15 @@ biennium_to_fiscal_year_assumption: Oregon's fiscal year runs 1 July to 30 June 
 
 The registry body this resolved to is **Housing and Community Services Department** (budget agency code `914`, registry slug `oregon-housing-and-community-services-department`). The registry's name for this body is "Housing and Community Services Department", the bill's wording.
 
-The bill names 15 recipients in all: Department of Justice (section 22); Public Defense Services Commission (sections 27, 28, 343); Housing and Community Services Department (section 36); Oregon Business Development Department (sections 121, 492, 495, 496, 497); State Forestry Department (section 154); Water Resources Department (sections 168, 409, 502); Higher Education Coordinating Commission (sections 311, 312, 487, 507); Oregon Department of Administrative Services (sections 316, 423, 424, 425, 426, 427, 479, 483, 498, 499); Emergency Board (sections 325, 413, 500, 501); Department of the State Fire Marshal (section 331); Department of State Lands (section 358); Department of Transportation (sections 361, 362, 503, 509); State Department of Agriculture (section 408); Oregon Health Authority (section 422); Oregon Watershed Enhancement Board (section 457). Each one that resolves to a registry body has its own join document; those that do not are listed in `_meta/unresolved-agencies.md`.
+Read as "there is appropriated to <body>" sentences, the bill's sections name 15 recipients: Department of Justice (section 22); Public Defense Services Commission (sections 27, 28, 343); Housing and Community Services Department (section 36); State Forestry Department (section 154); Higher Education Coordinating Commission (sections 311, 312, 487, 507); Oregon Department of Administrative Services (sections 316, 423, 424, 425, 426, 427, 479, 498, 499); Emergency Board (sections 325, 413, 500, 501); Department of the State Fire Marshal (section 331); Department of State Lands (section 358); Department of Transportation (sections 361, 362, 503, 509); State Department of Agriculture (section 408); Water Resources Department (sections 409, 502); Oregon Health Authority (section 422); Oregon Watershed Enhancement Board (section 457); Oregon Business Development Department (sections 492, 495, 496, 497). Each one that resolves to a registry body has its own join document; those that do not are listed in `_meta/unresolved-agencies.md`.
+
+The bill also has 447 sections that raise or lower an earlier appropriation or limitation ("is increased by", "is decreased by"). Those forms are not read, so this document says nothing about them: a body the bill names only that way has no join here, and one it names both ways has the amounts of the appropriation sections only (`_meta/unresolved-agencies.md`, section 5).
 
 In those fiscal years that agency recorded **$1,892,317,477.32** of spending across 2,828 transactions and 1,190 distinct payees.
 
 ## What the bill states for this recipient
 
-Read out of the bill's sections by a parser (`appropriations-2024r1-sb5701`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below.
+Read out of the bill's sections by a parser (`appropriations-2024r1-sb5701`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below. Only sections that appropriate are read: a section that opens "... is amended to read" restates an earlier Act's appropriation, and an expenditure limitation ("the maximum limit for payment of expenses") appropriates nothing; neither is counted here.
 
 - Section 36 ("Housing and Community Services Department"): the bill states $39,000,000 for this recipient alone.
 

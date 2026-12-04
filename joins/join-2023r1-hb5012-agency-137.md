@@ -55,6 +55,10 @@ bill_recipients:
   stated_amounts:
   - 16395287
   shared_sections: []
+  biennium: beginning 2023
+  biennium_fiscal_years:
+  - 2024
+  - 2025
   registry_match:
     matched_on: oar_name
     registry_string: Department of Justice
@@ -84,7 +88,7 @@ In those fiscal years that agency recorded **$429,392,619.65** of spending acros
 
 ## What the bill states for this recipient
 
-Read out of the bill's sections by a parser (`appropriations-2023r1-hb5012`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below.
+Read out of the bill's sections by a parser (`appropriations-2023r1-hb5012`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below. Only sections that appropriate are read: a section that opens "... is amended to read" restates an earlier Act's appropriation, and an expenditure limitation ("the maximum limit for payment of expenses") appropriates nothing; neither is counted here.
 
 - Section 1 ("Department of Justice"): the bill states $16,395,287 for this recipient alone.
 

@@ -51,6 +51,10 @@ bill_recipients:
   stated_amounts:
   - 300000
   shared_sections: []
+  biennium: ending 2027
+  biennium_fiscal_years:
+  - 2026
+  - 2027
   registry_match:
     matched_on: oar_name
     registry_string: Legislative Policy and Research Committee
@@ -83,7 +87,9 @@ biennium_to_fiscal_year_assumption: Oregon's fiscal year runs 1 July to 30 June 
 
 The registry body this resolved to is **Legislative Policy and Research Committee** (budget agency code `143`, registry slug `legislative-policy-and-research-committee`). The bill's wording is the registry's OAR name for this body.
 
-The bill names 2 recipients in all: Legislative Policy and Research Committee (section 9); Oregon Department of Administrative Services (section 10). Each one that resolves to a registry body has its own join document; those that do not are listed in `_meta/unresolved-agencies.md`.
+Read as "there is appropriated to <body>" sentences, the bill's sections name 2 recipients: Legislative Policy and Research Committee (section 9); Oregon Department of Administrative Services (section 10). Each one that resolves to a registry body has its own join document; those that do not are listed in `_meta/unresolved-agencies.md`.
+
+The bill also has 8 sections that raise or lower an earlier appropriation or limitation ("is increased by", "is decreased by"). Those forms are not read, so this document says nothing about them: a body the bill names only that way has no join here, and one it names both ways has the amounts of the appropriation sections only (`_meta/unresolved-agencies.md`, section 5).
 
 **The spending mirror holds FY2026 only** — 1 of the biennium's 2 fiscal years. FY2027 is not in the mirror.
 
@@ -91,7 +97,7 @@ In FY2026 that agency recorded **$1,209,528.72** of spending across 158 transact
 
 ## What the bill states for this recipient
 
-Read out of the bill's sections by a parser (`appropriations-2025s1-hb3992`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below.
+Read out of the bill's sections by a parser (`appropriations-2025s1-hb3992`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below. Only sections that appropriate are read: a section that opens "... is amended to read" restates an earlier Act's appropriation, and an expenditure limitation ("the maximum limit for payment of expenses") appropriates nothing; neither is counted here.
 
 - Section 9 ("Legislative Policy and Research Committee"): the bill states $300,000 for this recipient alone.
 

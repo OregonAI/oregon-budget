@@ -51,9 +51,23 @@ appropriation_recipients:
 - name: Oregon Department of Administrative Services
   sections:
   - '2'
+  stated_amounts: []
+  shared_sections: []
+  biennium: beginning 2019
+  biennium_fiscal_years:
+  - 2020
+  - 2021
+- name: Oregon Department of Administrative Services
+  sections:
   - '3'
   stated_amounts: []
   shared_sections: []
+  biennium: null
+  biennium_fiscal_years: null
+amended_sections: []
+non_appropriation_sections: {}
+adjustment_sections: 0
+appropriation_adjustment_sections: 0
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this

@@ -56,18 +56,34 @@ appropriation_recipients:
   - 300000
   - 25000
   shared_sections: []
+  biennium: beginning 2025
+  biennium_fiscal_years:
+  - 2026
+  - 2027
 - name: Water Resources Department
   sections:
   - '2'
   stated_amounts:
   - 250000
   shared_sections: []
+  biennium: beginning 2025
+  biennium_fiscal_years:
+  - 2026
+  - 2027
 - name: Oregon Department of Emergency Management
   sections:
   - '4'
   stated_amounts:
   - 2126040
   shared_sections: []
+  biennium: beginning 2025
+  biennium_fiscal_years:
+  - 2026
+  - 2027
+amended_sections: []
+non_appropriation_sections: {}
+adjustment_sections: 0
+appropriation_adjustment_sections: 0
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -89,7 +105,7 @@ Parsed context: first of 3 recipients named: **Department of the State Fire Mars
 
 Extraction status: **single-appropriation**. No itemization to reconcile against.
 
-The mirrored text names **3 recipients** in separate sections: **Department of the State Fire Marshal** (sections 1, 3); **Water Resources Department** (section 2); **Oregon Department of Emergency Management** (section 4). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
+The mirrored text names **3 recipients** in separate sections: **Department of the State Fire Marshal** (sections 1, 3, biennium beginning 2025); **Water Resources Department** (section 2, biennium beginning 2025); **Oregon Department of Emergency Management** (section 4, biennium beginning 2025). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 The mirrored text has dollar amounts in **4 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 

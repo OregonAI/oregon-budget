@@ -63,21 +63,25 @@ appropriation_recipients:
   - 27101190
   - 2500000
   shared_sections: []
+  biennium: ending 2023
+  biennium_fiscal_years:
+  - 2022
+  - 2023
 - name: Commission for the Blind
   sections:
   - '39'
   stated_amounts:
   - 200000
   shared_sections: []
-- name: Department of Education
-  sections:
-  - '64'
-  stated_amounts:
-  - 285339
-  shared_sections: []
+  biennium: ending 2023
+  biennium_fiscal_years:
+  - 2022
+  - 2023
 - name: Public Defense Services Commission
   sections:
   - '81'
+  - 81a
+  - 81b
   - '109'
   - '110'
   stated_amounts:
@@ -87,17 +91,68 @@ appropriation_recipients:
   - 715885
   - 2902779
   shared_sections: []
+  biennium: ending 2023
+  biennium_fiscal_years:
+  - 2022
+  - 2023
 - name: Oregon Business Development Department
   sections:
   - '103'
   stated_amounts:
   - 5000000
   shared_sections: []
-- name: Oregon Department of Administrative Services
-  sections:
-  - '122'
-  stated_amounts: []
-  shared_sections: []
+  biennium: ending 2023
+  biennium_fiscal_years:
+  - 2022
+  - 2023
+amended_sections:
+- section: '64'
+  amends: Section 359, chapter 110, Oregon Laws 2022, is amended to read
+  names:
+  - Department of Education
+- section: '122'
+  amends: Section 423, chapter 110, Oregon Laws 2022, is amended to read
+  names:
+  - Oregon Department of Administrative Services
+non_appropriation_sections:
+  '2': adjustment
+  '18': adjustment
+  '19': adjustment
+  '43': adjustment
+  '46': adjustment
+  '49': adjustment
+  '52': adjustment
+  '55': adjustment
+  '58': adjustment
+  '61': adjustment
+  '62': adjustment
+  '63': adjustment
+  '64': amends
+  '65': adjustment
+  '66': adjustment
+  '67': adjustment
+  '72': adjustment
+  '82': adjustment
+  '83': adjustment
+  '84': adjustment
+  '85': adjustment
+  '90': adjustment
+  '91': adjustment
+  '93': adjustment
+  '101': limitation
+  '104': limitation
+  '107': adjustment
+  '111': adjustment
+  '112': adjustment
+  '113': adjustment
+  '114': adjustment
+  '115': adjustment
+  '116': adjustment
+  '117': adjustment
+  '118': adjustment
+  '122': amends
+adjustment_sections: 105
+appropriation_adjustment_sections: 47
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -111,17 +166,19 @@ appropriation_recipients:
 
 HB 5045 (2023R1): Modifies certain appropriations from General Fund to specified state agencies and Emergency Board for biennium ending June 30, 2023.
 
-Parsed context: first of 6 recipients named: **Housing and Community Services Department**, out of the **General Fund**, for the biennium **ending 2023** (fiscal years 2022–2023).
+Parsed context: first of 4 recipients named: **Housing and Community Services Department**, out of the **General Fund**, for the biennium **ending 2023** (fiscal years 2022–2023).
 
 Extraction status: **items-without-stated-total**. No itemization to reconcile against.
 
-This bill names **6 recipients** in separate sections: **Housing and Community Services Department** (sections 27, 29, 31, 33, 35); **Commission for the Blind** (section 39); **Department of Education** (section 64); **Public Defense Services Commission** (sections 81, 109, 110); **Oregon Business Development Department** (section 103); **Oregon Department of Administrative Services** (section 122). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
+This bill names **4 recipients** in separate sections: **Housing and Community Services Department** (sections 27, 29, 31, 33, 35, biennium ending 2023); **Commission for the Blind** (section 39, biennium ending 2023); **Public Defense Services Commission** (sections 81, 81a, 81b, 109, 110, biennium ending 2023); **Oregon Business Development Department** (section 103, biennium ending 2023). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
-This bill appropriates in **46 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
+This bill appropriates in **48 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 
 The full text of this bill lives in the `oregon-legislature` corpus as `measure-2023r1-hb5045` and is referenced, not copied.
 
 ## Section 2 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -131,6 +188,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 18 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -138,6 +197,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | (1) | chapter 505, Oregon Laws 2021, for the biennium ending June 30, 2023, for the Administrative Services Division, is increased by | $218,211 | $218,211, for information technology equipment. |
 
 ## Section 19 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -207,6 +268,8 @@ Recipient named in this section: **Commission for the Blind**.
 
 ## Section 43 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -214,6 +277,8 @@ Recipient named in this section: **Commission for the Blind**.
 | (1) | chapter 606, Oregon Laws 2021, for the biennium ending June 30, 2023, for central services, is decreased by | $33,881 | for the biennium ending June 30, 2023, for central services, is decreased by  $33,881, for a rebalance. |
 
 ## Section 46 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -223,6 +288,8 @@ Recipient named in this section: **Commission for the Blind**.
 
 ## Section 49 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -230,6 +297,8 @@ Recipient named in this section: **Commission for the Blind**.
 | (3) | chapter 606, Oregon Laws 2021, for the biennium ending June 30, 2023, for self-sufficiency programs, is increased by | $17,968,808 | $17,968,808, for a rebalance. |
 
 ## Section 52 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -239,6 +308,8 @@ Recipient named in this section: **Commission for the Blind**.
 
 ## Section 55 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -246,6 +317,8 @@ Recipient named in this section: **Commission for the Blind**.
 | (6) | chapter 606, Oregon Laws 2021, for the biennium ending June 30, 2023, for aging and people with disabilities programs, is decreased by | $128,899,352 | decreased by $128,899,352, for a rebalance. |
 
 ## Section 58 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -255,6 +328,8 @@ Recipient named in this section: **Commission for the Blind**.
 
 ## Section 61 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -262,6 +337,8 @@ Recipient named in this section: **Commission for the Blind**.
 | (3) | chapter 606, Oregon Laws 2021, for the biennium ending June 30, 2023, for self-sufficiency programs, is increased by | $7,500,000 | $7,500,000, for the Oregon Food Bank. |
 
 ## Section 62 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -271,6 +348,8 @@ Recipient named in this section: **Commission for the Blind**.
 
 ## Section 63 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -279,7 +358,7 @@ Recipient named in this section: **Commission for the Blind**.
 
 ## Section 64 — single-appropriation
 
-Recipient named in this section: **Department of Education**.
+This section opens "Section 359, chapter 110, Oregon Laws 2022, is amended to read": it restates an earlier Act's section, so what it says is that Act's appropriation, not an appropriation by this bill. Its recipient, amounts and biennium are counted for no recipient of this bill.
 
 **Stated appropriation**
 
@@ -289,6 +368,8 @@ Recipient named in this section: **Department of Education**.
 
 ## Section 65 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -296,6 +377,8 @@ Recipient named in this section: **Department of Education**.
 | (1) | chapter 668, Oregon Laws 2021, for the biennium ending June 30, 2023, for health systems, health policy and analytics, and public health, is decreased by | $284,499,318 | health, is decreased by $284,499,318, for a rebalance. |
 
 ## Section 66 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -305,6 +388,8 @@ Recipient named in this section: **Department of Education**.
 
 ## Section 67 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -313,13 +398,15 @@ Recipient named in this section: **Department of Education**.
 
 ## Section 72 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|
 | (1) | chapter 668, Oregon Laws 2021, for the biennium ending June 30, 2023, for health systems, health policy and analytics, and public health, is decreased by | $5,000,000 | health, is decreased by $5,000,000, for a rebalance. |
 
-## Section 81 — multiple-totals-no-itemization
+## Section 81 — single-appropriation
 
 Recipient named in this section: **Public Defense Services Commission**.
 
@@ -328,10 +415,30 @@ Recipient named in this section: **Public Defense Services Commission**.
 | Amount | Verbatim source line |
 |---:|---|
 | $757,765 | out of the General Fund, the amount of $757,765, for court mandated expenses, for  response to the decision in Watkins v. Ackley, 370 Or. 604 (2022). |
+
+## Section 81a — single-appropriation
+
+Recipient named in this section: **Public Defense Services Commission**.
+
+**Stated appropriation**
+
+| Amount | Verbatim source line |
+|---:|---|
 | $181,864 | out of the General Fund, the amount  of $181,864, for nonroutine expenses, for response to the decision in Watkins v. Ackley, 370 Or. 604 (2022). |
+
+## Section 81b — single-appropriation
+
+Recipient named in this section: **Public Defense Services Commission**.
+
+**Stated appropriation**
+
+| Amount | Verbatim source line |
+|---:|---|
 | $150,966 | out of the General Fund, the  amount of $150,966, for the Trial Criminal Division, for response to the decision in Watkins v. Ackley, 370 Or. 604 (2022). |
 
 ## Section 82 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -341,6 +448,8 @@ Recipient named in this section: **Public Defense Services Commission**.
 
 ## Section 83 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -348,6 +457,8 @@ Recipient named in this section: **Public Defense Services Commission**.
 | (3) | chapter 468, Oregon Laws 2021, for the biennium ending June 30, 2023, for correctional services, is decreased by | $3,788,557 | the biennium ending June 30, 2023, for correctional services, is decreased by $3,788,557, for a rebalance. |
 
 ## Section 84 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -357,6 +468,8 @@ Recipient named in this section: **Public Defense Services Commission**.
 
 ## Section 85 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -364,6 +477,8 @@ Recipient named in this section: **Public Defense Services Commission**.
 | (2) | chapter 468, Oregon Laws 2021, for the biennium ending June 30, 2023, for central administration and administrative services, is increased by | $9,853,046 | is increased by $9,853,046, for a rebalance. |
 
 ## Section 90 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -373,6 +488,8 @@ Recipient named in this section: **Public Defense Services Commission**.
 
 ## Section 91 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -380,6 +497,8 @@ Recipient named in this section: **Public Defense Services Commission**.
 | (3) | chapter 662, Oregon Laws 2021, collected or received by the Oregon Military Department, for emergency management, is decreased by | $6,295,972 | emergency management, is decreased by $6,295,972, for the establishment of the Oregon  De- partment of Emergency Management. |
 
 ## Section 93 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -389,7 +508,7 @@ Recipient named in this section: **Public Defense Services Commission**.
 
 ## Section 101 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -407,13 +526,15 @@ Recipient named in this section: **Oregon Business Development Department**.
 
 ## Section 104 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
 | $5,000,000 | health, is decreased by $5,000,000, for a rebalance. ⚠ this amount appears more than once in the bill |
 
 ## Section 107 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -443,6 +564,8 @@ Recipient named in this section: **Public Defense Services Commission**.
 
 ## Section 111 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -450,6 +573,8 @@ Recipient named in this section: **Public Defense Services Commission**.
 | (1) | chapter 444, Oregon Laws 2021, for the biennium ending June 30, 2023, for the Executive Division, is decreased by | $50,000 | by $50,000, for a rebalance. |
 
 ## Section 112 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -459,6 +584,8 @@ Recipient named in this section: **Public Defense Services Commission**.
 
 ## Section 113 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -466,6 +593,8 @@ Recipient named in this section: **Public Defense Services Commission**.
 | (3) | chapter 444, Oregon Laws 2021, for the biennium ending June 30, 2023, for the Appellate Division, is decreased by | $500,000 | State Department of Fish and Wildlife, for the Habitat Division, is increased by $500,000, for federal grants. |
 
 ## Section 114 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -475,6 +604,8 @@ Recipient named in this section: **Public Defense Services Commission**.
 
 ## Section 115 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -482,6 +613,8 @@ Recipient named in this section: **Public Defense Services Commission**.
 | (5) | chapter 444, Oregon Laws 2021, for the biennium ending June 30, 2023, for nonroutine expenses, is increased by | $865,026 | $865,026, for a rebalance. |
 
 ## Section 116 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -491,6 +624,8 @@ Recipient named in this section: **Public Defense Services Commission**.
 
 ## Section 117 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -498,6 +633,8 @@ Recipient named in this section: **Public Defense Services Commission**.
 | (7) | chapter 444, Oregon Laws 2021, for the biennium ending June 30, 2023, for the Juvenile Division, is increased by | $1,375,000 | $1,375,000, for a rebalance. |
 
 ## Section 118 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -507,7 +644,7 @@ Recipient named in this section: **Public Defense Services Commission**.
 
 ## Section 122 — items-without-stated-total
 
-Recipient named in this section: **Oregon Department of Administrative Services**.
+This section opens "Section 423, chapter 110, Oregon Laws 2022, is amended to read": it restates an earlier Act's section, so what it says is that Act's appropriation, not an appropriation by this bill. Its recipient, amounts and biennium are counted for no recipient of this bill.
 
 **Line items**
 
@@ -520,6 +657,7 @@ Recipient named in this section: **Oregon Department of Administrative Services*
 | 5 | Heart of Oregon Corps Centralized Campus | $2,000,000 | Centralized Campus .......................... $ 2,000,000 (6) Eugene Civic Alliance ⚠ |
 | 6 | Eugene Civic Alliance Civic Park | $6,000,000 | the Office of the State Chief Information Officer - Policy Division,  is increased by $6,000,000, for a rebalance. ⚠ |
 | 7 | Lane County Fairgrounds Multi-Use Facility | $7,500,000 | $7,500,000, for the Oregon Food Bank. ⚠ |
+| 8 | Central Oregon Intergovernmental Council for the CORE3 (Central OR Ready, Responsive, Resilient) program | $9,500,000 | Resilient) program ............................ $ 9,500,000 (9) Columbia Gorge Children’s |
 | 9 | Columbia Gorge Children’s Advocacy Center (DBA SafeSpace) for the Child Abuse Assessment Center | $2,000,000 | Centralized Campus .......................... $ 2,000,000 (6) Eugene Civic Alliance ⚠ |
 | 10 | City of Corvallis for Martin Luther King, Jr. (MLK) Park enhancements | $4,000,000 | enhancements ..................................... $ 4,000,000 (11) Prairie City School District |
 | 11 | Prairie City School District #4 for the Bates Building renovation | $430,000 | renovation ...........................................$ 430,000 (12) Prairie City Senior Citizens |
@@ -537,6 +675,7 @@ Recipient named in this section: **Oregon Department of Administrative Services*
 | 23 | Cultivate Initiatives for the Resource Hub and Navigation Center | $2,950,000 | Center ..................................................$ 2,950,000 (24) City of Salem to support |
 | 24 | City of Salem to support Navigation Center | $1,900,000 | Navigation Center ............................. $ 1,900,000 (25) The Canby Center to support |
 | 25 | The Canby Center to support Thriving Together capital improvements | $1,125,000 | improvements ..................................... $ 1,125,000 (26) City of Monmouth to support |
+| 26 | City of Monmouth to support the skate park replacement and recreation park improvements | $525,000 | improvements ..................................... $ 525,000 (27) Wheeler County to support |
 | 27 | Wheeler County to support the Glover Hall renovation | $405,000 | the Glover Hall renovation ............ $ 405,000 (28) Community Counseling Solutions |
 | 28 | Community Counseling Solutions to support the Northeast Oregon Regional Acute Care Center | $4,590,000 | Center ..................................................$ 4,590,000 (29) Newberg School District to |
 | 29 | Newberg School District to support the Old Renne Park improvement | $750,000 | Legislative Assembly of the State of Oregon, is decreased by $750,000, for a rebalance. ⚠ |
@@ -547,7 +686,7 @@ Recipient named in this section: **Oregon Department of Administrative Services*
 | 34 | Salem Housing Authority to support Yaquina Hall | $1,500,000 | the Enterprise Goods and Services Division, is increased by $1,500,000, for the Publishing  and Distribution program. ⚠ |
 | 35 | Wallowa History Center to support the restoration of the Bear-Sleds Ranger District Compound | $500,000 | State Department of Fish and Wildlife, for the Habitat Division, is increased by $500,000, for federal grants. ⚠ |
 
-Line items sum to **$80,448,714** — which matches NO stated appropriation in this section.
+Line items sum to **$90,473,714** — which matches NO stated appropriation in this section.
 
 ## Curator notes
 

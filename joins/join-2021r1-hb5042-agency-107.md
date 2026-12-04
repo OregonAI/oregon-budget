@@ -55,6 +55,10 @@ bill_recipients:
   - '77'
   stated_amounts: []
   shared_sections: []
+  biennium: ending 2021
+  biennium_fiscal_years:
+  - 2020
+  - 2021
   registry_match:
     matched_on: name
     registry_string: Oregon Department of Administrative Services
@@ -80,13 +84,15 @@ biennium_to_fiscal_year_assumption: Oregon's fiscal year runs 1 July to 30 June 
 
 The registry body this resolved to is **Oregon Department of Administrative Services** (budget agency code `107`, registry slug `department-of-administrative-services`). The registry's name for this body is "Oregon Department of Administrative Services", the bill's wording.
 
-The bill names 3 recipients in all: State Forestry Department (section 75); Oregon Department of Administrative Services (sections 76, 77); Department of Education (sections 87, 89, 91, 92). Each one that resolves to a registry body has its own join document; those that do not are listed in `_meta/unresolved-agencies.md`.
+Read as "there is appropriated to <body>" sentences, the bill's sections name 3 recipients: State Forestry Department (section 75); Oregon Department of Administrative Services (sections 76, 77); Department of Education (sections 87, 89, 91, 92). Each one that resolves to a registry body has its own join document; those that do not are listed in `_meta/unresolved-agencies.md`.
+
+The bill also has 81 sections that raise or lower an earlier appropriation or limitation ("is increased by", "is decreased by"). Those forms are not read, so this document says nothing about them: a body the bill names only that way has no join here, and one it names both ways has the amounts of the appropriation sections only (`_meta/unresolved-agencies.md`, section 5).
 
 In those fiscal years that agency recorded **$2,573,717,275.89** of spending across 5,187 transactions and 2,576 distinct payees.
 
 ## What the bill states for this recipient
 
-Read out of the bill's sections by a parser (`appropriations-2021r1-hb5042`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below.
+Read out of the bill's sections by a parser (`appropriations-2021r1-hb5042`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below. Only sections that appropriate are read: a section that opens "... is amended to read" restates an earlier Act's appropriation, and an expenditure limitation ("the maximum limit for payment of expenses") appropriates nothing; neither is counted here.
 
 - Sections 76, 77 ("Oregon Department of Administrative Services"): the bill states no total amount for this recipient in the sections that name it (it may itemize; see `appropriations-2021r1-hb5042`).
 

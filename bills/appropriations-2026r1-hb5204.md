@@ -36,7 +36,7 @@ enrolled: true
 bill_text_versions_available:
 - Enrolled
 - Introduced
-extraction_status: MISMATCH
+extraction_status: items-without-stated-total
 appropriated_to: Oregon Department of Administrative Services
 fund: General Fund
 biennium: ending 2027
@@ -54,18 +54,26 @@ appropriation_recipients:
   - '29'
   - '33'
   - '34'
-  - '38'
+  - 38a
   stated_amounts:
   - 5600000
   - 576134
   - 5000000
   shared_sections: []
+  biennium: ending 2027
+  biennium_fiscal_years:
+  - 2026
+  - 2027
 - name: Housing and Community Services Department
   sections:
   - '58'
   stated_amounts:
   - 280201
   shared_sections: []
+  biennium: ending 2027
+  biennium_fiscal_years:
+  - 2026
+  - 2027
 - name: Oregon Business Development Department
   sections:
   - '81'
@@ -75,18 +83,30 @@ appropriation_recipients:
   - 5000000
   - 10000000
   shared_sections: []
+  biennium: ending 2027
+  biennium_fiscal_years:
+  - 2026
+  - 2027
 - name: Judicial Department
   sections:
   - '203'
   stated_amounts:
   - 2400000
   shared_sections: []
+  biennium: ending 2027
+  biennium_fiscal_years:
+  - 2026
+  - 2027
 - name: Department of Land Conservation and Development
   sections:
   - '225'
   stated_amounts:
   - 3500000
   shared_sections: []
+  biennium: ending 2027
+  biennium_fiscal_years:
+  - 2026
+  - 2027
 - name: Department of Justice
   sections:
   - '269'
@@ -95,20 +115,136 @@ appropriation_recipients:
   - 6050000
   - 3300000
   shared_sections: []
+  biennium: ending 2027
+  biennium_fiscal_years:
+  - 2026
+  - 2027
 - name: Oregon Public Defense Commission
   sections:
   - '294'
   stated_amounts:
   - 3152704
   shared_sections: []
+  biennium: ending 2027
+  biennium_fiscal_years:
+  - 2026
+  - 2027
 - name: Emergency Board
   sections:
-  - '319'
   - '320'
   stated_amounts:
-  - 100000000
   - 15000000
   shared_sections: []
+  biennium: ending 2027
+  biennium_fiscal_years:
+  - 2026
+  - 2027
+amended_sections:
+- section: '319'
+  amends: Section 4, chapter 628, Oregon Laws 2025, is amended to read
+  names:
+  - Emergency Board
+non_appropriation_sections:
+  '7': adjustment
+  '21': adjustment
+  '22': adjustment
+  '31': adjustment
+  '35': limitation
+  '36': limitation
+  '37': limitation
+  '38': amends
+  '57': limitation
+  '60': limitation
+  '85': adjustment
+  '92': adjustment
+  '94': limitation
+  '95': limitation
+  '103': adjustment
+  '106': adjustment
+  '109': adjustment
+  '110': adjustment
+  '111': adjustment
+  '113': adjustment
+  '115': adjustment
+  '117': adjustment
+  '120': adjustment
+  '124': adjustment
+  '127': adjustment
+  '130': adjustment
+  '134': adjustment
+  '137': adjustment
+  '140': adjustment
+  '143': adjustment
+  '144': adjustment
+  '145': adjustment
+  '146': adjustment
+  '147': adjustment
+  '148': adjustment
+  '149': adjustment
+  '165': adjustment
+  '166': adjustment
+  '167': adjustment
+  '168': adjustment
+  '175': adjustment
+  '178': adjustment
+  '182': adjustment
+  '184': adjustment
+  '186': adjustment
+  '189': adjustment
+  '191': limitation
+  '193': adjustment
+  '194': limitation
+  '195': adjustment
+  '196': adjustment
+  '197': adjustment
+  '198': adjustment
+  '199': adjustment
+  '200': adjustment
+  '202': adjustment
+  '205': adjustment
+  '208': adjustment
+  '210': adjustment
+  '219': limitation
+  '221': limitation
+  '222': limitation
+  '224': adjustment
+  '226': adjustment
+  '227': adjustment
+  '228': adjustment
+  '229': adjustment
+  '230': adjustment
+  '240': adjustment
+  '245': adjustment
+  '248': adjustment
+  '250': adjustment
+  '251': adjustment
+  '254': adjustment
+  '255': adjustment
+  '256': adjustment
+  '257': limitation
+  '258': limitation
+  '261': adjustment
+  '262': adjustment
+  '265': adjustment
+  '266': adjustment
+  '268': adjustment
+  '274': adjustment
+  '275': adjustment
+  '276': adjustment
+  '282': adjustment
+  '283': adjustment
+  '284': adjustment
+  '286': adjustment
+  '289': adjustment
+  '290': adjustment
+  '291': adjustment
+  '295': adjustment
+  '296': adjustment
+  '297': adjustment
+  '299': adjustment
+  '319': amends
+adjustment_sections: 290
+appropriation_adjustment_sections: 110
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -124,15 +260,17 @@ HB 5204 (2026R1): Establishes and modifies certain biennial appropriations made 
 
 Parsed context: first of 8 recipients named: **Oregon Department of Administrative Services**, out of the **General Fund**, for the biennium **ending 2027** (fiscal years 2026–2027).
 
-Extraction status: **MISMATCH**. 1 of 110 section(s) do not reconcile: their sub-items sum to a figure matching no stated total in the same section. The itemization is incomplete or mis-parsed — NOT publishable.
+Extraction status: **items-without-stated-total**. No itemization to reconcile against.
 
-This bill names **8 recipients** in separate sections: **Oregon Department of Administrative Services** (sections 29, 33, 34, 38); **Housing and Community Services Department** (section 58); **Oregon Business Development Department** (sections 81, 86, 90); **Judicial Department** (section 203); **Department of Land Conservation and Development** (section 225); **Department of Justice** (sections 269, 270); **Oregon Public Defense Commission** (section 294); **Emergency Board** (sections 319, 320). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
+This bill names **8 recipients** in separate sections: **Oregon Department of Administrative Services** (sections 29, 33, 34, 38a, biennium ending 2027); **Housing and Community Services Department** (section 58, biennium ending 2027); **Oregon Business Development Department** (sections 81, 86, 90, biennium ending 2027); **Judicial Department** (section 203, biennium ending 2027); **Department of Land Conservation and Development** (section 225, biennium ending 2027); **Department of Justice** (sections 269, 270, biennium ending 2027); **Oregon Public Defense Commission** (section 294, biennium ending 2027); **Emergency Board** (section 320, biennium ending 2027). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
-This bill appropriates in **110 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
+This bill appropriates in **112 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 
 The full text of this bill lives in the `oregon-legislature` corpus as `measure-2026r1-hb5204` and is referenced, not copied.
 
 ## Section 7 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -142,6 +280,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 21 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -149,6 +289,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | (2) | chapter 610, Oregon Laws 2025, for the biennium ending June 30, 2027, for the Elections Division, is increased by | $2,000,000 | biennium ending June 30, 2027, for the Elections Division, is increased by $2,000,000,  for the Oregon Centralized Voter Registration system. |
 
 ## Section 22 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -167,6 +309,8 @@ Recipient named in this section: **Oregon Department of Administrative Services*
 | $5,600,000 | 30, 2027, out of the General Fund, the amount of $5,600,000, for deposit in the Universal Representation Fund established under ORS 9.865. ⚠ this amount appears more than once in the bill |
 
 ## Section 31 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -204,7 +348,7 @@ Line items sum to **$4,113,000** — which matches NO stated appropriation in th
 
 ## Section 35 — subsections-not-itemized
 
-**Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
+**Amounts in this section are expenditure limitations, not appropriations** — the section sets them as "maximum limits for payment of expenses". They are counted in no recipient's total and must never be summed with an appropriation or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|
@@ -221,7 +365,7 @@ Line items sum to **$4,113,000** — which matches NO stated appropriation in th
 
 ## Section 36 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -229,21 +373,15 @@ Line items sum to **$4,113,000** — which matches NO stated appropriation in th
 
 ## Section 37 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
 | $1,400,000 | (1) $1,400,000 to Our Home  Inclusive Community Collaborative for the Cathedral Park Cohousing project. ⚠ this amount appears more than once in the bill |
 
-## Section 38 — MISMATCH
+## Section 38 — items-without-stated-total
 
-Recipient named in this section: **Oregon Department of Administrative Services**.
-
-**Stated appropriation**
-
-| Amount | Verbatim source line |
-|---:|---|
-| $5,000,000 | 30, 2027, out of the General Fund, the amount of $5,000,000, for distribution of  $1,000,000 each to Crook County, Harney County, Josephine County, Tillamook County and Union  County to ⚠ this amount appears more than once in the bill |
+This section opens "Section 110, chapter 628, Oregon Laws 2025, is amended to read": it restates an earlier Act's section, so what it says is that Act's appropriation, not an appropriation by this bill. Its recipient, amounts and biennium are counted for no recipient of this bill.
 
 **Line items**
 
@@ -276,9 +414,19 @@ Line items sum to **$143,596,154** — which matches NO stated appropriation in 
 |---|---|---:|---|
 | (1) | City of Beaverton for the Meadowlark Senior Housing Project: | $3,041,482 | (1) City of Beaverton for the Meadowlark Senior Housing Project: $3,041,482. |
 
-## Section 57 — single-appropriation
+## Section 38a — single-appropriation
+
+Recipient named in this section: **Oregon Department of Administrative Services**.
 
 **Stated appropriation**
+
+| Amount | Verbatim source line |
+|---:|---|
+| $5,000,000 | 30, 2027, out of the General Fund, the amount of $5,000,000, for distribution of  $1,000,000 each to Crook County, Harney County, Josephine County, Tillamook County and Union  County to ⚠ this amount appears more than once in the bill |
+
+## Section 57 — single-appropriation
+
+**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -296,7 +444,7 @@ Recipient named in this section: **Housing and Community Services Department**.
 
 ## Section 60 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -313,6 +461,8 @@ Recipient named in this section: **Oregon Business Development Department**.
 | $5,000,000 | 30, 2027, out of the General Fund, the amount of $5,000,000, for distribution of  $1,000,000 each to Crook County, Harney County, Josephine County, Tillamook County and Union  County to ⚠ this amount appears more than once in the bill |
 
 ## Section 85 — items-without-stated-total
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Line items**
 
@@ -369,6 +519,8 @@ Recipient named in this section: **Oregon Business Development Department**.
 
 ## Section 92 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -377,7 +529,7 @@ Recipient named in this section: **Oregon Business Development Department**.
 
 ## Section 94 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -385,13 +537,15 @@ Recipient named in this section: **Oregon Business Development Department**.
 
 ## Section 95 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
 | $240,000 | $240,000 is established for the biennium ending June 30,  2027, as the maximum limit for payment of  expenses from fees, moneys or other revenues, including Miscellaneous Receipts, |
 
 ## Section 103 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -401,6 +555,8 @@ Recipient named in this section: **Oregon Business Development Department**.
 
 ## Section 106 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -408,6 +564,8 @@ Recipient named in this section: **Oregon Business Development Department**.
 | (3) | chapter 608, Oregon Laws 2025, for the biennium ending June 30, 2027, for youth development programs, is increased by | $1,900,000 | housing programs, is increased by $1,900,000, for affordable housing development. |
 
 ## Section 109 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -417,6 +575,8 @@ Recipient named in this section: **Oregon Business Development Department**.
 
 ## Section 110 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -424,6 +584,8 @@ Recipient named in this section: **Oregon Business Development Department**.
 | (1) | chapter 548, Oregon Laws 2025, for the biennium ending June 30, 2027, for Higher Education Coordinating Commission programs and operations, is increased by | $2,500,000 | Commission programs and operations, is increased  by $2,500,000, for proposals to increase the resilience and sustainability of Oregon’s post-secondary system. |
 
 ## Section 111 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -433,6 +595,8 @@ Recipient named in this section: **Oregon Business Development Department**.
 
 ## Section 113 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -440,6 +604,8 @@ Recipient named in this section: **Oregon Business Development Department**.
 | (6) | chapter 549, Oregon Laws 2025, for the biennium ending June 30, 2027, for aging and people with disabilities programs, is increased by | $38,310,820 | is increased by $38,310,820, for nonstate employee compensation changes. |
 
 ## Section 115 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -449,13 +615,17 @@ Recipient named in this section: **Oregon Business Development Department**.
 
 ## Section 117 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|
-| (1) | chapter 549, Oregon Laws Enrolled House Bill 5204 (HB 5204-A) Page 16 2025, for the biennium ending June 30, 2027, for central services, is increased by | $8,457,721 | 2025, for the biennium ending June 30, 2027, for central  services, is increased by $8,457,721, for a budget rebalance. |
+| (1) | chapter 549, Oregon Laws 2025, for the biennium ending June 30, 2027, for central services, is increased by | $8,457,721 | 2025, for the biennium ending June 30, 2027, for central  services, is increased by $8,457,721, for a budget rebalance. |
 
 ## Section 120 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -465,6 +635,8 @@ Recipient named in this section: **Oregon Business Development Department**.
 
 ## Section 124 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -472,6 +644,8 @@ Recipient named in this section: **Oregon Business Development Department**.
 | (3) | chapter 549, Oregon Laws 2025, for the biennium ending June 30, 2027, for self-sufficiency programs, is decreased by | $2,421,862 | $2,421,862, for a budget rebalance. |
 
 ## Section 127 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -481,6 +655,8 @@ Recipient named in this section: **Oregon Business Development Department**.
 
 ## Section 130 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -488,6 +664,8 @@ Recipient named in this section: **Oregon Business Development Department**.
 | (6) | chapter 549, Oregon Laws 2025, for the biennium ending June 30, 2027, for aging and people with disabilities programs, is increased by | $18,141,440 | is increased by $18,141,440, for a budget rebalance. |
 
 ## Section 134 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -497,6 +675,8 @@ Recipient named in this section: **Oregon Business Development Department**.
 
 ## Section 137 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -504,6 +684,8 @@ Recipient named in this section: **Oregon Business Development Department**.
 | (5) | chapter 549, Oregon Laws 2025, for the biennium ending June 30, 2027, for child welfare programs, is increased by | $25,209,561 | $25,209,561, for a budget rebalance. |
 
 ## Section 140 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -513,6 +695,8 @@ Recipient named in this section: **Oregon Business Development Department**.
 
 ## Section 143 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -520,6 +704,8 @@ Recipient named in this section: **Oregon Business Development Department**.
 | (1) | chapter 587, Oregon Laws 2025, for the biennium ending June 30, 2027, for Medicaid, is decreased by | $130,201,623 | for the biennium ending June 30, 2027, for Medicaid, is  decreased by $130,201,623, for a budget rebalance. |
 
 ## Section 144 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -529,6 +715,8 @@ Recipient named in this section: **Oregon Business Development Department**.
 
 ## Section 145 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -536,6 +724,8 @@ Recipient named in this section: **Oregon Business Development Department**.
 | (3) | chapter 587, Oregon Laws 2025, for the biennium ending June 30, 2027, for health policy and analytics, is decreased by | $652,498 | $652,498, for a budget rebalance. |
 
 ## Section 146 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -545,6 +735,8 @@ Recipient named in this section: **Oregon Business Development Department**.
 
 ## Section 147 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -552,6 +744,8 @@ Recipient named in this section: **Oregon Business Development Department**.
 | (5) | chapter 587, Oregon Laws 2025, for the biennium ending June 30, 2027, for Oregon State Hospital, is decreased by | $1,143,853 | for the biennium ending June 30,  2027, for Oregon State Hospital, is decreased by $1,143,853, for a budget rebalance. |
 
 ## Section 148 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -561,6 +755,8 @@ Recipient named in this section: **Oregon Business Development Department**.
 
 ## Section 149 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -568,6 +764,8 @@ Recipient named in this section: **Oregon Business Development Department**.
 | (7) | chapter 587, Oregon Laws 2025, for the biennium ending June 30, 2027, for state assessments and enterprise-wide costs, is increased by | $1,458,137 | increased by $1,458,137, for a budget rebalance. |
 
 ## Section 165 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -577,6 +775,8 @@ Recipient named in this section: **Oregon Business Development Department**.
 
 ## Section 166 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -584,6 +784,8 @@ Recipient named in this section: **Oregon Business Development Department**.
 | (3) | chapter 587, Oregon Laws 2025, for the biennium ending June 30, 2027, for health policy and analytics, is increased by | $90,880 | for the biennium ending June 30, 2027, for health  policy and analytics, is increased by $90,880, for budgetary  adjustments related to the 2025 Budget Reconciliation Act (United States |
 
 ## Section 167 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -593,6 +795,8 @@ Recipient named in this section: **Oregon Business Development Department**.
 
 ## Section 168 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -600,6 +804,8 @@ Recipient named in this section: **Oregon Business Development Department**.
 | (7) | chapter 587, Oregon Laws 2025, for the biennium ending June 30, 2027, for state assessments and enterprise-wide costs, is increased by | $799,907 | increased by  $799,907, for budgetary adjustments related to the 2025 Budget Reconciliation Act (United States Public Law 119-21). |
 
 ## Section 175 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -609,6 +815,8 @@ Recipient named in this section: **Oregon Business Development Department**.
 
 ## Section 178 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -616,6 +824,8 @@ Recipient named in this section: **Oregon Business Development Department**.
 | (2) | chapter 549, Oregon Laws 2025, for the biennium ending June 30, 2027, for state assessments and enterprise-wide costs, is increased by | $10,707,792 | is increased by $10,707,792, for budgetary adjustments related  to the 2025 Budget Reconcil- iation Act (United States Public Law 119-21). |
 
 ## Section 182 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -625,6 +835,8 @@ Recipient named in this section: **Oregon Business Development Department**.
 
 ## Section 184 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -633,21 +845,35 @@ Recipient named in this section: **Oregon Business Development Department**.
 
 ## Section 186 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|
 | (8) | chapter 549, Oregon Laws 2025, for the biennium ending June 30, 2027, for Oregon Eligibility Partnership, is increased by | $82,638,933 | by $82,638,933, for budgetary adjustments related to  the 2025 Budget Reconciliation Act (United States Public Law 119-21). |
 
+## Section 189 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
+**Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
+
+| Subsection | Text (parsed) | Amount | Verbatim source line |
+|---|---|---:|---|
+| (3) | chapter 549, Oregon Laws 2025, for the biennium ending June 30, 2027, for self-sufficiency programs, is increased by | $3,481,309 | $3,481,309, for a budget realignment. |
+
 ## Section 191 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
 | $345,225,261 | $345,225,261 is established for the biennium ending June 30,  2027, as the maximum limit for payment of expenses from federal funds, excluding federal funds described in  section 2, |
 
 ## Section 193 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -657,13 +883,15 @@ Recipient named in this section: **Oregon Business Development Department**.
 
 ## Section 194 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
 | $70,000 | $70,000 is established for the biennium ending June 30, 2027, as the maximum limit for pay- ment of expenses from fees, moneys, or other revenues, including Miscellaneous  Receipts, |
 
 ## Section 195 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -673,6 +901,8 @@ Recipient named in this section: **Oregon Business Development Department**.
 
 ## Section 196 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -680,6 +910,8 @@ Recipient named in this section: **Oregon Business Development Department**.
 | (3) | chapter 522, Oregon Laws 2025, for the biennium ending June 30, 2027, for mandated payments, is decreased by | $807,181 | the biennium ending June 30, 2027, for mandated  payments, is decreased by $807,181, for a budget realignment. |
 
 ## Section 197 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -689,6 +921,8 @@ Recipient named in this section: **Oregon Business Development Department**.
 
 ## Section 198 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -696,6 +930,8 @@ Recipient named in this section: **Oregon Business Development Department**.
 | (5) | chapter 522, Oregon Laws 2025, for the biennium ending June 30, 2027, for debt service, is decreased by | $18,210 | the biennium ending June 30, 2027, for debt service, is decreased by $18,210, for a budget re- alignment. |
 
 ## Section 199 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -705,6 +941,8 @@ Recipient named in this section: **Oregon Business Development Department**.
 
 ## Section 200 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -712,6 +950,8 @@ Recipient named in this section: **Oregon Business Development Department**.
 | (2) | chapter 522, Oregon Laws 2025, for the biennium ending June 30, 2027, for operations, is increased by | $3,277,526 | the biennium ending June 30, 2027, for  operations, is increased by $3,277,526, for a budget realignment. |
 
 ## Section 202 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -731,6 +971,8 @@ Recipient named in this section: **Judicial Department**.
 
 ## Section 205 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -738,6 +980,8 @@ Recipient named in this section: **Judicial Department**.
 | (4) | chapter 426, Oregon Laws 2025, for the biennium ending June 30, 2027, for agency management, is increased by | $1,121,515 | $1,121,515, for cyberattack response and recovery. |
 
 ## Section 208 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -747,6 +991,8 @@ Recipient named in this section: **Judicial Department**.
 
 ## Section 210 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -755,7 +1001,7 @@ Recipient named in this section: **Judicial Department**.
 
 ## Section 219 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -763,7 +1009,7 @@ Recipient named in this section: **Judicial Department**.
 
 ## Section 221 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -771,13 +1017,15 @@ Recipient named in this section: **Judicial Department**.
 
 ## Section 222 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
 | $1,564,960 | $1,564,960 is established for the  biennium ending June 30, 2027, as the maximum limit for payment of expenses from fees, moneys or other revenues, including Miscellaneous Receipts |
 
 ## Section 224 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -797,6 +1045,8 @@ Recipient named in this section: **Department of Land Conservation and Developme
 
 ## Section 226 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -804,6 +1054,8 @@ Recipient named in this section: **Department of Land Conservation and Developme
 | (1) | chapter 611, Oregon Laws 2025, for the biennium ending June 30, 2027, for administrative services, is increased by | $391,747 | $391,747, for a budget realignment. |
 
 ## Section 227 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -813,6 +1065,8 @@ Recipient named in this section: **Department of Land Conservation and Developme
 
 ## Section 228 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -820,6 +1074,8 @@ Recipient named in this section: **Department of Land Conservation and Developme
 | (3) | chapter 611, Oregon Laws 2025, for the biennium ending June 30, 2027, for water rights and adjudications, is increased by | $472,502 | by $472,502, for a budget realignment. |
 
 ## Section 229 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -829,6 +1085,8 @@ Recipient named in this section: **Department of Land Conservation and Developme
 
 ## Section 230 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -836,6 +1094,8 @@ Recipient named in this section: **Department of Land Conservation and Developme
 | (5) | chapter 611, Oregon Laws 2025, for the biennium ending June 30, 2027, for the director’s office, is decreased by | $138,360 | 2025, for the biennium ending June 30, 2027, for the director’s office,  is decreased by $138,360, for a budget realignment. |
 
 ## Section 240 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -845,6 +1105,8 @@ Recipient named in this section: **Department of Land Conservation and Developme
 
 ## Section 245 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -852,6 +1114,8 @@ Recipient named in this section: **Department of Land Conservation and Developme
 | (2) | chapter 521, Oregon Laws 2025, for the biennium ending June 30, 2027, for mined land reclamation, is increased by | $700,000 | mation, is increased by $700,000, for ePermitting. |
 
 ## Section 248 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -861,6 +1125,8 @@ Recipient named in this section: **Department of Land Conservation and Developme
 
 ## Section 250 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -868,6 +1134,8 @@ Recipient named in this section: **Department of Land Conservation and Developme
 | (3) | chapter 419, Oregon Laws 2025, for the biennium ending June 30, 2027, for natural resources, is increased by | $1,800,000 | $1,800,000, for Japanese beetle eradication. |
 
 ## Section 251 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -877,6 +1145,8 @@ Recipient named in this section: **Department of Land Conservation and Developme
 
 ## Section 254 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -884,6 +1154,8 @@ Recipient named in this section: **Department of Land Conservation and Developme
 | (1) | chapter 583, Oregon Laws 2025, for the biennium ending June 30, 2027, for operations and health services, is increased by | $21,522,020 | $21,522,020, for medications for opioid use disorder. |
 
 ## Section 255 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -893,6 +1165,8 @@ Recipient named in this section: **Department of Land Conservation and Developme
 
 ## Section 256 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -901,7 +1175,7 @@ Recipient named in this section: **Department of Land Conservation and Developme
 
 ## Section 257 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -909,13 +1183,15 @@ Recipient named in this section: **Department of Land Conservation and Developme
 
 ## Section 258 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
 | $37,302 | $37,302 is established for the biennium ending June 30, 2027, as the maximum limit for pay- ment of expenses by the Department of Justice from American Rescue  Plan Act Coronavirus |
 
 ## Section 261 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -925,13 +1201,17 @@ Recipient named in this section: **Department of Land Conservation and Developme
 
 ## Section 262 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|
-| (3) | chapter 554, Oregon Enrolled House Bill 5204 (HB 5204-A) Page 33 Laws 2025, for the biennium ending June 30, 2027, for emergency response, is increased by | $7,000,000 | $7,000,000, for the 2026 fire season. |
+| (3) | chapter 554, Oregon Laws 2025, for the biennium ending June 30, 2027, for emergency response, is increased by | $7,000,000 | $7,000,000, for the 2026 fire season. |
 
 ## Section 265 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -941,6 +1221,8 @@ Recipient named in this section: **Department of Land Conservation and Developme
 
 ## Section 266 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -948,6 +1230,8 @@ Recipient named in this section: **Department of Land Conservation and Developme
 | (1) | chapter 583, Oregon Laws 2025, for the biennium ending June 30, 2027, for operations and health services, is decreased by | $1,033,627 | $1,033,627, for transfer to the  Department of Corrections for provision of public safety ser- vices. |
 
 ## Section 268 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -977,6 +1261,8 @@ Recipient named in this section: **Department of Justice**.
 
 ## Section 274 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -984,6 +1270,8 @@ Recipient named in this section: **Department of Justice**.
 | (1) | chapter 459, Oregon Laws 2025, for the biennium ending June 30, 2027, for facility programs, is decreased by | $15,909 | for the biennium ending June 30, 2027, for  facility programs, is decreased by $15,909, for a budget rebalance. |
 
 ## Section 275 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -993,6 +1281,8 @@ Recipient named in this section: **Department of Justice**.
 
 ## Section 276 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -1000,6 +1290,8 @@ Recipient named in this section: **Department of Justice**.
 | (3) | chapter 459, Oregon Laws 2025, for the biennium ending June 30, 2027, for program support, is increased by | $40,031 | for the biennium ending June 30, 2027, for program support, is increased by $40,031,  for a budget rebalance. |
 
 ## Section 282 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -1009,6 +1301,8 @@ Recipient named in this section: **Department of Justice**.
 
 ## Section 283 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -1016,6 +1310,8 @@ Recipient named in this section: **Department of Justice**.
 | (3) | chapter 459, Oregon Laws 2025, for the biennium ending June 30, 2027, for program support, is increased by | $335,138 | for the biennium ending June 30, 2027, for program  support, is increased by $335,138, for in- formation technology project management. |
 
 ## Section 284 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -1025,6 +1321,8 @@ Recipient named in this section: **Department of Justice**.
 
 ## Section 286 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -1032,6 +1330,8 @@ Recipient named in this section: **Department of Justice**.
 | (3) | chapter 554, Oregon Laws 2025, for the biennium ending June 30, 2027, for emergency response, is increased by | $6,000,000 | $6,000,000, for wildfire season staffing grants. |
 
 ## Section 289 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -1041,6 +1341,8 @@ Recipient named in this section: **Department of Justice**.
 
 ## Section 290 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -1048,6 +1350,8 @@ Recipient named in this section: **Department of Justice**.
 | (1) | chapter 588, Oregon Laws 2025, for the biennium ending June 30, 2027, for the Executive Division, is increased by | $323,866 | by $323,866, for a budget realignment. |
 
 ## Section 291 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -1067,6 +1371,8 @@ Recipient named in this section: **Oregon Public Defense Commission**.
 
 ## Section 295 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -1074,6 +1380,8 @@ Recipient named in this section: **Oregon Public Defense Commission**.
 | (4) | chapter 588, Oregon Laws 2025, for the biennium ending June 30, 2027, for the Adult Trial Division, is decreased by | $1,899,995 | by $1,899,995, for a budget realignment. |
 
 ## Section 296 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -1083,6 +1391,8 @@ Recipient named in this section: **Oregon Public Defense Commission**.
 
 ## Section 297 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -1090,6 +1400,8 @@ Recipient named in this section: **Oregon Public Defense Commission**.
 | (10) | (a), chapter 588, Oregon Laws 2025, for the biennium ending June 30, 2027, for the Administrative Services Division - administrative services, is increased by | $391,820 | Division - administrative services, is increased by $391,820, for a budget realignment. |
 
 ## Section 299 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -1099,7 +1411,7 @@ Recipient named in this section: **Oregon Public Defense Commission**.
 
 ## Section 319 — single-appropriation
 
-Recipient named in this section: **Emergency Board**.
+This section opens "Section 4, chapter 628, Oregon Laws 2025, is amended to read": it restates an earlier Act's section, so what it says is that Act's appropriation, not an appropriation by this bill. Its recipient, amounts and biennium are counted for no recipient of this bill.
 
 **Stated appropriation**
 

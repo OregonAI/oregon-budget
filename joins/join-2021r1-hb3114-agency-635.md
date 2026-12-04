@@ -54,6 +54,10 @@ bill_recipients:
   - '2'
   stated_amounts: []
   shared_sections: []
+  biennium: beginning 2021
+  biennium_fiscal_years:
+  - 2022
+  - 2023
   registry_match:
     matched_on: name
     registry_string: State Department of Fish and Wildlife
@@ -79,13 +83,13 @@ biennium_to_fiscal_year_assumption: Oregon's fiscal year runs 1 July to 30 June 
 
 The registry body this resolved to is **State Department of Fish and Wildlife** (budget agency code `635`, registry slug `department-of-fish-and-wildlife`). The registry's name for this body is "State Department of Fish and Wildlife", the bill's wording.
 
-The bill names 3 recipients in all: Department of State Lands (section 1); State Department of Fish and Wildlife (section 2); Higher Education Coordinating Commission (section 3). Each one that resolves to a registry body has its own join document; those that do not are listed in `_meta/unresolved-agencies.md`.
+Read as "there is appropriated to <body>" sentences, the bill's sections name 3 recipients: Department of State Lands (section 1); State Department of Fish and Wildlife (section 2); Higher Education Coordinating Commission (section 3). Each one that resolves to a registry body has its own join document; those that do not are listed in `_meta/unresolved-agencies.md`.
 
 In those fiscal years that agency recorded **$176,427,462.05** of spending across 7,243 transactions and 2,846 distinct payees.
 
 ## What the bill states for this recipient
 
-Read out of the bill's sections by a parser (`appropriations-2021r1-hb3114`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below.
+Read out of the bill's sections by a parser (`appropriations-2021r1-hb3114`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below. Only sections that appropriate are read: a section that opens "... is amended to read" restates an earlier Act's appropriation, and an expenditure limitation ("the maximum limit for payment of expenses") appropriates nothing; neither is counted here.
 
 - Section 2 ("State Department of Fish and Wildlife"): the bill states no total amount for this recipient in the sections that name it (it may itemize; see `appropriations-2021r1-hb3114`).
 

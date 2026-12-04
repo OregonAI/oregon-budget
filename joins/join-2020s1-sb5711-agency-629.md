@@ -55,6 +55,10 @@ bill_recipients:
   stated_amounts:
   - 844545
   shared_sections: []
+  biennium: ending 2021
+  biennium_fiscal_years:
+  - 2020
+  - 2021
   registry_match:
     matched_on: name
     registry_string: State Forestry Department
@@ -80,13 +84,15 @@ biennium_to_fiscal_year_assumption: Oregon's fiscal year runs 1 July to 30 June 
 
 The registry body this resolved to is **State Forestry Department** (budget agency code `629`, registry slug `department-of-forestry`). The registry's name for this body is "State Forestry Department", the bill's wording.
 
-The bill names 2 recipients in all: Office of the Governor (section 2); State Forestry Department (section 3). Each one that resolves to a registry body has its own join document; those that do not are listed in `_meta/unresolved-agencies.md`.
+Read as "there is appropriated to <body>" sentences, the bill's sections name 2 recipients: Office of the Governor (section 2); State Forestry Department (section 3). Each one that resolves to a registry body has its own join document; those that do not are listed in `_meta/unresolved-agencies.md`.
+
+The bill also has 5 sections that raise or lower an earlier appropriation or limitation ("is increased by", "is decreased by"). Those forms are not read, so this document says nothing about them: a body the bill names only that way has no join here, and one it names both ways has the amounts of the appropriation sections only (`_meta/unresolved-agencies.md`, section 5).
 
 In those fiscal years that agency recorded **$253,597,284.22** of spending across 6,205 transactions and 3,002 distinct payees.
 
 ## What the bill states for this recipient
 
-Read out of the bill's sections by a parser (`appropriations-2020s1-sb5711`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below.
+Read out of the bill's sections by a parser (`appropriations-2020s1-sb5711`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below. Only sections that appropriate are read: a section that opens "... is amended to read" restates an earlier Act's appropriation, and an expenditure limitation ("the maximum limit for payment of expenses") appropriates nothing; neither is counted here.
 
 - Section 3 ("State Forestry Department"): the bill states $844,545 for this recipient alone.
 

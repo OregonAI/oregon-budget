@@ -52,6 +52,10 @@ bill_recipients:
   stated_amounts:
   - 11090554
   shared_sections: []
+  biennium: beginning 2025
+  biennium_fiscal_years:
+  - 2026
+  - 2027
   registry_match:
     matched_on: oar_name
     registry_string: Higher Education Coordinating Commission
@@ -90,7 +94,7 @@ In FY2026 that agency recorded **$2,160,208,276.58** of spending across 906 tran
 
 ## What the bill states for this recipient
 
-Read out of the bill's sections by a parser (`appropriations-2025r1-sb5525`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below.
+Read out of the bill's sections by a parser (`appropriations-2025r1-sb5525`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below. Only sections that appropriate are read: a section that opens "... is amended to read" restates an earlier Act's appropriation, and an expenditure limitation ("the maximum limit for payment of expenses") appropriates nothing; neither is counted here.
 
 - Sections 1, 7 ("Higher Education Coordinating Commission"): the bill states $11,090,554 for this recipient alone.
 

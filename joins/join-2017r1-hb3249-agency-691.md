@@ -47,16 +47,19 @@ bill_recipient_count: 1
 bill_recipients:
 - name: Oregon Watershed Enhancement Board
   sections:
-  - '2'
   - '16'
   stated_amounts:
   - 190000
   shared_sections: []
+  biennium: beginning 2017
+  biennium_fiscal_years:
+  - 2018
+  - 2019
   registry_match:
     matched_on: oar_name
     registry_string: Oregon Watershed Enhancement Board
     exact: true
-biennium: ending 2019
+biennium: beginning 2017
 fiscal_years:
 - 2019
 biennium_coverage: partial
@@ -80,7 +83,7 @@ biennium_to_fiscal_year_assumption: Oregon's fiscal year runs 1 July to 30 June 
 
 ## At a glance
 
-2017 Regular Session House Bill 3249 appropriates to **Oregon Watershed Enhancement Board**, the recipient as the bill words it, for the **biennium ending 2019**, which on the stated fiscal-year convention covers **FY2018–FY2019**.
+2017 Regular Session House Bill 3249 appropriates to **Oregon Watershed Enhancement Board**, the recipient as the bill words it, for the **biennium beginning 2017**, which on the stated fiscal-year convention covers **FY2018–FY2019**.
 
 The registry body this resolved to is **Oregon Watershed Enhancement Board** (budget agency code `691`, registry slug `oregon-watershed-enhancement-board`). The bill's wording is the registry's OAR name for this body.
 
@@ -90,9 +93,10 @@ In FY2019 that agency recorded **$42,966,528.19** of spending across 463 transac
 
 ## What the bill states for this recipient
 
-Read out of the bill's sections by a parser (`appropriations-2017r1-hb3249`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below.
+Read out of the bill's sections by a parser (`appropriations-2017r1-hb3249`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below. Only sections that appropriate are read: a section that opens "... is amended to read" restates an earlier Act's appropriation, and an expenditure limitation ("the maximum limit for payment of expenses") appropriates nothing; neither is counted here.
 
-- Sections 2, 16 ("Oregon Watershed Enhancement Board"): the bill states $190,000 for this recipient alone.
+- Section 16 ("Oregon Watershed Enhancement Board"): the bill states $190,000 for this recipient alone.
+- Section 2 names this recipient but state no biennium, so no amount from it is printed here.
 
 ## What this join does and does not say
 

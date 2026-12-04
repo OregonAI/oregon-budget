@@ -54,6 +54,10 @@ bill_recipients:
   - '1'
   stated_amounts: []
   shared_sections: []
+  biennium: beginning 2023
+  biennium_fiscal_years:
+  - 2024
+  - 2025
   registry_match:
     matched_on: name
     registry_string: State Forestry Department
@@ -79,13 +83,13 @@ biennium_to_fiscal_year_assumption: Oregon's fiscal year runs 1 July to 30 June 
 
 The registry body this resolved to is **State Forestry Department** (budget agency code `629`, registry slug `department-of-forestry`). The registry's name for this body is "State Forestry Department", the bill's wording.
 
-The bill names 2 recipients in all: State Forestry Department (section 1); Emergency Board (section 5). Each one that resolves to a registry body has its own join document; those that do not are listed in `_meta/unresolved-agencies.md`.
+Read as "there is appropriated to <body>" sentences, the bill's sections name 2 recipients: State Forestry Department (section 1); Emergency Board (section 5). Each one that resolves to a registry body has its own join document; those that do not are listed in `_meta/unresolved-agencies.md`.
 
 In those fiscal years that agency recorded **$590,866,608.54** of spending across 8,644 transactions and 3,420 distinct payees.
 
 ## What the bill states for this recipient
 
-Read out of the bill's sections by a parser (`appropriations-2023r1-hb5020`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below.
+Read out of the bill's sections by a parser (`appropriations-2023r1-hb5020`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below. Only sections that appropriate are read: a section that opens "... is amended to read" restates an earlier Act's appropriation, and an expenditure limitation ("the maximum limit for payment of expenses") appropriates nothing; neither is counted here.
 
 - Section 1 ("State Forestry Department"): the bill states no total amount for this recipient in the sections that name it (it may itemize; see `appropriations-2023r1-hb5020`).
 

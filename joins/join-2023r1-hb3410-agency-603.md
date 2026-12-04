@@ -55,6 +55,10 @@ bill_recipients:
   stated_amounts:
   - 9000000
   shared_sections: []
+  biennium: beginning 2023
+  biennium_fiscal_years:
+  - 2024
+  - 2025
   registry_match:
     matched_on: name
     registry_string: State Department of Agriculture
@@ -80,13 +84,13 @@ biennium_to_fiscal_year_assumption: Oregon's fiscal year runs 1 July to 30 June 
 
 The registry body this resolved to is **State Department of Agriculture** (budget agency code `603`, registry slug `department-of-agriculture`). The registry's name for this body is "State Department of Agriculture", the bill's wording.
 
-The bill names 3 recipients in all: Higher Education Coordinating Commission (sections 1, 18); Oregon Department of Administrative Services (sections 8, 12); State Department of Agriculture (section 14). Each one that resolves to a registry body has its own join document; those that do not are listed in `_meta/unresolved-agencies.md`.
+Read as "there is appropriated to <body>" sentences, the bill's sections name 3 recipients: Higher Education Coordinating Commission (sections 1, 18); Oregon Department of Administrative Services (sections 8, 12); State Department of Agriculture (section 14). Each one that resolves to a registry body has its own join document; those that do not are listed in `_meta/unresolved-agencies.md`.
 
 In those fiscal years that agency recorded **$63,590,406.88** of spending across 3,205 transactions and 1,124 distinct payees.
 
 ## What the bill states for this recipient
 
-Read out of the bill's sections by a parser (`appropriations-2023r1-hb3410`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below.
+Read out of the bill's sections by a parser (`appropriations-2023r1-hb3410`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below. Only sections that appropriate are read: a section that opens "... is amended to read" restates an earlier Act's appropriation, and an expenditure limitation ("the maximum limit for payment of expenses") appropriates nothing; neither is counted here.
 
 - Section 14 ("State Department of Agriculture"): the bill states $9,000,000 for this recipient alone.
 

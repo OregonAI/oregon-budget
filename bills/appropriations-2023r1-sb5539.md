@@ -36,7 +36,7 @@ enrolled: true
 bill_text_versions_available:
 - Enrolled
 - Introduced
-extraction_status: multiple-totals-no-itemization
+extraction_status: single-appropriation
 appropriated_to: Oregon Watershed Enhancement Board
 fund: General Fund
 biennium: beginning 2023
@@ -52,12 +52,26 @@ appropriation_recipients:
 - name: Oregon Watershed Enhancement Board
   sections:
   - '1'
+  - 1a
+  - 1b
+  - 1c
   stated_amounts:
   - 1000000
   - 15466689
   - 4240706
   - 3452949
   shared_sections: []
+  biennium: beginning 2023
+  biennium_fiscal_years:
+  - 2024
+  - 2025
+amended_sections: []
+non_appropriation_sections:
+  '6': limitation
+  '7': limitation
+  '8': limitation
+adjustment_sections: 0
+appropriation_adjustment_sections: 0
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -73,13 +87,13 @@ SB 5539 (2023R1): Appropriates moneys from General Fund to Oregon Watershed Enha
 
 Parsed context: appropriated to **Oregon Watershed Enhancement Board**, out of the **General Fund**, for the biennium **beginning 2023** (fiscal years 2024–2025).
 
-Extraction status: **multiple-totals-no-itemization**. No itemization to reconcile against.
+Extraction status: **single-appropriation**. No itemization to reconcile against.
 
-This bill appropriates in **4 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
+This bill appropriates in **7 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 
 The full text of this bill lives in the `oregon-legislature` corpus as `measure-2023r1-sb5539` and is referenced, not copied.
 
-## Section 1 — multiple-totals-no-itemization
+## Section 1 — single-appropriation
 
 Recipient named in this section: **Oregon Watershed Enhancement Board**.
 
@@ -88,13 +102,40 @@ Recipient named in this section: **Oregon Watershed Enhancement Board**.
 | Amount | Verbatim source line |
 |---:|---|
 | $1,000,000 | the biennium beginning July 1, 2023, out of the General Fund, the amount of $1,000,000 for operations. |
+
+## Section 1a — single-appropriation
+
+Recipient named in this section: **Oregon Watershed Enhancement Board**.
+
+**Stated appropriation**
+
+| Amount | Verbatim source line |
+|---:|---|
 | $15,466,689 | 2023, out of the General Fund,  the amount of $15,466,689, for the distribution of grants specified in section 69, chapter 669, Oregon Laws 2021. |
+
+## Section 1b — single-appropriation
+
+Recipient named in this section: **Oregon Watershed Enhancement Board**.
+
+**Stated appropriation**
+
+| Amount | Verbatim source line |
+|---:|---|
 | $4,240,706 | 2023, out of the General Fund, the amount of $4,240,706, for the distribution of grants de- scribed in section  303, chapter 110, Oregon Laws 2022, for natural resource recovery actions |
+
+## Section 1c — single-appropriation
+
+Recipient named in this section: **Oregon Watershed Enhancement Board**.
+
+**Stated appropriation**
+
+| Amount | Verbatim source line |
+|---:|---|
 | $3,452,949 | 2023, out of the General Fund, the amount of $3,452,949, for the distribution of grants de- scribed in sections 19 to 23, chapter 4, Oregon Laws 2021 (second special session). |
 
 ## Section 6 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -102,7 +143,7 @@ Recipient named in this section: **Oregon Watershed Enhancement Board**.
 
 ## Section 7 — subsections-not-itemized
 
-**Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
+**Amounts in this section are expenditure limitations, not appropriations** — the section sets them as "maximum limits for payment of expenses". They are counted in no recipient's total and must never be summed with an appropriation or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|
@@ -111,7 +152,7 @@ Recipient named in this section: **Oregon Watershed Enhancement Board**.
 
 ## Section 8 — subsections-not-itemized
 
-**Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
+**Amounts in this section are expenditure limitations, not appropriations** — the section sets them as "maximum limits for payment of expenses". They are counted in no recipient's total and must never be summed with an appropriation or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|

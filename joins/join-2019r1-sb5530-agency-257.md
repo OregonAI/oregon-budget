@@ -54,6 +54,10 @@ bill_recipients:
   - '1'
   stated_amounts: []
   shared_sections: []
+  biennium: beginning 2019
+  biennium_fiscal_years:
+  - 2020
+  - 2021
   registry_match:
     matched_on: oar_name
     registry_string: Department of State Police
@@ -83,7 +87,7 @@ In those fiscal years that agency recorded **$158,218,769.64** of spending acros
 
 ## What the bill states for this recipient
 
-Read out of the bill's sections by a parser (`appropriations-2019r1-sb5530`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below.
+Read out of the bill's sections by a parser (`appropriations-2019r1-sb5530`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below. Only sections that appropriate are read: a section that opens "... is amended to read" restates an earlier Act's appropriation, and an expenditure limitation ("the maximum limit for payment of expenses") appropriates nothing; neither is counted here.
 
 - Section 1 ("Department of State Police"): the bill states no total amount for this recipient in the sections that name it (it may itemize; see `appropriations-2019r1-sb5530`).
 

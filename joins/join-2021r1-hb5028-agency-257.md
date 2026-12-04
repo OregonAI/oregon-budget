@@ -54,6 +54,10 @@ bill_recipients:
   - '1'
   stated_amounts: []
   shared_sections: []
+  biennium: beginning 2021
+  biennium_fiscal_years:
+  - 2022
+  - 2023
   registry_match:
     matched_on: oar_name
     registry_string: Department of State Police
@@ -79,11 +83,13 @@ biennium_to_fiscal_year_assumption: Oregon's fiscal year runs 1 July to 30 June 
 
 The registry body this resolved to is **Department of State Police** (budget agency code `257`, registry slug `department-of-state-police`). The bill's wording is the registry's OAR name for this body.
 
+The bill also has 1 section that raises or lowers an earlier appropriation or limitation ("is increased by", "is decreased by"). Those forms are not read, so this document says nothing about them: a body the bill names only that way has no join here, and one it names both ways has the amounts of the appropriation sections only (`_meta/unresolved-agencies.md`, section 5).
+
 In those fiscal years that agency recorded **$281,595,488.10** of spending across 9,412 transactions and 3,110 distinct payees.
 
 ## What the bill states for this recipient
 
-Read out of the bill's sections by a parser (`appropriations-2021r1-hb5028`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below.
+Read out of the bill's sections by a parser (`appropriations-2021r1-hb5028`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below. Only sections that appropriate are read: a section that opens "... is amended to read" restates an earlier Act's appropriation, and an expenditure limitation ("the maximum limit for payment of expenses") appropriates nothing; neither is counted here.
 
 - Section 1 ("Department of State Police"): the bill states no total amount for this recipient in the sections that name it (it may itemize; see `appropriations-2021r1-hb5028`).
 

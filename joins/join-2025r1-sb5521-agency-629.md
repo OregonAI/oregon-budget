@@ -52,6 +52,10 @@ bill_recipients:
   stated_amounts:
   - 2000000
   shared_sections: []
+  biennium: beginning 2025
+  biennium_fiscal_years:
+  - 2026
+  - 2027
   registry_match:
     matched_on: name
     registry_string: State Forestry Department
@@ -90,7 +94,7 @@ In FY2026 that agency recorded **$249,419,694.91** of spending across 3,714 tran
 
 ## What the bill states for this recipient
 
-Read out of the bill's sections by a parser (`appropriations-2025r1-sb5521`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below.
+Read out of the bill's sections by a parser (`appropriations-2025r1-sb5521`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below. Only sections that appropriate are read: a section that opens "... is amended to read" restates an earlier Act's appropriation, and an expenditure limitation ("the maximum limit for payment of expenses") appropriates nothing; neither is counted here.
 
 - Sections 1, 5 ("State Forestry Department"): the bill states $2,000,000 for this recipient alone.
 

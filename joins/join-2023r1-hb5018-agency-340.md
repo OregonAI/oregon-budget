@@ -54,6 +54,10 @@ bill_recipients:
   - '1'
   stated_amounts: []
   shared_sections: []
+  biennium: beginning 2023
+  biennium_fiscal_years:
+  - 2024
+  - 2025
   registry_match:
     matched_on: oar_name
     registry_string: Department of Environmental Quality
@@ -83,7 +87,7 @@ In those fiscal years that agency recorded **$291,081,573.25** of spending acros
 
 ## What the bill states for this recipient
 
-Read out of the bill's sections by a parser (`appropriations-2023r1-hb5018`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below.
+Read out of the bill's sections by a parser (`appropriations-2023r1-hb5018`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below. Only sections that appropriate are read: a section that opens "... is amended to read" restates an earlier Act's appropriation, and an expenditure limitation ("the maximum limit for payment of expenses") appropriates nothing; neither is counted here.
 
 - Section 1 ("Department of Environmental Quality"): the bill states no total amount for this recipient in the sections that name it (it may itemize; see `appropriations-2023r1-hb5018`).
 

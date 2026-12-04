@@ -55,6 +55,10 @@ bill_recipients:
   stated_amounts:
   - 175000
   shared_sections: []
+  biennium: ending 2021
+  biennium_fiscal_years:
+  - 2020
+  - 2021
   registry_match:
     matched_on: oar_name
     registry_string: Office of the Governor
@@ -80,13 +84,15 @@ biennium_to_fiscal_year_assumption: Oregon's fiscal year runs 1 July to 30 June 
 
 The registry body this resolved to is **Office of the Governor** (budget agency code `121`, registry slug `office-of-the-governor`). The bill's wording is the registry's OAR name for this body.
 
-The bill names 2 recipients in all: Office of the Governor (section 2); State Forestry Department (section 3). Each one that resolves to a registry body has its own join document; those that do not are listed in `_meta/unresolved-agencies.md`.
+Read as "there is appropriated to <body>" sentences, the bill's sections name 2 recipients: Office of the Governor (section 2); State Forestry Department (section 3). Each one that resolves to a registry body has its own join document; those that do not are listed in `_meta/unresolved-agencies.md`.
+
+The bill also has 5 sections that raise or lower an earlier appropriation or limitation ("is increased by", "is decreased by"). Those forms are not read, so this document says nothing about them: a body the bill names only that way has no join here, and one it names both ways has the amounts of the appropriation sections only (`_meta/unresolved-agencies.md`, section 5).
 
 In those fiscal years that agency recorded **$4,891,767.96** of spending across 627 transactions and 169 distinct payees.
 
 ## What the bill states for this recipient
 
-Read out of the bill's sections by a parser (`appropriations-2020s1-sb5711`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below.
+Read out of the bill's sections by a parser (`appropriations-2020s1-sb5711`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below. Only sections that appropriate are read: a section that opens "... is amended to read" restates an earlier Act's appropriation, and an expenditure limitation ("the maximum limit for payment of expenses") appropriates nothing; neither is counted here.
 
 - Section 2 ("Office of the Governor"): the bill states $175,000 for this recipient alone.
 

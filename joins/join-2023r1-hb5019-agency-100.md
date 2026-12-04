@@ -3,7 +3,7 @@ schema_version: 1
 corpus: oregon-budget
 jurisdiction: oregon
 id: join-2023r1-hb5019-agency-100
-title: 2023 Regular Session House Bill 5019 → agency 100 spending, FY2022–FY2023
+title: 2023 Regular Session House Bill 5019 → agency 100 spending, FY2024–FY2025
 doc_type: dataset_doc
 citation: 'Join: 2023 Regular Session House Bill 5019 to Oregon Agency Expenditures agency 100'
 issuing_body: Oregon Department of Administrative Services
@@ -17,12 +17,12 @@ verified_by: ''
 maintainer: '@dzinck'
 human_reviewed: false
 joins:
-- document_id: expenditures-100-fy2022
+- document_id: expenditures-100-fy2024
   dataset: expenditures
-  key: agency=100;fiscal_year=2022
-- document_id: expenditures-100-fy2023
+  key: agency=100;fiscal_year=2024
+- document_id: expenditures-100-fy2025
   dataset: expenditures
-  key: agency=100;fiscal_year=2023
+  key: agency=100;fiscal_year=2025
 relationships:
   implements: []
   implemented_by: []
@@ -30,8 +30,8 @@ relationships:
   - 2023 Regular Session House Bill 5019
   related:
   - appropriations-2023r1-hb5019
-  - expenditures-100-fy2022
-  - expenditures-100-fy2023
+  - expenditures-100-fy2024
+  - expenditures-100-fy2025
   supersedes: []
 tags:
 - oregon-budget
@@ -59,14 +59,18 @@ bill_recipients:
   - 6250000
   - 1171469
   shared_sections: []
+  biennium: beginning 2023
+  biennium_fiscal_years:
+  - 2024
+  - 2025
   registry_match:
     matched_on: oar_name
     registry_string: Department of Human Services
     exact: true
-biennium: ending 2023
+biennium: beginning 2023
 fiscal_years:
-- 2022
-- 2023
+- 2024
+- 2025
 biennium_to_fiscal_year_assumption: Oregon's fiscal year runs 1 July to 30 June and is named for the calendar
   year it ends in, so a biennium ending 30 June 2025 covers FY2024 and FY2025. This is a stated convention,
   not something the expenditure dataset asserts about itself.
@@ -80,17 +84,19 @@ biennium_to_fiscal_year_assumption: Oregon's fiscal year runs 1 July to 30 June 
 
 ## At a glance
 
-2023 Regular Session House Bill 5019 appropriates to **Department of Human Services**, the recipient as the bill words it, for the **biennium ending 2023**, which on the stated fiscal-year convention covers **FY2022–FY2023**.
+2023 Regular Session House Bill 5019 appropriates to **Department of Human Services**, the recipient as the bill words it, for the **biennium beginning 2023**, which on the stated fiscal-year convention covers **FY2024–FY2025**.
 
 The registry body this resolved to is **Department of Human Services** (budget agency code `100`, registry slug `department-of-human-services`). The bill's wording is the registry's OAR name for this body.
 
-The bill names 3 recipients in all: Housing and Community Services Department (sections 1, 2, 3, 4, 5, 6, 7, 8, 11, 12, 13, 15); Oregon Department of Emergency Management (sections 9, 10); Department of Human Services (sections 16, 17, 18). Each one that resolves to a registry body has its own join document; those that do not are listed in `_meta/unresolved-agencies.md`.
+Read as "there is appropriated to <body>" sentences, the bill's sections name 3 recipients: Housing and Community Services Department (sections 1, 3, 4, 7, 2, 5, 6, 8, 11, 12, 13, 15); Oregon Department of Emergency Management (sections 9, 10); Department of Human Services (sections 16, 17, 18). Each one that resolves to a registry body has its own join document; those that do not are listed in `_meta/unresolved-agencies.md`.
 
-In those fiscal years that agency recorded **$5,441,043,784.25** of spending across 21,794 transactions and 8,590 distinct payees.
+The bill also has 2 sections that raise or lower an earlier appropriation or limitation ("is increased by", "is decreased by"). Those forms are not read, so this document says nothing about them: a body the bill names only that way has no join here, and one it names both ways has the amounts of the appropriation sections only (`_meta/unresolved-agencies.md`, section 5).
+
+In those fiscal years that agency recorded **$6,936,006,414.64** of spending across 30,922 transactions and 10,606 distinct payees.
 
 ## What the bill states for this recipient
 
-Read out of the bill's sections by a parser (`appropriations-2023r1-hb5019`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below.
+Read out of the bill's sections by a parser (`appropriations-2023r1-hb5019`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below. Only sections that appropriate are read: a section that opens "... is amended to read" restates an earlier Act's appropriation, and an expenditure limitation ("the maximum limit for payment of expenses") appropriates nothing; neither is counted here.
 
 - Sections 16, 17, 18 ("Department of Human Services"): the bill states $12,500,000 and $6,250,000 and $1,171,469 for this recipient alone.
 
@@ -104,8 +110,8 @@ Answering "was this appropriation spent?" needs an expenditure record carrying t
 
 | Fiscal year | Recorded spending |
 |---|---:|
-| FY2022 | $2,485,293,284.65 |
-| FY2023 | $2,955,750,499.60 |
+| FY2024 | $3,187,209,292.22 |
+| FY2025 | $3,748,797,122.42 |
 
 ## Provenance
 

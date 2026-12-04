@@ -53,6 +53,10 @@ appropriation_recipients:
   - '1'
   stated_amounts: []
   shared_sections: []
+  biennium: beginning 2023
+  biennium_fiscal_years:
+  - 2024
+  - 2025
 - name: Department of Human Services
   sections:
   - '2'
@@ -60,6 +64,14 @@ appropriation_recipients:
   - 12500000
   - 12500000
   shared_sections: []
+  biennium: beginning 2023
+  biennium_fiscal_years:
+  - 2024
+  - 2025
+amended_sections: []
+non_appropriation_sections: {}
+adjustment_sections: 0
+appropriation_adjustment_sections: 0
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -81,9 +93,13 @@ Parsed context: first of 2 recipients named: **Housing and Community Services De
 
 Extraction status: **multiple-totals-no-itemization**. No itemization to reconcile against.
 
-The mirrored text names **2 recipients** in separate sections: **Housing and Community Services Department** (section 1); **Department of Human Services** (section 2). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
+The mirrored text names **2 recipients** in separate sections: **Housing and Community Services Department** (section 1, biennium beginning 2023); **Department of Human Services** (section 2, biennium beginning 2023). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 The full text of this bill lives in the `oregon-legislature` corpus as `measure-2023r1-hb2454` and is referenced, not copied.
+
+## Section 2 — multiple-totals-no-itemization
+
+Recipient named in this section: **Department of Human Services**.
 
 **Stated appropriation**
 

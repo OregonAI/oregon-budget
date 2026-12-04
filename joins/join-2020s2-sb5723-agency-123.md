@@ -57,6 +57,10 @@ bill_recipients:
   - 7000000
   - 4220000
   shared_sections: []
+  biennium: ending 2021
+  biennium_fiscal_years:
+  - 2020
+  - 2021
   registry_match:
     matched_on: oar_name
     registry_string: Oregon Business Development Department
@@ -82,13 +86,15 @@ biennium_to_fiscal_year_assumption: Oregon's fiscal year runs 1 July to 30 June 
 
 The registry body this resolved to is **Oregon Business Development Department** (budget agency code `123`, registry slug `oregon-business-development-department`). The bill's wording is the registry's OAR name for this body.
 
-The bill names 5 recipients in all: Oregon Department of Administrative Services (sections 109, 311, 336); Oregon Business Development Department (sections 237, 238); Legislative Administration Committee (section 260); Emergency Board (sections 262, 342); Housing and Community Services Department (section 343). Each one that resolves to a registry body has its own join document; those that do not are listed in `_meta/unresolved-agencies.md`.
+Read as "there is appropriated to <body>" sentences, the bill's sections name 5 recipients: Oregon Department of Administrative Services (sections 109, 311, 336); Oregon Business Development Department (sections 237, 238); Legislative Administration Committee (section 260); Emergency Board (sections 262, 342); Housing and Community Services Department (section 343). Each one that resolves to a registry body has its own join document; those that do not are listed in `_meta/unresolved-agencies.md`.
+
+The bill also has 314 sections that raise or lower an earlier appropriation or limitation ("is increased by", "is decreased by"). Those forms are not read, so this document says nothing about them: a body the bill names only that way has no join here, and one it names both ways has the amounts of the appropriation sections only (`_meta/unresolved-agencies.md`, section 5).
 
 In those fiscal years that agency recorded **$701,569,899.48** of spending across 2,536 transactions and 1,413 distinct payees.
 
 ## What the bill states for this recipient
 
-Read out of the bill's sections by a parser (`appropriations-2020s2-sb5723`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below.
+Read out of the bill's sections by a parser (`appropriations-2020s2-sb5723`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below. Only sections that appropriate are read: a section that opens "... is amended to read" restates an earlier Act's appropriation, and an expenditure limitation ("the maximum limit for payment of expenses") appropriates nothing; neither is counted here.
 
 - Sections 237, 238 ("Oregon Business Development Department"): the bill states $7,000,000 and $4,220,000 for this recipient alone.
 

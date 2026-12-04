@@ -55,6 +55,10 @@ bill_recipients:
   stated_amounts:
   - 80092
   shared_sections: []
+  biennium: beginning 2021
+  biennium_fiscal_years:
+  - 2022
+  - 2023
   registry_match:
     matched_on: name
     registry_string: State Department of Energy
@@ -84,7 +88,7 @@ In those fiscal years that agency recorded **$51,859,710.14** of spending across
 
 ## What the bill states for this recipient
 
-Read out of the bill's sections by a parser (`appropriations-2021r1-sb5515`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below.
+Read out of the bill's sections by a parser (`appropriations-2021r1-sb5515`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below. Only sections that appropriate are read: a section that opens "... is amended to read" restates an earlier Act's appropriation, and an expenditure limitation ("the maximum limit for payment of expenses") appropriates nothing; neither is counted here.
 
 - Section 1 ("State Department of Energy"): the bill states $80,092 for this recipient alone.
 

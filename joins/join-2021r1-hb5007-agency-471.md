@@ -58,6 +58,10 @@ bill_recipients:
   - 46599530
   - 45000000
   shared_sections: []
+  biennium: beginning 2021
+  biennium_fiscal_years:
+  - 2022
+  - 2023
   registry_match:
     matched_on: oar_name
     registry_string: Employment Department
@@ -87,7 +91,7 @@ In those fiscal years that agency recorded **$157,692,185.79** of spending acros
 
 ## What the bill states for this recipient
 
-Read out of the bill's sections by a parser (`appropriations-2021r1-hb5007`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below.
+Read out of the bill's sections by a parser (`appropriations-2021r1-hb5007`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below. Only sections that appropriate are read: a section that opens "... is amended to read" restates an earlier Act's appropriation, and an expenditure limitation ("the maximum limit for payment of expenses") appropriates nothing; neither is counted here.
 
 - Sections 1, 3, 4 ("Employment Department"): the bill states $46,599,530 and $45,000,000 for this recipient alone.
 

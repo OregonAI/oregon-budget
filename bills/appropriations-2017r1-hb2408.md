@@ -54,17 +54,33 @@ appropriation_recipients:
   stated_amounts:
   - 995000
   shared_sections: []
+  biennium: beginning 2017
+  biennium_fiscal_years:
+  - 2018
+  - 2019
 - name: Department of Education
   sections:
   - '2'
   stated_amounts:
   - 3000000
   shared_sections: []
+  biennium: beginning 2017
+  biennium_fiscal_years:
+  - 2018
+  - 2019
 - name: Chief Education Office
   sections:
   - '3'
   stated_amounts: []
   shared_sections: []
+  biennium: beginning 2017
+  biennium_fiscal_years:
+  - 2018
+  - 2019
+amended_sections: []
+non_appropriation_sections: {}
+adjustment_sections: 0
+appropriation_adjustment_sections: 0
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -86,7 +102,7 @@ Parsed context: first of 3 recipients named: **Oregon Health Authority**, out of
 
 Extraction status: **single-appropriation**. No itemization to reconcile against.
 
-The mirrored text names **3 recipients** in separate sections: **Oregon Health Authority** (section 1); **Department of Education** (section 2); **Chief Education Office** (section 3). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
+The mirrored text names **3 recipients** in separate sections: **Oregon Health Authority** (section 1, biennium beginning 2017); **Department of Education** (section 2, biennium beginning 2017); **Chief Education Office** (section 3, biennium beginning 2017). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 The mirrored text has dollar amounts in **2 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 

@@ -55,6 +55,10 @@ bill_recipients:
   stated_amounts:
   - 1060000
   shared_sections: []
+  biennium: beginning 2021
+  biennium_fiscal_years:
+  - 2022
+  - 2023
   registry_match:
     matched_on: oar_name
     registry_string: Department of State Lands
@@ -80,13 +84,13 @@ biennium_to_fiscal_year_assumption: Oregon's fiscal year runs 1 July to 30 June 
 
 The registry body this resolved to is **Department of State Lands** (budget agency code `141`, registry slug `department-of-state-lands`). The bill's wording is the registry's OAR name for this body.
 
-The bill names 3 recipients in all: Department of State Lands (section 1); State Department of Fish and Wildlife (section 2); Higher Education Coordinating Commission (section 3). Each one that resolves to a registry body has its own join document; those that do not are listed in `_meta/unresolved-agencies.md`.
+Read as "there is appropriated to <body>" sentences, the bill's sections name 3 recipients: Department of State Lands (section 1); State Department of Fish and Wildlife (section 2); Higher Education Coordinating Commission (section 3). Each one that resolves to a registry body has its own join document; those that do not are listed in `_meta/unresolved-agencies.md`.
 
 In those fiscal years that agency recorded **$34,852,803.23** of spending across 1,075 transactions and 388 distinct payees.
 
 ## What the bill states for this recipient
 
-Read out of the bill's sections by a parser (`appropriations-2021r1-hb3114`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below.
+Read out of the bill's sections by a parser (`appropriations-2021r1-hb3114`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below. Only sections that appropriate are read: a section that opens "... is amended to read" restates an earlier Act's appropriation, and an expenditure limitation ("the maximum limit for payment of expenses") appropriates nothing; neither is counted here.
 
 - Section 1 ("Department of State Lands"): the bill states $1,060,000 for this recipient alone.
 

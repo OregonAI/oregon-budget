@@ -53,11 +53,23 @@ appropriation_recipients:
   - '1'
   stated_amounts: []
   shared_sections: []
+  biennium: beginning 2017
+  biennium_fiscal_years:
+  - 2018
+  - 2019
 - name: Department of Land Conservation and Development
   sections:
   - '2'
   stated_amounts: []
   shared_sections: []
+  biennium: beginning 2017
+  biennium_fiscal_years:
+  - 2018
+  - 2019
+amended_sections: []
+non_appropriation_sections: {}
+adjustment_sections: 0
+appropriation_adjustment_sections: 0
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -79,7 +91,7 @@ Parsed context: first of 2 recipients named: **Housing and Community Services De
 
 Extraction status: **amounts-left-blank**. No itemization to reconcile against.
 
-The mirrored text names **2 recipients** in separate sections: **Housing and Community Services Department** (section 1); **Department of Land Conservation and Development** (section 2). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
+The mirrored text names **2 recipients** in separate sections: **Housing and Community Services Department** (section 1, biennium beginning 2017); **Department of Land Conservation and Development** (section 2, biennium beginning 2017). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 The full text of this bill lives in the `oregon-legislature` corpus as `measure-2017r1-hb3373` and is referenced, not copied.
 

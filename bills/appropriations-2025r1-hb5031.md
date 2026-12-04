@@ -54,6 +54,15 @@ appropriation_recipients:
   - '1'
   stated_amounts: []
   shared_sections: []
+  biennium: beginning 2025
+  biennium_fiscal_years:
+  - 2026
+  - 2027
+amended_sections: []
+non_appropriation_sections:
+  '2': limitation
+adjustment_sections: 0
+appropriation_adjustment_sections: 0
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -93,13 +102,14 @@ Recipient named in this section: **Oregon Public Defense Commission**.
 | 8 | Trial Representation Division | $18,090,808 | (8) Trial Representation Division ... $ 18,090,808 (9) Parent Child Representation |
 | 9 | Parent Child Representation Program | $46,737,940 | Program .................................... $ 46,737,940 (10) Administrative Services |
 | 10 | Administrative Services Division: (a) Administrative services | $23,808,787 | (a) Administrative services ............ $ 23,808,787 (b) Financial case management |
+| 11 | Special Programs, Contracts and Distributions Division: (a) County discovery reimbursements | $6,348,960 | reimbursements ........................ $ 6,348,960 (b) Court-appointed counsel for |
 | 12 | Capital debt service and related costs | $1 | program .................................... $ 11,121,931 (8) Trial Representation Division ... $ 18,090,808 ⚠ |
 
-Line items sum to **$650,841,991** — which matches NO stated appropriation in this section.
+Line items sum to **$657,190,951** — which matches NO stated appropriation in this section.
 
 ## Section 2 — subsections-not-itemized
 
-**Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
+**Amounts in this section are expenditure limitations, not appropriations** — the section sets them as "maximum limits for payment of expenses". They are counted in no recipient's total and must never be summed with an appropriation or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|

@@ -53,11 +53,23 @@ appropriation_recipients:
   - '3'
   stated_amounts: []
   shared_sections: []
+  biennium: ending 2021
+  biennium_fiscal_years:
+  - 2020
+  - 2021
 - name: Oregon Department of Administrative Services
   sections:
   - '4'
   stated_amounts: []
   shared_sections: []
+  biennium: ending 2021
+  biennium_fiscal_years:
+  - 2020
+  - 2021
+amended_sections: []
+non_appropriation_sections: {}
+adjustment_sections: 0
+appropriation_adjustment_sections: 0
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -79,7 +91,7 @@ Parsed context: first of 2 recipients named: **Higher Education Coordinating Com
 
 Extraction status: **items-without-stated-total**. No itemization to reconcile against.
 
-The mirrored text names **2 recipients** in separate sections: **Higher Education Coordinating Commission** (section 3); **Oregon Department of Administrative Services** (section 4). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
+The mirrored text names **2 recipients** in separate sections: **Higher Education Coordinating Commission** (section 3, biennium ending 2021); **Oregon Department of Administrative Services** (section 4, biennium ending 2021). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 The mirrored text has dollar amounts in **3 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 

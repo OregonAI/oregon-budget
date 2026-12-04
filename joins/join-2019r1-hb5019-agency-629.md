@@ -52,10 +52,12 @@ bill_recipients:
 - name: State Forestry Department
   sections:
   - '1'
-  - '6'
-  stated_amounts:
-  - 3201253
+  stated_amounts: []
   shared_sections: []
+  biennium: beginning 2019
+  biennium_fiscal_years:
+  - 2020
+  - 2021
   registry_match:
     matched_on: name
     registry_string: State Forestry Department
@@ -79,17 +81,21 @@ biennium_to_fiscal_year_assumption: Oregon's fiscal year runs 1 July to 30 June 
 
 2019 Regular Session House Bill 5019 appropriates to **State Forestry Department**, the recipient as the bill words it, for the **biennium beginning 2019**, which on the stated fiscal-year convention covers **FY2020–FY2021**.
 
+The bill's sections also name this recipient for another biennium: ending 2019 (FY2018–FY2019). Each biennium has its own join document, and no figure from one is printed under another.
+
 The registry body this resolved to is **State Forestry Department** (budget agency code `629`, registry slug `department-of-forestry`). The registry's name for this body is "State Forestry Department", the bill's wording.
 
-The bill names 2 recipients in all: State Forestry Department (sections 1, 6); Emergency Board (section 5). Each one that resolves to a registry body has its own join document; those that do not are listed in `_meta/unresolved-agencies.md`.
+Read as "there is appropriated to <body>" sentences, the bill's sections name 2 recipients: State Forestry Department (sections 1, 6); Emergency Board (section 5). Each one that resolves to a registry body has its own join document; those that do not are listed in `_meta/unresolved-agencies.md`.
+
+The bill also has 1 section that raises or lowers an earlier appropriation or limitation ("is increased by", "is decreased by"). Those forms are not read, so this document says nothing about them: a body the bill names only that way has no join here, and one it names both ways has the amounts of the appropriation sections only (`_meta/unresolved-agencies.md`, section 5).
 
 In those fiscal years that agency recorded **$253,597,284.22** of spending across 6,205 transactions and 3,002 distinct payees.
 
 ## What the bill states for this recipient
 
-Read out of the bill's sections by a parser (`appropriations-2019r1-hb5019`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below.
+Read out of the bill's sections by a parser (`appropriations-2019r1-hb5019`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below. Only sections that appropriate are read: a section that opens "... is amended to read" restates an earlier Act's appropriation, and an expenditure limitation ("the maximum limit for payment of expenses") appropriates nothing; neither is counted here.
 
-- Sections 1, 6 ("State Forestry Department"): the bill states $3,201,253 for this recipient alone.
+- Section 1 ("State Forestry Department"): the bill states no total amount for this recipient in the sections that name it (it may itemize; see `appropriations-2019r1-hb5019`).
 
 ## What this join does and does not say
 

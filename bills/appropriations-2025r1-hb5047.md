@@ -52,11 +52,29 @@ appropriation_recipients:
 - name: Department of Education
   sections:
   - '1'
-  - '3'
   stated_amounts:
   - 35000000
+  shared_sections: []
+  biennium: ending 2025
+  biennium_fiscal_years:
+  - 2024
+  - 2025
+- name: Department of Education
+  sections:
+  - '3'
+  stated_amounts:
   - 47000000
   shared_sections: []
+  biennium: beginning 2025
+  biennium_fiscal_years:
+  - 2026
+  - 2027
+amended_sections: []
+non_appropriation_sections:
+  '2': limitation
+  '4': limitation
+adjustment_sections: 0
+appropriation_adjustment_sections: 0
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -70,7 +88,7 @@ appropriation_recipients:
 
 HB 5047 (2025R1): Appropriates moneys from the General Fund to the Department of Education and limits expenditures from the Summer Learning Grant Program Fund.
 
-Parsed context: appropriated to **Department of Education**, out of the **General Fund**, for the biennium **ending 2025** (fiscal years 2024–2025).
+Parsed context: appropriated to **Department of Education**, out of the **General Fund**, its sections state more than one biennium: **ending 2025** (fiscal years 2024–2025); **beginning 2025** (fiscal years 2026–2027).
 
 Extraction status: **single-appropriation**. No itemization to reconcile against.
 
@@ -90,7 +108,7 @@ Recipient named in this section: **Department of Education**.
 
 ## Section 2 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -108,7 +126,7 @@ Recipient named in this section: **Department of Education**.
 
 ## Section 4 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|

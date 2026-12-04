@@ -48,6 +48,18 @@ modifies_prior_appropriations: 35
 amends_prior_law: 0
 recipients_in_itemization: []
 appropriation_recipients: []
+amended_sections: []
+non_appropriation_sections:
+  '6': limitation
+  '9': adjustment
+  '10': adjustment
+  '22': limitation
+  '23': adjustment
+  '25': adjustment
+  '27': adjustment
+  '29': adjustment
+adjustment_sections: 33
+appropriation_adjustment_sections: 8
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -75,13 +87,15 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 6 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
 | $86,953 | SECTION 6. Notwithstanding any other law limiting  expenditures, the amount of $86,953 is established for the biennium ending June 30, 2021,  as the maximum limit for payment of ⚠ this amount appears more than once in the bill |
 
 ## Section 9 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -91,6 +105,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 10 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -99,13 +115,15 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 22 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
 | $3,630,000 | $3,630,000 is established for  the biennium ending June 30, 2021, as the maximum limit for payment of expenses  from fees, moneys or other revenues, including Miscellaneous Receipts, |
 
 ## Section 23 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -115,6 +133,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 25 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -123,6 +143,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 27 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -130,6 +152,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | (4) | chapter 612, Oregon Laws 2019, for the biennium ending June 30, 2021, for the Business Division, is decreased by | $122,072 | biennium ending June 30, 2021, for the Business Division, is decreased by $122,072. |
 
 ## Section 29 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 

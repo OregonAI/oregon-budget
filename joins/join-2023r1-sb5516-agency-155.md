@@ -60,6 +60,10 @@ bill_recipients:
   - 16998143
   - 1969190
   shared_sections: []
+  biennium: beginning 2023
+  biennium_fiscal_years:
+  - 2024
+  - 2025
   registry_match:
     matched_on: oar_name
     registry_string: Legislative Assembly
@@ -85,13 +89,13 @@ biennium_to_fiscal_year_assumption: Oregon's fiscal year runs 1 July to 30 June 
 
 The registry body this resolved to is **Legislative Assembly** (budget agency code `155`, registry slug `legislative-assembly`). The bill's wording is the registry's OAR name for this body.
 
-The bill names 7 recipients in all: Legislative Administration Committee (section 1); Legislative Assembly (sections 6, 7, 8); Legislative Counsel Committee (section 11); Legislative Fiscal Officer (section 14); Legislative Policy and Research Committee (section 15); Legislative Revenue Officer (section 16); Commission on Indian Services (section 17). Each one that resolves to a registry body has its own join document; those that do not are listed in `_meta/unresolved-agencies.md`.
+Read as "there is appropriated to <body>" sentences, the bill's sections name 7 recipients: Legislative Administration Committee (section 1); Legislative Assembly (sections 6, 7, 8); Legislative Counsel Committee (section 11); Legislative Fiscal Officer (section 14); Legislative Policy and Research Committee (section 15); Legislative Revenue Officer (section 16); Commission on Indian Services (section 17). Each one that resolves to a registry body has its own join document; those that do not are listed in `_meta/unresolved-agencies.md`.
 
 In those fiscal years that agency recorded **$6,297,355.85** of spending across 1,031 transactions and 309 distinct payees.
 
 ## What the bill states for this recipient
 
-Read out of the bill's sections by a parser (`appropriations-2023r1-sb5516`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below.
+Read out of the bill's sections by a parser (`appropriations-2023r1-sb5516`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below. Only sections that appropriate are read: a section that opens "... is amended to read" restates an earlier Act's appropriation, and an expenditure limitation ("the maximum limit for payment of expenses") appropriates nothing; neither is counted here.
 
 - Sections 6, 7, 8 ("Legislative Assembly"): the bill states $21,130,968 and $32,009,005 and $16,998,143 and $1,969,190 for this recipient alone.
 

@@ -51,6 +51,10 @@ bill_recipients:
   stated_amounts:
   - 3481376
   shared_sections: []
+  biennium: beginning 2025
+  biennium_fiscal_years:
+  - 2026
+  - 2027
   registry_match:
     matched_on: oar_name
     registry_string: Land Use Board of Appeals
@@ -89,7 +93,7 @@ In FY2026 that agency recorded **$238,729.11** of spending across 31 transaction
 
 ## What the bill states for this recipient
 
-Read out of the bill's sections by a parser (`appropriations-2025r1-sb5529`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below.
+Read out of the bill's sections by a parser (`appropriations-2025r1-sb5529`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below. Only sections that appropriate are read: a section that opens "... is amended to read" restates an earlier Act's appropriation, and an expenditure limitation ("the maximum limit for payment of expenses") appropriates nothing; neither is counted here.
 
 - Section 1 ("Land Use Board of Appeals"): the bill states $3,481,376 for this recipient alone.
 

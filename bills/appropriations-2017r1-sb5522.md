@@ -55,12 +55,24 @@ appropriation_recipients:
   stated_amounts:
   - 4022118
   shared_sections: []
+  biennium: beginning 2017
+  biennium_fiscal_years:
+  - 2018
+  - 2019
 - name: Emergency Board
   sections:
   - '2'
   stated_amounts:
   - 3972118
   shared_sections: []
+  biennium: beginning 2017
+  biennium_fiscal_years:
+  - 2018
+  - 2019
+amended_sections: []
+non_appropriation_sections: {}
+adjustment_sections: 0
+appropriation_adjustment_sections: 0
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -78,7 +90,7 @@ Parsed context: first of 2 recipients named: **Chief Education Office**, out of 
 
 Extraction status: **single-appropriation**. No itemization to reconcile against.
 
-This bill names **2 recipients** in separate sections: **Chief Education Office** (section 1); **Emergency Board** (section 2). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
+This bill names **2 recipients** in separate sections: **Chief Education Office** (section 1, biennium beginning 2017); **Emergency Board** (section 2, biennium beginning 2017). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 This bill appropriates in **2 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 

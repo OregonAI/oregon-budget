@@ -51,6 +51,10 @@ bill_recipients:
   stated_amounts:
   - 17898813
   shared_sections: []
+  biennium: beginning 2025
+  biennium_fiscal_years:
+  - 2026
+  - 2027
   registry_match:
     matched_on: name
     registry_string: State Board of Parole and Post-Prison Supervision
@@ -89,7 +93,7 @@ In FY2026 that agency recorded **$2,173,853.55** of spending across 93 transacti
 
 ## What the bill states for this recipient
 
-Read out of the bill's sections by a parser (`appropriations-2025r1-hb5027`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below.
+Read out of the bill's sections by a parser (`appropriations-2025r1-hb5027`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below. Only sections that appropriate are read: a section that opens "... is amended to read" restates an earlier Act's appropriation, and an expenditure limitation ("the maximum limit for payment of expenses") appropriates nothing; neither is counted here.
 
 - Section 1 ("State Board of Parole and Post-Prison Supervision"): the bill states $17,898,813 for this recipient alone.
 

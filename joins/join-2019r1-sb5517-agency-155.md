@@ -58,6 +58,10 @@ bill_recipients:
   - 23337046
   - 12533782
   shared_sections: []
+  biennium: beginning 2019
+  biennium_fiscal_years:
+  - 2020
+  - 2021
   registry_match:
     matched_on: oar_name
     registry_string: Legislative Assembly
@@ -83,13 +87,15 @@ biennium_to_fiscal_year_assumption: Oregon's fiscal year runs 1 July to 30 June 
 
 The registry body this resolved to is **Legislative Assembly** (budget agency code `155`, registry slug `legislative-assembly`). The bill's wording is the registry's OAR name for this body.
 
-The bill names 7 recipients in all: Legislative Administration Committee (section 1); Legislative Assembly (sections 6, 7); Legislative Counsel Committee (section 10); Legislative Fiscal Officer (section 13); Legislative Policy and Research Committee (section 14); Legislative Revenue Officer (section 15); Commission on Indian Services (section 16). Each one that resolves to a registry body has its own join document; those that do not are listed in `_meta/unresolved-agencies.md`.
+Read as "there is appropriated to <body>" sentences, the bill's sections name 7 recipients: Legislative Administration Committee (section 1); Legislative Assembly (sections 6, 7); Legislative Counsel Committee (section 10); Legislative Fiscal Officer (section 13); Legislative Policy and Research Committee (section 14); Legislative Revenue Officer (section 15); Commission on Indian Services (section 16). Each one that resolves to a registry body has its own join document; those that do not are listed in `_meta/unresolved-agencies.md`.
+
+The bill also has 1 section that raises or lowers an earlier appropriation or limitation ("is increased by", "is decreased by"). Those forms are not read, so this document says nothing about them: a body the bill names only that way has no join here, and one it names both ways has the amounts of the appropriation sections only (`_meta/unresolved-agencies.md`, section 5).
 
 In those fiscal years that agency recorded **$4,698,999.81** of spending across 734 transactions and 301 distinct payees.
 
 ## What the bill states for this recipient
 
-Read out of the bill's sections by a parser (`appropriations-2019r1-sb5517`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below.
+Read out of the bill's sections by a parser (`appropriations-2019r1-sb5517`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below. Only sections that appropriate are read: a section that opens "... is amended to read" restates an earlier Act's appropriation, and an expenditure limitation ("the maximum limit for payment of expenses") appropriates nothing; neither is counted here.
 
 - Sections 6, 7 ("Legislative Assembly"): the bill states $17,467,120 and $23,337,046 and $12,533,782 for this recipient alone.
 

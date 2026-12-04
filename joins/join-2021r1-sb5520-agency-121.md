@@ -57,6 +57,10 @@ bill_recipients:
   - 18588115
   - 50000
   shared_sections: []
+  biennium: beginning 2021
+  biennium_fiscal_years:
+  - 2022
+  - 2023
   registry_match:
     matched_on: oar_name
     registry_string: Office of the Governor
@@ -86,7 +90,7 @@ In those fiscal years that agency recorded **$6,393,504.69** of spending across 
 
 ## What the bill states for this recipient
 
-Read out of the bill's sections by a parser (`appropriations-2021r1-sb5520`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below.
+Read out of the bill's sections by a parser (`appropriations-2021r1-sb5520`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below. Only sections that appropriate are read: a section that opens "... is amended to read" restates an earlier Act's appropriation, and an expenditure limitation ("the maximum limit for payment of expenses") appropriates nothing; neither is counted here.
 
 - Sections 1, 2 ("Office of the Governor"): the bill states $18,588,115 and $50,000 for this recipient alone.
 

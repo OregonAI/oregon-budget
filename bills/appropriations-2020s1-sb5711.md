@@ -55,12 +55,28 @@ appropriation_recipients:
   stated_amounts:
   - 175000
   shared_sections: []
+  biennium: ending 2021
+  biennium_fiscal_years:
+  - 2020
+  - 2021
 - name: State Forestry Department
   sections:
   - '3'
   stated_amounts:
   - 844545
   shared_sections: []
+  biennium: ending 2021
+  biennium_fiscal_years:
+  - 2020
+  - 2021
+amended_sections: []
+non_appropriation_sections:
+  '4': limitation
+  '5': adjustment
+  '6': adjustment
+  '7': adjustment
+adjustment_sections: 5
+appropriation_adjustment_sections: 4
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -78,7 +94,7 @@ Parsed context: first of 2 recipients named: **Office of the Governor**, out of 
 
 Extraction status: **single-appropriation**. No itemization to reconcile against.
 
-This bill names **2 recipients** in separate sections: **Office of the Governor** (section 2); **State Forestry Department** (section 3). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
+This bill names **2 recipients** in separate sections: **Office of the Governor** (section 2, biennium ending 2021); **State Forestry Department** (section 3, biennium ending 2021). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 This bill appropriates in **6 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 
@@ -106,13 +122,15 @@ Recipient named in this section: **State Forestry Department**.
 
 ## Section 4 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
 | $70,362 | SECTION 4. Notwithstanding any other  law limiting expenditures, the amount of $70,362 is established for the biennium ending June 30, 2021,  as the maximum limit for payment of |
 
 ## Section 5 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -122,6 +140,8 @@ Recipient named in this section: **State Forestry Department**.
 
 ## Section 6 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -129,6 +149,8 @@ Recipient named in this section: **State Forestry Department**.
 | (1) | chapter 668, Oregon Laws 2019, for the biennium ending June 30, 2021, for central services and state assessments and enterprise-wide costs, is increased by | $137,042 | enterprise-wide costs, is increased by $137,042 for the purpose of licensing  and monitoring out-of-state child-caring agencies. |
 
 ## Section 7 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 

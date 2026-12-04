@@ -47,11 +47,13 @@ agency_registry_basis: das_number
 agency_registry_basis_key: PUBLIC DEFENSE SERVICES
 agency_registry_corpus: executive-regulatory-frameworks
 agency_registry_name: Office of Public Defense Services
-bill_recipient_count: 6
+bill_recipient_count: 4
 bill_recipients:
 - name: Public Defense Services Commission
   sections:
   - '81'
+  - 81a
+  - 81b
   - '109'
   - '110'
   stated_amounts:
@@ -61,6 +63,10 @@ bill_recipients:
   - 715885
   - 2902779
   shared_sections: []
+  biennium: ending 2023
+  biennium_fiscal_years:
+  - 2022
+  - 2023
   registry_match:
     matched_on: alias
     registry_string: Public Defense Services Commission
@@ -86,15 +92,17 @@ biennium_to_fiscal_year_assumption: Oregon's fiscal year runs 1 July to 30 June 
 
 The registry body this resolved to is **Office of Public Defense Services** (budget agency code `404`, registry slug `office-of-public-defense-services`). The registry lists "Public Defense Services Commission" as an alias of this body.
 
-The bill names 6 recipients in all: Housing and Community Services Department (sections 27, 29, 31, 33, 35); Commission for the Blind (section 39); Department of Education (section 64); Public Defense Services Commission (sections 81, 109, 110); Oregon Business Development Department (section 103); Oregon Department of Administrative Services (section 122). Each one that resolves to a registry body has its own join document; those that do not are listed in `_meta/unresolved-agencies.md`.
+Read as "there is appropriated to <body>" sentences, the bill's sections name 4 recipients: Housing and Community Services Department (sections 27, 29, 31, 33, 35); Commission for the Blind (section 39); Public Defense Services Commission (sections 81, 81a, 81b, 109, 110); Oregon Business Development Department (section 103). Each one that resolves to a registry body has its own join document; those that do not are listed in `_meta/unresolved-agencies.md`.
+
+The bill also has 105 sections that raise or lower an earlier appropriation or limitation ("is increased by", "is decreased by"). Those forms are not read, so this document says nothing about them: a body the bill names only that way has no join here, and one it names both ways has the amounts of the appropriation sections only (`_meta/unresolved-agencies.md`, section 5).
 
 In those fiscal years that agency recorded **$381,577,703.13** of spending across 3,231 transactions and 1,064 distinct payees.
 
 ## What the bill states for this recipient
 
-Read out of the bill's sections by a parser (`appropriations-2023r1-hb5045`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below.
+Read out of the bill's sections by a parser (`appropriations-2023r1-hb5045`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below. Only sections that appropriate are read: a section that opens "... is amended to read" restates an earlier Act's appropriation, and an expenditure limitation ("the maximum limit for payment of expenses") appropriates nothing; neither is counted here.
 
-- Sections 81, 109, 110 ("Public Defense Services Commission"): the bill states $757,765 and $181,864 and $150,966 and $715,885 and $2,902,779 for this recipient alone.
+- Sections 81, 81a, 81b, 109, 110 ("Public Defense Services Commission"): the bill states $757,765 and $181,864 and $150,966 and $715,885 and $2,902,779 for this recipient alone.
 
 ## What this join does and does not say
 

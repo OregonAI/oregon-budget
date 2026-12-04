@@ -52,11 +52,13 @@ bill_recipients:
 - name: Department of Education
   sections:
   - '1'
-  - '3'
   stated_amounts:
   - 35000000
-  - 47000000
   shared_sections: []
+  biennium: ending 2025
+  biennium_fiscal_years:
+  - 2024
+  - 2025
   registry_match:
     matched_on: name
     registry_string: Department of Education
@@ -80,15 +82,17 @@ biennium_to_fiscal_year_assumption: Oregon's fiscal year runs 1 July to 30 June 
 
 2025 Regular Session House Bill 5047 appropriates to **Department of Education**, the recipient as the bill words it, for the **biennium ending 2025**, which on the stated fiscal-year convention covers **FY2024–FY2025**.
 
+The bill's sections also name this recipient for another biennium: beginning 2025 (FY2026–FY2027). Each biennium has its own join document, and no figure from one is printed under another.
+
 The registry body this resolved to is **Department of Education** (budget agency code `581`, registry slug `oregon-department-of-education`). The registry's name for this body is "Department of Education", the bill's wording.
 
 In those fiscal years that agency recorded **$25,631,201,126.74** of spending across 6,084 transactions and 1,665 distinct payees.
 
 ## What the bill states for this recipient
 
-Read out of the bill's sections by a parser (`appropriations-2025r1-hb5047`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below.
+Read out of the bill's sections by a parser (`appropriations-2025r1-hb5047`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below. Only sections that appropriate are read: a section that opens "... is amended to read" restates an earlier Act's appropriation, and an expenditure limitation ("the maximum limit for payment of expenses") appropriates nothing; neither is counted here.
 
-- Sections 1, 3 ("Department of Education"): the bill states $35,000,000 and $47,000,000 for this recipient alone.
+- Section 1 ("Department of Education"): the bill states $35,000,000 for this recipient alone.
 
 ## What this join does and does not say
 

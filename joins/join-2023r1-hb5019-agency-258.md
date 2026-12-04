@@ -48,11 +48,13 @@ bill_recipients:
 - name: Oregon Department of Emergency Management
   sections:
   - '9'
-  - '10'
   stated_amounts:
   - 923925
-  - 722631
   shared_sections: []
+  biennium: ending 2023
+  biennium_fiscal_years:
+  - 2022
+  - 2023
   registry_match:
     matched_on: alias
     registry_string: Oregon Department of Emergency Management
@@ -76,9 +78,13 @@ biennium_to_fiscal_year_assumption: Oregon's fiscal year runs 1 July to 30 June 
 
 2023 Regular Session House Bill 5019 appropriates to **Oregon Department of Emergency Management**, the recipient as the bill words it, for the **biennium ending 2023**, which on the stated fiscal-year convention covers **FY2022–FY2023**.
 
+The bill's sections also name this recipient for another biennium: beginning 2023 (FY2024–FY2025). Each biennium has its own join document, and no figure from one is printed under another.
+
 The registry body this resolved to is **Oregon Military Department, Office of Emergency Management** (budget agency code `258`, registry slug `oregon-military-department-office-of-emergency-management`). The registry lists "Oregon Department of Emergency Management" as an alias of this body.
 
-The bill names 3 recipients in all: Housing and Community Services Department (sections 1, 2, 3, 4, 5, 6, 7, 8, 11, 12, 13, 15); Oregon Department of Emergency Management (sections 9, 10); Department of Human Services (sections 16, 17, 18). Each one that resolves to a registry body has its own join document; those that do not are listed in `_meta/unresolved-agencies.md`.
+Read as "there is appropriated to <body>" sentences, the bill's sections name 3 recipients: Housing and Community Services Department (sections 1, 3, 4, 7, 2, 5, 6, 8, 11, 12, 13, 15); Oregon Department of Emergency Management (sections 9, 10); Department of Human Services (sections 16, 17, 18). Each one that resolves to a registry body has its own join document; those that do not are listed in `_meta/unresolved-agencies.md`.
+
+The bill also has 2 sections that raise or lower an earlier appropriation or limitation ("is increased by", "is decreased by"). Those forms are not read, so this document says nothing about them: a body the bill names only that way has no join here, and one it names both ways has the amounts of the appropriation sections only (`_meta/unresolved-agencies.md`, section 5).
 
 In those fiscal years that agency recorded **$448,702,861.95** of spending across 653 transactions and 371 distinct payees.
 
@@ -86,9 +92,9 @@ The mirror holds **no spending** for agency 258 in FY2022 (a covered year with n
 
 ## What the bill states for this recipient
 
-Read out of the bill's sections by a parser (`appropriations-2023r1-hb5019`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below.
+Read out of the bill's sections by a parser (`appropriations-2023r1-hb5019`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below. Only sections that appropriate are read: a section that opens "... is amended to read" restates an earlier Act's appropriation, and an expenditure limitation ("the maximum limit for payment of expenses") appropriates nothing; neither is counted here.
 
-- Sections 9, 10 ("Oregon Department of Emergency Management"): the bill states $923,925 and $722,631 for this recipient alone.
+- Section 9 ("Oregon Department of Emergency Management"): the bill states $923,925 for this recipient alone.
 
 ## What this join does and does not say
 

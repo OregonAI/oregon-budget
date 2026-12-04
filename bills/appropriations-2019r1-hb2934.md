@@ -51,10 +51,24 @@ appropriation_recipients:
 - name: Oregon Business Development Department
   sections:
   - '1'
-  - '2'
   stated_amounts:
   - 2000000
   shared_sections: []
+  biennium: beginning 2019
+  biennium_fiscal_years:
+  - 2020
+  - 2021
+- name: Oregon Business Development Department
+  sections:
+  - '2'
+  stated_amounts: []
+  shared_sections: []
+  biennium: null
+  biennium_fiscal_years: null
+amended_sections: []
+non_appropriation_sections: {}
+adjustment_sections: 0
+appropriation_adjustment_sections: 0
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -77,6 +91,10 @@ Parsed context: recipient parsed from the captured text: **Oregon Business Devel
 Extraction status: **single-appropriation**. No itemization to reconcile against.
 
 The full text of this bill lives in the `oregon-legislature` corpus as `measure-2019r1-hb2934` and is referenced, not copied.
+
+## Section 1 — single-appropriation
+
+Recipient named in this section: **Oregon Business Development Department**.
 
 **Stated appropriation**
 

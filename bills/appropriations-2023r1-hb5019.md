@@ -52,39 +52,63 @@ appropriation_recipients:
 - name: Housing and Community Services Department
   sections:
   - '1'
-  - '2'
   - '3'
   - '4'
+  - '7'
+  stated_amounts:
+  - 7386826
+  - 200000
+  - 20900000
+  - 1125824
+  shared_sections: []
+  biennium: ending 2023
+  biennium_fiscal_years:
+  - 2022
+  - 2023
+- name: Housing and Community Services Department
+  sections:
+  - '2'
   - '5'
   - '6'
-  - '7'
   - '8'
   - '11'
   - '12'
   - '13'
   - '15'
   stated_amounts:
-  - 7386826
   - 26213174
-  - 200000
-  - 20900000
   - 64300000
   - 5000000
-  - 1125824
   - 1145303
   - 26135000
   - 1250000
   - 5000000
   - 200854
   shared_sections: []
+  biennium: beginning 2023
+  biennium_fiscal_years:
+  - 2024
+  - 2025
 - name: Oregon Department of Emergency Management
   sections:
   - '9'
-  - '10'
   stated_amounts:
   - 923925
+  shared_sections: []
+  biennium: ending 2023
+  biennium_fiscal_years:
+  - 2022
+  - 2023
+- name: Oregon Department of Emergency Management
+  sections:
+  - '10'
+  stated_amounts:
   - 722631
   shared_sections: []
+  biennium: beginning 2023
+  biennium_fiscal_years:
+  - 2024
+  - 2025
 - name: Department of Human Services
   sections:
   - '16'
@@ -95,6 +119,15 @@ appropriation_recipients:
   - 6250000
   - 1171469
   shared_sections: []
+  biennium: beginning 2023
+  biennium_fiscal_years:
+  - 2024
+  - 2025
+amended_sections: []
+non_appropriation_sections:
+  '14': limitation
+adjustment_sections: 2
+appropriation_adjustment_sections: 2
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -108,11 +141,11 @@ appropriation_recipients:
 
 HB 5019 (2023R1): Appropriates moneys from General Fund to specified state agencies for certain purposes related to housing.
 
-Parsed context: first of 3 recipients named: **Housing and Community Services Department**, out of the **General Fund**, for the biennium **ending 2023** (fiscal years 2022–2023).
+Parsed context: first of 3 recipients named: **Housing and Community Services Department**, out of the **General Fund**, its sections state more than one biennium: **ending 2023** (fiscal years 2022–2023); **beginning 2023** (fiscal years 2024–2025).
 
 Extraction status: **single-appropriation**. No itemization to reconcile against.
 
-This bill names **3 recipients** in separate sections: **Housing and Community Services Department** (sections 1, 2, 3, 4, 5, 6, 7, 8, 11, 12, 13, 15); **Oregon Department of Emergency Management** (sections 9, 10); **Department of Human Services** (sections 16, 17, 18). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
+This bill names **3 recipients** in separate sections: **Housing and Community Services Department** (sections 1, 3, 4, 7, biennium ending 2023); **Housing and Community Services Department** (sections 2, 5, 6, 8, 11, 12, 13, 15, biennium beginning 2023); **Oregon Department of Emergency Management** (section 9, biennium ending 2023); **Oregon Department of Emergency Management** (section 10, biennium beginning 2023); **Department of Human Services** (sections 16, 17, 18, biennium beginning 2023). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 This bill appropriates in **18 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 
@@ -250,7 +283,7 @@ Recipient named in this section: **Housing and Community Services Department**.
 
 ## Section 14 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|

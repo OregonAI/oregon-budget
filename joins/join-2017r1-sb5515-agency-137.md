@@ -51,6 +51,10 @@ bill_recipients:
   stated_amounts:
   - 12502083
   shared_sections: []
+  biennium: beginning 2017
+  biennium_fiscal_years:
+  - 2018
+  - 2019
   registry_match:
     matched_on: oar_name
     registry_string: Department of Justice
@@ -89,7 +93,7 @@ In FY2019 that agency recorded **$150,248,239.34** of spending across 3,315 tran
 
 ## What the bill states for this recipient
 
-Read out of the bill's sections by a parser (`appropriations-2017r1-sb5515`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below.
+Read out of the bill's sections by a parser (`appropriations-2017r1-sb5515`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below. Only sections that appropriate are read: a section that opens "... is amended to read" restates an earlier Act's appropriation, and an expenditure limitation ("the maximum limit for payment of expenses") appropriates nothing; neither is counted here.
 
 - Section 1 ("Department of Justice"): the bill states $12,502,083 for this recipient alone.
 

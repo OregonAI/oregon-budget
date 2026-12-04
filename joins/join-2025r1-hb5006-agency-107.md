@@ -43,7 +43,7 @@ agency_registry_basis: das_number
 agency_registry_basis_key: ADMINISTRATIVE SRVCS, DEPT OF
 agency_registry_corpus: executive-regulatory-frameworks
 agency_registry_name: Oregon Department of Administrative Services
-bill_recipient_count: 18
+bill_recipient_count: 17
 bill_recipients:
 - name: Oregon Department of Administrative Services
   sections:
@@ -67,6 +67,10 @@ bill_recipients:
   - 2000000
   - 3000000
   shared_sections: []
+  biennium: beginning 2025
+  biennium_fiscal_years:
+  - 2026
+  - 2027
   registry_match:
     matched_on: name
     registry_string: Oregon Department of Administrative Services
@@ -99,7 +103,9 @@ biennium_to_fiscal_year_assumption: Oregon's fiscal year runs 1 July to 30 June 
 
 The registry body this resolved to is **Oregon Department of Administrative Services** (budget agency code `107`, registry slug `department-of-administrative-services`). The registry's name for this body is "Oregon Department of Administrative Services", the bill's wording.
 
-The bill names 18 recipients in all: Emergency Board (sections 1, 2, 3, 4, 5, 6, 7, 211); Higher Education Coordinating Commission (sections 10, 102); Department of the State Fire Marshal (section 11); Department of State Lands (section 15); Oregon Department of Administrative Services (sections 16, 18, 19, 20, 21, 22, 23, 24, 106, 111); Judicial Department (sections 32, 53); State Forestry Department (sections 47, 206, 223); State Department of Agriculture (section 56); Department of Justice (section 74); Oregon Health Authority (section 128); Oregon Criminal Justice Commission (section 130); Water Resources Department (sections 137, 138, 140); Department of Public Safety Standards and Training (section 145); Oregon Business Development Department (sections 149, 159, 160, 185); Housing and Community Services Department (section 165); Department of Transportation (sections 200, 201); Department of Consumer and Business Services (section 205); Department of State Police (section 210). Each one that resolves to a registry body has its own join document; those that do not are listed in `_meta/unresolved-agencies.md`.
+Read as "there is appropriated to <body>" sentences, the bill's sections name 17 recipients: Emergency Board (sections 1, 2, 3, 4, 5, 6, 7, 211); Higher Education Coordinating Commission (sections 10, 102); Department of the State Fire Marshal (section 11); Department of State Lands (section 15); Oregon Department of Administrative Services (sections 16, 18, 19, 20, 21, 22, 23, 24, 106, 111); Judicial Department (sections 32, 53); State Forestry Department (sections 47, 206, 223); State Department of Agriculture (section 56); Department of Justice (section 74); Oregon Health Authority (section 128); Oregon Criminal Justice Commission (section 130); Water Resources Department (sections 137, 138, 140); Department of Public Safety Standards and Training (section 145); Oregon Business Development Department (sections 149, 159, 160, 185); Department of Transportation (sections 200, 201); Department of Consumer and Business Services (section 205); Department of State Police (section 210). Each one that resolves to a registry body has its own join document; those that do not are listed in `_meta/unresolved-agencies.md`.
+
+The bill also has 135 sections that raise or lower an earlier appropriation or limitation ("is increased by", "is decreased by"). Those forms are not read, so this document says nothing about them: a body the bill names only that way has no join here, and one it names both ways has the amounts of the appropriation sections only (`_meta/unresolved-agencies.md`, section 5).
 
 **The spending mirror holds FY2026 only** — 1 of the biennium's 2 fiscal years. FY2027 is not in the mirror.
 
@@ -107,7 +113,7 @@ In FY2026 that agency recorded **$805,071,904.97** of spending across 1,993 tran
 
 ## What the bill states for this recipient
 
-Read out of the bill's sections by a parser (`appropriations-2025r1-hb5006`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below.
+Read out of the bill's sections by a parser (`appropriations-2025r1-hb5006`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below. Only sections that appropriate are read: a section that opens "... is amended to read" restates an earlier Act's appropriation, and an expenditure limitation ("the maximum limit for payment of expenses") appropriates nothing; neither is counted here.
 
 - Sections 16, 18, 19, 20, 21, 22, 23, 24, 106, 111 ("Oregon Department of Administrative Services"): the bill states $10,500,000 and $1,468,500 and $229,000 and $750,000 and $150,000 and $500,000 and $2,000,000 and $3,000,000 for this recipient alone.
 

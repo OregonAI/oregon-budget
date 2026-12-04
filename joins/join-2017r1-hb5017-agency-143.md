@@ -51,6 +51,10 @@ bill_recipients:
   stated_amounts:
   - 8892462
   shared_sections: []
+  biennium: beginning 2017
+  biennium_fiscal_years:
+  - 2018
+  - 2019
   registry_match:
     matched_on: oar_name
     registry_string: Legislative Policy and Research Committee
@@ -83,7 +87,7 @@ biennium_to_fiscal_year_assumption: Oregon's fiscal year runs 1 July to 30 June 
 
 The registry body this resolved to is **Legislative Policy and Research Committee** (budget agency code `143`, registry slug `legislative-policy-and-research-committee`). The bill's wording is the registry's OAR name for this body.
 
-The bill names 7 recipients in all: Legislative Administration Committee (section 1); Legislative Assembly (sections 6, 7); Legislative Counsel Committee (section 10); Legislative Fiscal Officer (section 13); Legislative Policy and Research Committee (section 14); Legislative Revenue Officer (section 15); Commission on Indian Services (section 16). Each one that resolves to a registry body has its own join document; those that do not are listed in `_meta/unresolved-agencies.md`.
+Read as "there is appropriated to <body>" sentences, the bill's sections name 7 recipients: Legislative Administration Committee (section 1); Legislative Assembly (sections 6, 7); Legislative Counsel Committee (section 10); Legislative Fiscal Officer (section 13); Legislative Policy and Research Committee (section 14); Legislative Revenue Officer (section 15); Commission on Indian Services (section 16). Each one that resolves to a registry body has its own join document; those that do not are listed in `_meta/unresolved-agencies.md`.
 
 **The spending mirror holds FY2019 only** — 1 of the biennium's 2 fiscal years. FY2018 is not in the mirror.
 
@@ -91,7 +95,7 @@ In FY2019 that agency recorded **$555,546.78** of spending across 108 transactio
 
 ## What the bill states for this recipient
 
-Read out of the bill's sections by a parser (`appropriations-2017r1-hb5017`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below.
+Read out of the bill's sections by a parser (`appropriations-2017r1-hb5017`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below. Only sections that appropriate are read: a section that opens "... is amended to read" restates an earlier Act's appropriation, and an expenditure limitation ("the maximum limit for payment of expenses") appropriates nothing; neither is counted here.
 
 - Section 14 ("Legislative Policy and Research Committee"): the bill states $8,892,462 for this recipient alone.
 

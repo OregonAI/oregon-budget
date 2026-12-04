@@ -54,12 +54,24 @@ appropriation_recipients:
   stated_amounts:
   - 600000
   shared_sections: []
+  biennium: beginning 2025
+  biennium_fiscal_years:
+  - 2026
+  - 2027
 - name: State Department of Agriculture
   sections:
   - '3'
   stated_amounts:
   - 200000
   shared_sections: []
+  biennium: beginning 2025
+  biennium_fiscal_years:
+  - 2026
+  - 2027
+amended_sections: []
+non_appropriation_sections: {}
+adjustment_sections: 0
+appropriation_adjustment_sections: 0
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -81,7 +93,7 @@ Parsed context: first of 2 recipients named: **Department of Education**, out of
 
 Extraction status: **items-without-stated-total**. No itemization to reconcile against.
 
-The mirrored text names **2 recipients** in separate sections: **Department of Education** (section 1); **State Department of Agriculture** (section 3). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
+The mirrored text names **2 recipients** in separate sections: **Department of Education** (section 1, biennium beginning 2025); **State Department of Agriculture** (section 3, biennium beginning 2025). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 The mirrored text has dollar amounts in **3 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 

@@ -69,6 +69,10 @@ bill_recipients:
   - 2500000
   - 6000000
   shared_sections: []
+  biennium: beginning 2023
+  biennium_fiscal_years:
+  - 2024
+  - 2025
   registry_match:
     matched_on: name
     registry_string: Housing and Community Services Department
@@ -98,7 +102,7 @@ In those fiscal years that agency recorded **$1,892,317,477.32** of spending acr
 
 ## What the bill states for this recipient
 
-Read out of the bill's sections by a parser (`appropriations-2023r1-sb5511`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below.
+Read out of the bill's sections by a parser (`appropriations-2023r1-sb5511`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below. Only sections that appropriate are read: a section that opens "... is amended to read" restates an earlier Act's appropriation, and an expenditure limitation ("the maximum limit for payment of expenses") appropriates nothing; neither is counted here.
 
 - Sections 1, 5, 7, 8, 9, 10, 11, 12 ("Housing and Community Services Department"): the bill states $162,221,112 and $116,081,170 and $105,300,000 and $7,500,000 and $4,000,000 and $9,700,000 and $2,500,000 and $6,000,000 for this recipient alone.
 

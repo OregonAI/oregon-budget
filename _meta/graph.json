@@ -1,8 +1,8 @@
 {
  "corpus": "oregon-budget",
- "n_nodes": 1801,
- "n_edges": 4038,
- "n_edges_external": 1173,
+ "n_nodes": 1800,
+ "n_edges": 4034,
+ "n_edges_external": 1172,
  "nodes": [
   {
    "id": "expenditures-100-fy2019",
@@ -10036,13 +10036,6 @@
    "path": "joins/join-2018r1-hb5201-agency-404.md"
   },
   {
-   "id": "join-2018r1-hb5201-agency-524",
-   "title": "2018 Regular Session House Bill 5201 → agency 524 spending, FY2019 only (partial biennium FY2018–FY2019)",
-   "doc_type": "dataset_doc",
-   "status": "current",
-   "path": "joins/join-2018r1-hb5201-agency-524.md"
-  },
-  {
    "id": "join-2018r1-hb5201-agency-914",
    "title": "2018 Regular Session House Bill 5201 → agency 914 spending, FY2019 only (partial biennium FY2018–FY2019)",
    "doc_type": "dataset_doc",
@@ -10118,6 +10111,13 @@
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2019r1-hb5017-agency-340.md"
+  },
+  {
+   "id": "join-2019r1-hb5019-agency-629-fy2018",
+   "title": "2019 Regular Session House Bill 5019 → agency 629 spending, FY2019 only (partial biennium FY2018–FY2019)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2019r1-hb5019-agency-629-fy2018.md"
   },
   {
    "id": "join-2019r1-hb5019-agency-629",
@@ -10974,6 +10974,13 @@
    "path": "joins/join-2021r1-sb5516-agency-340.md"
   },
   {
+   "id": "join-2021r1-sb5518-agency-629-fy2020",
+   "title": "2021 Regular Session Senate Bill 5518 → agency 629 spending, FY2020–FY2021",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2021r1-sb5518-agency-629-fy2020.md"
+  },
+  {
    "id": "join-2021r1-sb5518-agency-629",
    "title": "2021 Regular Session Senate Bill 5518 → agency 629 spending, FY2022–FY2023",
    "doc_type": "dataset_doc",
@@ -11212,13 +11219,6 @@
    "path": "joins/join-2022r1-hb5202-agency-525.md"
   },
   {
-   "id": "join-2022r1-hb5202-agency-581",
-   "title": "2022 Regular Session House Bill 5202 → agency 581 spending, FY2022–FY2023",
-   "doc_type": "dataset_doc",
-   "status": "current",
-   "path": "joins/join-2022r1-hb5202-agency-581.md"
-  },
-  {
    "id": "join-2022r1-hb5202-agency-603",
    "title": "2022 Regular Session House Bill 5202 → agency 603 spending, FY2022–FY2023",
    "doc_type": "dataset_doc",
@@ -11367,10 +11367,17 @@
   },
   {
    "id": "join-2023r1-hb5019-agency-100",
-   "title": "2023 Regular Session House Bill 5019 → agency 100 spending, FY2022–FY2023",
+   "title": "2023 Regular Session House Bill 5019 → agency 100 spending, FY2024–FY2025",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2023r1-hb5019-agency-100.md"
+  },
+  {
+   "id": "join-2023r1-hb5019-agency-258-fy2024",
+   "title": "2023 Regular Session House Bill 5019 → agency 258 spending, FY2024–FY2025",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2023r1-hb5019-agency-258-fy2024.md"
   },
   {
    "id": "join-2023r1-hb5019-agency-258",
@@ -11378,6 +11385,13 @@
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2023r1-hb5019-agency-258.md"
+  },
+  {
+   "id": "join-2023r1-hb5019-agency-914-fy2024",
+   "title": "2023 Regular Session House Bill 5019 → agency 914 spending, FY2024–FY2025",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2023r1-hb5019-agency-914-fy2024.md"
   },
   {
    "id": "join-2023r1-hb5019-agency-914",
@@ -11471,13 +11485,6 @@
    "path": "joins/join-2023r1-hb5043-agency-690.md"
   },
   {
-   "id": "join-2023r1-hb5045-agency-107",
-   "title": "2023 Regular Session House Bill 5045 → agency 107 spending, FY2022–FY2023",
-   "doc_type": "dataset_doc",
-   "status": "current",
-   "path": "joins/join-2023r1-hb5045-agency-107.md"
-  },
-  {
    "id": "join-2023r1-hb5045-agency-123",
    "title": "2023 Regular Session House Bill 5045 → agency 123 spending, FY2022–FY2023",
    "doc_type": "dataset_doc",
@@ -11490,13 +11497,6 @@
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2023r1-hb5045-agency-404.md"
-  },
-  {
-   "id": "join-2023r1-hb5045-agency-581",
-   "title": "2023 Regular Session House Bill 5045 → agency 581 spending, FY2022–FY2023",
-   "doc_type": "dataset_doc",
-   "status": "current",
-   "path": "joins/join-2023r1-hb5045-agency-581.md"
   },
   {
    "id": "join-2023r1-hb5045-agency-585",
@@ -12157,13 +12157,6 @@
    "path": "joins/join-2025r1-hb5006-agency-730.md"
   },
   {
-   "id": "join-2025r1-hb5006-agency-914",
-   "title": "2025 Regular Session House Bill 5006 → agency 914 spending, FY2026 only (partial biennium FY2026–FY2027)",
-   "doc_type": "dataset_doc",
-   "status": "current",
-   "path": "joins/join-2025r1-hb5006-agency-914.md"
-  },
-  {
    "id": "join-2025r1-hb5008-agency-115",
    "title": "2025 Regular Session House Bill 5008 → agency 115 spending, FY2026 only (partial biennium FY2026–FY2027)",
    "doc_type": "dataset_doc",
@@ -12190,6 +12183,13 @@
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2025r1-hb5011-agency-914.md"
+  },
+  {
+   "id": "join-2025r1-hb5012-agency-198-fy2024",
+   "title": "2025 Regular Session House Bill 5012 → agency 198 spending, FY2024–FY2025",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb5012-agency-198-fy2024.md"
   },
   {
    "id": "join-2025r1-hb5012-agency-198",
@@ -12344,6 +12344,13 @@
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2025r1-hb5041-agency-415.md"
+  },
+  {
+   "id": "join-2025r1-hb5047-agency-581-fy2026",
+   "title": "2025 Regular Session House Bill 5047 → agency 581 spending, FY2026 only (partial biennium FY2026–FY2027)",
+   "doc_type": "dataset_doc",
+   "status": "current",
+   "path": "joins/join-2025r1-hb5047-agency-581-fy2026.md"
   },
   {
    "id": "join-2025r1-hb5047-agency-581",
@@ -12514,25 +12521,11 @@
    "path": "joins/join-2025r1-sb5543-agency-690.md"
   },
   {
-   "id": "join-2025r1-sb5550-agency-107",
-   "title": "2025 Regular Session Senate Bill 5550 → agency 107 spending, FY2024–FY2025",
-   "doc_type": "dataset_doc",
-   "status": "current",
-   "path": "joins/join-2025r1-sb5550-agency-107.md"
-  },
-  {
    "id": "join-2025r1-sb5550-agency-123",
    "title": "2025 Regular Session Senate Bill 5550 → agency 123 spending, FY2024–FY2025",
    "doc_type": "dataset_doc",
    "status": "current",
    "path": "joins/join-2025r1-sb5550-agency-123.md"
-  },
-  {
-   "id": "join-2025r1-sb5550-agency-525",
-   "title": "2025 Regular Session Senate Bill 5550 → agency 525 spending, FY2024–FY2025",
-   "doc_type": "dataset_doc",
-   "status": "current",
-   "path": "joins/join-2025r1-sb5550-agency-525.md"
   },
   {
    "id": "join-2025r1-sb5550-agency-629",
@@ -25864,21 +25857,6 @@
    "to": "expenditures-404-fy2019"
   },
   {
-   "from": "join-2018r1-hb5201-agency-524",
-   "type": "references_external",
-   "to": "2018 Regular Session House Bill 5201"
-  },
-  {
-   "from": "join-2018r1-hb5201-agency-524",
-   "type": "related",
-   "to": "appropriations-2018r1-hb5201"
-  },
-  {
-   "from": "join-2018r1-hb5201-agency-524",
-   "type": "related",
-   "to": "expenditures-524-fy2019"
-  },
-  {
    "from": "join-2018r1-hb5201-agency-914",
    "type": "references_external",
    "to": "2018 Regular Session House Bill 5201"
@@ -26092,6 +26070,21 @@
    "from": "join-2019r1-hb5017-agency-340",
    "type": "related",
    "to": "expenditures-340-fy2021"
+  },
+  {
+   "from": "join-2019r1-hb5019-agency-629-fy2018",
+   "type": "references_external",
+   "to": "2019 Regular Session House Bill 5019"
+  },
+  {
+   "from": "join-2019r1-hb5019-agency-629-fy2018",
+   "type": "related",
+   "to": "appropriations-2019r1-hb5019"
+  },
+  {
+   "from": "join-2019r1-hb5019-agency-629-fy2018",
+   "type": "related",
+   "to": "expenditures-629-fy2019"
   },
   {
    "from": "join-2019r1-hb5019-agency-629",
@@ -28529,6 +28522,26 @@
    "to": "expenditures-340-fy2023"
   },
   {
+   "from": "join-2021r1-sb5518-agency-629-fy2020",
+   "type": "references_external",
+   "to": "2021 Regular Session Senate Bill 5518"
+  },
+  {
+   "from": "join-2021r1-sb5518-agency-629-fy2020",
+   "type": "related",
+   "to": "appropriations-2021r1-sb5518"
+  },
+  {
+   "from": "join-2021r1-sb5518-agency-629-fy2020",
+   "type": "related",
+   "to": "expenditures-629-fy2020"
+  },
+  {
+   "from": "join-2021r1-sb5518-agency-629-fy2020",
+   "type": "related",
+   "to": "expenditures-629-fy2021"
+  },
+  {
    "from": "join-2021r1-sb5518-agency-629",
    "type": "references_external",
    "to": "2021 Regular Session Senate Bill 5518"
@@ -29204,26 +29217,6 @@
    "to": "expenditures-525-fy2023"
   },
   {
-   "from": "join-2022r1-hb5202-agency-581",
-   "type": "references_external",
-   "to": "2022 Regular Session House Bill 5202"
-  },
-  {
-   "from": "join-2022r1-hb5202-agency-581",
-   "type": "related",
-   "to": "appropriations-2022r1-hb5202"
-  },
-  {
-   "from": "join-2022r1-hb5202-agency-581",
-   "type": "related",
-   "to": "expenditures-581-fy2022"
-  },
-  {
-   "from": "join-2022r1-hb5202-agency-581",
-   "type": "related",
-   "to": "expenditures-581-fy2023"
-  },
-  {
    "from": "join-2022r1-hb5202-agency-603",
    "type": "references_external",
    "to": "2022 Regular Session House Bill 5202"
@@ -29656,12 +29649,32 @@
   {
    "from": "join-2023r1-hb5019-agency-100",
    "type": "related",
-   "to": "expenditures-100-fy2022"
+   "to": "expenditures-100-fy2024"
   },
   {
    "from": "join-2023r1-hb5019-agency-100",
    "type": "related",
-   "to": "expenditures-100-fy2023"
+   "to": "expenditures-100-fy2025"
+  },
+  {
+   "from": "join-2023r1-hb5019-agency-258-fy2024",
+   "type": "references_external",
+   "to": "2023 Regular Session House Bill 5019"
+  },
+  {
+   "from": "join-2023r1-hb5019-agency-258-fy2024",
+   "type": "related",
+   "to": "appropriations-2023r1-hb5019"
+  },
+  {
+   "from": "join-2023r1-hb5019-agency-258-fy2024",
+   "type": "related",
+   "to": "expenditures-258-fy2024"
+  },
+  {
+   "from": "join-2023r1-hb5019-agency-258-fy2024",
+   "type": "related",
+   "to": "expenditures-258-fy2025"
   },
   {
    "from": "join-2023r1-hb5019-agency-258",
@@ -29677,6 +29690,26 @@
    "from": "join-2023r1-hb5019-agency-258",
    "type": "related",
    "to": "expenditures-258-fy2023"
+  },
+  {
+   "from": "join-2023r1-hb5019-agency-914-fy2024",
+   "type": "references_external",
+   "to": "2023 Regular Session House Bill 5019"
+  },
+  {
+   "from": "join-2023r1-hb5019-agency-914-fy2024",
+   "type": "related",
+   "to": "appropriations-2023r1-hb5019"
+  },
+  {
+   "from": "join-2023r1-hb5019-agency-914-fy2024",
+   "type": "related",
+   "to": "expenditures-914-fy2024"
+  },
+  {
+   "from": "join-2023r1-hb5019-agency-914-fy2024",
+   "type": "related",
+   "to": "expenditures-914-fy2025"
   },
   {
    "from": "join-2023r1-hb5019-agency-914",
@@ -29939,26 +29972,6 @@
    "to": "expenditures-690-fy2025"
   },
   {
-   "from": "join-2023r1-hb5045-agency-107",
-   "type": "references_external",
-   "to": "2023 Regular Session House Bill 5045"
-  },
-  {
-   "from": "join-2023r1-hb5045-agency-107",
-   "type": "related",
-   "to": "appropriations-2023r1-hb5045"
-  },
-  {
-   "from": "join-2023r1-hb5045-agency-107",
-   "type": "related",
-   "to": "expenditures-107-fy2022"
-  },
-  {
-   "from": "join-2023r1-hb5045-agency-107",
-   "type": "related",
-   "to": "expenditures-107-fy2023"
-  },
-  {
    "from": "join-2023r1-hb5045-agency-123",
    "type": "references_external",
    "to": "2023 Regular Session House Bill 5045"
@@ -29997,26 +30010,6 @@
    "from": "join-2023r1-hb5045-agency-404",
    "type": "related",
    "to": "expenditures-404-fy2023"
-  },
-  {
-   "from": "join-2023r1-hb5045-agency-581",
-   "type": "references_external",
-   "to": "2023 Regular Session House Bill 5045"
-  },
-  {
-   "from": "join-2023r1-hb5045-agency-581",
-   "type": "related",
-   "to": "appropriations-2023r1-hb5045"
-  },
-  {
-   "from": "join-2023r1-hb5045-agency-581",
-   "type": "related",
-   "to": "expenditures-581-fy2022"
-  },
-  {
-   "from": "join-2023r1-hb5045-agency-581",
-   "type": "related",
-   "to": "expenditures-581-fy2023"
   },
   {
    "from": "join-2023r1-hb5045-agency-585",
@@ -31799,21 +31792,6 @@
    "to": "expenditures-730-fy2026"
   },
   {
-   "from": "join-2025r1-hb5006-agency-914",
-   "type": "references_external",
-   "to": "2025 Regular Session House Bill 5006"
-  },
-  {
-   "from": "join-2025r1-hb5006-agency-914",
-   "type": "related",
-   "to": "appropriations-2025r1-hb5006"
-  },
-  {
-   "from": "join-2025r1-hb5006-agency-914",
-   "type": "related",
-   "to": "expenditures-914-fy2026"
-  },
-  {
    "from": "join-2025r1-hb5008-agency-115",
    "type": "references_external",
    "to": "2025 Regular Session House Bill 5008"
@@ -31872,6 +31850,26 @@
    "from": "join-2025r1-hb5011-agency-914",
    "type": "related",
    "to": "expenditures-914-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb5012-agency-198-fy2024",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 5012"
+  },
+  {
+   "from": "join-2025r1-hb5012-agency-198-fy2024",
+   "type": "related",
+   "to": "appropriations-2025r1-hb5012"
+  },
+  {
+   "from": "join-2025r1-hb5012-agency-198-fy2024",
+   "type": "related",
+   "to": "expenditures-198-fy2024"
+  },
+  {
+   "from": "join-2025r1-hb5012-agency-198-fy2024",
+   "type": "related",
+   "to": "expenditures-198-fy2025"
   },
   {
    "from": "join-2025r1-hb5012-agency-198",
@@ -32202,6 +32200,21 @@
    "from": "join-2025r1-hb5041-agency-415",
    "type": "related",
    "to": "expenditures-415-fy2026"
+  },
+  {
+   "from": "join-2025r1-hb5047-agency-581-fy2026",
+   "type": "references_external",
+   "to": "2025 Regular Session House Bill 5047"
+  },
+  {
+   "from": "join-2025r1-hb5047-agency-581-fy2026",
+   "type": "related",
+   "to": "appropriations-2025r1-hb5047"
+  },
+  {
+   "from": "join-2025r1-hb5047-agency-581-fy2026",
+   "type": "related",
+   "to": "expenditures-581-fy2026"
   },
   {
    "from": "join-2025r1-hb5047-agency-581",
@@ -32569,26 +32582,6 @@
    "to": "expenditures-690-fy2026"
   },
   {
-   "from": "join-2025r1-sb5550-agency-107",
-   "type": "references_external",
-   "to": "2025 Regular Session Senate Bill 5550"
-  },
-  {
-   "from": "join-2025r1-sb5550-agency-107",
-   "type": "related",
-   "to": "appropriations-2025r1-sb5550"
-  },
-  {
-   "from": "join-2025r1-sb5550-agency-107",
-   "type": "related",
-   "to": "expenditures-107-fy2024"
-  },
-  {
-   "from": "join-2025r1-sb5550-agency-107",
-   "type": "related",
-   "to": "expenditures-107-fy2025"
-  },
-  {
    "from": "join-2025r1-sb5550-agency-123",
    "type": "references_external",
    "to": "2025 Regular Session Senate Bill 5550"
@@ -32607,26 +32600,6 @@
    "from": "join-2025r1-sb5550-agency-123",
    "type": "related",
    "to": "expenditures-123-fy2025"
-  },
-  {
-   "from": "join-2025r1-sb5550-agency-525",
-   "type": "references_external",
-   "to": "2025 Regular Session Senate Bill 5550"
-  },
-  {
-   "from": "join-2025r1-sb5550-agency-525",
-   "type": "related",
-   "to": "appropriations-2025r1-sb5550"
-  },
-  {
-   "from": "join-2025r1-sb5550-agency-525",
-   "type": "related",
-   "to": "expenditures-525-fy2024"
-  },
-  {
-   "from": "join-2025r1-sb5550-agency-525",
-   "type": "related",
-   "to": "expenditures-525-fy2025"
   },
   {
    "from": "join-2025r1-sb5550-agency-629",

@@ -49,6 +49,26 @@ modifies_prior_appropriations: 47
 amends_prior_law: 0
 recipients_in_itemization: []
 appropriation_recipients: []
+amended_sections: []
+non_appropriation_sections:
+  '2': adjustment
+  '3': adjustment
+  '10': adjustment
+  '12': adjustment
+  '13': limitation
+  '15': adjustment
+  '16': adjustment
+  '19': adjustment
+  '20': adjustment
+  '21': adjustment
+  '23': adjustment
+  '32': adjustment
+  '39': adjustment
+  '40': adjustment
+  '41': adjustment
+  '42': limitation
+adjustment_sections: 40
+appropriation_adjustment_sections: 19
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -72,6 +92,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 2 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -82,6 +104,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 3 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -89,6 +113,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | (2) | chapter 615, Oregon Laws 2015, for the biennium ending June 30, 2017, is increased by | $9,000,000 | 2015, for the biennium ending  June 30, 2017, is increased by $9,000,000 for professional ser- vices. |
 
 ## Section 10 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -98,6 +124,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 12 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -106,13 +134,15 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 13 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
 | $1,253,415 | $1,253,415 is established for the biennium ending June 30, 2017, as  the maximum limit for payment of  expenses from fees, moneys or other revenues, including Miscellaneous Receipts, |
 
 ## Section 15 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -122,6 +152,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 16 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -129,6 +161,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | (1) | chapter 772, Oregon Laws 2015, for the biennium ending June 30, 2017, is decreased by | $399,000 | 2015, for the biennium ending June 30, 2017, is increased by $399,000  for security enhance- ments at the State Capitol. |
 
 ## Section 19 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -138,6 +172,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 20 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -146,13 +182,17 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 21 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|
-| (3) | chapter 696, Oregon Laws 2015, for Enrolled Senate Bill 5508 (SB 5508-A) Page 3 the biennium ending June 30, 2017, is decreased by | $1,750,000 | the biennium ending June 30, 2017, is decreased by $1,750,000  for forensic services and the State Medical Examiner. |
+| (3) | chapter 696, Oregon Laws 2015, for the biennium ending June 30, 2017, is decreased by | $1,750,000 | the biennium ending June 30, 2017, is decreased by $1,750,000  for forensic services and the State Medical Examiner. |
 
 ## Section 23 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -162,6 +202,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 32 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -169,6 +211,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | (1) | chapter 655, Oregon Laws 2015, for the biennium ending June 30, 2017, is increased by | $6,000,000 | the biennium ending June 30, 2017, is increased  by $6,000,000 for operations and health ser- vices. |
 
 ## Section 39 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -178,6 +222,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 40 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -185,6 +231,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | (4) | chapter 596, Oregon Laws 2015, for the biennium ending June 30, 2017, is decreased by | $281,933 | biennium ending June 30, 2017, is decreased by $281,933 for the Business Division. |
 
 ## Section 41 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -194,7 +242,7 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 42 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|

@@ -52,15 +52,38 @@ appropriation_recipients:
 - name: State Forestry Department
   sections:
   - '1'
-  - '6'
-  stated_amounts:
-  - 3201253
+  stated_amounts: []
   shared_sections: []
+  biennium: beginning 2019
+  biennium_fiscal_years:
+  - 2020
+  - 2021
 - name: Emergency Board
   sections:
   - '5'
   stated_amounts: []
   shared_sections: []
+  biennium: beginning 2019
+  biennium_fiscal_years:
+  - 2020
+  - 2021
+- name: State Forestry Department
+  sections:
+  - '6'
+  stated_amounts:
+  - 3201253
+  shared_sections: []
+  biennium: ending 2019
+  biennium_fiscal_years:
+  - 2018
+  - 2019
+amended_sections: []
+non_appropriation_sections:
+  '2': limitation
+  '3': limitation
+  '4': limitation
+adjustment_sections: 1
+appropriation_adjustment_sections: 0
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -74,11 +97,11 @@ appropriation_recipients:
 
 HB 5019 (2019R1): Appropriates moneys from General Fund to State Forestry Department for certain biennial expenses.
 
-Parsed context: first of 2 recipients named: **State Forestry Department**, out of the **General Fund**, for the biennium **beginning 2019** (fiscal years 2020–2021).
+Parsed context: first of 2 recipients named: **State Forestry Department**, out of the **General Fund**, its sections state more than one biennium: **beginning 2019** (fiscal years 2020–2021); **ending 2019** (fiscal years 2018–2019).
 
 Extraction status: **items-without-stated-total**. No itemization to reconcile against.
 
-This bill names **2 recipients** in separate sections: **State Forestry Department** (sections 1, 6); **Emergency Board** (section 5). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
+This bill names **2 recipients** in separate sections: **State Forestry Department** (section 1, biennium beginning 2019); **Emergency Board** (section 5, biennium beginning 2019); **State Forestry Department** (section 6, biennium ending 2019). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 This bill appropriates in **5 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 
@@ -101,7 +124,7 @@ Line items sum to **$91,733,772** — which matches NO stated appropriation in t
 
 ## Section 2 — subsections-not-itemized
 
-**Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
+**Amounts in this section are expenditure limitations, not appropriations** — the section sets them as "maximum limits for payment of expenses". They are counted in no recipient's total and must never be summed with an appropriation or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|
@@ -116,7 +139,7 @@ Line items sum to **$91,733,772** — which matches NO stated appropriation in t
 
 ## Section 3 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -124,7 +147,7 @@ Line items sum to **$91,733,772** — which matches NO stated appropriation in t
 
 ## Section 4 — subsections-not-itemized
 
-**Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
+**Amounts in this section are expenditure limitations, not appropriations** — the section sets them as "maximum limits for payment of expenses". They are counted in no recipient's total and must never be summed with an appropriation or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|

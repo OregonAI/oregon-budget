@@ -54,12 +54,24 @@ appropriation_recipients:
   stated_amounts:
   - 2000000
   shared_sections: []
+  biennium: beginning 2023
+  biennium_fiscal_years:
+  - 2024
+  - 2025
 - name: Department of State Lands
   sections:
   - '2'
   stated_amounts:
   - 5000000
   shared_sections: []
+  biennium: beginning 2023
+  biennium_fiscal_years:
+  - 2024
+  - 2025
+amended_sections: []
+non_appropriation_sections: {}
+adjustment_sections: 0
+appropriation_adjustment_sections: 0
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -81,7 +93,7 @@ Parsed context: first of 2 recipients named: **State Marine Board**, out of the 
 
 Extraction status: **single-appropriation**. No itemization to reconcile against.
 
-The mirrored text names **2 recipients** in separate sections: **State Marine Board** (section 1); **Department of State Lands** (section 2). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
+The mirrored text names **2 recipients** in separate sections: **State Marine Board** (section 1, biennium beginning 2023); **Department of State Lands** (section 2, biennium beginning 2023). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 The mirrored text has dollar amounts in **2 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 

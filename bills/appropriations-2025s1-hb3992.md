@@ -55,12 +55,24 @@ appropriation_recipients:
   stated_amounts:
   - 300000
   shared_sections: []
+  biennium: ending 2027
+  biennium_fiscal_years:
+  - 2026
+  - 2027
 - name: Oregon Department of Administrative Services
   sections:
   - '10'
   stated_amounts:
   - 500000
   shared_sections: []
+  biennium: ending 2027
+  biennium_fiscal_years:
+  - 2026
+  - 2027
+amended_sections: []
+non_appropriation_sections: {}
+adjustment_sections: 8
+appropriation_adjustment_sections: 1
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -78,7 +90,7 @@ Parsed context: first of 2 recipients named: **Legislative Policy and Research C
 
 Extraction status: **single-appropriation**. No itemization to reconcile against.
 
-This bill names **2 recipients** in separate sections: **Legislative Policy and Research Committee** (section 9); **Oregon Department of Administrative Services** (section 10). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
+This bill names **2 recipients** in separate sections: **Legislative Policy and Research Committee** (section 9, biennium ending 2027); **Oregon Department of Administrative Services** (section 10, biennium ending 2027). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 This bill appropriates in **2 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 

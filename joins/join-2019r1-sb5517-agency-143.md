@@ -55,6 +55,10 @@ bill_recipients:
   stated_amounts:
   - 11075753
   shared_sections: []
+  biennium: beginning 2019
+  biennium_fiscal_years:
+  - 2020
+  - 2021
   registry_match:
     matched_on: oar_name
     registry_string: Legislative Policy and Research Committee
@@ -80,13 +84,15 @@ biennium_to_fiscal_year_assumption: Oregon's fiscal year runs 1 July to 30 June 
 
 The registry body this resolved to is **Legislative Policy and Research Committee** (budget agency code `143`, registry slug `legislative-policy-and-research-committee`). The bill's wording is the registry's OAR name for this body.
 
-The bill names 7 recipients in all: Legislative Administration Committee (section 1); Legislative Assembly (sections 6, 7); Legislative Counsel Committee (section 10); Legislative Fiscal Officer (section 13); Legislative Policy and Research Committee (section 14); Legislative Revenue Officer (section 15); Commission on Indian Services (section 16). Each one that resolves to a registry body has its own join document; those that do not are listed in `_meta/unresolved-agencies.md`.
+Read as "there is appropriated to <body>" sentences, the bill's sections name 7 recipients: Legislative Administration Committee (section 1); Legislative Assembly (sections 6, 7); Legislative Counsel Committee (section 10); Legislative Fiscal Officer (section 13); Legislative Policy and Research Committee (section 14); Legislative Revenue Officer (section 15); Commission on Indian Services (section 16). Each one that resolves to a registry body has its own join document; those that do not are listed in `_meta/unresolved-agencies.md`.
+
+The bill also has 1 section that raises or lowers an earlier appropriation or limitation ("is increased by", "is decreased by"). Those forms are not read, so this document says nothing about them: a body the bill names only that way has no join here, and one it names both ways has the amounts of the appropriation sections only (`_meta/unresolved-agencies.md`, section 5).
 
 In those fiscal years that agency recorded **$504,405.46** of spending across 169 transactions and 62 distinct payees.
 
 ## What the bill states for this recipient
 
-Read out of the bill's sections by a parser (`appropriations-2019r1-sb5517`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below.
+Read out of the bill's sections by a parser (`appropriations-2019r1-sb5517`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below. Only sections that appropriate are read: a section that opens "... is amended to read" restates an earlier Act's appropriation, and an expenditure limitation ("the maximum limit for payment of expenses") appropriates nothing; neither is counted here.
 
 - Section 14 ("Legislative Policy and Research Committee"): the bill states $11,075,753 for this recipient alone.
 

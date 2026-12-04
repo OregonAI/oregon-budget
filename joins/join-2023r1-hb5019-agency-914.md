@@ -52,31 +52,19 @@ bill_recipients:
 - name: Housing and Community Services Department
   sections:
   - '1'
-  - '2'
   - '3'
   - '4'
-  - '5'
-  - '6'
   - '7'
-  - '8'
-  - '11'
-  - '12'
-  - '13'
-  - '15'
   stated_amounts:
   - 7386826
-  - 26213174
   - 200000
   - 20900000
-  - 64300000
-  - 5000000
   - 1125824
-  - 1145303
-  - 26135000
-  - 1250000
-  - 5000000
-  - 200854
   shared_sections: []
+  biennium: ending 2023
+  biennium_fiscal_years:
+  - 2022
+  - 2023
   registry_match:
     matched_on: name
     registry_string: Housing and Community Services Department
@@ -100,17 +88,21 @@ biennium_to_fiscal_year_assumption: Oregon's fiscal year runs 1 July to 30 June 
 
 2023 Regular Session House Bill 5019 appropriates to **Housing and Community Services Department**, the recipient as the bill words it, for the **biennium ending 2023**, which on the stated fiscal-year convention covers **FY2022–FY2023**.
 
+The bill's sections also name this recipient for another biennium: beginning 2023 (FY2024–FY2025). Each biennium has its own join document, and no figure from one is printed under another.
+
 The registry body this resolved to is **Housing and Community Services Department** (budget agency code `914`, registry slug `oregon-housing-and-community-services-department`). The registry's name for this body is "Housing and Community Services Department", the bill's wording.
 
-The bill names 3 recipients in all: Housing and Community Services Department (sections 1, 2, 3, 4, 5, 6, 7, 8, 11, 12, 13, 15); Oregon Department of Emergency Management (sections 9, 10); Department of Human Services (sections 16, 17, 18). Each one that resolves to a registry body has its own join document; those that do not are listed in `_meta/unresolved-agencies.md`.
+Read as "there is appropriated to <body>" sentences, the bill's sections name 3 recipients: Housing and Community Services Department (sections 1, 3, 4, 7, 2, 5, 6, 8, 11, 12, 13, 15); Oregon Department of Emergency Management (sections 9, 10); Department of Human Services (sections 16, 17, 18). Each one that resolves to a registry body has its own join document; those that do not are listed in `_meta/unresolved-agencies.md`.
+
+The bill also has 2 sections that raise or lower an earlier appropriation or limitation ("is increased by", "is decreased by"). Those forms are not read, so this document says nothing about them: a body the bill names only that way has no join here, and one it names both ways has the amounts of the appropriation sections only (`_meta/unresolved-agencies.md`, section 5).
 
 In those fiscal years that agency recorded **$1,785,410,417.93** of spending across 1,849 transactions and 819 distinct payees.
 
 ## What the bill states for this recipient
 
-Read out of the bill's sections by a parser (`appropriations-2023r1-hb5019`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below.
+Read out of the bill's sections by a parser (`appropriations-2023r1-hb5019`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below. Only sections that appropriate are read: a section that opens "... is amended to read" restates an earlier Act's appropriation, and an expenditure limitation ("the maximum limit for payment of expenses") appropriates nothing; neither is counted here.
 
-- Sections 1, 2, 3, 4, 5, 6, 7, 8, 11, 12, 13, 15 ("Housing and Community Services Department"): the bill states $7,386,826 and $26,213,174 and $200,000 and $20,900,000 and $64,300,000 and $5,000,000 and $1,125,824 and $1,145,303 and $26,135,000 and $1,250,000 and $5,000,000 and $200,854 for this recipient alone.
+- Sections 1, 3, 4, 7 ("Housing and Community Services Department"): the bill states $7,386,826 and $200,000 and $20,900,000 and $1,125,824 for this recipient alone.
 
 ## What this join does and does not say
 

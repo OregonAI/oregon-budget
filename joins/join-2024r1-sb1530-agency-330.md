@@ -55,6 +55,10 @@ bill_recipients:
   stated_amounts:
   - 4000000
   shared_sections: []
+  biennium: ending 2025
+  biennium_fiscal_years:
+  - 2024
+  - 2025
   registry_match:
     matched_on: name
     registry_string: State Department of Energy
@@ -80,13 +84,15 @@ biennium_to_fiscal_year_assumption: Oregon's fiscal year runs 1 July to 30 June 
 
 The registry body this resolved to is **State Department of Energy** (budget agency code `330`, registry slug `department-of-energy`). The registry's name for this body is "State Department of Energy", the bill's wording.
 
-The bill names 8 recipients in all: Housing and Community Services Department (section 1); Oregon Department of Administrative Services (section 2); Oregon Health Authority (sections 3, 8); State Department of Energy (section 4); Department of Human Services (section 5); Oregon Business Development Department (sections 9, 10); Department of Transportation (section 11); Water Resources Department (section 12). Each one that resolves to a registry body has its own join document; those that do not are listed in `_meta/unresolved-agencies.md`.
+Read as "there is appropriated to <body>" sentences, the bill's sections name 8 recipients: Housing and Community Services Department (section 1); Oregon Department of Administrative Services (section 2); Oregon Health Authority (sections 3, 8); State Department of Energy (section 4); Department of Human Services (section 5); Oregon Business Development Department (sections 9, 10); Department of Transportation (section 11); Water Resources Department (section 12). Each one that resolves to a registry body has its own join document; those that do not are listed in `_meta/unresolved-agencies.md`.
+
+The bill also has 3 sections that raise or lower an earlier appropriation or limitation ("is increased by", "is decreased by"). Those forms are not read, so this document says nothing about them: a body the bill names only that way has no join here, and one it names both ways has the amounts of the appropriation sections only (`_meta/unresolved-agencies.md`, section 5).
 
 In those fiscal years that agency recorded **$79,285,370.59** of spending across 1,069 transactions and 434 distinct payees.
 
 ## What the bill states for this recipient
 
-Read out of the bill's sections by a parser (`appropriations-2024r1-sb1530`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below.
+Read out of the bill's sections by a parser (`appropriations-2024r1-sb1530`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below. Only sections that appropriate are read: a section that opens "... is amended to read" restates an earlier Act's appropriation, and an expenditure limitation ("the maximum limit for payment of expenses") appropriates nothing; neither is counted here.
 
 - Section 4 ("State Department of Energy"): the bill states $4,000,000 for this recipient alone.
 

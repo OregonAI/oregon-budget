@@ -54,29 +54,49 @@ appropriation_recipients:
   - '1'
   stated_amounts: []
   shared_sections: []
+  biennium: ending 2025
+  biennium_fiscal_years:
+  - 2024
+  - 2025
 - name: Oregon Department of Administrative Services
   sections:
   - '2'
   stated_amounts: []
   shared_sections: []
+  biennium: ending 2025
+  biennium_fiscal_years:
+  - 2024
+  - 2025
 - name: Oregon Health Authority
   sections:
   - '3'
   - '8'
   stated_amounts: []
   shared_sections: []
+  biennium: ending 2025
+  biennium_fiscal_years:
+  - 2024
+  - 2025
 - name: State Department of Energy
   sections:
   - '4'
   stated_amounts:
   - 4000000
   shared_sections: []
+  biennium: ending 2025
+  biennium_fiscal_years:
+  - 2024
+  - 2025
 - name: Department of Human Services
   sections:
   - '5'
   stated_amounts:
   - 2000000
   shared_sections: []
+  biennium: ending 2025
+  biennium_fiscal_years:
+  - 2024
+  - 2025
 - name: Oregon Business Development Department
   sections:
   - '9'
@@ -84,18 +104,34 @@ appropriation_recipients:
   stated_amounts:
   - 575496
   shared_sections: []
+  biennium: ending 2025
+  biennium_fiscal_years:
+  - 2024
+  - 2025
 - name: Department of Transportation
   sections:
   - '11'
   stated_amounts:
   - 4000000
   shared_sections: []
+  biennium: ending 2025
+  biennium_fiscal_years:
+  - 2024
+  - 2025
 - name: Water Resources Department
   sections:
   - '12'
   stated_amounts:
   - 1500000
   shared_sections: []
+  biennium: ending 2025
+  biennium_fiscal_years:
+  - 2024
+  - 2025
+amended_sections: []
+non_appropriation_sections: {}
+adjustment_sections: 3
+appropriation_adjustment_sections: 0
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -113,7 +149,7 @@ Parsed context: first of 8 recipients named: **Housing and Community Services De
 
 Extraction status: **items-without-stated-total**. No itemization to reconcile against.
 
-This bill names **8 recipients** in separate sections: **Housing and Community Services Department** (section 1); **Oregon Department of Administrative Services** (section 2); **Oregon Health Authority** (sections 3, 8); **State Department of Energy** (section 4); **Department of Human Services** (section 5); **Oregon Business Development Department** (sections 9, 10); **Department of Transportation** (section 11); **Water Resources Department** (section 12). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
+This bill names **8 recipients** in separate sections: **Housing and Community Services Department** (section 1, biennium ending 2025); **Oregon Department of Administrative Services** (section 2, biennium ending 2025); **Oregon Health Authority** (sections 3, 8, biennium ending 2025); **State Department of Energy** (section 4, biennium ending 2025); **Department of Human Services** (section 5, biennium ending 2025); **Oregon Business Development Department** (sections 9, 10, biennium ending 2025); **Department of Transportation** (section 11, biennium ending 2025); **Water Resources Department** (section 12, biennium ending 2025). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 This bill appropriates in **10 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 

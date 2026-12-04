@@ -57,6 +57,10 @@ appropriation_recipients:
   - 3500000
   - 2000000
   shared_sections: []
+  biennium: beginning 2023
+  biennium_fiscal_years:
+  - 2024
+  - 2025
 - name: Oregon Department of Administrative Services
   sections:
   - '8'
@@ -65,12 +69,27 @@ appropriation_recipients:
   - 10000000
   - 1190000
   shared_sections: []
+  biennium: beginning 2023
+  biennium_fiscal_years:
+  - 2024
+  - 2025
 - name: State Department of Agriculture
   sections:
   - '14'
   stated_amounts:
   - 9000000
   shared_sections: []
+  biennium: beginning 2023
+  biennium_fiscal_years:
+  - 2024
+  - 2025
+amended_sections: []
+non_appropriation_sections:
+  '3': limitation
+  '9': limitation
+  '11': limitation
+adjustment_sections: 0
+appropriation_adjustment_sections: 0
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -88,7 +107,7 @@ Parsed context: first of 3 recipients named: **Higher Education Coordinating Com
 
 Extraction status: **items-without-stated-total**. No itemization to reconcile against.
 
-This bill names **3 recipients** in separate sections: **Higher Education Coordinating Commission** (sections 1, 18); **Oregon Department of Administrative Services** (sections 8, 12); **State Department of Agriculture** (section 14). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
+This bill names **3 recipients** in separate sections: **Higher Education Coordinating Commission** (sections 1, 18, biennium beginning 2023); **Oregon Department of Administrative Services** (sections 8, 12, biennium beginning 2023); **State Department of Agriculture** (section 14, biennium beginning 2023). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 This bill appropriates in **11 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 
@@ -118,7 +137,7 @@ Line items sum to **$500,003** — which matches NO stated appropriation in this
 
 ## Section 3 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -136,7 +155,7 @@ Recipient named in this section: **Oregon Department of Administrative Services*
 
 ## Section 9 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -156,7 +175,7 @@ Line items sum to **$9** — which matches NO stated appropriation in this secti
 
 ## Section 11 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|

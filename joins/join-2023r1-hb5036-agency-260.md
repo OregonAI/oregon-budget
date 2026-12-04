@@ -55,6 +55,10 @@ bill_recipients:
   stated_amounts:
   - 32559579
   shared_sections: []
+  biennium: beginning 2023
+  biennium_fiscal_years:
+  - 2024
+  - 2025
   registry_match:
     matched_on: alias
     registry_string: Department of the State Fire Marshal
@@ -84,7 +88,7 @@ In those fiscal years that agency recorded **$84,199,960.09** of spending across
 
 ## What the bill states for this recipient
 
-Read out of the bill's sections by a parser (`appropriations-2023r1-hb5036`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below.
+Read out of the bill's sections by a parser (`appropriations-2023r1-hb5036`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below. Only sections that appropriate are read: a section that opens "... is amended to read" restates an earlier Act's appropriation, and an expenditure limitation ("the maximum limit for payment of expenses") appropriates nothing; neither is counted here.
 
 - Section 1 ("Department of the State Fire Marshal"): the bill states $32,559,579 for this recipient alone.
 

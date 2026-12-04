@@ -51,6 +51,10 @@ bill_recipients:
   stated_amounts:
   - 4735893
   shared_sections: []
+  biennium: beginning 2017
+  biennium_fiscal_years:
+  - 2018
+  - 2019
   registry_match:
     matched_on: oar_name
     registry_string: Department of Geology and Mineral Industries
@@ -89,7 +93,7 @@ In FY2019 that agency recorded **$1,647,701.96** of spending across 206 transact
 
 ## What the bill states for this recipient
 
-Read out of the bill's sections by a parser (`appropriations-2017r1-hb5011`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below.
+Read out of the bill's sections by a parser (`appropriations-2017r1-hb5011`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below. Only sections that appropriate are read: a section that opens "... is amended to read" restates an earlier Act's appropriation, and an expenditure limitation ("the maximum limit for payment of expenses") appropriates nothing; neither is counted here.
 
 - Section 1 ("State Department of Geology and Mineral Industries"): the bill states $4,735,893 for this recipient alone.
 

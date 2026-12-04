@@ -51,6 +51,10 @@ bill_recipients:
   stated_amounts:
   - 7684226325
   shared_sections: []
+  biennium: beginning 2017
+  biennium_fiscal_years:
+  - 2018
+  - 2019
   registry_match:
     matched_on: name
     registry_string: Department of Education
@@ -89,7 +93,7 @@ In FY2019 that agency recorded **$9,447,376,959.03** of spending across 3,499 tr
 
 ## What the bill states for this recipient
 
-Read out of the bill's sections by a parser (`appropriations-2017r1-sb5517`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below.
+Read out of the bill's sections by a parser (`appropriations-2017r1-sb5517`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below. Only sections that appropriate are read: a section that opens "... is amended to read" restates an earlier Act's appropriation, and an expenditure limitation ("the maximum limit for payment of expenses") appropriates nothing; neither is counted here.
 
 - Section 1 ("Department of Education"): the bill states $7,684,226,325 for this recipient alone.
 

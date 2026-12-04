@@ -53,15 +53,17 @@ bill_recipients:
   - '6'
   - '7'
   - '8'
-  - '11'
   stated_amounts:
   - 389786
   - 61242
   - 8735212
   - 8735211
   - 14902860
-  - 792500
   shared_sections: []
+  biennium: beginning 2025
+  biennium_fiscal_years:
+  - 2026
+  - 2027
   registry_match:
     matched_on: oar_name
     registry_string: Judicial Department
@@ -92,7 +94,11 @@ biennium_to_fiscal_year_assumption: Oregon's fiscal year runs 1 July to 30 June 
 
 2025 Regular Session House Bill 5012 appropriates to **Judicial Department**, the recipient as the bill words it, for the **biennium beginning 2025**, which on the stated fiscal-year convention covers **FY2026–FY2027**.
 
+The bill's sections also name this recipient for another biennium: ending 2025 (FY2024–FY2025). Each biennium has its own join document, and no figure from one is printed under another.
+
 The registry body this resolved to is **Judicial Department** (budget agency code `198`, registry slug `judicial-department`). The bill's wording is the registry's OAR name for this body.
+
+The bill also has 3 sections that raise or lower an earlier appropriation or limitation ("is increased by", "is decreased by"). Those forms are not read, so this document says nothing about them: a body the bill names only that way has no join here, and one it names both ways has the amounts of the appropriation sections only (`_meta/unresolved-agencies.md`, section 5).
 
 **The spending mirror holds FY2026 only** — 1 of the biennium's 2 fiscal years. FY2027 is not in the mirror.
 
@@ -100,9 +106,9 @@ In FY2026 that agency recorded **$171,472,710.51** of spending across 3,189 tran
 
 ## What the bill states for this recipient
 
-Read out of the bill's sections by a parser (`appropriations-2025r1-hb5012`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below.
+Read out of the bill's sections by a parser (`appropriations-2025r1-hb5012`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below. Only sections that appropriate are read: a section that opens "... is amended to read" restates an earlier Act's appropriation, and an expenditure limitation ("the maximum limit for payment of expenses") appropriates nothing; neither is counted here.
 
-- Sections 1, 4, 5, 6, 7, 8, 11 ("Judicial Department"): the bill states $389,786 and $61,242 and $8,735,212 and $8,735,211 and $14,902,860 and $792,500 for this recipient alone.
+- Sections 1, 4, 5, 6, 7, 8 ("Judicial Department"): the bill states $389,786 and $61,242 and $8,735,212 and $8,735,211 and $14,902,860 for this recipient alone.
 
 ## What this join does and does not say
 

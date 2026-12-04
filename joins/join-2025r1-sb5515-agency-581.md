@@ -55,6 +55,10 @@ bill_recipients:
   - 138927716
   - 78578573
   shared_sections: []
+  biennium: beginning 2025
+  biennium_fiscal_years:
+  - 2026
+  - 2027
   registry_match:
     matched_on: name
     registry_string: Department of Education
@@ -93,7 +97,7 @@ In FY2026 that agency recorded **$13,566,511,048.86** of spending across 2,281 t
 
 ## What the bill states for this recipient
 
-Read out of the bill's sections by a parser (`appropriations-2025r1-sb5515`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below.
+Read out of the bill's sections by a parser (`appropriations-2025r1-sb5515`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below. Only sections that appropriate are read: a section that opens "... is amended to read" restates an earlier Act's appropriation, and an expenditure limitation ("the maximum limit for payment of expenses") appropriates nothing; neither is counted here.
 
 - Sections 1, 2, 3, 4 ("Department of Education"): the bill states $138,927,716 and $78,578,573 for this recipient alone.
 

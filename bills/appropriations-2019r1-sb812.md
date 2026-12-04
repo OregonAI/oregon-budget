@@ -54,6 +54,10 @@ appropriation_recipients:
   stated_amounts:
   - 250000
   shared_sections: []
+  biennium: beginning 2019
+  biennium_fiscal_years:
+  - 2020
+  - 2021
 - name: State Department of Fish and Wildlife
   sections:
   - '2'
@@ -62,6 +66,14 @@ appropriation_recipients:
   - 262000
   - 348100
   shared_sections: []
+  biennium: beginning 2019
+  biennium_fiscal_years:
+  - 2020
+  - 2021
+amended_sections: []
+non_appropriation_sections: {}
+adjustment_sections: 0
+appropriation_adjustment_sections: 0
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -83,7 +95,7 @@ Parsed context: first of 2 recipients named: **Oregon Watershed Enhancement Boar
 
 Extraction status: **single-appropriation**. No itemization to reconcile against.
 
-The mirrored text names **2 recipients** in separate sections: **Oregon Watershed Enhancement Board** (section 1); **State Department of Fish and Wildlife** (sections 2, 3). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
+The mirrored text names **2 recipients** in separate sections: **Oregon Watershed Enhancement Board** (section 1, biennium beginning 2019); **State Department of Fish and Wildlife** (sections 2, 3, biennium beginning 2019). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 The mirrored text has dollar amounts in **3 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 

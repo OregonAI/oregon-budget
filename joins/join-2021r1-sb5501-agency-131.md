@@ -55,6 +55,10 @@ bill_recipients:
   stated_amounts:
   - 1026068
   shared_sections: []
+  biennium: beginning 2021
+  biennium_fiscal_years:
+  - 2022
+  - 2023
   registry_match:
     matched_on: oar_name
     registry_string: Oregon Advocacy Commissions Office
@@ -84,7 +88,7 @@ In those fiscal years that agency recorded **$222,937.52** of spending across 87
 
 ## What the bill states for this recipient
 
-Read out of the bill's sections by a parser (`appropriations-2021r1-sb5501`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below.
+Read out of the bill's sections by a parser (`appropriations-2021r1-sb5501`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below. Only sections that appropriate are read: a section that opens "... is amended to read" restates an earlier Act's appropriation, and an expenditure limitation ("the maximum limit for payment of expenses") appropriates nothing; neither is counted here.
 
 - Section 1 ("Oregon Advocacy Commissions Office"): the bill states $1,026,068 for this recipient alone.
 

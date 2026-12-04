@@ -54,11 +54,23 @@ appropriation_recipients:
   - '2'
   stated_amounts: []
   shared_sections: []
+  biennium: beginning 2025
+  biennium_fiscal_years:
+  - 2026
+  - 2027
 - name: Department of State Police
   sections:
   - '3'
   stated_amounts: []
   shared_sections: []
+  biennium: beginning 2025
+  biennium_fiscal_years:
+  - 2026
+  - 2027
+amended_sections: []
+non_appropriation_sections: {}
+adjustment_sections: 0
+appropriation_adjustment_sections: 0
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -80,7 +92,7 @@ Parsed context: first of 2 recipients named: **Department of Human Services**, o
 
 Extraction status: **amounts-left-blank**. No itemization to reconcile against.
 
-The mirrored text names **2 recipients** in separate sections: **Department of Human Services** (sections 1, 2); **Department of State Police** (section 3). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
+The mirrored text names **2 recipients** in separate sections: **Department of Human Services** (sections 1, 2, biennium beginning 2025); **Department of State Police** (section 3, biennium beginning 2025). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 The full text of this bill lives in the `oregon-legislature` corpus as `measure-2025r1-hb3239` and is referenced, not copied.
 

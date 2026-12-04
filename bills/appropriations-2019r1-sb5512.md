@@ -36,7 +36,7 @@ enrolled: true
 bill_text_versions_available:
 - Enrolled
 - Introduced
-extraction_status: multiple-totals-no-itemization
+extraction_status: single-appropriation
 appropriated_to: Housing and Community Services Department
 fund: General Fund
 biennium: beginning 2019
@@ -56,8 +56,19 @@ appropriation_recipients:
   stated_amounts:
   - 60184619
   - 18787920
-  - 1
   shared_sections: []
+  biennium: beginning 2019
+  biennium_fiscal_years:
+  - 2020
+  - 2021
+amended_sections: []
+non_appropriation_sections:
+  '2': limitation
+  '3': limitation
+  '4': limitation
+  5a: limitation
+adjustment_sections: 0
+appropriation_adjustment_sections: 0
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -73,9 +84,9 @@ SB 5512 (2019R1): Appropriates moneys from General Fund to Housing and Community
 
 Parsed context: appropriated to **Housing and Community Services Department**, out of the **General Fund**, for the biennium **beginning 2019** (fiscal years 2020–2021).
 
-Extraction status: **multiple-totals-no-itemization**. No itemization to reconcile against.
+Extraction status: **single-appropriation**. No itemization to reconcile against.
 
-This bill appropriates in **5 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
+This bill appropriates in **6 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 
 The full text of this bill lives in the `oregon-legislature` corpus as `measure-2019r1-sb5512` and is referenced, not copied.
 
@@ -91,7 +102,7 @@ Recipient named in this section: **Housing and Community Services Department**.
 
 ## Section 2 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -99,7 +110,7 @@ Recipient named in this section: **Housing and Community Services Department**.
 
 ## Section 3 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -107,13 +118,13 @@ Recipient named in this section: **Housing and Community Services Department**.
 
 ## Section 4 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
 | $127,694,100 | $127,694,100 is established for the biennium beginning July 1, 2019, as the  maximum limit for payment of expenses from federal  funds other than those described in sections 2 and 6 of this |
 
-## Section 5 — multiple-totals-no-itemization
+## Section 5 — single-appropriation
 
 Recipient named in this section: **Housing and Community Services Department**.
 
@@ -122,6 +133,13 @@ Recipient named in this section: **Housing and Community Services Department**.
 | Amount | Verbatim source line |
 |---:|---|
 | $18,787,920 | for the biennium beginning July 1, 2019, out of the General Fund, the amount of  $18,787,920 for debt service for bond-related activities. |
+
+## Section 5a — single-appropriation
+
+**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+
+| Amount | Verbatim source line |
+|---:|---|
 | $1 | $127,694,100 is established for the biennium beginning July 1, 2019, as the  maximum limit for payment of expenses from federal  funds other than those described in sections 2 and 6 of this ⚠ this amount appears more than once in the bill |
 
 ## Curator notes

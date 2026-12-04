@@ -51,6 +51,10 @@ bill_recipients:
   stated_amounts:
   - 280201
   shared_sections: []
+  biennium: ending 2027
+  biennium_fiscal_years:
+  - 2026
+  - 2027
   registry_match:
     matched_on: name
     registry_string: Housing and Community Services Department
@@ -83,7 +87,9 @@ biennium_to_fiscal_year_assumption: Oregon's fiscal year runs 1 July to 30 June 
 
 The registry body this resolved to is **Housing and Community Services Department** (budget agency code `914`, registry slug `oregon-housing-and-community-services-department`). The registry's name for this body is "Housing and Community Services Department", the bill's wording.
 
-The bill names 8 recipients in all: Oregon Department of Administrative Services (sections 29, 33, 34, 38); Housing and Community Services Department (section 58); Oregon Business Development Department (sections 81, 86, 90); Judicial Department (section 203); Department of Land Conservation and Development (section 225); Department of Justice (sections 269, 270); Oregon Public Defense Commission (section 294); Emergency Board (sections 319, 320). Each one that resolves to a registry body has its own join document; those that do not are listed in `_meta/unresolved-agencies.md`.
+Read as "there is appropriated to <body>" sentences, the bill's sections name 8 recipients: Oregon Department of Administrative Services (sections 29, 33, 34, 38a); Housing and Community Services Department (section 58); Oregon Business Development Department (sections 81, 86, 90); Judicial Department (section 203); Department of Land Conservation and Development (section 225); Department of Justice (sections 269, 270); Oregon Public Defense Commission (section 294); Emergency Board (section 320). Each one that resolves to a registry body has its own join document; those that do not are listed in `_meta/unresolved-agencies.md`.
+
+The bill also has 290 sections that raise or lower an earlier appropriation or limitation ("is increased by", "is decreased by"). Those forms are not read, so this document says nothing about them: a body the bill names only that way has no join here, and one it names both ways has the amounts of the appropriation sections only (`_meta/unresolved-agencies.md`, section 5).
 
 **The spending mirror holds FY2026 only** — 1 of the biennium's 2 fiscal years. FY2027 is not in the mirror.
 
@@ -91,7 +97,7 @@ In FY2026 that agency recorded **$1,055,411,535.44** of spending across 1,206 tr
 
 ## What the bill states for this recipient
 
-Read out of the bill's sections by a parser (`appropriations-2026r1-hb5204`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below.
+Read out of the bill's sections by a parser (`appropriations-2026r1-hb5204`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below. Only sections that appropriate are read: a section that opens "... is amended to read" restates an earlier Act's appropriation, and an expenditure limitation ("the maximum limit for payment of expenses") appropriates nothing; neither is counted here.
 
 - Section 58 ("Housing and Community Services Department"): the bill states $280,201 for this recipient alone.
 

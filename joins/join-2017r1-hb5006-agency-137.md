@@ -51,6 +51,10 @@ bill_recipients:
   stated_amounts:
   - 500000
   shared_sections: []
+  biennium: beginning 2017
+  biennium_fiscal_years:
+  - 2018
+  - 2019
   registry_match:
     matched_on: oar_name
     registry_string: Department of Justice
@@ -83,7 +87,9 @@ biennium_to_fiscal_year_assumption: Oregon's fiscal year runs 1 July to 30 June 
 
 The registry body this resolved to is **Department of Justice** (budget agency code `137`, registry slug `department-of-justice`). The bill's wording is the registry's OAR name for this body.
 
-The bill names 11 recipients in all: Emergency Board (sections 1, 2, 3); Oregon Department of Administrative Services (sections 4, 85, 140); Higher Education Coordinating Commission (sections 9, 31, 32, 50, 51); Department of Revenue (section 40); Department of Education (section 52); Judicial Department (section 54); Oregon Business Development Department (section 55); Oregon Military Department (section 71); Department of Human Services (section 104); Department of State Lands (section 119); Department of Justice (section 131). Each one that resolves to a registry body has its own join document; those that do not are listed in `_meta/unresolved-agencies.md`.
+Read as "there is appropriated to <body>" sentences, the bill's sections name 11 recipients: Emergency Board (sections 1, 2, 3); Oregon Department of Administrative Services (sections 4, 85, 140); Higher Education Coordinating Commission (sections 9, 31, 32, 50, 51); Department of Revenue (section 40); Department of Education (section 52); Judicial Department (section 54); Oregon Business Development Department (section 55); Oregon Military Department (section 71); Department of Human Services (section 104); Department of State Lands (section 119); Department of Justice (section 131). Each one that resolves to a registry body has its own join document; those that do not are listed in `_meta/unresolved-agencies.md`.
+
+The bill also has 104 sections that raise or lower an earlier appropriation or limitation ("is increased by", "is decreased by"). Those forms are not read, so this document says nothing about them: a body the bill names only that way has no join here, and one it names both ways has the amounts of the appropriation sections only (`_meta/unresolved-agencies.md`, section 5).
 
 **The spending mirror holds FY2019 only** — 1 of the biennium's 2 fiscal years. FY2018 is not in the mirror.
 
@@ -91,7 +97,7 @@ In FY2019 that agency recorded **$150,248,239.34** of spending across 3,315 tran
 
 ## What the bill states for this recipient
 
-Read out of the bill's sections by a parser (`appropriations-2017r1-hb5006`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below.
+Read out of the bill's sections by a parser (`appropriations-2017r1-hb5006`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below. Only sections that appropriate are read: a section that opens "... is amended to read" restates an earlier Act's appropriation, and an expenditure limitation ("the maximum limit for payment of expenses") appropriates nothing; neither is counted here.
 
 - Section 131 ("Department of Justice"): the bill states $500,000 for this recipient alone.
 

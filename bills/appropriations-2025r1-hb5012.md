@@ -57,15 +57,35 @@ appropriation_recipients:
   - '6'
   - '7'
   - '8'
-  - '11'
   stated_amounts:
   - 389786
   - 61242
   - 8735212
   - 8735211
   - 14902860
+  shared_sections: []
+  biennium: beginning 2025
+  biennium_fiscal_years:
+  - 2026
+  - 2027
+- name: Judicial Department
+  sections:
+  - '11'
+  stated_amounts:
   - 792500
   shared_sections: []
+  biennium: ending 2025
+  biennium_fiscal_years:
+  - 2024
+  - 2025
+amended_sections: []
+non_appropriation_sections:
+  '2': limitation
+  '3': limitation
+  '9': limitation
+  '13': adjustment
+adjustment_sections: 3
+appropriation_adjustment_sections: 1
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -79,7 +99,7 @@ appropriation_recipients:
 
 HB 5012 (2025R1): Appropriates moneys from the General Fund to the Judicial Department for certain biennial expenses.
 
-Parsed context: appropriated to **Judicial Department**, out of the **General Fund**, for the biennium **beginning 2025** (fiscal years 2026–2027).
+Parsed context: appropriated to **Judicial Department**, out of the **General Fund**, its sections state more than one biennium: **beginning 2025** (fiscal years 2026–2027); **ending 2025** (fiscal years 2024–2025).
 
 Extraction status: **items-without-stated-total**. No itemization to reconcile against.
 
@@ -107,7 +127,7 @@ Line items sum to **$840,142,672** — which matches NO stated appropriation in 
 
 ## Section 2 — subsections-not-itemized
 
-**Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
+**Amounts in this section are expenditure limitations, not appropriations** — the section sets them as "maximum limits for payment of expenses". They are counted in no recipient's total and must never be summed with an appropriation or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|
@@ -119,7 +139,7 @@ Line items sum to **$840,142,672** — which matches NO stated appropriation in 
 
 ## Section 3 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -177,7 +197,7 @@ Recipient named in this section: **Judicial Department**.
 
 ## Section 9 — subsections-not-itemized
 
-**Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
+**Amounts in this section are expenditure limitations, not appropriations** — the section sets them as "maximum limits for payment of expenses". They are counted in no recipient's total and must never be summed with an appropriation or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|
@@ -196,6 +216,8 @@ Recipient named in this section: **Judicial Department**.
 | $792,500 | State Court Facilities and Security Account, is decreased by $792,500, for a budget realign- ment. ⚠ this amount appears more than once in the bill |
 
 ## Section 13 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 

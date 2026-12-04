@@ -55,6 +55,10 @@ bill_recipients:
   stated_amounts:
   - 250000
   shared_sections: []
+  biennium: beginning 2021
+  biennium_fiscal_years:
+  - 2022
+  - 2023
   registry_match:
     matched_on: oar_name
     registry_string: Water Resources Department
@@ -80,13 +84,15 @@ biennium_to_fiscal_year_assumption: Oregon's fiscal year runs 1 July to 30 June 
 
 The registry body this resolved to is **Water Resources Department** (budget agency code `690`, registry slug `water-resources-department`). The bill's wording is the registry's OAR name for this body.
 
-The bill names 20 recipients in all: Emergency Board (sections 1, 34, 35, 167, 168, 169, 265, 267, 281); Department of Justice (sections 13, 55, 56, 106); Department of State Police (section 19); Higher Education Coordinating Commission (section 52); Oregon Watershed Enhancement Board (section 69); Oregon Department of Administrative Services (sections 84, 153, 173); Oregon Criminal Justice Commission (section 92); State Department of Energy (sections 107, 110, 111); Department of Environmental Quality (sections 112, 116); State Department of Fish and Wildlife (section 120); Department of Transportation (section 147); Department of Revenue (section 154); Judicial Department (section 164); State Parks and Recreation Department (sections 177, 178); State Forestry Department (section 183); Oregon Business Development Department (sections 192, 193, 194, 195, 198, 287); Housing and Community Services Department (sections 229, 230, 268, 273, 275, 278); Water Resources Department (section 231); Department of Consumer and Business Services (section 263); Mental Health Regulatory Agency (section 266). Each one that resolves to a registry body has its own join document; those that do not are listed in `_meta/unresolved-agencies.md`.
+Read as "there is appropriated to <body>" sentences, the bill's sections name 20 recipients: Emergency Board (sections 1, 1a, 1b, 34, 35, 167, 168, 169, 265, 267, 281); Department of Justice (sections 13, 55, 56, 106); Department of State Police (section 19); Higher Education Coordinating Commission (section 52); Oregon Watershed Enhancement Board (section 69); Oregon Department of Administrative Services (sections 84, 153, 173); Oregon Criminal Justice Commission (section 92); State Department of Energy (sections 107, 110, 111); Department of Environmental Quality (sections 112, 116); State Department of Fish and Wildlife (section 120); Department of Transportation (section 147); Department of Revenue (section 154); Judicial Department (section 164); State Parks and Recreation Department (sections 177, 178); State Forestry Department (section 183); Oregon Business Development Department (sections 192, 193, 194, 195, 198, 287); Housing and Community Services Department (sections 229, 230, 268, 273, 275, 278); Water Resources Department (section 231); Department of Consumer and Business Services (section 263); Mental Health Regulatory Agency (section 266). Each one that resolves to a registry body has its own join document; those that do not are listed in `_meta/unresolved-agencies.md`.
+
+The bill also has 173 sections that raise or lower an earlier appropriation or limitation ("is increased by", "is decreased by"). Those forms are not read, so this document says nothing about them: a body the bill names only that way has no join here, and one it names both ways has the amounts of the appropriation sections only (`_meta/unresolved-agencies.md`, section 5).
 
 In those fiscal years that agency recorded **$47,234,427.13** of spending across 1,072 transactions and 421 distinct payees.
 
 ## What the bill states for this recipient
 
-Read out of the bill's sections by a parser (`appropriations-2021r1-hb5006`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below.
+Read out of the bill's sections by a parser (`appropriations-2021r1-hb5006`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below. Only sections that appropriate are read: a section that opens "... is amended to read" restates an earlier Act's appropriation, and an expenditure limitation ("the maximum limit for payment of expenses") appropriates nothing; neither is counted here.
 
 - Section 231 ("Water Resources Department"): the bill states $250,000 for this recipient alone.
 

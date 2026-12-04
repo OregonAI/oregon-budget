@@ -57,6 +57,10 @@ bill_recipients:
   - 10000000
   - 1190000
   shared_sections: []
+  biennium: beginning 2023
+  biennium_fiscal_years:
+  - 2024
+  - 2025
   registry_match:
     matched_on: name
     registry_string: Oregon Department of Administrative Services
@@ -82,13 +86,13 @@ biennium_to_fiscal_year_assumption: Oregon's fiscal year runs 1 July to 30 June 
 
 The registry body this resolved to is **Oregon Department of Administrative Services** (budget agency code `107`, registry slug `department-of-administrative-services`). The registry's name for this body is "Oregon Department of Administrative Services", the bill's wording.
 
-The bill names 3 recipients in all: Higher Education Coordinating Commission (sections 1, 18); Oregon Department of Administrative Services (sections 8, 12); State Department of Agriculture (section 14). Each one that resolves to a registry body has its own join document; those that do not are listed in `_meta/unresolved-agencies.md`.
+Read as "there is appropriated to <body>" sentences, the bill's sections name 3 recipients: Higher Education Coordinating Commission (sections 1, 18); Oregon Department of Administrative Services (sections 8, 12); State Department of Agriculture (section 14). Each one that resolves to a registry body has its own join document; those that do not are listed in `_meta/unresolved-agencies.md`.
 
 In those fiscal years that agency recorded **$1,816,598,168.17** of spending across 4,333 transactions and 2,002 distinct payees.
 
 ## What the bill states for this recipient
 
-Read out of the bill's sections by a parser (`appropriations-2023r1-hb3410`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below.
+Read out of the bill's sections by a parser (`appropriations-2023r1-hb3410`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below. Only sections that appropriate are read: a section that opens "... is amended to read" restates an earlier Act's appropriation, and an expenditure limitation ("the maximum limit for payment of expenses") appropriates nothing; neither is counted here.
 
 - Sections 8, 12 ("Oregon Department of Administrative Services"): the bill states $10,000,000 and $1,190,000 for this recipient alone.
 

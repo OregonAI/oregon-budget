@@ -54,6 +54,16 @@ appropriation_recipients:
   - '1'
   stated_amounts: []
   shared_sections: []
+  biennium: beginning 2017
+  biennium_fiscal_years:
+  - 2018
+  - 2019
+amended_sections: []
+non_appropriation_sections:
+  '2': limitation
+  '3': limitation
+adjustment_sections: 0
+appropriation_adjustment_sections: 0
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -95,7 +105,7 @@ Line items sum to **$83,590,891** — which matches NO stated appropriation in t
 
 ## Section 2 — subsections-not-itemized
 
-**Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
+**Amounts in this section are expenditure limitations, not appropriations** — the section sets them as "maximum limits for payment of expenses". They are counted in no recipient's total and must never be summed with an appropriation or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|
@@ -108,16 +118,20 @@ Line items sum to **$83,590,891** — which matches NO stated appropriation in t
 | (7) | Trial Division | $32,816,489 | (7) Trial Division ............................ $ 32,816,489 (8) Division of Child Support .......... $ 32,359,440 |
 | (8) | Division of Child Support | $32,359,440 | (8) Division of Child Support .......... $ 32,359,440 SECTION 3. Notwithstanding any other law limiting  expenditures, the following amounts |
 
-## Section 3 — subsections-not-itemized
+## Section 3 — items-without-stated-total
 
-**Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
+These line items are expenditure limitations, not appropriations: the section sets them as "maximum limits for payment of expenses".
 
-| Subsection | Text (parsed) | Amount | Verbatim source line |
+**Line items**
+
+| # | Purpose (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|
-| (1) | Civil Enforcement Division | $4,446,638 | (1) Civil Enforcement Division ....... $ 4,446,638 (2) Criminal Justice Division.......... $ 1,297,481 |
-| (2) | Criminal Justice Division | $1,297,481 | (2) Criminal Justice Division.......... $ 1,297,481 (3) Crime Victims’ Services |
-| (3) | Crime Victims’ Services Division | $34,465,155 | Division..................................... $ 34,465,155 (4) Division of Child Support .......... $109,730,404 |
-| (4) | Division of Child Support | $109,730,404 | (4) Division of Child Support .......... $109,730,404 SECTION 4. This 2017 Act being necessary for the immediate preservation of the public |
+| 1 | Civil Enforcement Division | $4,446,638 | (1) Civil Enforcement Division ....... $ 4,446,638 (2) Criminal Justice Division.......... $ 1,297,481 |
+| 2 | Criminal Justice Division | $1,297,481 | (2) Criminal Justice Division.......... $ 1,297,481 (3) Crime Victims’ Services |
+| 3 | Crime Victims’ Services Division | $34,465,155 | Division..................................... $ 34,465,155 (4) Division of Child Support .......... $109,730,404 |
+| 4 | Division of Child Support | $109,730,404 | (4) Division of Child Support .......... $109,730,404 SECTION 4. This 2017 Act being necessary for the immediate preservation of the public |
+
+Line items sum to **$149,939,678** — which matches NO stated expenditure limitation in this section.
 
 ## Curator notes
 

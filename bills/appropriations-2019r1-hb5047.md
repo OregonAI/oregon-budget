@@ -55,6 +55,10 @@ appropriation_recipients:
   stated_amounts:
   - 5504403
   shared_sections: []
+  biennium: beginning 2019
+  biennium_fiscal_years:
+  - 2020
+  - 2021
 - name: Department of Revenue
   sections:
   - '2'
@@ -63,6 +67,19 @@ appropriation_recipients:
   - 2789361
   - 1165000
   shared_sections: []
+  biennium: beginning 2019
+  biennium_fiscal_years:
+  - 2020
+  - 2021
+amended_sections: []
+non_appropriation_sections:
+  '4': limitation
+  '5': limitation
+  '6': limitation
+  '7': limitation
+  '8': limitation
+adjustment_sections: 1
+appropriation_adjustment_sections: 0
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -80,7 +97,7 @@ Parsed context: first of 2 recipients named: **Department of Education**, out of
 
 Extraction status: **items-without-stated-total**. No itemization to reconcile against.
 
-This bill names **2 recipients** in separate sections: **Department of Education** (section 1); **Department of Revenue** (sections 2, 3). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
+This bill names **2 recipients** in separate sections: **Department of Education** (section 1, biennium beginning 2019); **Department of Revenue** (sections 2, 3, biennium beginning 2019). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 This bill appropriates in **8 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 
@@ -118,7 +135,7 @@ Recipient named in this section: **Department of Revenue**.
 
 ## Section 4 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -126,19 +143,21 @@ Recipient named in this section: **Department of Revenue**.
 
 ## Section 5 — subsections-not-itemized
 
-**Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
+**Amounts in this section are expenditure limitations, not appropriations** — the section sets them as "maximum limits for payment of expenses". They are counted in no recipient's total and must never be summed with an appropriation or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|
 | (1) | Early Intervention Services and Early Childhood Special Education programs as defined in ORS 343.035 | $37,500,000 | defined in ORS 343.035 .............. $ 37,500,000 (2) Relief Nurseries ........................ $ 2,800,000 |
 | (2) | Relief Nurseries | $2,800,000 | (2) Relief Nurseries ........................ $ 2,800,000 (3) Early Childhood Equity Fund.... $ 10,000,000 |
 | (3) | Early Childhood Equity Fund | $10,000,000 | (3) Early Childhood Equity Fund.... $ 10,000,000 (4) Oregon Prekindergarten |
-| (4) | Oregon Prekindergarten Enrolled House Bill 5047 (HB 5047-A) Page 1 program | $44,399,232 | program .................................... $ 44,399,232 (5) Early Head Start program ........ $ 22,343,688 |
+| (4) | Oregon Prekindergarten program | $44,399,232 | program .................................... $ 44,399,232 (5) Early Head Start program ........ $ 22,343,688 |
 | (5) | Early Head Start program | $22,343,688 | (5) Early Head Start program ........ $ 22,343,688 (6) Preschool Promise program ...... $ 30,795,390 |
 | (6) | Preschool Promise program | $30,795,390 | (6) Preschool Promise program ...... $ 30,795,390 (7) Capacity development and |
 | (7) | Capacity development and other learning programs | $8,753,040 | other learning programs ........... $ 8,753,040 SECTION 6. Notwithstanding any other law limiting  expenditures, the following amounts |
 
 ## Section 6 — items-without-stated-total
+
+These line items are expenditure limitations, not appropriations: the section sets them as "maximum limits for payment of expenses".
 
 **Line items**
 
@@ -147,11 +166,11 @@ Recipient named in this section: **Department of Revenue**.
 | 1 | Professional development for early learning professionals | $12,500,000 | early learning professionals ...... $ 12,500,000 (2) Operations................................. $ 2,033,387 |
 | 2 | Operations | $2,033,387 | (2) Operations................................. $ 2,033,387 SECTION 7. Notwithstanding any other law limiting  expenditures, the following amounts |
 
-Line items sum to **$14,533,387** — which matches NO stated appropriation in this section.
+Line items sum to **$14,533,387** — which matches NO stated expenditure limitation in this section.
 
 ## Section 7 — subsections-not-itemized
 
-**Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
+**Amounts in this section are expenditure limitations, not appropriations** — the section sets them as "maximum limits for payment of expenses". They are counted in no recipient's total and must never be summed with an appropriation or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|
@@ -167,7 +186,7 @@ Line items sum to **$14,533,387** — which matches NO stated appropriation in t
 
 ## Section 8 — subsections-not-itemized
 
-**Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
+**Amounts in this section are expenditure limitations, not appropriations** — the section sets them as "maximum limits for payment of expenses". They are counted in no recipient's total and must never be summed with an appropriation or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|

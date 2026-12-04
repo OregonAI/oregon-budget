@@ -54,6 +54,16 @@ appropriation_recipients:
   - '1'
   stated_amounts: []
   shared_sections: []
+  biennium: beginning 2025
+  biennium_fiscal_years:
+  - 2026
+  - 2027
+amended_sections: []
+non_appropriation_sections:
+  '2': limitation
+  '3': limitation
+adjustment_sections: 0
+appropriation_adjustment_sections: 0
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -94,7 +104,7 @@ Line items sum to **$198,065,487** — which matches NO stated appropriation in 
 
 ## Section 2 — subsections-not-itemized
 
-**Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
+**Amounts in this section are expenditure limitations, not appropriations** — the section sets them as "maximum limits for payment of expenses". They are counted in no recipient's total and must never be summed with an appropriation or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|
@@ -111,6 +121,8 @@ Line items sum to **$198,065,487** — which matches NO stated appropriation in 
 
 ## Section 3 — items-without-stated-total
 
+These line items are expenditure limitations, not appropriations: the section sets them as "maximum limits for payment of expenses".
+
 **Line items**
 
 | # | Purpose (parsed) | Amount | Verbatim source line |
@@ -120,7 +132,7 @@ Line items sum to **$198,065,487** — which matches NO stated appropriation in 
 | 3 | Crime Victim and Survivor Services Division | $48,446,057 | Services Division....................... $ 48,446,057 (4) Division of Child Support.......... $163,900,073 |
 | 4 | Division of Child Support | $163,900,073 | (4) Division of Child Support.......... $163,900,073 SECTION 4. This 2025 Act being necessary for the immediate preservation of the public |
 
-Line items sum to **$222,562,042** — which matches NO stated appropriation in this section.
+Line items sum to **$222,562,042** — which matches NO stated expenditure limitation in this section.
 
 ## Curator notes
 

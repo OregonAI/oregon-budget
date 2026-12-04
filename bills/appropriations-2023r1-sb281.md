@@ -54,12 +54,24 @@ appropriation_recipients:
   stated_amounts: []
   shared_sections:
   - '1'
+  biennium: beginning 2023
+  biennium_fiscal_years:
+  - 2024
+  - 2025
 - name: Department of Education from the Fund
   sections:
   - '1'
   stated_amounts: []
   shared_sections:
   - '1'
+  biennium: beginning 2023
+  biennium_fiscal_years:
+  - 2024
+  - 2025
+amended_sections: []
+non_appropriation_sections: {}
+adjustment_sections: 0
+appropriation_adjustment_sections: 0
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -81,7 +93,7 @@ Parsed context: first of 2 recipients named: **Department of Education**, out of
 
 Extraction status: **amounts-left-blank**. No itemization to reconcile against.
 
-The mirrored text names **2 recipients** in separate sections: **Department of Education** (section 1); **Department of Education from the Fund** (section 1). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
+The mirrored text names **2 recipients** in separate sections: **Department of Education** (section 1, biennium beginning 2023); **Department of Education from the Fund** (section 1, biennium beginning 2023). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 The full text of this bill lives in the `oregon-legislature` corpus as `measure-2023r1-sb281` and is referenced, not copied.
 

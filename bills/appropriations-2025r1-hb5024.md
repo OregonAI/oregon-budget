@@ -63,6 +63,19 @@ appropriation_recipients:
   - 77160206
   - 100000
   shared_sections: []
+  biennium: beginning 2025
+  biennium_fiscal_years:
+  - 2026
+  - 2027
+amended_sections: []
+non_appropriation_sections:
+  '8': limitation
+  '9': limitation
+  '10': limitation
+  '11': limitation
+  '12': limitation
+adjustment_sections: 0
+appropriation_adjustment_sections: 0
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -142,7 +155,7 @@ Recipient named in this section: **Oregon Business Development Department**.
 |---|---|---:|---|
 | 1 | Warm Springs water and wastewater systems | $2,707,565 | wastewater systems .................. $ 2,707,565 (2) St. Helens waterfront |
 | 2 | St. Helens waterfront redevelopment | $977,122 | redevelopment........................... $ 977,122 (3) Port of Coos Bay navigation |
-| 3 | Port of Coos Bay navigation Enrolled House Bill 5024 (HB 5024-A) Page 1 channel | $5,000,000 | channel...................................... $ 5,000,000 SECTION 6. In addition to and not in lieu of any other appropriation,  there is appropri- |
+| 3 | Port of Coos Bay navigation channel | $5,000,000 | channel...................................... $ 5,000,000 SECTION 6. In addition to and not in lieu of any other appropriation,  there is appropri- |
 
 Line items sum to **$8,684,687** — which matches NO stated appropriation in this section.
 
@@ -176,7 +189,7 @@ Line items sum to **$3,157,888** — which matches NO stated appropriation in th
 
 ## Section 8 — subsections-not-itemized
 
-**Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
+**Amounts in this section are expenditure limitations, not appropriations** — the section sets them as "maximum limits for payment of expenses". They are counted in no recipient's total and must never be summed with an appropriation or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|
@@ -187,7 +200,7 @@ Line items sum to **$3,157,888** — which matches NO stated appropriation in th
 
 ## Section 9 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -195,7 +208,7 @@ Line items sum to **$3,157,888** — which matches NO stated appropriation in th
 
 ## Section 10 — subsections-not-itemized
 
-**Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
+**Amounts in this section are expenditure limitations, not appropriations** — the section sets them as "maximum limits for payment of expenses". They are counted in no recipient's total and must never be summed with an appropriation or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|
@@ -204,7 +217,7 @@ Line items sum to **$3,157,888** — which matches NO stated appropriation in th
 
 ## Section 11 — subsections-not-itemized
 
-**Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
+**Amounts in this section are expenditure limitations, not appropriations** — the section sets them as "maximum limits for payment of expenses". They are counted in no recipient's total and must never be summed with an appropriation or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|
@@ -216,7 +229,7 @@ Line items sum to **$3,157,888** — which matches NO stated appropriation in th
 
 ## Section 12 — subsections-not-itemized
 
-**Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
+**Amounts in this section are expenditure limitations, not appropriations** — the section sets them as "maximum limits for payment of expenses". They are counted in no recipient's total and must never be summed with an appropriation or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|

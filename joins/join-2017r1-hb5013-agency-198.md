@@ -58,6 +58,10 @@ bill_recipients:
   - 7410219
   - 7410220
   shared_sections: []
+  biennium: beginning 2017
+  biennium_fiscal_years:
+  - 2018
+  - 2019
   registry_match:
     matched_on: oar_name
     registry_string: Judicial Department
@@ -96,7 +100,7 @@ In FY2019 that agency recorded **$223,592,886.31** of spending across 2,953 tran
 
 ## What the bill states for this recipient
 
-Read out of the bill's sections by a parser (`appropriations-2017r1-hb5013`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below.
+Read out of the bill's sections by a parser (`appropriations-2017r1-hb5013`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below. Only sections that appropriate are read: a section that opens "... is amended to read" restates an earlier Act's appropriation, and an expenditure limitation ("the maximum limit for payment of expenses") appropriates nothing; neither is counted here.
 
 - Sections 1, 4, 5, 6, 7 ("Judicial Department"): the bill states $330,493 and $53,427 and $7,410,219 and $7,410,220 for this recipient alone.
 

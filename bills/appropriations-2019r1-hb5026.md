@@ -54,12 +54,26 @@ appropriation_recipients:
   - '1'
   stated_amounts: []
   shared_sections: []
+  biennium: beginning 2019
+  biennium_fiscal_years:
+  - 2020
+  - 2021
 - name: Emergency Board
   sections:
   - '5'
   stated_amounts:
   - 4000000
   shared_sections: []
+  biennium: beginning 2019
+  biennium_fiscal_years:
+  - 2020
+  - 2021
+amended_sections: []
+non_appropriation_sections:
+  '2': limitation
+  '3': limitation
+adjustment_sections: 0
+appropriation_adjustment_sections: 0
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -77,7 +91,7 @@ Parsed context: first of 2 recipients named: **Department of Human Services**, o
 
 Extraction status: **items-without-stated-total**. No itemization to reconcile against.
 
-This bill names **2 recipients** in separate sections: **Department of Human Services** (section 1); **Emergency Board** (section 5). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
+This bill names **2 recipients** in separate sections: **Department of Human Services** (section 1, biennium beginning 2019); **Emergency Board** (section 5, biennium beginning 2019). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 This bill appropriates in **4 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 
@@ -101,19 +115,19 @@ Line items sum to **$3,841,035,869** — which matches NO stated appropriation i
 
 ## Section 2 — subsections-not-itemized
 
-**Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
+**Amounts in this section are expenditure limitations, not appropriations** — the section sets them as "maximum limits for payment of expenses". They are counted in no recipient's total and must never be summed with an appropriation or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|
 | (1) | Central services and state assessments and enterprise-wide costs | $40,672,998 | enterprise-wide costs ........ $ 40,672,998 (2) Self-sufficiency and |
 | (2) | Self-sufficiency and vocational rehabilitation services | $123,468,269 | services ............................. $ 123,468,269 (3) Child welfare..................... $ 39,019,172 |
 | (3) | Child welfare | $39,019,172 | (3) Child welfare..................... $ 39,019,172 (4) Aging and people with |
-| (4) | Aging and people with Enrolled House Bill 5026 (HB 5026-A) Page 1 disabilities and intellectual/developmental disabilities programs | $279,268,054 | disabilities programs......... $ 279,268,054 (5) Shared services ................. $ 147,250,491 |
+| (4) | Aging and people with disabilities and intellectual/developmental disabilities programs | $279,268,054 | disabilities programs......... $ 279,268,054 (5) Shared services ................. $ 147,250,491 |
 | (5) | Shared services | $147,250,491 | (5) Shared services ................. $ 147,250,491 SECTION 3. |
 
 ## Section 3 — subsections-not-itemized
 
-**Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
+**Amounts in this section are expenditure limitations, not appropriations** — the section sets them as "maximum limits for payment of expenses". They are counted in no recipient's total and must never be summed with an appropriation or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|

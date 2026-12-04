@@ -54,6 +54,22 @@ appropriation_recipients:
   - '1'
   stated_amounts: []
   shared_sections: []
+  biennium: beginning 2021
+  biennium_fiscal_years:
+  - 2022
+  - 2023
+amended_sections: []
+non_appropriation_sections:
+  '2': limitation
+  '3': limitation
+  '4': limitation
+  '5': limitation
+  5a: limitation
+  '6': limitation
+  '7': limitation
+  '8': limitation
+adjustment_sections: 0
+appropriation_adjustment_sections: 0
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -71,7 +87,7 @@ Parsed context: appropriated to **Higher Education Coordinating Commission**, ou
 
 Extraction status: **items-without-stated-total**. No itemization to reconcile against.
 
-This bill appropriates in **8 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
+This bill appropriates in **9 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 
 The full text of this bill lives in the `oregon-legislature` corpus as `measure-2021r1-sb5528` and is referenced, not copied.
 
@@ -96,7 +112,7 @@ Line items sum to **$1,461,797,094** — which matches NO stated appropriation i
 
 ## Section 2 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -104,7 +120,7 @@ Line items sum to **$1,461,797,094** — which matches NO stated appropriation i
 
 ## Section 3 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -112,34 +128,41 @@ Line items sum to **$1,461,797,094** — which matches NO stated appropriation i
 
 ## Section 4 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
 | $12,274,716 | $12,274,716 is established for the biennium beginning July 1, 2021, as the maximum limit for payment of expenses from lottery moneys allocated from the Education  Stability Fund to the |
 
-## Section 5 — multiple-totals-no-itemization
+## Section 5 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
 | $49,418,728 | $49,418,728 is established for the biennium beginning July 1, 2021, as the maximum limit for payment of expenses from  lottery moneys allocated from the Administrative Services Eco- |
+
+## Section 5a — single-appropriation
+
+**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+
+| Amount | Verbatim source line |
+|---:|---|
 | $16,514,607 | $16,514,607 is established for the biennium beginning July 1, 2021, as the maximum limit for payment of expenses by the Higher Education Coordinating Commission  from lottery moneys |
 
 ## Section 6 — subsections-not-itemized
 
-**Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
+**Amounts in this section are expenditure limitations, not appropriations** — the section sets them as "maximum limits for payment of expenses". They are counted in no recipient's total and must never be summed with an appropriation or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|
-| (1) | Higher Education Coordinating Commission programs and Enrolled Senate Bill 5528 (SB 5528-A) Page 2 related grants | $77,211,231 | related grants ........................... $ 77,211,231 (2) Debt service on outstanding |
+| (1) | Higher Education Coordinating Commission programs and related grants | $77,211,231 | related grants ........................... $ 77,211,231 (2) Debt service on outstanding |
 | (2) | Debt service on outstanding general obligation bonds sold for the benefit of Oregon Health and Science University | $30,869,380 | Health and Science University .. $ 30,869,380 (3) Debt service on outstanding |
 | (3) | Debt service on outstanding lottery bonds and general obligation bonds sold for the benefit of Oregon public universities | $4,101,340 | universities ............................... $ 4,101,340 SECTION 7. |
 
 ## Section 7 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -147,7 +170,7 @@ Line items sum to **$1,461,797,094** — which matches NO stated appropriation i
 
 ## Section 8 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|

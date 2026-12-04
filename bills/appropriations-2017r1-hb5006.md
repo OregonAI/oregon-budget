@@ -45,7 +45,7 @@ biennium_fiscal_years:
 - 2019
 blank_amounts: 0
 blank_recipient: false
-modifies_prior_appropriations: 116
+modifies_prior_appropriations: 117
 amends_prior_law: 0
 recipients_in_itemization: []
 appropriation_recipients:
@@ -59,6 +59,10 @@ appropriation_recipients:
   - 100000000
   - 10000000
   shared_sections: []
+  biennium: beginning 2017
+  biennium_fiscal_years:
+  - 2018
+  - 2019
 - name: Oregon Department of Administrative Services
   sections:
   - '4'
@@ -66,6 +70,10 @@ appropriation_recipients:
   - '140'
   stated_amounts: []
   shared_sections: []
+  biennium: beginning 2017
+  biennium_fiscal_years:
+  - 2018
+  - 2019
 - name: Higher Education Coordinating Commission
   sections:
   - '9'
@@ -80,60 +88,143 @@ appropriation_recipients:
   - 1200000
   - 490000
   shared_sections: []
+  biennium: beginning 2017
+  biennium_fiscal_years:
+  - 2018
+  - 2019
 - name: Department of Revenue
   sections:
   - '40'
   stated_amounts:
   - 1060000
   shared_sections: []
+  biennium: beginning 2017
+  biennium_fiscal_years:
+  - 2018
+  - 2019
 - name: Department of Education
   sections:
   - '52'
   stated_amounts:
   - 480517
   shared_sections: []
+  biennium: beginning 2017
+  biennium_fiscal_years:
+  - 2018
+  - 2019
 - name: Judicial Department
   sections:
   - '54'
   stated_amounts:
-  - 17942354
-  - 195200000
   - 1200000
   shared_sections: []
+  biennium: beginning 2017
+  biennium_fiscal_years:
+  - 2018
+  - 2019
 - name: Oregon Business Development Department
   sections:
   - '55'
   stated_amounts:
-  - 120000000
-  - 3000000
   - 1650000
-  - 1
   - 2000000
   shared_sections: []
+  biennium: beginning 2017
+  biennium_fiscal_years:
+  - 2018
+  - 2019
 - name: Oregon Military Department
   sections:
   - '71'
   stated_amounts:
   - 1000000
   shared_sections: []
+  biennium: beginning 2017
+  biennium_fiscal_years:
+  - 2018
+  - 2019
 - name: Department of Human Services
   sections:
   - '104'
   stated_amounts:
   - 9492916
   shared_sections: []
+  biennium: beginning 2017
+  biennium_fiscal_years:
+  - 2018
+  - 2019
 - name: Department of State Lands
   sections:
   - '119'
   stated_amounts:
   - 5000000
   shared_sections: []
+  biennium: beginning 2017
+  biennium_fiscal_years:
+  - 2018
+  - 2019
 - name: Department of Justice
   sections:
   - '131'
   stated_amounts:
   - 500000
   shared_sections: []
+  biennium: beginning 2017
+  biennium_fiscal_years:
+  - 2018
+  - 2019
+amended_sections: []
+non_appropriation_sections:
+  '5': adjustment
+  '7': adjustment
+  '10': adjustment
+  '11': adjustment
+  '33': limitation
+  '34': adjustment
+  '35': limitation
+  '36': limitation
+  '41': limitation
+  '42': adjustment
+  '43': limitation
+  '57': adjustment
+  '59': adjustment
+  '60': adjustment
+  '62': adjustment
+  '63': adjustment
+  '64': adjustment
+  '65': adjustment
+  '66': adjustment
+  '69': adjustment
+  '70': adjustment
+  '73': adjustment
+  '75': adjustment
+  '77': adjustment
+  '78': adjustment
+  '82': adjustment
+  '86': limitation
+  '89': adjustment
+  '90': limitation
+  '91': adjustment
+  '97': adjustment
+  '98': limitation
+  '99': adjustment
+  '105': limitation
+  '108': adjustment
+  '113': adjustment
+  '115': adjustment
+  '118': adjustment
+  '120': limitation
+  '122': adjustment
+  '123': adjustment
+  '124': limitation
+  '127': limitation
+  '132': adjustment
+  '133': adjustment
+  '138': adjustment
+  '139': adjustment
+  '144': adjustment
+adjustment_sections: 104
+appropriation_adjustment_sections: 49
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -151,7 +242,7 @@ Parsed context: first of 11 recipients named: **Emergency Board**, out of the **
 
 Extraction status: **items-without-stated-total**. No itemization to reconcile against.
 
-This bill names **11 recipients** in separate sections: **Emergency Board** (sections 1, 2, 3); **Oregon Department of Administrative Services** (sections 4, 85, 140); **Higher Education Coordinating Commission** (sections 9, 31, 32, 50, 51); **Department of Revenue** (section 40); **Department of Education** (section 52); **Judicial Department** (section 54); **Oregon Business Development Department** (section 55); **Oregon Military Department** (section 71); **Department of Human Services** (section 104); **Department of State Lands** (section 119); **Department of Justice** (section 131). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
+This bill names **11 recipients** in separate sections: **Emergency Board** (sections 1, 2, 3, biennium beginning 2017); **Oregon Department of Administrative Services** (sections 4, 85, 140, biennium beginning 2017); **Higher Education Coordinating Commission** (sections 9, 31, 32, 50, 51, biennium beginning 2017); **Department of Revenue** (section 40, biennium beginning 2017); **Department of Education** (section 52, biennium beginning 2017); **Judicial Department** (section 54, biennium beginning 2017); **Oregon Business Development Department** (section 55, biennium beginning 2017); **Oregon Military Department** (section 71, biennium beginning 2017); **Department of Human Services** (section 104, biennium beginning 2017); **Department of State Lands** (section 119, biennium beginning 2017); **Department of Justice** (section 131, biennium beginning 2017). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 This bill appropriates in **68 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 
@@ -205,6 +296,8 @@ Line items sum to **$3,935,000** — which matches NO stated appropriation in th
 
 ## Section 5 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -212,6 +305,8 @@ Line items sum to **$3,935,000** — which matches NO stated appropriation in th
 | (4) | chapter ___, Oregon Laws 2017 (Enrolled House Bill 5002), for the biennium beginning July 1, 2017, is increased by | $150,000 | creased by $150,000 for the Oregon Historical Society. |
 
 ## Section 7 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -233,6 +328,8 @@ Recipient named in this section: **Higher Education Coordinating Commission**.
 
 ## Section 10 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -240,6 +337,8 @@ Recipient named in this section: **Higher Education Coordinating Commission**.
 | (1) | chapter ___, Oregon Laws 2017 (Enrolled House Bill 5017), for the biennium beginning July 1, 2017, is increased by | $5,145,277 | $5,145,277 for security enhancements for the Oregon State Capitol. |
 
 ## Section 11 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -269,13 +368,15 @@ Recipient named in this section: **Higher Education Coordinating Commission**.
 
 ## Section 33 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
 | $16,573,792 | $16,573,792 is established for the biennium beginning July 1, 2017, as the maximum limit  for payment of expenses from fees, moneys or other revenues, including Miscellaneous Receipts |
 
 ## Section 34 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -285,7 +386,7 @@ Recipient named in this section: **Higher Education Coordinating Commission**.
 
 ## Section 35 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -293,7 +394,7 @@ Recipient named in this section: **Higher Education Coordinating Commission**.
 
 ## Section 36 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -311,13 +412,15 @@ Recipient named in this section: **Department of Revenue**.
 
 ## Section 41 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
 | $8,383,109 | $8,383,109 is  established for the biennium beginning July 1, 2017, as the maximum limit for payment of expenses for the core system replacement program from fees,  moneys or other |
 
 ## Section 42 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -327,7 +430,7 @@ Recipient named in this section: **Department of Revenue**.
 
 ## Section 43 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -371,9 +474,14 @@ Recipient named in this section: **Judicial Department**.
 
 | Amount | Verbatim source line |
 |---:|---|
+| $1,200,000 | 1, 2017, out of the General Fund, the amount of  $1,200,000 for a grant to Eastern Oregon University for the information technology equipment facility project. ⚠ this amount appears more than once in the bill |
+
+**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+
+| Amount | Verbatim source line |
+|---:|---|
 | $17,942,354 | (2) Notwithstanding any other law limiting expenditures, the amount of $17,942,354 is es- tablished for the biennium beginning  July 1, 2017, as the maximum limit for payment of ex- |
 | $195,200,000 | (3) Notwithstanding any  other law limiting expenditures, the amount of $195,200,000 is established for the biennium beginning July 1, 2017, as the maximum  limit for payment of |
-| $1,200,000 | 1, 2017, out of the General Fund, the amount of  $1,200,000 for a grant to Eastern Oregon University for the information technology equipment facility project. ⚠ this amount appears more than once in the bill |
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -390,11 +498,16 @@ Recipient named in this section: **Oregon Business Development Department**.
 
 | Amount | Verbatim source line |
 |---:|---|
+| $1,650,000 | the General Fund, the amount of $1,650,000  for the Oregon Arts Commission for legislatively identified grants to cultural institutions. |
+| $2,000,000 | the General Fund, the amount of $2,000,000 for a grant for the Crescent Sanitary District Sewer System. ⚠ this amount appears more than once in the bill |
+
+**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+
+| Amount | Verbatim source line |
+|---:|---|
 | $120,000,000 | (4) Notwithstanding any other law limiting expenditures, the amount of  $120,000,000 is established for the biennium beginning  July 1, 2017, as the maximum limit for payment of |
 | $3,000,000 | (5) Notwithstanding any other law  limiting expenditures, the amount of $3,000,000 is es- tablished for the biennium beginning  July 1, 2017, as the maximum limit for payment of ex- |
-| $1,650,000 | the General Fund, the amount of $1,650,000  for the Oregon Arts Commission for legislatively identified grants to cultural institutions. |
 | $1 | Fund, the amount of $100,000,000, to be allocated to state agencies  for state employee com- pensation changes for the biennium beginning July 1, 2017. ⚠ this amount appears more than once in the bill |
-| $2,000,000 | the General Fund, the amount of $2,000,000 for a grant for the Crescent Sanitary District Sewer System. ⚠ this amount appears more than once in the bill |
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -407,6 +520,8 @@ Recipient named in this section: **Oregon Business Development Department**.
 
 ## Section 57 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -414,6 +529,8 @@ Recipient named in this section: **Oregon Business Development Department**.
 | (2) | chapter 93, Oregon Laws 2015, for the biennium ending June 30, 2017, for extraordinary expenses, is increased by | $35,000 | creased by $35,000. |
 
 ## Section 59 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -423,6 +540,8 @@ Recipient named in this section: **Oregon Business Development Department**.
 
 ## Section 60 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -430,6 +549,8 @@ Recipient named in this section: **Oregon Business Development Department**.
 | (1) | chapter ___, Oregon Laws 2017 (Enrolled House Bill 5026), for the biennium beginning July 1, 2017, for programs, is increased by | $1,000,000 | restoration ................................ $ 1,000,000 (3) Harry and David |
 
 ## Section 62 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -439,6 +560,8 @@ Recipient named in this section: **Oregon Business Development Department**.
 
 ## Section 63 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -446,6 +569,8 @@ Recipient named in this section: **Oregon Business Development Department**.
 | (1) | chapter ___, Oregon Laws 2017 (Enrolled House Bill 5026), for the biennium beginning July 1, 2017, for programs, is decreased by | $375,000 | or received by the Oregon Health Authority, is increased by $375,000. |
 
 ## Section 64 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -455,6 +580,8 @@ Recipient named in this section: **Oregon Business Development Department**.
 
 ## Section 65 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -462,6 +589,8 @@ Recipient named in this section: **Oregon Business Development Department**.
 | (1) | chapter ___, Oregon Laws 2017 (Enrolled House Bill 5026), for the biennium beginning July 1, 2017, for programs, is decreased by | $401,413 | by $401,413 for the Oregon State Hospital. |
 
 ## Section 66 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -471,6 +600,8 @@ Recipient named in this section: **Oregon Business Development Department**.
 
 ## Section 69 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -478,6 +609,8 @@ Recipient named in this section: **Oregon Business Development Department**.
 | (1) | chapter ___, Oregon Laws 2017 (Enrolled House Bill 5004), for the biennium beginning July 1, 2017, for operations and health services, is increased by | $708,788 | services, is increased by $708,788 for prison transport vehicles. |
 
 ## Section 70 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -497,6 +630,8 @@ Recipient named in this section: **Oregon Military Department**.
 
 ## Section 73 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -504,6 +639,8 @@ Recipient named in this section: **Oregon Military Department**.
 | (5) | chapter ___, Oregon Laws 2017 (Enrolled House Bill 5004), for the biennium beginning July 1, 2017, for debt service, is increased by | $1,926,252 | creased by $1,926,252. |
 
 ## Section 75 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -513,6 +650,8 @@ Recipient named in this section: **Oregon Military Department**.
 
 ## Section 77 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -521,6 +660,8 @@ Recipient named in this section: **Oregon Military Department**.
 
 ## Section 78 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -528,6 +669,8 @@ Recipient named in this section: **Oregon Military Department**.
 | (1) | chapter ___, Oregon Laws 2017 (Enrolled Senate Bill 5535), for the biennium beginning July 1, 2017, is increased by | $276,906 | Senate Bill 5535), for the biennium beginning July  1, 2017, is increased by $276,906 for ad- ministration. |
 
 ## Section 82 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -555,7 +698,7 @@ Line items sum to **$3,006,000** — which matches NO stated appropriation in th
 
 ## Section 86 — subsections-not-itemized
 
-**Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
+**Amounts in this section are expenditure limitations, not appropriations** — the section sets them as "maximum limits for payment of expenses". They are counted in no recipient's total and must never be summed with an appropriation or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|
@@ -572,6 +715,8 @@ Line items sum to **$3,006,000** — which matches NO stated appropriation in th
 
 ## Section 89 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -580,13 +725,15 @@ Line items sum to **$3,006,000** — which matches NO stated appropriation in th
 
 ## Section 90 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
 | $215,000 | $215,000 is  established for the biennium beginning July 1, 2017, as the maximum limit for payment of expenses for  bond issuance costs associated with bonds issued under Article XI-Q |
 
 ## Section 91 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -596,6 +743,8 @@ Line items sum to **$3,006,000** — which matches NO stated appropriation in th
 
 ## Section 97 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -604,13 +753,15 @@ Line items sum to **$3,006,000** — which matches NO stated appropriation in th
 
 ## Section 98 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
 | $100,000,000 | Fund, the amount of $100,000,000, to be allocated to state agencies  for state employee com- pensation changes for the biennium beginning July 1, 2017. ⚠ this amount appears more than once in the bill |
 
 ## Section 99 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -630,13 +781,15 @@ Recipient named in this section: **Department of Human Services**.
 
 ## Section 105 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
 | $522,000 | $522,000 is established for the biennium beginning July 1, 2017, as the maximum limit  for payment of expenses for  the costs of issuance of general obligation bonds sold pursuant to |
 
 ## Section 108 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -646,6 +799,8 @@ Recipient named in this section: **Department of Human Services**.
 
 ## Section 113 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -653,6 +808,8 @@ Recipient named in this section: **Department of Human Services**.
 | (5) | chapter ___, Oregon Laws 2017 (Enrolled Senate Bill 5542), for the biennium beginning July 1, 2017, for the director’s office is increased by | $203,870 | office is increased by $203,870  for the establishment of a limited-duration position supporting the facilitation of place-based integrated  water resources strategies as described by section |
 
 ## Section 115 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -665,6 +822,8 @@ Recipient named in this section: **Department of Human Services**.
 | (5) | Bond issuance costs | $375,301 | (5) Bond issuance costs .................. $ 375,301 Enrolled House Bill 5006 (HB 5006-A) Page 16 |
 
 ## Section 118 — items-without-stated-total
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Line items**
 
@@ -688,13 +847,15 @@ Recipient named in this section: **Department of State Lands**.
 
 ## Section 120 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
 | $8,000,000 | partment of Transportation is increased by $8,000,000 for  the operations program for in- creased project payout. ⚠ this amount appears more than once in the bill |
 
 ## Section 122 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -703,6 +864,8 @@ Recipient named in this section: **Department of State Lands**.
 | (4) | chapter ___, Oregon Laws 2017 (Enrolled Senate Bill 5519), for the biennium beginning July 1, 2017, is increased by | $57,568 | (Enrolled Senate Bill 5519), for the biennium beginning July 1, 2017, is increased  by $57,568 for debt service related to bonds issued for the Toledo Facility Replacement. |
 
 ## Section 123 — items-without-stated-total
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Line items**
 
@@ -716,7 +879,7 @@ Line items sum to **$1,114,991** — which matches NO stated appropriation in th
 
 ## Section 124 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -724,7 +887,7 @@ Line items sum to **$1,114,991** — which matches NO stated appropriation in th
 
 ## Section 127 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -742,6 +905,8 @@ Recipient named in this section: **Department of Justice**.
 
 ## Section 132 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -749,6 +914,8 @@ Recipient named in this section: **Department of Justice**.
 | (2) | chapter ___, Oregon Laws 2017 (Enrolled Senate Bill 5541) for the biennium beginning July 1, 2017, is increased by | $1,056,224 | Senate Bill 5541) for the biennium beginning  July 1, 2017, is increased by $1,056,224 for ad- ministrative expenses of the Oregon Retirement Savings Board. |
 
 ## Section 133 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -758,6 +925,8 @@ Recipient named in this section: **Department of Justice**.
 
 ## Section 138 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -765,6 +934,8 @@ Recipient named in this section: **Department of Justice**.
 | (2) | chapter ___, Oregon Laws 2017 (Enrolled House Bill 5033), for the biennium beginning July 1, 2017, for professional services, is increased by | $1,800,000 | services, is increased by $1,800,000. |
 
 ## Section 139 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -788,6 +959,8 @@ Line items sum to **$2,000,000** — which matches NO stated appropriation in th
 
 ## Section 144 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -806,7 +979,7 @@ Line items sum to **$2,000,000** — which matches NO stated appropriation in th
 | (1) | - | $577 | General Fund Ch. 91 1(1) -$577 Judicial Department: |
 | (1) | - | $1,035,828 | General Fund HB 5017 1(1) -$1,035,828 Debt Service |
 | (8) | NATURAL RESOURCES. 2017 Oregon Laws Chapter/ Agency/Program/Funds Section Adjustment State Marine Board: Administration and Education Other funds Ch. 299 1(1) - | $240,265 | Other funds Ch. 299 1(1) -$240,265 Federal funds Ch. 299 2(1) -638 |
-| (1) | - | $28,552 | Other funds Ch. 95 1(1) -$28,552 Federal funds Ch. 95 2(1) -1,538 |
+| (10) | TRANSPORTATION. 2017 Oregon Laws Chapter/ Agency/Program/Funds Section Adjustment Oregon Department of Aviation: Operations Other funds Ch. 95 1(1) - | $28,552 | Other funds Ch. 95 1(1) -$28,552 Federal funds Ch. 95 2(1) -1,538 |
 
 ## Curator notes
 

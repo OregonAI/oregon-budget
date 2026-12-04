@@ -55,6 +55,26 @@ appropriation_recipients:
   stated_amounts:
   - 1343260
   shared_sections: []
+  biennium: ending 2019
+  biennium_fiscal_years:
+  - 2018
+  - 2019
+amended_sections: []
+non_appropriation_sections:
+  '2': amends
+  '4': adjustment
+  '5': adjustment
+  '22': adjustment
+  '23': adjustment
+  '25': adjustment
+  '27': adjustment
+  '28': adjustment
+  '29': adjustment
+  '30': adjustment
+  '31': adjustment
+  '40': adjustment
+adjustment_sections: 38
+appropriation_adjustment_sections: 15
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -72,11 +92,13 @@ Parsed context: appropriated to **Department of Justice**, out of the **General 
 
 Extraction status: **single-appropriation**. No itemization to reconcile against.
 
-This bill appropriates in **14 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
+This bill appropriates in **16 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 
 The full text of this bill lives in the `oregon-legislature` corpus as `measure-2019r1-hb5046` and is referenced, not copied.
 
 ## Section 2 — subsections-not-itemized
+
+This section opens "Section 2, chapter 592, Oregon Laws 2017, is amended to read": it restates an earlier Act's section, so what it says is that Act's appropriation, not an appropriation by this bill. Its recipient, amounts and biennium are counted for no recipient of this bill.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -94,13 +116,17 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 4 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|
-| (2) | chapter 592, Oregon Laws 2017, for Enrolled House Bill 5046 (HB 5046-A) Page 1 the biennium ending June 30, 2019, is increased by | $31,545,752 | the biennium ending June 30, 2019, is increased by $31,545,752 for the payment of emergency firefighting costs associated with the 2018 forest fire season. |
+| (2) | chapter 592, Oregon Laws 2017, for the biennium ending June 30, 2019, is increased by | $31,545,752 | the biennium ending June 30, 2019, is increased by $31,545,752 for the payment of emergency firefighting costs associated with the 2018 forest fire season. |
 
 ## Section 5 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -119,9 +145,18 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|
 | (1) | The amount of | $12,000,000 | (1) The amount of  $12,000,000 is transferred from the Common School Fund to the  Portland Harbor Cleanup Fund established by section 11, chapter 748, Oregon Laws |
+
+## Section 7a — subsections-not-itemized
+
+**Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
+
+| Subsection | Text (parsed) | Amount | Verbatim source line |
+|---|---|---:|---|
 | (1) | The amount of | $12,000,000 | (1) The amount of  $12,000,000 is transferred from the Common School Fund to the  Portland Harbor Cleanup Fund established by section 11, chapter 748, Oregon Laws |
 
 ## Section 22 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -130,6 +165,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | (2) | chapter 582, Oregon Laws 2017, for the biennium ending June 30, 2019, for professional services, is increased by | $4,493,458 | $4,493,458. |
 
 ## Section 23 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -149,6 +186,8 @@ Recipient named in this section: **Department of Justice**.
 
 ## Section 25 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -156,6 +195,8 @@ Recipient named in this section: **Department of Justice**.
 | (5) | chapter 576, Oregon Laws 2017, for the biennium ending June 30, 2019, for the defense of criminal convictions, is increased by | $700,000 | $700,000. |
 
 ## Section 27 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -165,13 +206,27 @@ Recipient named in this section: **Department of Justice**.
 
 ## Section 28 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|
 | (2) | chapter 573, Oregon Laws 2017, for the biennium ending June 30, 2019, for central administration and administrative services, is increased by | $11,133,885 | is increased by $11,133,885. |
 
+## Section 29 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
+**Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
+
+| Subsection | Text (parsed) | Amount | Verbatim source line |
+|---|---|---:|---|
+| (3) | chapter 573, Oregon Laws 2017, for the biennium ending June 30, 2019, for offender management and rehabilitation, is decreased by | $2,000,000 | by $2,000,000. |
+
 ## Section 30 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -181,6 +236,8 @@ Recipient named in this section: **Department of Justice**.
 
 ## Section 31 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -188,6 +245,8 @@ Recipient named in this section: **Department of Justice**.
 | (6) | chapter 573, Oregon Laws 2017, for the biennium ending June 30, 2019, for capital improvements, is decreased by | $1,276,717 | the biennium ending June 30, 2019, for capital improvements, is decreased by $1,276,717. |
 
 ## Section 40 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 

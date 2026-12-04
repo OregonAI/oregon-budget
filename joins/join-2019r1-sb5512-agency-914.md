@@ -56,8 +56,11 @@ bill_recipients:
   stated_amounts:
   - 60184619
   - 18787920
-  - 1
   shared_sections: []
+  biennium: beginning 2019
+  biennium_fiscal_years:
+  - 2020
+  - 2021
   registry_match:
     matched_on: name
     registry_string: Housing and Community Services Department
@@ -87,9 +90,9 @@ In those fiscal years that agency recorded **$775,298,700.85** of spending acros
 
 ## What the bill states for this recipient
 
-Read out of the bill's sections by a parser (`appropriations-2019r1-sb5512`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below.
+Read out of the bill's sections by a parser (`appropriations-2019r1-sb5512`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below. Only sections that appropriate are read: a section that opens "... is amended to read" restates an earlier Act's appropriation, and an expenditure limitation ("the maximum limit for payment of expenses") appropriates nothing; neither is counted here.
 
-- Sections 1, 5 ("Housing and Community Services Department"): the bill states $60,184,619 and $18,787,920 and $1 for this recipient alone.
+- Sections 1, 5 ("Housing and Community Services Department"): the bill states $60,184,619 and $18,787,920 for this recipient alone.
 
 ## What this join does and does not say
 

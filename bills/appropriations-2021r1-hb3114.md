@@ -55,16 +55,32 @@ appropriation_recipients:
   stated_amounts:
   - 1060000
   shared_sections: []
+  biennium: beginning 2021
+  biennium_fiscal_years:
+  - 2022
+  - 2023
 - name: State Department of Fish and Wildlife
   sections:
   - '2'
   stated_amounts: []
   shared_sections: []
+  biennium: beginning 2021
+  biennium_fiscal_years:
+  - 2022
+  - 2023
 - name: Higher Education Coordinating Commission
   sections:
   - '3'
   stated_amounts: []
   shared_sections: []
+  biennium: beginning 2021
+  biennium_fiscal_years:
+  - 2022
+  - 2023
+amended_sections: []
+non_appropriation_sections: {}
+adjustment_sections: 0
+appropriation_adjustment_sections: 0
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -82,7 +98,7 @@ Parsed context: first of 3 recipients named: **Department of State Lands**, out 
 
 Extraction status: **partly-reconciled**. Some sections reconcile; others state an amount with no itemization to check it against.
 
-This bill names **3 recipients** in separate sections: **Department of State Lands** (section 1); **State Department of Fish and Wildlife** (section 2); **Higher Education Coordinating Commission** (section 3). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
+This bill names **3 recipients** in separate sections: **Department of State Lands** (section 1, biennium beginning 2021); **State Department of Fish and Wildlife** (section 2, biennium beginning 2021); **Higher Education Coordinating Commission** (section 3, biennium beginning 2021). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 This bill appropriates in **3 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 

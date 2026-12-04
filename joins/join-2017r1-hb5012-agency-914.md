@@ -53,6 +53,10 @@ bill_recipients:
   - 25612305
   - 6426282
   shared_sections: []
+  biennium: beginning 2017
+  biennium_fiscal_years:
+  - 2018
+  - 2019
   registry_match:
     matched_on: name
     registry_string: Housing and Community Services Department
@@ -91,7 +95,7 @@ In FY2019 that agency recorded **$188,775,989.21** of spending across 823 transa
 
 ## What the bill states for this recipient
 
-Read out of the bill's sections by a parser (`appropriations-2017r1-hb5012`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below.
+Read out of the bill's sections by a parser (`appropriations-2017r1-hb5012`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below. Only sections that appropriate are read: a section that opens "... is amended to read" restates an earlier Act's appropriation, and an expenditure limitation ("the maximum limit for payment of expenses") appropriates nothing; neither is counted here.
 
 - Sections 1, 5 ("Housing and Community Services Department"): the bill states $25,612,305 and $6,426,282 for this recipient alone.
 

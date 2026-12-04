@@ -54,6 +54,23 @@ appropriation_recipients:
   - '1'
   stated_amounts: []
   shared_sections: []
+  biennium: beginning 2017
+  biennium_fiscal_years:
+  - 2018
+  - 2019
+amended_sections: []
+non_appropriation_sections:
+  '2': limitation
+  '3': limitation
+  '4': limitation
+  '5': limitation
+  '6': limitation
+  '7': limitation
+  '8': limitation
+  '9': limitation
+  '10': limitation
+adjustment_sections: 0
+appropriation_adjustment_sections: 0
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -93,7 +110,7 @@ Recipient named in this section: **Higher Education Coordinating Commission**.
 | 8 | Oregon Health and Science University education and rural programs | $66,333,348 | rural programs.......................... $ 66,333,348 (9) Workforce programs ................. $ 8,144,577 |
 | 9 | Workforce programs | $8,144,577 | (9) Workforce programs ................. $ 8,144,577 (10) Public university statewide |
 | 10 | Public university statewide programs | $39,726,110 | programs................................... $ 39,726,110 (11) Agricultural Experiment |
-| 11 | Agricultural Experiment Station and the branch Enrolled Senate Bill 5524 (SB 5524-A) Page 1 extension stations of Oregon State University | $66,088,861 | Oregon State University ........... $ 66,088,861 (12) Oregon State University |
+| 11 | Agricultural Experiment Station and the branch extension stations of Oregon State University | $66,088,861 | Oregon State University ........... $ 66,088,861 (12) Oregon State University |
 | 12 | Oregon State University Extension Service | $47,717,403 | Extension Service ..................... $ 47,717,403 (13) Forest Research Laboratory |
 | 13 | Forest Research Laboratory at Oregon State University | $10,224,041 | at Oregon State University ....... $ 10,224,041 (14) Oregon Health and Science |
 | 14 | Oregon Health and Science University Child Development and Rehabilitation Center | $8,290,972 | and Rehabilitation Center......... $ 8,290,972 (15) Oregon Health and Science |
@@ -103,7 +120,7 @@ Line items sum to **$1,742,198,197** — which matches NO stated appropriation i
 
 ## Section 2 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -111,7 +128,7 @@ Line items sum to **$1,742,198,197** — which matches NO stated appropriation i
 
 ## Section 3 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -119,7 +136,7 @@ Line items sum to **$1,742,198,197** — which matches NO stated appropriation i
 
 ## Section 4 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -127,7 +144,7 @@ Line items sum to **$1,742,198,197** — which matches NO stated appropriation i
 
 ## Section 5 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -135,7 +152,7 @@ Line items sum to **$1,742,198,197** — which matches NO stated appropriation i
 
 ## Section 6 — subsections-not-itemized
 
-**Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
+**Amounts in this section are expenditure limitations, not appropriations** — the section sets them as "maximum limits for payment of expenses". They are counted in no recipient's total and must never be summed with an appropriation or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|
@@ -147,7 +164,7 @@ Line items sum to **$1,742,198,197** — which matches NO stated appropriation i
 
 ## Section 7 — subsections-not-itemized
 
-**Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
+**Amounts in this section are expenditure limitations, not appropriations** — the section sets them as "maximum limits for payment of expenses". They are counted in no recipient's total and must never be summed with an appropriation or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|
@@ -157,7 +174,7 @@ Line items sum to **$1,742,198,197** — which matches NO stated appropriation i
 
 ## Section 8 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -165,7 +182,7 @@ Line items sum to **$1,742,198,197** — which matches NO stated appropriation i
 
 ## Section 9 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -173,7 +190,7 @@ Line items sum to **$1,742,198,197** — which matches NO stated appropriation i
 
 ## Section 10 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|

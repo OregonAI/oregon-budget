@@ -51,6 +51,10 @@ bill_recipients:
   stated_amounts:
   - 26061385
   shared_sections: []
+  biennium: beginning 2017
+  biennium_fiscal_years:
+  - 2018
+  - 2019
   registry_match:
     matched_on: name
     registry_string: Oregon Department of Administrative Services
@@ -89,7 +93,7 @@ In FY2019 that agency recorded **$398,924,957.98** of spending across 2,728 tran
 
 ## What the bill states for this recipient
 
-Read out of the bill's sections by a parser (`appropriations-2017r1-sb5533`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below.
+Read out of the bill's sections by a parser (`appropriations-2017r1-sb5533`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below. Only sections that appropriate are read: a section that opens "... is amended to read" restates an earlier Act's appropriation, and an expenditure limitation ("the maximum limit for payment of expenses") appropriates nothing; neither is counted here.
 
 - Section 1 ("Oregon Department of Administrative Services"): the bill states $26,061,385 for this recipient alone.
 

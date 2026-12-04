@@ -50,8 +50,11 @@ bill_recipients:
   - '14'
   stated_amounts:
   - 10418582
-  - 5783501
   shared_sections: []
+  biennium: beginning 2025
+  biennium_fiscal_years:
+  - 2026
+  - 2027
   registry_match:
     matched_on: oar_name
     registry_string: Legislative Fiscal Officer
@@ -84,7 +87,7 @@ biennium_to_fiscal_year_assumption: Oregon's fiscal year runs 1 July to 30 June 
 
 The registry body this resolved to is **Legislative Fiscal Officer** (budget agency code `145`, registry slug `legislative-fiscal-officer`). The bill's wording is the registry's OAR name for this body.
 
-The bill names 7 recipients in all: Legislative Administration Committee (section 1); Legislative Assembly (sections 6, 7, 8); Legislative Counsel Committee (section 11); Legislative Fiscal Officer (section 14); Legislative Policy and Research Committee (section 15); Legislative Revenue Officer (section 16); Commission on Indian Services (section 17). Each one that resolves to a registry body has its own join document; those that do not are listed in `_meta/unresolved-agencies.md`.
+Read as "there is appropriated to <body>" sentences, the bill's sections name 7 recipients: Legislative Administration Committee (section 1); Legislative Assembly (sections 6, 7, 8); Legislative Counsel Committee (section 11); Legislative Fiscal Officer (section 14); Legislative Policy and Research Committee (section 15); Legislative Revenue Officer (section 16); Commission on Indian Services (section 17). Each one that resolves to a registry body has its own join document; those that do not are listed in `_meta/unresolved-agencies.md`.
 
 **The spending mirror holds FY2026 only** — 1 of the biennium's 2 fiscal years. FY2027 is not in the mirror.
 
@@ -92,9 +95,9 @@ In FY2026 that agency recorded **$212,055.72** of spending across 92 transaction
 
 ## What the bill states for this recipient
 
-Read out of the bill's sections by a parser (`appropriations-2025r1-hb5016`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below.
+Read out of the bill's sections by a parser (`appropriations-2025r1-hb5016`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below. Only sections that appropriate are read: a section that opens "... is amended to read" restates an earlier Act's appropriation, and an expenditure limitation ("the maximum limit for payment of expenses") appropriates nothing; neither is counted here.
 
-- Section 14 ("Legislative Fiscal Officer"): the bill states $10,418,582 and $5,783,501 for this recipient alone.
+- Section 14 ("Legislative Fiscal Officer"): the bill states $10,418,582 for this recipient alone.
 
 ## What this join does and does not say
 

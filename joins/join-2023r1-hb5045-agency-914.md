@@ -47,7 +47,7 @@ agency_registry_basis: das_number
 agency_registry_basis_key: HOUSING & COMM SRVCS, DEPT OF
 agency_registry_corpus: executive-regulatory-frameworks
 agency_registry_name: Housing and Community Services Department
-bill_recipient_count: 6
+bill_recipient_count: 4
 bill_recipients:
 - name: Housing and Community Services Department
   sections:
@@ -63,6 +63,10 @@ bill_recipients:
   - 27101190
   - 2500000
   shared_sections: []
+  biennium: ending 2023
+  biennium_fiscal_years:
+  - 2022
+  - 2023
   registry_match:
     matched_on: name
     registry_string: Housing and Community Services Department
@@ -88,13 +92,15 @@ biennium_to_fiscal_year_assumption: Oregon's fiscal year runs 1 July to 30 June 
 
 The registry body this resolved to is **Housing and Community Services Department** (budget agency code `914`, registry slug `oregon-housing-and-community-services-department`). The registry's name for this body is "Housing and Community Services Department", the bill's wording.
 
-The bill names 6 recipients in all: Housing and Community Services Department (sections 27, 29, 31, 33, 35); Commission for the Blind (section 39); Department of Education (section 64); Public Defense Services Commission (sections 81, 109, 110); Oregon Business Development Department (section 103); Oregon Department of Administrative Services (section 122). Each one that resolves to a registry body has its own join document; those that do not are listed in `_meta/unresolved-agencies.md`.
+Read as "there is appropriated to <body>" sentences, the bill's sections name 4 recipients: Housing and Community Services Department (sections 27, 29, 31, 33, 35); Commission for the Blind (section 39); Public Defense Services Commission (sections 81, 81a, 81b, 109, 110); Oregon Business Development Department (section 103). Each one that resolves to a registry body has its own join document; those that do not are listed in `_meta/unresolved-agencies.md`.
+
+The bill also has 105 sections that raise or lower an earlier appropriation or limitation ("is increased by", "is decreased by"). Those forms are not read, so this document says nothing about them: a body the bill names only that way has no join here, and one it names both ways has the amounts of the appropriation sections only (`_meta/unresolved-agencies.md`, section 5).
 
 In those fiscal years that agency recorded **$1,785,410,417.93** of spending across 1,849 transactions and 819 distinct payees.
 
 ## What the bill states for this recipient
 
-Read out of the bill's sections by a parser (`appropriations-2023r1-hb5045`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below.
+Read out of the bill's sections by a parser (`appropriations-2023r1-hb5045`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below. Only sections that appropriate are read: a section that opens "... is amended to read" restates an earlier Act's appropriation, and an expenditure limitation ("the maximum limit for payment of expenses") appropriates nothing; neither is counted here.
 
 - Sections 27, 29, 31, 33, 35 ("Housing and Community Services Department"): the bill states $20,000,000 and $20,000,000 and $4,500,000 and $27,101,190 and $2,500,000 for this recipient alone.
 

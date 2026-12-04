@@ -52,12 +52,19 @@ bill_recipients:
 - name: Oregon Watershed Enhancement Board
   sections:
   - '1'
+  - 1a
+  - 1b
+  - 1c
   stated_amounts:
   - 1000000
   - 15466689
   - 4240706
   - 3452949
   shared_sections: []
+  biennium: beginning 2023
+  biennium_fiscal_years:
+  - 2024
+  - 2025
   registry_match:
     matched_on: oar_name
     registry_string: Oregon Watershed Enhancement Board
@@ -87,9 +94,9 @@ In those fiscal years that agency recorded **$160,502,251.13** of spending acros
 
 ## What the bill states for this recipient
 
-Read out of the bill's sections by a parser (`appropriations-2023r1-sb5539`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below.
+Read out of the bill's sections by a parser (`appropriations-2023r1-sb5539`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below. Only sections that appropriate are read: a section that opens "... is amended to read" restates an earlier Act's appropriation, and an expenditure limitation ("the maximum limit for payment of expenses") appropriates nothing; neither is counted here.
 
-- Section 1 ("Oregon Watershed Enhancement Board"): the bill states $1,000,000 and $15,466,689 and $4,240,706 and $3,452,949 for this recipient alone.
+- Sections 1, 1a, 1b, 1c ("Oregon Watershed Enhancement Board"): the bill states $1,000,000 and $15,466,689 and $4,240,706 and $3,452,949 for this recipient alone.
 
 ## What this join does and does not say
 

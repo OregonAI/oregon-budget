@@ -54,6 +54,10 @@ appropriation_recipients:
   - '1'
   stated_amounts: []
   shared_sections: []
+  biennium: beginning 2025
+  biennium_fiscal_years:
+  - 2026
+  - 2027
 - name: Legislative Assembly
   sections:
   - '6'
@@ -65,37 +69,70 @@ appropriation_recipients:
   - 19075237
   - 2151556
   shared_sections: []
+  biennium: beginning 2025
+  biennium_fiscal_years:
+  - 2026
+  - 2027
 - name: Legislative Counsel Committee
   sections:
   - '11'
   stated_amounts:
   - 22464145
   shared_sections: []
+  biennium: beginning 2025
+  biennium_fiscal_years:
+  - 2026
+  - 2027
 - name: Legislative Fiscal Officer
   sections:
   - '14'
   stated_amounts:
   - 10418582
-  - 5783501
   shared_sections: []
+  biennium: beginning 2025
+  biennium_fiscal_years:
+  - 2026
+  - 2027
 - name: Legislative Policy and Research Committee
   sections:
   - '15'
   stated_amounts:
   - 24022394
   shared_sections: []
+  biennium: beginning 2025
+  biennium_fiscal_years:
+  - 2026
+  - 2027
 - name: Legislative Revenue Officer
   sections:
   - '16'
   stated_amounts:
   - 4740226
   shared_sections: []
+  biennium: beginning 2025
+  biennium_fiscal_years:
+  - 2026
+  - 2027
 - name: Commission on Indian Services
   sections:
   - '17'
   stated_amounts:
   - 1417653
   shared_sections: []
+  biennium: beginning 2025
+  biennium_fiscal_years:
+  - 2026
+  - 2027
+amended_sections: []
+non_appropriation_sections:
+  '2': limitation
+  '4': limitation
+  '5': limitation
+  '9': limitation
+  '12': limitation
+  '18': limitation
+adjustment_sections: 0
+appropriation_adjustment_sections: 0
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -113,7 +150,7 @@ Parsed context: first of 7 recipients named: **Legislative Administration Commit
 
 Extraction status: **items-without-stated-total**. No itemization to reconcile against.
 
-This bill names **7 recipients** in separate sections: **Legislative Administration Committee** (section 1); **Legislative Assembly** (sections 6, 7, 8); **Legislative Counsel Committee** (section 11); **Legislative Fiscal Officer** (section 14); **Legislative Policy and Research Committee** (section 15); **Legislative Revenue Officer** (section 16); **Commission on Indian Services** (section 17). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
+This bill names **7 recipients** in separate sections: **Legislative Administration Committee** (section 1, biennium beginning 2025); **Legislative Assembly** (sections 6, 7, 8, biennium beginning 2025); **Legislative Counsel Committee** (section 11, biennium beginning 2025); **Legislative Fiscal Officer** (section 14, biennium beginning 2025); **Legislative Policy and Research Committee** (section 15, biennium beginning 2025); **Legislative Revenue Officer** (section 16, biennium beginning 2025); **Commission on Indian Services** (section 17, biennium beginning 2025). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 This bill appropriates in **15 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 
@@ -134,7 +171,7 @@ Line items sum to **$118,258,605** — which matches NO stated appropriation in 
 
 ## Section 2 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -142,7 +179,7 @@ Line items sum to **$118,258,605** — which matches NO stated appropriation in 
 
 ## Section 4 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -150,7 +187,7 @@ Line items sum to **$118,258,605** — which matches NO stated appropriation in 
 
 ## Section 5 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -196,7 +233,7 @@ Recipient named in this section: **Legislative Assembly**.
 
 ## Section 9 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -214,7 +251,7 @@ Recipient named in this section: **Legislative Counsel Committee**.
 
 ## Section 12 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -229,6 +266,11 @@ Recipient named in this section: **Legislative Fiscal Officer**.
 | Amount | Verbatim source line |
 |---:|---|
 | $10,418,582 | beginning July 1, 2025, out of the General Fund, the amount of $10,418,582. |
+
+**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+
+| Amount | Verbatim source line |
+|---:|---|
 | $5,783,501 | (2) Notwithstanding any other law  limiting expenditures, the amount of $5,783,501 is es- tablished for the biennium beginning July 1, 2025, as the maximum limit for payment of ex- |
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
@@ -270,7 +312,7 @@ Recipient named in this section: **Commission on Indian Services**.
 
 ## Section 18 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|

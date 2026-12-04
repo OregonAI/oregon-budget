@@ -54,6 +54,17 @@ appropriation_recipients:
   - '1'
   stated_amounts: []
   shared_sections: []
+  biennium: beginning 2017
+  biennium_fiscal_years:
+  - 2018
+  - 2019
+amended_sections: []
+non_appropriation_sections:
+  '2': limitation
+  '3': limitation
+  '4': limitation
+adjustment_sections: 0
+appropriation_adjustment_sections: 0
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -93,18 +104,19 @@ Line items sum to **$271,179,221** — which matches NO stated appropriation in 
 
 ## Section 2 — subsections-not-itemized
 
-**Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
+**Amounts in this section are expenditure limitations, not appropriations** — the section sets them as "maximum limits for payment of expenses". They are counted in no recipient's total and must never be summed with an appropriation or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|
 | (1) | Patrol services, criminal investigations and gaming enforcement | $60,338,541 | enforcement .............................. $ 60,338,541 (2) Fish and wildlife enforcement ... $ 24,233,764 |
 | (2) | Fish and wildlife enforcement | $24,233,764 | (2) Fish and wildlife enforcement ... $ 24,233,764 (3) Forensic services and |
 | (3) | Forensic services and State Medical Examiner | $1,856,371 | State Medical Examiner ............ $ 1,856,371 (4) Administrative services, |
+| (4) | Administrative services, agency support, criminal justice information services and office of the State Fire Marshal | $49,405,725 | Marshal ..................................... $ 49,405,725 (5) Debt service .............................. $ 149,632 |
 | (5) | Debt service | $149,632 | (5) Debt service .............................. $ 149,632 SECTION 3. Notwithstanding any other law limiting  expenditures, the following amounts |
 
 ## Section 3 — subsections-not-itemized
 
-**Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
+**Amounts in this section are expenditure limitations, not appropriations** — the section sets them as "maximum limits for payment of expenses". They are counted in no recipient's total and must never be summed with an appropriation or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|
@@ -115,7 +127,7 @@ Line items sum to **$271,179,221** — which matches NO stated appropriation in 
 
 ## Section 4 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|

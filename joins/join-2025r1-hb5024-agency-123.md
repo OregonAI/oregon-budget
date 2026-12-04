@@ -59,6 +59,10 @@ bill_recipients:
   - 77160206
   - 100000
   shared_sections: []
+  biennium: beginning 2025
+  biennium_fiscal_years:
+  - 2026
+  - 2027
   registry_match:
     matched_on: oar_name
     registry_string: Oregon Business Development Department
@@ -97,7 +101,7 @@ In FY2026 that agency recorded **$602,149,648.53** of spending across 1,818 tran
 
 ## What the bill states for this recipient
 
-Read out of the bill's sections by a parser (`appropriations-2025r1-hb5024`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below.
+Read out of the bill's sections by a parser (`appropriations-2025r1-hb5024`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below. Only sections that appropriate are read: a section that opens "... is amended to read" restates an earlier Act's appropriation, and an expenditure limitation ("the maximum limit for payment of expenses") appropriates nothing; neither is counted here.
 
 - Sections 1, 2, 3, 4, 5, 6, 7 ("Oregon Business Development Department"): the bill states $1,685,000 and $77,160,206 and $100,000 for this recipient alone.
 

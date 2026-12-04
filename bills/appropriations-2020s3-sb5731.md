@@ -59,6 +59,10 @@ appropriation_recipients:
   - 400000000
   - 100000000
   shared_sections: []
+  biennium: ending 2021
+  biennium_fiscal_years:
+  - 2020
+  - 2021
 - name: Housing and Community Services Department
   sections:
   - '4'
@@ -66,6 +70,14 @@ appropriation_recipients:
   - 150000000
   - 50000000
   shared_sections: []
+  biennium: ending 2021
+  biennium_fiscal_years:
+  - 2020
+  - 2021
+amended_sections: []
+non_appropriation_sections: {}
+adjustment_sections: 0
+appropriation_adjustment_sections: 0
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -83,7 +95,7 @@ Parsed context: first of 2 recipients named: **Emergency Board**, out of the **G
 
 Extraction status: **multiple-totals-no-itemization**. No itemization to reconcile against.
 
-This bill names **2 recipients** in separate sections: **Emergency Board** (sections 1, 2, 3); **Housing and Community Services Department** (section 4). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
+This bill names **2 recipients** in separate sections: **Emergency Board** (sections 1, 2, 3, biennium ending 2021); **Housing and Community Services Department** (section 4, biennium ending 2021). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 This bill appropriates in **4 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 

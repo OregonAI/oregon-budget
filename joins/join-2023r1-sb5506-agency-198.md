@@ -59,6 +59,10 @@ bill_recipients:
   - 15000000
   - 2000000
   shared_sections: []
+  biennium: beginning 2023
+  biennium_fiscal_years:
+  - 2024
+  - 2025
   registry_match:
     matched_on: oar_name
     registry_string: Judicial Department
@@ -84,13 +88,15 @@ biennium_to_fiscal_year_assumption: Oregon's fiscal year runs 1 July to 30 June 
 
 The registry body this resolved to is **Judicial Department** (budget agency code `198`, registry slug `judicial-department`). The bill's wording is the registry's OAR name for this body.
 
-The bill names 14 recipients in all: Emergency Board (sections 1, 2, 3, 4, 5, 6, 7, 8, 9, 89, 90, 113, 152, 278, 290, 292); Oregon Criminal Justice Commission (sections 12, 15, 32); Department of Justice (sections 17, 19, 136, 276); Judicial Department (sections 30, 277, 282); Oregon Department of Administrative Services (sections 71, 72, 73, 74, 75, 76, 77, 78, 83, 84, 85, 87, 263, 264, 274, 308, 309, 310, 312, 319); Department of Land Conservation and Development (sections 148, 210); Department of Transportation (sections 154, 155, 156, 157, 158, 279); Department of the State Fire Marshal (section 166); State Department of Energy (sections 172, 174); Water Resources Department (sections 226, 232); Oregon Business Development Department (sections 254, 255); Department of Consumer and Business Services (section 270); Housing and Community Services Department (section 283); Oregon Health Authority (sections 305, 306, 307). Each one that resolves to a registry body has its own join document; those that do not are listed in `_meta/unresolved-agencies.md`.
+Read as "there is appropriated to <body>" sentences, the bill's sections name 14 recipients: Emergency Board (sections 1, 2, 3, 4, 5, 6, 7, 8, 9, 89, 90, 113, 152, 278, 290, 292); Oregon Criminal Justice Commission (sections 12, 15, 32); Department of Justice (sections 17, 19, 136, 276); Judicial Department (sections 30, 277, 282); Oregon Department of Administrative Services (sections 71, 72, 73, 74, 75, 76, 77, 78, 83, 84, 85, 87, 263, 264, 274, 308, 309, 310, 312); Department of Land Conservation and Development (sections 148, 210); Department of Transportation (sections 154, 155, 156, 157, 158, 279); Department of the State Fire Marshal (section 166); State Department of Energy (sections 172, 174); Water Resources Department (sections 226, 232); Oregon Business Development Department (sections 254, 255); Department of Consumer and Business Services (section 270); Housing and Community Services Department (section 283); Oregon Health Authority (sections 305, 306, 307). Each one that resolves to a registry body has its own join document; those that do not are listed in `_meta/unresolved-agencies.md`.
+
+The bill also has 196 sections that raise or lower an earlier appropriation or limitation ("is increased by", "is decreased by"). Those forms are not read, so this document says nothing about them: a body the bill names only that way has no join here, and one it names both ways has the amounts of the appropriation sections only (`_meta/unresolved-agencies.md`, section 5).
 
 In those fiscal years that agency recorded **$403,154,029.44** of spending across 7,416 transactions and 2,012 distinct payees.
 
 ## What the bill states for this recipient
 
-Read out of the bill's sections by a parser (`appropriations-2023r1-sb5506`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below.
+Read out of the bill's sections by a parser (`appropriations-2023r1-sb5506`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below. Only sections that appropriate are read: a section that opens "... is amended to read" restates an earlier Act's appropriation, and an expenditure limitation ("the maximum limit for payment of expenses") appropriates nothing; neither is counted here.
 
 - Sections 30, 277, 282 ("Judicial Department"): the bill states $818,333 and $15,000,000 and $2,000,000 for this recipient alone.
 
