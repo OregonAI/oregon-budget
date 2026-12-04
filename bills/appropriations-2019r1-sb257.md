@@ -54,13 +54,13 @@ recipients_in_itemization: []
 > a person. It is not the text of any bill and must not be quoted as an
 > appropriation. The authoritative text is `https://olis.oregonlegislature.gov/liz/2019R1/Downloads/MeasureDocument/SB257/Introduced`.
 
-> **NEVER ENROLLED — INTRODUCED VERSION ONLY.** The legislature mirror lists these text versions for this measure: Introduced. No Enrolled version exists in the mirror, so no join to agency spending is built for it. "Enrolled" means a bill passed both chambers; the mirror records which text versions exist, not what the Governor did.
+> **NO ENROLLED DOCUMENT ON FILE.** The legislature mirror has no Enrolled document on file for this measure. The mirror keeps only Introduced and Enrolled documents and drops every other version, so this page does not say how far the bill got, only that no Enrolled document is on file. An Enrolled document means the bill passed both chambers. With no Enrolled document on file, no join to agency spending is built for it. The figures below are read from the mirrored text `measure-2019r1-sb257-introduced`.
 
 # Appropriations in 2019 Regular Session Senate Bill 257
 
 ## At a glance
 
-No Enrolled version exists in the legislature mirror for this measure (versions listed: Introduced). The figures on this page are what the Introduced text would have appropriated had it been enrolled as introduced; nothing here says it passed.
+The legislature mirror has no Enrolled document on file for this measure. Documents on file (the mirror keeps only Introduced and Enrolled): Introduced. The figures on this page are read from the mirrored text; nothing here says the bill passed.
 
 The measure's title as mirrored: “SB 257 (2019R1): Appropriates moneys from General Fund to Higher Education Coordinating Commission for agricultural experiment station and branch stations, Oregon State University Extension Service and Forest Research Laboratory programs of Oregon State University.”
 

@@ -235,6 +235,22 @@ def test_check_fails_a_full_join_wrongly_marked_partial(tree):
     assert run_check() == 1
 
 
+@pytest.mark.parametrize("field, wrong, message", [
+    ("fiscal_years", [2026, 2027], "fiscal_years"),                 # claims a year not held
+    ("fiscal_years_not_mirrored", [2026], "does not say so"),       # names the wrong gap
+    ("biennium_fiscal_years", [2024, 2025], "does not say so"),     # carries the wrong biennium
+])
+def test_check_fails_a_partial_join_with_one_wrong_coverage_field(tree, capsys, field, wrong,
+                                                                  message):
+    """Each field `check_coverage` re-derives from the bill and the manifest, corrupted on its
+    own while everything else stays honest (the PARTIAL BIENNIUM banner included). Without
+    one case per field, a mutation that dropped any single comparison left every test green
+    (re-review of #83, finding B83-1)."""
+    tree([2026, 2027], lambda fm: fm.update({field: wrong}))
+    assert run_check() == 1
+    assert message in capsys.readouterr().out
+
+
 # ---- the committed corpus obeys the same rule -------------------------------------------
 
 def test_every_committed_join_over_part_of_a_biennium_says_so():

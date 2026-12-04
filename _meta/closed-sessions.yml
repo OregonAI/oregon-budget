@@ -1,0 +1,67 @@
+# Sessions whose legislature mirror is treated as FINAL (oregon-budget#84, owner decision
+# 2026-12-03: "a session still in progress must not be treated as having no enrolled bills").
+#
+# A bill whose session is listed here and whose sibling document list has no Enrolled
+# document is `enrolled: false` ("no Enrolled document on file"). A bill in a session NOT
+# listed is `enrolled: null`, reason "session not confirmed closed": no join, reported in
+# section 0b of _meta/unresolved-agencies.md, never "no Enrolled document".
+#
+# HUMAN-REVIEWED LIST. Add a session only after its mirror is final. The two dates beside
+# each key are not typed: `python3 src/extract_appropriations.py --closed-session-basis
+# --sibling <oregon-legislature checkout>` computes them from the sibling's measure documents
+# (the latest `retrieved`, and the latest `measure_modified_date` date part). Below, computed
+# against oregon-legislature 27827451 on 2026-12-03. `extract_appropriations.py --check
+# --sibling` fails when a listed session's basis no longer matches the sibling.
+#
+# Reading the basis: a session is listed when `retrieved` is after `latest_measure_modified_date`
+# (the mirror was taken after the last change OLIS recorded) AND a person has confirmed the
+# session is over. The dates alone do not prove the second half.
+sessions:
+  2017R1:
+    latest_measure_modified_date: '2026-06-01'
+    retrieved: '2026-07-27'
+  2018R1:
+    latest_measure_modified_date: '2020-06-26'
+    retrieved: '2026-07-27'
+  2019R1:
+    latest_measure_modified_date: '2026-06-01'
+    retrieved: '2026-07-27'
+  2020R1:
+    latest_measure_modified_date: '2021-03-03'
+    retrieved: '2026-07-27'
+  2020S1:
+    latest_measure_modified_date: '2020-12-08'
+    retrieved: '2026-07-27'
+  2020S2:
+    latest_measure_modified_date: '2022-09-16'
+    retrieved: '2026-07-27'
+  2020S3:
+    latest_measure_modified_date: '2021-01-11'
+    retrieved: '2026-07-27'
+  2021R1:
+    latest_measure_modified_date: '2026-06-01'
+    retrieved: '2026-07-27'
+  2021S2:
+    latest_measure_modified_date: '2021-12-17'
+    retrieved: '2026-07-27'
+  2022R1:
+    latest_measure_modified_date: '2023-01-31'
+    retrieved: '2026-07-27'
+  2023R1:
+    latest_measure_modified_date: '2026-06-10'
+    retrieved: '2026-07-27'
+  2024R1:
+    latest_measure_modified_date: '2026-02-25'
+    retrieved: '2026-07-27'
+  2024S1:
+    latest_measure_modified_date: '2024-12-18'
+    retrieved: '2026-07-27'
+  2025R1:
+    latest_measure_modified_date: '2026-06-17'
+    retrieved: '2026-07-27'
+  2025S1:
+    latest_measure_modified_date: '2025-12-11'
+    retrieved: '2026-07-27'
+  2026R1:
+    latest_measure_modified_date: '2026-05-20'
+    retrieved: '2026-07-28'

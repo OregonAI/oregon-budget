@@ -56,32 +56,37 @@ against, and the easiest possible mistake to make with this data. Answering "was
 appropriation spent?" needs an expenditure record carrying the appropriation's identifier,
 and this dataset has no such column.
 
-**A join is built only for a bill that has an Enrolled version.** The legislature mirror
-records which text versions of each measure exist. A bill whose only version is Introduced
-gets no join, because a join saying "HB 2408 appropriates to X" beside the agency's real
-spending would state a law the mirror gives no sign was passed (oregon-budget#84). Its
-appropriation document stays in `bills/`, says **NEVER ENROLLED** at the top, carries
-`enrolled: false` and the version list, and describes its figures as what the Introduced text
-*would have appropriated*. "Enrolled" means the bill passed both chambers; the mirror holds
-text versions, not the Governor's action, so nothing here says a bill was enacted or signed.
-`_meta/unresolved-agencies.md` lists every such bill by id (section 0), and a bill with no
-version list at all is listed apart as *unknown* (section 0b), never as dead.
+**A join is built only for a bill that has an Enrolled document on file.** The legislature
+mirror keeps only whether an Introduced and an Enrolled document of each measure are on
+file; it drops every other version, so it cannot say how far a bill got. A bill with no
+Enrolled document on file gets no join, because a join saying "HB 2408 appropriates to X"
+beside the agency's real spending would state something the mirror gives no sign of
+(oregon-budget#84). Its appropriation document stays in `bills/`, says **NO ENROLLED
+DOCUMENT ON FILE** at the top, carries `enrolled: false` and the list of documents on file,
+and does not say the bill appropriates anything. An Enrolled document means the bill passed
+both chambers; the mirror does not record the Governor's action, so nothing here says a bill
+was enacted or signed, and nothing says a bill without one died. `enrolled: false` is
+recorded only for the sessions listed in `_meta/closed-sessions.yml` (the mirror of a
+session still running has no Enrolled documents yet); a bill in any other session, or with
+no document list at all, is `enrolled: null`, listed apart as *not known* (section 0b of
+`_meta/unresolved-agencies.md`, with its reason), never as having no Enrolled document.
+`_meta/unresolved-agencies.md` lists every bill with none on file by id (section 0).
 
 **Coverage is deliberately small, and the denominator is the point:**
 
 | | |
 |---|---|
 | appropriations extracted | **740** across 16 sessions (2017R1–2026R1) |
-| of those, sums left blank in the bill | 146 — appropriated, amount unspecified; every one is on a bill with no Enrolled version |
-| no Enrolled version in the mirror → **never enrolled**, no join, document kept | 469 |
-| enrolled status unknown (sibling gave no version list) | 0 |
-| an Enrolled version exists | 271 |
+| of those, sums left blank in the bill text | 146 — the amount is blank in the mirrored text; every one is on a bill with no Enrolled document on file, so none is shown to have been appropriated |
+| no Enrolled document on file in the mirror, session listed as closed → `enrolled: false`, no join, document kept | 469 |
+| enrollment not known (no document list, or session not confirmed closed) | 0 |
+| an Enrolled document is on file | 271 |
 | of those, biennium entirely outside the mirrored years (FY2019–FY2026), or none recorded | 2 |
 | of those, overlapping FY2019–FY2026, wholly or in part | 269 |
 | agency resolves exactly → joined | **260** |
 | agency does not resolve → recorded unresolved, never guessed | 9 — the Emergency Board (6), one body with no registry counterpart, one bill that only modifies prior session laws, one probable name variant awaiting a human |
 
-Four of the 469 never-enrolled bills also fall outside the mirrored years. Joins span **all
+Four of the 469 bills with no Enrolled document also fall outside the mirrored years. Joins span **all
 eight mirrored fiscal years** (FY2019–FY2026) across 54 agencies.
 
 **101 of the 260 joins cover only part of their biennium, and say so.** The mirror's window
@@ -101,9 +106,9 @@ script: Oregon's fiscal year runs 1 July–30 June and is named for the year it 
 biennium ending 30 June 2025 covers FY2024–FY2025.
 
 `join_lookup` answering `found: false` means *no join is recorded*, never *no relationship
-exists*. For a never-enrolled bill the response says so (`enrolled: false`, the version list,
-and the reason); `get_document` on an appropriation document returns the same `enrolled` field
-in its `review_status` block. 2 enrolled appropriations can never be joined at all (no fiscal
+exists*. For a bill with no Enrolled document on file the response says so (`enrolled: false`, the
+documents on file, and the reason); `get_document` on an appropriation document returns the
+same `enrolled` field in its `review_status` block, whether or not a person has reviewed it. 2 enrolled appropriations can never be joined at all (no fiscal
 year of their biennium is mirrored, or none is recorded), and 9 more name no agency that
 resolves.
 
@@ -142,7 +147,7 @@ wired into CI. The split is deliberate:
 | `ingest_expenditures.py --check` | weekly | needs the live API; compares row count **and** summed expense per year |
 | `build_dataset_docs.py --check` | weekly | needs the live API; detects upstream schema drift |
 | `build_joins.py --check` | every PR | offline; every `document_id` resolves, every key selects rows, every join rests on a bill with `enrolled: true`, and every join over part of its biennium (2025–27: FY2026 only; 2017–19: FY2019 only) is marked partial (fields, title and PARTIAL BIENNIUM banner), re-derived from the bill and the manifest |
-| `extract_appropriations.py --check` | every PR | clones the sibling; all 6,096 quoted bill lines must still exist, and every document's `enrolled` must agree with the sibling's version list |
+| `extract_appropriations.py --check` | every PR | clones the sibling; all 6,096 quoted bill lines must still exist, and every document's `enrolled` must agree with the sibling's document list and `_meta/closed-sessions.yml`, and every listed session's recorded dates must match the sibling |
 | `link_agency_registry.py --check` | every PR | offline; every agency name string is a recorded decision, and every stamped slug agrees with the crosswalk |
 | `link_agency_registry.py --verify-registry` | locally, in review | resolves every crosswalk slug and DAS number against ERF; **exits 2**, never 0, with no sibling present |
 

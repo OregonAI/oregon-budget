@@ -28,6 +28,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
 import soda  # noqa: E402
+import extract_appropriations as wording  # noqa: E402
 
 MAX_ROWS = 500          # a tool response is read by a model; 758,789 rows is not an answer
 MAX_GROUPS = 200
@@ -132,15 +133,16 @@ def _load_bill_states() -> dict:
     """Every appropriation document's enrollment state, keyed by BOTH its own id and its
     sibling measure id, so `join_lookup` can say WHY a bill has no join (oregon-budget#84).
 
-    A join exists only for a bill with an Enrolled version. Without this the tool would
-    answer a never-enrolled bill with the generic "no join recorded" note, which reads as
-    "not looked at yet" when the real answer is "decided: no join, never enrolled".
+    A join exists only for a bill with an Enrolled document on file. Without this the tool
+    would answer such a bill with the generic "no join recorded" note, which reads as "not
+    looked at yet" when the real answer is "decided: no join, no Enrolled document on file".
     """
     import yaml
     out = {}
     for p in sorted((Path(__file__).resolve().parent.parent / "bills").glob("*.md")):
         fm = yaml.safe_load(p.read_text().split("---\n", 2)[1])
         rec = {"appropriation_document": fm["id"], "enrolled": fm.get("enrolled"),
+               "enrollment_unknown_reason": fm.get("enrollment_unknown_reason"),
                "bill_text_versions_available": fm.get("bill_text_versions_available")}
         for d in (fm["id"], fm.get("sibling_document_id")):
             if d:
@@ -177,21 +179,22 @@ def register(mcp, framework):
                         "appropriation_document": state["appropriation_document"],
                         "enrolled": state["enrolled"],
                         "bill_text_versions_available": state["bill_text_versions_available"],
-                        "note": ("No join is built for this bill: it was never enrolled. The "
-                                 "legislature mirror lists only these text versions for it "
-                                 f"({', '.join(state['bill_text_versions_available'] or [])}) "
-                                 "and none is Enrolled, so it is not shown to have passed "
-                                 "both chambers. Its appropriation document stays in the "
-                                 "corpus and says so. (Enrolled means passed both chambers; the "
-                                 "mirror holds text versions, not the Governor's action.)" if never else
-                                 "No join is built for this bill: whether it was enrolled is "
-                                 "unknown, because the legislature mirror gave no list of "
-                                 "text versions for it. That is not the same as never "
-                                 "enrolled."),
+                        "note": (
+                            f"No join is built for this bill. {wording.NO_ENROLLED_FACT} "
+                            f"{wording.MIRROR_SCOPE}, so this does not say how far the bill "
+                            f"got. Documents on file for it: "
+                            f"{', '.join(state['bill_text_versions_available'] or [])}. "
+                            f"{wording.ENROLLED_MEANS} {wording.NO_JOIN_BECAUSE} Its "
+                            f"appropriation document stays in the corpus and says so."
+                            if never else
+                            "No join is built for this bill: whether an Enrolled document "
+                            f"is on file is unknown (reason: "
+                            f"{state['enrollment_unknown_reason'] or 'no version list'}). "
+                            "That is not the same as no Enrolled document on file."),
                         "disclaimer": "non-authoritative"})
         if not hits:
             # "No mapping recorded" is NOT "no relationship exists". Of 740
-            # appropriations, 469 have no Enrolled version and are never joined (that case
+            # appropriations, 469 have no Enrolled document on file and are never joined (that case
             # is answered above, with its reason), 2 enrolled ones fall outside the mirrored
             # fiscal years, and 9 more name no agency that resolves (2026-12-03;
             # `build_joins.py --unresolved-report` has the live list). A caller must be able to tell that
@@ -201,7 +204,7 @@ def register(mcp, framework):
                         "join_documents": 0,
                         "note": ("No join is recorded for this. That is not evidence no "
                                  "relationship exists: joins are only built for bills "
-                                 "with an Enrolled version, where an "
+                                 "with an Enrolled document on file, where an "
                                  "appropriation's biennium overlaps the mirrored fiscal years "
                                  "(the years in data/expenditures/manifest.json) and where "
                                  "the agency name resolves exactly against the sibling "

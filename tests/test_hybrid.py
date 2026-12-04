@@ -221,18 +221,55 @@ def test_unreviewed_appropriations_are_flagged_not_served_as_fact(config):
     assert r["authoritative_text"] == "measure-2025r1-hb2408"
 
 
-def test_get_document_returns_the_enrolled_field_and_a_never_enrolled_warning(config):
+def test_get_document_returns_the_enrolled_field_and_a_no_enrolled_document_warning(config):
     """oregon-budget#84. The document body carries the banner, but a tool consumer reads the
-    structured block, so the field and the plain statement ride in `review_status` too."""
+    structured block, so the field and the plain statement ride in `review_status` too. The
+    statement says what the mirror holds (it keeps only Introduced and Enrolled documents),
+    not what became of the bill."""
     fw = CorpusFramework(config)
     r = fw.get_document("appropriations-2025r1-hb2408")["review_status"]
     assert r["enrolled"] is False
     assert r["bill_text_versions_available"] == ["Introduced"]
-    assert "never enrolled" in r["warning"].lower()
-    assert "enacted" not in r["warning"].lower() and "signed" not in r["warning"].lower()
+    w = r["warning"]
+    assert "no Enrolled document on file" in w
+    assert "keeps only Introduced and Enrolled documents" in w
+    assert "never enrolled" not in w.lower() and "introduced version only" not in w.lower()
+    for word in ("enacted", "signed", "vetoed", "became law", "died"):
+        assert word not in w.lower(), word
     ok = fw.get_document("appropriations-2025r1-hb5002")["review_status"]
     assert ok["enrolled"] is True
-    assert "never enrolled" not in ok["warning"].lower()
+    assert "no enrolled document" not in ok["warning"].lower()
+
+
+def reviewed(fw, monkeypatch):
+    """Pretend a person has reviewed the document: `human_reviewed: true` in its frontmatter,
+    everything else as committed. Patched on the framework's own backend instance (the MCP
+    loader imports budget_backend under its own module name, so a class patch would miss)."""
+    real = fw.backend._mirrored_fields
+
+    def fake(rel_path, keys=None):
+        out = real(rel_path, keys)
+        if "human_reviewed" in out:
+            out["human_reviewed"] = True
+        return out
+    monkeypatch.setattr(fw.backend, "_mirrored_fields", fake)
+
+
+def test_review_status_and_enrollment_are_independent_facts(config, monkeypatch):
+    """Review A4: the enrolled field and its warning used to ride inside the
+    `human_reviewed is False` branch, so the first human review of a bill with no Enrolled
+    document on file silently dropped both. A person checking the figures against the quoted
+    lines has not made the bill pass."""
+    fw = CorpusFramework(config)
+    reviewed(fw, monkeypatch)
+    r = fw.get_document("appropriations-2025r1-hb2408")["review_status"]
+    assert r["human_reviewed"] is True
+    assert r["enrolled"] is False
+    assert r["bill_text_versions_available"] == ["Introduced"]
+    assert "no Enrolled document on file" in r["warning"]
+    ok = fw.get_document("appropriations-2025r1-hb5002")["review_status"]
+    assert ok["human_reviewed"] is True and ok["enrolled"] is True
+    assert "warning" not in ok or "no Enrolled document" not in ok["warning"]
 
 
 def test_mirrored_documents_carry_no_review_block(config):
@@ -265,7 +302,7 @@ def test_no_join_is_not_no_relationship(config):
     assert r["searched"] == "appropriations-2025r1-hb5006"
 
 
-def test_a_never_enrolled_bill_has_no_join_and_the_tool_says_why(config):
+def test_a_bill_with_no_enrolled_document_has_no_join_and_the_tool_says_why(config):
     """oregon-budget#84. A bill whose mirrored text never got past Introduced gets no join,
     and `found: false` must not read as "nothing is known": the response names the reason
     and carries the field, whether asked by appropriation id or by the legislature's
@@ -275,8 +312,13 @@ def test_a_never_enrolled_bill_has_no_join_and_the_tool_says_why(config):
         assert r["found"] is False, doc
         assert r["enrolled"] is False
         assert r["bill_text_versions_available"] == ["Introduced"]
-        assert "never enrolled" in r["note"].lower()
-        assert "enacted" not in r["note"].lower() and "signed" not in r["note"].lower()
+        n = r["note"]
+        assert "no Enrolled document on file" in n
+        assert "keeps only Introduced and Enrolled documents" in n
+        assert "An Enrolled document means the bill passed both chambers" in n
+        for word in ("never enrolled", "lists only these text versions", "enacted", "signed",
+                     "vetoed", "became law", "died"):
+            assert word not in n.lower(), word
 
 
 def test_a_join_response_says_its_bill_is_enrolled(config):

@@ -113,12 +113,16 @@ def report_bodies(text: str) -> list[str]:
 
 
 def unjoined_bodies(text: str) -> list[str]:
-    """The recipients named by bills with no join: sections 0 (never enrolled) and 0b
-    (enrolled status unknown) of _meta/unresolved-agencies.md -- column two of their tables.
+    """The recipients named by bills with no join AND not resolved by the registry: the rows
+    of sections 0 (no Enrolled document on file) and 0b (enrollment not known) of
+    _meta/unresolved-agencies.md whose `resolves in registry` cell is `no`.
 
     Since oregon-budget#84 section 4 lists only ENROLLED bills, so a crosswalk decision about
-    a body that only a never-enrolled bill names would otherwise look orphaned. It is not: the
-    decision is still true and the body is still findable, in section 0.
+    a body that only an unjoined bill names would otherwise look orphaned. The decision is
+    still findable, in section 0 -- but ONLY for a body the registry has no counterpart for,
+    which is exactly what section 4 always held. A `yes` row (the registry resolves the name)
+    must not vouch for a "no registry counterpart" reason, or this gate would be weaker than
+    before #84; so a report without the column vouches for nothing.
     """
     out = []
     for heading in (r"^## 0\..*$", r"^## 0b\..*$"):
@@ -126,15 +130,19 @@ def unjoined_bodies(text: str) -> list[str]:
         if not m:
             continue
         body = text[m.end():].split("\n## ", 1)[0]
+        col = None
         for line in body.splitlines():
             line = line.strip()
             if not line.startswith("|"):
                 continue
             cells = [c.strip() for c in line.strip("|").split("|")]
-            if len(cells) < 2 or set(cells[0]) <= set("-: ") \
-                    or cells[0].lower() == "appropriation document":
+            if cells and cells[0].lower() == "appropriation document":
+                col = next((i for i, c in enumerate(cells)
+                            if c.lower() == "resolves in registry"), None)
                 continue
-            if cells[1] and cells[1] != "—" and cells[1] not in out:
+            if col is None or len(cells) <= max(col, 1) or set(cells[0]) <= set("-: "):
+                continue
+            if cells[col] == "no" and cells[1] and cells[1] != "—" and cells[1] not in out:
                 out.append(cells[1])
     return out
 

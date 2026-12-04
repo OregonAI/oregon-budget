@@ -52,13 +52,13 @@ recipients_in_itemization: []
 > a person. It is not the text of any bill and must not be quoted as an
 > appropriation. The authoritative text is `https://olis.oregonlegislature.gov/liz/2021R1/Downloads/MeasureDocument/HB3281/Introduced`.
 
-> **NEVER ENROLLED — INTRODUCED VERSION ONLY.** The legislature mirror lists these text versions for this measure: Introduced. No Enrolled version exists in the mirror, so no join to agency spending is built for it. "Enrolled" means a bill passed both chambers; the mirror records which text versions exist, not what the Governor did.
+> **NO ENROLLED DOCUMENT ON FILE.** The legislature mirror has no Enrolled document on file for this measure. The mirror keeps only Introduced and Enrolled documents and drops every other version, so this page does not say how far the bill got, only that no Enrolled document is on file. An Enrolled document means the bill passed both chambers. With no Enrolled document on file, no join to agency spending is built for it. The figures below are read from the mirrored text `measure-2021r1-hb3281-introduced`.
 
 # Appropriations in 2021 Regular Session House Bill 3281
 
 ## At a glance
 
-No Enrolled version exists in the legislature mirror for this measure (versions listed: Introduced). The figures on this page are what the Introduced text would have appropriated had it been enrolled as introduced; nothing here says it passed.
+The legislature mirror has no Enrolled document on file for this measure. Documents on file (the mirror keeps only Introduced and Enrolled): Introduced. The figures on this page are read from the mirrored text; nothing here says the bill passed.
 
 The measure's title as mirrored: “HB 3281 (2021R1): Appropriates moneys from General Fund to State Parks and Recreation Department for continued development of Oregon Coast Trail.”
 
@@ -70,7 +70,7 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Curator notes
 
-**This bill contains 1 appropriation(s) with the dollar figure LEFT BLANK** — the text reads "the amount of $" with no number. Those are appropriations whose sum is unspecified in this version of the bill, not appropriations of zero, and they are counted here rather than in the tables above because there is no figure to report.
+**The mirrored text contains 1 amount(s) LEFT BLANK** — the text reads "the amount of $" with no number. A blank is an unspecified sum, not zero, and these are counted here rather than in the tables above because there is no figure to report.
 
 Summing every dollar figure in an appropriation bill **double-counts**: a bill states an appropriation and then itemizes the same money. The stated appropriation and the line items are separate tables above for exactly that reason, and must never be added together.
 

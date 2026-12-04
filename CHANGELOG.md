@@ -7,41 +7,76 @@ Repo-curation dates only — official effective dates live in frontmatter.
 ## [Unreleased]
 
 ### Removed
-- 2026-12-03 — **388 joins retired: a join is built only for a bill with an Enrolled
-  version (#84).** Of the 648 join documents, 388 rested on a bill whose sibling measure
-  document lists `bill_text_versions_available: [Introduced]` and nothing else, and each said
-  the bill "appropriates" to an agency beside that agency's real spending. Owner decision:
-  such a bill gets no join. `joins/` now holds 260 documents (419 entries); the 260 that
-  remain are byte-identical to before. `build_joins.py` now deletes the joins it no longer
+- 2026-12-03 — **388 joins retired: a join is built only for a bill with an Enrolled document
+  on file (#84).** Of the 648 join documents, 388 rested on a bill whose sibling measure
+  document (`bill_text_versions_available`) has no Enrolled entry, and each said the bill
+  "appropriates" to an agency beside that agency's real spending. Owner decision: such a bill
+  gets no join. `joins/` now holds 260 documents (419 entries); the 260 that remain are
+  byte-identical to before. `build_joins.py` now deletes the generated joins it no longer
   produces, instead of leaving them for a hand `rm`. 469 of the 740 appropriation documents
-  have no Enrolled version (271 do); none has an unknown state.
-  - **The bill documents stay and say so.** Each of the 469 opens with a NEVER ENROLLED
-    banner, carries `enrolled: false` and `bill_text_versions_available`, and its summary no
-    longer says the bill "appropriates": the Introduced text *would have appropriated*, and
-    no Enrolled version exists in the mirror. The 271 others carry `enrolled: true` and the
-    version list and are otherwise unchanged. "Enrolled" means passed both chambers; no
-    document says "enacted" or "signed", because the mirror records text versions, not the
-    Governor's action. All 146 documents with a blank amount are among the 469.
+  have no Enrolled document on file (271 do); none has an unknown state.
+  - **What the mirror knows, and what this corpus says about it.** The legislature mirror
+    keeps only whether an Introduced and an Enrolled document of each measure are on file; it
+    drops every other version. So the corpus says exactly that: "The legislature mirror has no
+    Enrolled document on file for this measure"; an Enrolled document means the bill passed
+    both chambers; with none on file no join is built. It does not say how far the bill got,
+    does not say the bill died, and uses "enacted", "signed", "vetoed" and "became law" nowhere
+    as a claim. (The first draft of this change said "NEVER ENROLLED - INTRODUCED VERSION
+    ONLY" and that the mirror "records which text versions exist"; both overstated the sibling
+    and are gone from every document, the report, the tools and the docs.) The machine fields
+    keep their names: `enrolled` and `bill_text_versions_available` (the sibling's own field).
+  - **The bill documents stay and say so.** Each of the 469 opens with a NO ENROLLED DOCUMENT
+    ON FILE banner and carries `enrolled: false`. Their summary no longer says the bill
+    "appropriates": the sentences that asserted it (the "appropriates in N separate sections"
+    line on 51 documents, "appropriates to MULTIPLE recipients" on 1, and the blank-amount and
+    modifies-prior-laws notes) are conditional on the Enrolled document and describe "the
+    mirrored text" otherwise. Outside table rows and frontmatter, the only remaining
+    "appropriates / appropriated" in the 469 are the measure's own catch line quoted verbatim
+    (457 documents, plus one catch line that wraps onto a second line) and the bill's own
+    "appropriated to ______" quoted on the 62 blank-recipient templates: 0 assertions. The 271
+    others carry `enrolled: true` and are otherwise unchanged. All 146 documents with a blank
+    amount are among the 469.
+  - **A session still running is not a session with no enrolled bills.** New reviewed file
+    `_meta/closed-sessions.yml` lists the 16 sessions whose mirror is treated as final, each
+    with the latest `retrieved` date and latest `measure_modified_date` computed from the
+    sibling by `extract_appropriations.py --closed-session-basis` (not typed). A bill in a
+    session not listed, with no Enrolled document on file, is `enrolled: null` with
+    `enrollment_unknown_reason: session not confirmed closed`: no join, listed in section 0b,
+    never in section 0. An Enrolled document is positive evidence and counts in any session.
+    `extract_appropriations.py --check --sibling` fails a listed session whose recorded dates
+    no longer match the sibling, and a document whose `enrolled` disagrees with the sibling
+    and the file.
   - **The drop is listed.** `_meta/unresolved-agencies.md` section 0 names the 465 in-window
-    never-enrolled bills by id with the reason "never enrolled"; section 0b is the (empty)
-    list of bills whose enrollment is unknown, kept apart because unknown is not dead.
-    Sections 1-4 now list only enrolled bills (9), so the agency-curation work no longer
-    includes bills no mapping could join. The crosswalk's orphan check also reads section 0.
-  - **Gates.** `build_joins.py --check` fails a join whose bill is not `enrolled: true`;
-    `extract_appropriations.py --check --sibling` fails a document whose `enrolled` or
-    version list disagrees with the sibling's measure document, or whose measure is gone.
-    No bill is of unknown enrollment in the committed mirror (0 of 740); the state is handled
-    and tested all the same.
-  - **Tools and exports.** `join_lookup` on a never-enrolled bill (by appropriation id or
-    measure id) answers `found: false, enrolled: false` with the reason; every join record
-    carries `bill_enrolled`; `get_document`'s `review_status` carries `enrolled`.
+    bills with no Enrolled document on file by id; section 0b is the (empty) list of bills of
+    unknown enrollment, with a reason column. Sections 1-4 list only enrolled bills (9). Both
+    tables carry a `resolves in registry` column: the crosswalk orphan check
+    (`link_agency_registry.py`) accepts an `unmapped` reason for a body named only by an
+    unjoined bill only when that column says `no`, so the gate is exactly as strict as before
+    for every entry except those that exist only because of such bills (5 today: State
+    Workforce Investment Board, Oregon Ocean Science Trust, Oregon Climate Authority, State
+    Workforce and Talent Development Board, Office of Child Care).
+  - **Gates.** `build_joins.py --check` fails a join whose bill is not `enrolled: true`, and
+    now has one test per field of `check_coverage` (`fiscal_years`,
+    `fiscal_years_not_mirrored`, `biennium_fiscal_years`; each fails when its comparison is
+    removed). `prune_stale` deletes only files that are generated joins (a join id as the file
+    name and the same `id` and `appropriation_document`/`joins` keys inside), never another
+    `.md`, and a run that would retire more than max(5, 10%) of the joins on disk stops before
+    writing or deleting anything unless given `--allow-prune`. **How the flag was used:** it
+    was not. The 388 retirements above were made by the first draft of this change, which had
+    no guard; under the guard the same run (388 of 648, far over the limit of 64) would be
+    refused until `--allow-prune` is passed. The final regeneration retired 0 joins.
+  - **Tools and exports.** `join_lookup` on a bill with no Enrolled document (by appropriation
+    id or measure id) answers `found: false, enrolled: false` with the reason; every join
+    record carries `bill_enrolled`. `get_document`'s `review_status` carries `enrolled`, the
+    documents on file and the statement for every appropriation document, whether or not a
+    person has reviewed it (review status and enrollment are independent facts).
     `_meta/line-items.json` rows carry `bill_enrolled`. `_meta/vendor-concentration.json` now
     takes an agency's registry slug from the crosswalk instead of from a join document (two
     agencies would otherwise have lost theirs), which also fills the slug for 24 agencies that
     had none: 187 of 624 rows change null -> slug, none changes the other way, and 9 stay null.
-  - **Numbers re-measured.** README, llms.txt and the `build_joins.py` docstring now say 260
-    joins (101 partial: 51 for 2025-27, 50 for 2017-19), 54 agencies, 16 sessions (the README
-    said 18), 146 blank-amount bills (it said 142), and 6,096 quoted lines. `STATUS.md` and
+  - **Numbers re-measured.** README, llms.txt and the `build_joins.py` docstring say 260 joins
+    (101 partial: 51 for 2025-27, 50 for 2017-19), 54 agencies, 16 sessions (the README said
+    18), 146 blank-amount bills (it said 142), and 6,096 quoted lines. `STATUS.md` and
     `_meta/graph.json` are regenerated (1,628 documents, down from 2,016).
 
 ### Source-Updated
