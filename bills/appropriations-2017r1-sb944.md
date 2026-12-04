@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2017r1-sb944
 sibling_snapshot_id: measure-2017r1-sb944-enrolled
 sibling_source_sha256: df4772d436e6f3e851a08a1cb94e292f00d6163c44dbdb43d057f35ea770b9d2
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: Oregon Health Authority
 fund: General Fund

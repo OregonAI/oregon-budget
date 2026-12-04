@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2021r1-hb5013
 sibling_snapshot_id: measure-2021r1-hb5013-enrolled
 sibling_source_sha256: b7002335f05e6a56d50e6a1b94c7a8956449af12f26bd7ae831991ba1f9b9ce8
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: items-without-stated-total
 appropriated_to: Commission on Judicial Fitness and Disability
 fund: General Fund

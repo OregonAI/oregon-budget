@@ -32,6 +32,9 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2025r1-hb3567
 sibling_snapshot_id: measure-2025r1-hb3567-introduced
 sibling_source_sha256: dfa22ee95cf1621173de2ba9ef68ff924292d6f30f9be6e8981771ce72e69e68
+enrolled: false
+bill_text_versions_available:
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: Housing and Community Services Department
 fund: General Fund
@@ -51,13 +54,17 @@ recipients_in_itemization: []
 > a person. It is not the text of any bill and must not be quoted as an
 > appropriation. The authoritative text is `https://olis.oregonlegislature.gov/liz/2025R1/Downloads/MeasureDocument/HB3567/Introduced`.
 
+> **NO ENROLLED DOCUMENT ON FILE.** The legislature mirror has no Enrolled document on file for this measure. The mirror keeps only Introduced and Enrolled documents and drops every other version, so this page does not say how far the bill got, only that no Enrolled document is on file. An Enrolled document means the bill passed both chambers. With no Enrolled document on file, no join to agency spending is built for it. The figures below are read from the mirrored text `measure-2025r1-hb3567-introduced`.
+
 # Appropriations in 2025 Regular Session House Bill 3567
 
 ## At a glance
 
-HB 3567 (2025R1): Appropriates moneys to the Housing and Community Services Department to continue providing down payment assistance through culturally responsive organizations.
+The legislature mirror has no Enrolled document on file for this measure. Documents on file (the mirror keeps only Introduced and Enrolled): Introduced. The figures on this page are read from the mirrored text; nothing here says the bill passed.
 
-Parsed context: appropriated to **Housing and Community Services Department**, out of the **General Fund**, for the biennium **beginning 2025** (fiscal years 2026–2027).
+The measure's title as mirrored: “HB 3567 (2025R1): Appropriates moneys to the Housing and Community Services Department to continue providing down payment assistance through culturally responsive organizations.”
+
+Parsed context: recipient parsed from the captured text: **Housing and Community Services Department**, out of the **General Fund**, for the biennium **beginning 2025** (fiscal years 2026–2027).
 
 Extraction status: **single-appropriation**. No itemization to reconcile against.
 

@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2019r1-sb5512
 sibling_snapshot_id: measure-2019r1-sb5512-enrolled
 sibling_source_sha256: 4a79641726af167a6097701131471329a11f9cabcd2363065c5037088bc41e47
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: multiple-totals-no-itemization
 appropriated_to: Housing and Community Services Department
 fund: General Fund

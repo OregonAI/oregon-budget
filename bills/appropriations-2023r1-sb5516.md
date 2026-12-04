@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2023r1-sb5516
 sibling_snapshot_id: measure-2023r1-sb5516-enrolled
 sibling_source_sha256: da1d2a0ddcb2ce5d3659c9533d19c336c56e22a348a167a81239d01394a54bc1
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: items-without-stated-total
 appropriated_to: Legislative Administration Committee
 fund: General Fund

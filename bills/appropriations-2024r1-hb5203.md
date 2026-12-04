@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2024r1-hb5203
 sibling_snapshot_id: measure-2024r1-hb5203-enrolled
 sibling_source_sha256: 1cbdb70dba886fff621bd69c08b983cf886fbb4610e4394407c198ddb7c79efc
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: items-without-stated-total
 appropriated_to: null
 fund: null

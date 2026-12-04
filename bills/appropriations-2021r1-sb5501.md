@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2021r1-sb5501
 sibling_snapshot_id: measure-2021r1-sb5501-enrolled
 sibling_source_sha256: 2ea831f4889b1212164fcc0675276b6d291047e6d9aec71dd90a918fb59a3ae7
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: Oregon Advocacy Commissions Office
 fund: General Fund

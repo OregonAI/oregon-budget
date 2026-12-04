@@ -6,10 +6,10 @@ Generated 2026-12-03. Non-authoritative; see DISCLAIMER.md.
 
 | doc_type | count |
 |---|---|
-| dataset_doc | 2012 |
+| dataset_doc | 1624 |
 | entity_doc | 4 |
 
-**Total: 2016**
+**Total: 1628**
 
 ## Source manifest
 
@@ -17,7 +17,7 @@ Generated 2026-12-03. Non-authoritative; see DISCLAIMER.md.
 
 ## Freshness (reverify every 90 days)
 
-2016 of 2016 document(s) overdue for re-verification.
+1628 of 1628 document(s) overdue for re-verification.
 
 | id | doc_type | last_verified |
 |---|---|---|
@@ -71,5 +71,5 @@ Generated 2026-12-03. Non-authoritative; see DISCLAIMER.md.
 | expenditures-115-fy2023 | dataset_doc | never |
 | expenditures-115-fy2024 | dataset_doc | never |
 | expenditures-115-fy2025 | dataset_doc | never |
-| … | *1966 more* | |
+| … | *1578 more* | |
 

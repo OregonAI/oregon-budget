@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2021r1-hb5011
 sibling_snapshot_id: measure-2021r1-hb5011-enrolled
 sibling_source_sha256: c526e1c29497f1929a64cb0275bf3be1177e6a9cc55419081b8cfd1f0aee8dc4
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: Housing and Community Services Department
 fund: General Fund

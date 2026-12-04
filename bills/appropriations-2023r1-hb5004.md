@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2023r1-hb5004
 sibling_snapshot_id: measure-2023r1-hb5004-enrolled
 sibling_source_sha256: ae2c05cefa69d0e13ecb5d195bfd17dee1ffac8646f7d21294ae11af7139e1b7
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: Oregon Department of Aviation
 fund: General Fund

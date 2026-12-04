@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2021r1-sb5545
 sibling_snapshot_id: measure-2021r1-sb5545-enrolled
 sibling_source_sha256: 5856c5e3c214d3aa6761ac4152d59aef12138c23a5e01f383ef1b50e5461b7c5
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: items-without-stated-total
 appropriated_to: Water Resources Department
 fund: General Fund

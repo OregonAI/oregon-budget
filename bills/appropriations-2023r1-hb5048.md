@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2023r1-hb5048
 sibling_snapshot_id: measure-2023r1-hb5048-enrolled
 sibling_source_sha256: 5e4846e27b796116a9beef3087ab3cb40b093b62feed79872d82acc014c9271a
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: Elliott State Research Forest Authority
 fund: General Fund

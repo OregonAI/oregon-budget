@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2021r1-hb5039
 sibling_snapshot_id: measure-2021r1-hb5039-enrolled
 sibling_source_sha256: 64479c0329ec61d37267ad1d48a47c61a3973c19585cd5b8c54b216542d617f0
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: items-without-stated-total
 appropriated_to: Oregon Youth Authority
 fund: General Fund

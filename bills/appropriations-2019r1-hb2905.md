@@ -32,6 +32,9 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2019r1-hb2905
 sibling_snapshot_id: measure-2019r1-hb2905-introduced
 sibling_source_sha256: 723e3e338caff7e7d91233157e9d50bbe4d126b9c73bd0ef53a739dbe301bc24
+enrolled: false
+bill_text_versions_available:
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: Department of Education
 fund: General Fund
@@ -51,13 +54,17 @@ recipients_in_itemization: []
 > a person. It is not the text of any bill and must not be quoted as an
 > appropriation. The authoritative text is `https://olis.oregonlegislature.gov/liz/2019R1/Downloads/MeasureDocument/HB2905/Introduced`.
 
+> **NO ENROLLED DOCUMENT ON FILE.** The legislature mirror has no Enrolled document on file for this measure. The mirror keeps only Introduced and Enrolled documents and drops every other version, so this page does not say how far the bill got, only that no Enrolled document is on file. An Enrolled document means the bill passed both chambers. With no Enrolled document on file, no join to agency spending is built for it. The figures below are read from the mirrored text `measure-2019r1-hb2905-introduced`.
+
 # Appropriations in 2019 Regular Session House Bill 2905
 
 ## At a glance
 
-HB 2905 (2019R1): Appropriates to Department of Education for deposit in High School Graduation and College and Career Readiness Fund amount prescribed to be deposited under High School Graduation and College and Career Readiness Act (Ballot Measure 98 (2016)).
+The legislature mirror has no Enrolled document on file for this measure. Documents on file (the mirror keeps only Introduced and Enrolled): Introduced. The figures on this page are read from the mirrored text; nothing here says the bill passed.
 
-Parsed context: appropriated to **Department of Education**, out of the **General Fund**, for the biennium **beginning 2019** (fiscal years 2020–2021).
+The measure's title as mirrored: “HB 2905 (2019R1): Appropriates to Department of Education for deposit in High School Graduation and College and Career Readiness Fund amount prescribed to be deposited under High School Graduation and College and Career Readiness Act (Ballot Measure 98 (2016)).”
+
+Parsed context: recipient parsed from the captured text: **Department of Education**, out of the **General Fund**, for the biennium **beginning 2019** (fiscal years 2020–2021).
 
 Extraction status: **single-appropriation**. No itemization to reconcile against.
 

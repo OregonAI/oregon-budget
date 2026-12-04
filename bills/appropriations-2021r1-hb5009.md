@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2021r1-hb5009
 sibling_snapshot_id: measure-2021r1-hb5009-enrolled
 sibling_source_sha256: 237f7f55094e71901134c9568ffc024725f0a26e6ad3a798146915c2451f7296
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: items-without-stated-total
 appropriated_to: State Department of Fish and Wildlife
 fund: General Fund

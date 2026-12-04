@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2017r1-hb5031
 sibling_snapshot_id: measure-2017r1-hb5031-enrolled
 sibling_source_sha256: 031ebacabe45acf01ea1edd9b85b7e386faebf8baaa4b3acae4c903b2e7f77de
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: items-without-stated-total
 appropriated_to: Department of State Police
 fund: General Fund

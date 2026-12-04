@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2025r1-hb5003
 sibling_snapshot_id: measure-2025r1-hb5003-enrolled
 sibling_source_sha256: 49554ee56a3627873f3b22bed01140b2651442b9df5479b57ac31b09c1abfdfe
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: Commission for the Blind
 fund: General Fund

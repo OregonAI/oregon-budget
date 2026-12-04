@@ -32,6 +32,9 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2025r1-sb1183
 sibling_snapshot_id: measure-2025r1-sb1183-introduced
 sibling_source_sha256: fcede79b463bcfa6f0b93a68668909754262bb830c90ecff3e95e15456e56f73
+enrolled: false
+bill_text_versions_available:
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: State Fire Marshal
 fund: General Fund
@@ -51,13 +54,17 @@ recipients_in_itemization: []
 > a person. It is not the text of any bill and must not be quoted as an
 > appropriation. The authoritative text is `https://olis.oregonlegislature.gov/liz/2025R1/Downloads/MeasureDocument/SB1183/Introduced`.
 
+> **NO ENROLLED DOCUMENT ON FILE.** The legislature mirror has no Enrolled document on file for this measure. The mirror keeps only Introduced and Enrolled documents and drops every other version, so this page does not say how far the bill got, only that no Enrolled document is on file. An Enrolled document means the bill passed both chambers. With no Enrolled document on file, no join to agency spending is built for it. The figures below are read from the mirrored text `measure-2025r1-sb1183-introduced`.
+
 # Appropriations in 2025 Regular Session Senate Bill 1183
 
 ## At a glance
 
-SB 1183 (2025R1): Appropriates moneys to the State Fire Marshal out of the General Fund for distribution to the Central Douglas Fire & Rescue for an apprenticeship program.
+The legislature mirror has no Enrolled document on file for this measure. Documents on file (the mirror keeps only Introduced and Enrolled): Introduced. The figures on this page are read from the mirrored text; nothing here says the bill passed.
 
-Parsed context: appropriated to **State Fire Marshal**, out of the **General Fund**, for the biennium **beginning 2025** (fiscal years 2026–2027).
+The measure's title as mirrored: “SB 1183 (2025R1): Appropriates moneys to the State Fire Marshal out of the General Fund for distribution to the Central Douglas Fire & Rescue for an apprenticeship program.”
+
+Parsed context: recipient parsed from the captured text: **State Fire Marshal**, out of the **General Fund**, for the biennium **beginning 2025** (fiscal years 2026–2027).
 
 Extraction status: **single-appropriation**. No itemization to reconcile against.
 

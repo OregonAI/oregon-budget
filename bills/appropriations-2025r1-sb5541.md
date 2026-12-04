@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2025r1-sb5541
 sibling_snapshot_id: measure-2025r1-sb5541-enrolled
 sibling_source_sha256: bc2c0e02d73eb5a275896306689f01a82e6f86d10ced1af764ecf737d3672dfa
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: items-without-stated-total
 appropriated_to: Department of Transportation
 fund: General Fund

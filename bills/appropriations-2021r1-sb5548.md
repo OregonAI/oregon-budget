@@ -32,6 +32,9 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2021r1-sb5548
 sibling_snapshot_id: measure-2021r1-sb5548-introduced
 sibling_source_sha256: d9f5c555d0140edd52b91d06957cc0fc2e7db9e8096c62df4f2bb77dc683882f
+enrolled: false
+bill_text_versions_available:
+- Introduced
 extraction_status: amounts-left-blank
 appropriated_to: null
 fund: General Fund
@@ -51,11 +54,15 @@ recipients_in_itemization: []
 > a person. It is not the text of any bill and must not be quoted as an
 > appropriation. The authoritative text is `https://olis.oregonlegislature.gov/liz/2021R1/Downloads/MeasureDocument/SB5548/Introduced`.
 
+> **NO ENROLLED DOCUMENT ON FILE.** The legislature mirror has no Enrolled document on file for this measure. The mirror keeps only Introduced and Enrolled documents and drops every other version, so this page does not say how far the bill got, only that no Enrolled document is on file. An Enrolled document means the bill passed both chambers. With no Enrolled document on file, no join to agency spending is built for it. The figures below are read from the mirrored text `measure-2021r1-sb5548-introduced`.
+
 # Appropriations in 2021 Regular Session Senate Bill 5548
 
 ## At a glance
 
-SB 5548 (2021R1): Appropriates moneys from General Fund to _____ for biennial expenses.
+The legislature mirror has no Enrolled document on file for this measure. Documents on file (the mirror keeps only Introduced and Enrolled): Introduced. The figures on this page are read from the mirrored text; nothing here says the bill passed.
+
+The measure's title as mirrored: “SB 5548 (2021R1): Appropriates moneys from General Fund to _____ for biennial expenses.”
 
 Parsed context: out of the **General Fund**, for the biennium **beginning 2021** (fiscal years 2022–2023).
 
@@ -67,7 +74,7 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 **This bill leaves the RECIPIENT blank** — the text reads "appropriated to ______". It is a budget-bill template whose agency has not been filled in yet. No agency could be extracted because the bill names none; this is not an extraction failure.
 
-**This bill contains 3 appropriation(s) with the dollar figure LEFT BLANK** — the text reads "the amount of $" with no number. Those are appropriations whose sum is unspecified in this version of the bill, not appropriations of zero, and they are counted here rather than in the tables above because there is no figure to report.
+**The mirrored text contains 3 amount(s) LEFT BLANK** — the text reads "the amount of $" with no number. A blank is an unspecified sum, not zero, and these are counted here rather than in the tables above because there is no figure to report.
 
 Summing every dollar figure in an appropriation bill **double-counts**: a bill states an appropriation and then itemizes the same money. The stated appropriation and the line items are separate tables above for exactly that reason, and must never be added together.
 

@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2017r1-hb5012
 sibling_snapshot_id: measure-2017r1-hb5012-enrolled
 sibling_source_sha256: f0e7c0bf75442dee19f6b296a6aae81c1a2c7ed15c3e818ff2e9453c9a9591cb
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: Housing and Community Services Department
 fund: General Fund

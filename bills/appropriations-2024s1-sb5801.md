@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2024s1-sb5801
 sibling_snapshot_id: measure-2024s1-sb5801-enrolled
 sibling_source_sha256: e0d7113b9904ca060497e362fc8cf6cab66e19f8fcbd19ee87f043b26ad14932
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: State Forestry Department
 fund: General Fund

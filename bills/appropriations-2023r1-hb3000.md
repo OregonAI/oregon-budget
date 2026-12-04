@@ -32,6 +32,9 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2023r1-hb3000
 sibling_snapshot_id: measure-2023r1-hb3000-introduced
 sibling_source_sha256: ae9b369eaba1b9f2267b6e0ea7c132b8663e0ea0e2f7b3c0691e1d5b0cf8a82b
+enrolled: false
+bill_text_versions_available:
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: Department of Transportation
 fund: General Fund
@@ -51,17 +54,21 @@ recipients_in_itemization: []
 > a person. It is not the text of any bill and must not be quoted as an
 > appropriation. The authoritative text is `https://olis.oregonlegislature.gov/liz/2023R1/Downloads/MeasureDocument/HB3000/Introduced`.
 
+> **NO ENROLLED DOCUMENT ON FILE.** The legislature mirror has no Enrolled document on file for this measure. The mirror keeps only Introduced and Enrolled documents and drops every other version, so this page does not say how far the bill got, only that no Enrolled document is on file. An Enrolled document means the bill passed both chambers. With no Enrolled document on file, no join to agency spending is built for it. The figures below are read from the mirrored text `measure-2023r1-hb3000-introduced`.
+
 # Appropriations in 2023 Regular Session House Bill 3000
 
 ## At a glance
 
-HB 3000 (2023R1): Appropriates moneys from General Fund to Department of Transportation to cover costs associated with Fallen Hero roadside memorial signs and veterans' recognition registration plates for biennium beginning July 1, 2023.
+The legislature mirror has no Enrolled document on file for this measure. Documents on file (the mirror keeps only Introduced and Enrolled): Introduced. The figures on this page are read from the mirrored text; nothing here says the bill passed.
 
-Parsed context: appropriated to **Department of Transportation**, out of the **General Fund**, for the biennium **beginning 2023** (fiscal years 2024–2025).
+The measure's title as mirrored: “HB 3000 (2023R1): Appropriates moneys from General Fund to Department of Transportation to cover costs associated with Fallen Hero roadside memorial signs and veterans' recognition registration plates for biennium beginning July 1, 2023.”
+
+Parsed context: recipient parsed from the captured text: **Department of Transportation**, out of the **General Fund**, for the biennium **beginning 2023** (fiscal years 2024–2025).
 
 Extraction status: **single-appropriation**. No itemization to reconcile against.
 
-This bill appropriates in **2 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
+The mirrored text has dollar amounts in **2 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 
 The full text of this bill lives in the `oregon-legislature` corpus as `measure-2023r1-hb3000` and is referenced, not copied.
 

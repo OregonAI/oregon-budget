@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2019r1-hb5039
 sibling_snapshot_id: measure-2019r1-hb5039-enrolled
 sibling_source_sha256: 2dad47af6e15d6ddbf60bd39764cc3dff515658adcad0ae5bc27d8dbaccffd4d
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: Department of Transportation
 fund: General Fund

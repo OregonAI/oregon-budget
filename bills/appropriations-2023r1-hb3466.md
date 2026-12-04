@@ -32,6 +32,9 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2023r1-hb3466
 sibling_snapshot_id: measure-2023r1-hb3466-introduced
 sibling_source_sha256: d6134ec8c3e92c1922825928a0cfb4b5f77a0e9b7ed1a942c5958de9fbec7e1d
+enrolled: false
+bill_text_versions_available:
+- Introduced
 extraction_status: subsections-not-itemized
 appropriated_to: Oregon Business Development Department
 fund: General Fund
@@ -51,13 +54,17 @@ recipients_in_itemization: []
 > a person. It is not the text of any bill and must not be quoted as an
 > appropriation. The authoritative text is `https://olis.oregonlegislature.gov/liz/2023R1/Downloads/MeasureDocument/HB3466/Introduced`.
 
+> **NO ENROLLED DOCUMENT ON FILE.** The legislature mirror has no Enrolled document on file for this measure. The mirror keeps only Introduced and Enrolled documents and drops every other version, so this page does not say how far the bill got, only that no Enrolled document is on file. An Enrolled document means the bill passed both chambers. With no Enrolled document on file, no join to agency spending is built for it. The figures below are read from the mirrored text `measure-2023r1-hb3466-introduced`.
+
 # Appropriations in 2023 Regular Session House Bill 3466
 
 ## At a glance
 
-HB 3466 (2023R1): Appropriates moneys to Oregon Business Development Department to award grants to cities and Oregon Indian tribes with high poverty rates for purpose of developing local poverty reduction plans.
+The legislature mirror has no Enrolled document on file for this measure. Documents on file (the mirror keeps only Introduced and Enrolled): Introduced. The figures on this page are read from the mirrored text; nothing here says the bill passed.
 
-Parsed context: appropriated to **Oregon Business Development Department**, out of the **General Fund**, for the biennium **ending 2023** (fiscal years 2022–2023).
+The measure's title as mirrored: “HB 3466 (2023R1): Appropriates moneys to Oregon Business Development Department to award grants to cities and Oregon Indian tribes with high poverty rates for purpose of developing local poverty reduction plans.”
+
+Parsed context: recipient parsed from the captured text: **Oregon Business Development Department**, out of the **General Fund**, for the biennium **ending 2023** (fiscal years 2022–2023).
 
 Extraction status: **subsections-not-itemized**. No itemization to reconcile against.
 

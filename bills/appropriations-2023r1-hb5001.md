@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2023r1-hb5001
 sibling_snapshot_id: measure-2023r1-hb5001-enrolled
 sibling_source_sha256: ad45aea88f53a7df2994a79000c3ee21fc410a425fa8c7399c55918cd5447101
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: Oregon Advocacy Commissions Office
 fund: General Fund

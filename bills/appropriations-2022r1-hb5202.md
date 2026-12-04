@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2022r1-hb5202
 sibling_snapshot_id: measure-2022r1-hb5202-enrolled
 sibling_source_sha256: ba320b7a119b0b8923ceb331c6a20344cf7d00f0c20501b056d2d049de865f36
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: items-without-stated-total
 appropriated_to: Public Defense Services Commission
 fund: General Fund

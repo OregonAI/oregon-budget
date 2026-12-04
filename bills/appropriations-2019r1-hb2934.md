@@ -32,6 +32,9 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2019r1-hb2934
 sibling_snapshot_id: measure-2019r1-hb2934-introduced
 sibling_source_sha256: 2900bd3f95aea2cfc42d60d3ec230aaac749e212623066b7866e6233046dc250
+enrolled: false
+bill_text_versions_available:
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: Oregon Business Development Department
 fund: General Fund
@@ -51,13 +54,17 @@ recipients_in_itemization: []
 > a person. It is not the text of any bill and must not be quoted as an
 > appropriation. The authoritative text is `https://olis.oregonlegislature.gov/liz/2019R1/Downloads/MeasureDocument/HB2934/Introduced`.
 
+> **NO ENROLLED DOCUMENT ON FILE.** The legislature mirror has no Enrolled document on file for this measure. The mirror keeps only Introduced and Enrolled documents and drops every other version, so this page does not say how far the bill got, only that no Enrolled document is on file. An Enrolled document means the bill passed both chambers. With no Enrolled document on file, no join to agency spending is built for it. The figures below are read from the mirrored text `measure-2019r1-hb2934-introduced`.
+
 # Appropriations in 2019 Regular Session House Bill 2934
 
 ## At a glance
 
-HB 2934 (2019R1): Appropriates moneys to Oregon Business Development Department to make grants to nonprofit corporations for purpose of hiring staff to coordinate activities related to organization, administration and programming of innovation districts.
+The legislature mirror has no Enrolled document on file for this measure. Documents on file (the mirror keeps only Introduced and Enrolled): Introduced. The figures on this page are read from the mirrored text; nothing here says the bill passed.
 
-Parsed context: appropriated to **Oregon Business Development Department**, out of the **General Fund**, for the biennium **beginning 2019** (fiscal years 2020–2021).
+The measure's title as mirrored: “HB 2934 (2019R1): Appropriates moneys to Oregon Business Development Department to make grants to nonprofit corporations for purpose of hiring staff to coordinate activities related to organization, administration and programming of innovation districts.”
+
+Parsed context: recipient parsed from the captured text: **Oregon Business Development Department**, out of the **General Fund**, for the biennium **beginning 2019** (fiscal years 2020–2021).
 
 Extraction status: **single-appropriation**. No itemization to reconcile against.
 

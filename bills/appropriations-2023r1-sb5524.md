@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2023r1-sb5524
 sibling_snapshot_id: measure-2023r1-sb5524-enrolled
 sibling_source_sha256: 60fae927a3c74596070911e87dac6a153a6025726df03fd8465d2c961980e1f4
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: items-without-stated-total
 appropriated_to: Oregon Business Development Department
 fund: General Fund

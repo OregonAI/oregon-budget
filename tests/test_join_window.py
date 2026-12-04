@@ -101,7 +101,10 @@ def bill(years):
     return {"id": "appropriations-test-hb0000", "citation": "Test HB 0000",
             "source_url": "https://example.invalid/x", "biennium_fiscal_years": years,
             "biennium": "beginning 2025", "sibling_corpus": "oregon-legislature",
-            "sibling_document_id": "measure-test-hb0000"}
+            "sibling_document_id": "measure-test-hb0000",
+            # #84: a join rests only on a bill with an Enrolled version; these tests are
+            # about coverage, so the fixture bill is an enrolled one.
+            "enrolled": True}
 
 
 ORG = {"das_agency_number": "107", "slug": "test-agency", "name": "Test Agency"}
@@ -232,6 +235,22 @@ def test_check_fails_a_full_join_wrongly_marked_partial(tree):
     assert run_check() == 1
 
 
+@pytest.mark.parametrize("field, wrong, message", [
+    ("fiscal_years", [2026, 2027], "fiscal_years"),                 # claims a year not held
+    ("fiscal_years_not_mirrored", [2026], "does not say so"),       # names the wrong gap
+    ("biennium_fiscal_years", [2024, 2025], "does not say so"),     # carries the wrong biennium
+])
+def test_check_fails_a_partial_join_with_one_wrong_coverage_field(tree, capsys, field, wrong,
+                                                                  message):
+    """Each field `check_coverage` re-derives from the bill and the manifest, corrupted on its
+    own while everything else stays honest (the PARTIAL BIENNIUM banner included). Without
+    one case per field, a mutation that dropped any single comparison left every test green
+    (re-review of #83, finding B83-1)."""
+    tree([2026, 2027], lambda fm: fm.update({field: wrong}))
+    assert run_check() == 1
+    assert message in capsys.readouterr().out
+
+
 # ---- the committed corpus obeys the same rule -------------------------------------------
 
 def test_every_committed_join_over_part_of_a_biennium_says_so():
@@ -260,7 +279,8 @@ def test_unresolved_report_derives_its_window_from_the_mirror(tmp_path, monkeypa
     bills.mkdir()
     (tmp_path / "_meta").mkdir()
     fm = {"id": "appropriations-test-hb0001", "appropriated_to": "Nowhere Board",
-          "biennium_fiscal_years": [2026, 2027]}          # half mirrored -> must be listed
+          "biennium_fiscal_years": [2026, 2027],          # half mirrored -> must be listed
+          "enrolled": True}                               # #84: only enrolled bills are listed here
     (bills / "appropriations-test-hb0001.md").write_text("---\n" + yaml.safe_dump(fm) + "---\n")
     reg = tmp_path / "agencies.yml"
     reg.write_text(yaml.safe_dump({"organizations": [

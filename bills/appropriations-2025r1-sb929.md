@@ -32,6 +32,9 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2025r1-sb929
 sibling_snapshot_id: measure-2025r1-sb929-introduced
 sibling_source_sha256: 070f15ca3f4ec8efde76aea045003c71249d37aa3ea7538dc93c37a793b73e1b
+enrolled: false
+bill_text_versions_available:
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: State Parks and Recreation Department
 fund: General Fund
@@ -51,13 +54,17 @@ recipients_in_itemization: []
 > a person. It is not the text of any bill and must not be quoted as an
 > appropriation. The authoritative text is `https://olis.oregonlegislature.gov/liz/2025R1/Downloads/MeasureDocument/SB929/Introduced`.
 
+> **NO ENROLLED DOCUMENT ON FILE.** The legislature mirror has no Enrolled document on file for this measure. The mirror keeps only Introduced and Enrolled documents and drops every other version, so this page does not say how far the bill got, only that no Enrolled document is on file. An Enrolled document means the bill passed both chambers. With no Enrolled document on file, no join to agency spending is built for it. The figures below are read from the mirrored text `measure-2025r1-sb929-introduced`.
+
 # Appropriations in 2025 Regular Session Senate Bill 929
 
 ## At a glance
 
-SB 929 (2025R1): Appropriates moneys from the General Fund to and directs allocation of lottery revenues by the State Parks and Recreation Department to continue to develop, maintain or work toward completion of the Oregon Coast Trail.
+The legislature mirror has no Enrolled document on file for this measure. Documents on file (the mirror keeps only Introduced and Enrolled): Introduced. The figures on this page are read from the mirrored text; nothing here says the bill passed.
 
-Parsed context: appropriated to **State Parks and Recreation Department**, out of the **General Fund**, for the biennium **beginning 2025** (fiscal years 2026–2027).
+The measure's title as mirrored: “SB 929 (2025R1): Appropriates moneys from the General Fund to and directs allocation of lottery revenues by the State Parks and Recreation Department to continue to develop, maintain or work toward completion of the Oregon Coast Trail.”
+
+Parsed context: recipient parsed from the captured text: **State Parks and Recreation Department**, out of the **General Fund**, for the biennium **beginning 2025** (fiscal years 2026–2027).
 
 Extraction status: **single-appropriation**. No itemization to reconcile against.
 

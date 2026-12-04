@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2019r1-sb5541
 sibling_snapshot_id: measure-2019r1-sb5541-enrolled
 sibling_source_sha256: e59192193f473162d6be0307d1e74fcff04f63421ca776472fc0427b5e4c9768
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: items-without-stated-total
 appropriated_to: Oregon Youth Authority
 fund: General Fund

@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2019r1-hb5033
 sibling_snapshot_id: measure-2019r1-hb5033-enrolled
 sibling_source_sha256: 5d50b7a5479dcd85f248b0732c8fdebf9b02ac1b9571f68592296e4102ed7352
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: items-without-stated-total
 appropriated_to: Department of Revenue
 fund: General Fund

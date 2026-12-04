@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2017r1-hb5004
 sibling_snapshot_id: measure-2017r1-hb5004-enrolled
 sibling_source_sha256: 1cefd9dba9f6d64356a031ab8eec5018b47d936fdf443dc477652f80200847c7
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: items-without-stated-total
 appropriated_to: Department of Corrections
 fund: General Fund

@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2023r1-sb5530
 sibling_snapshot_id: measure-2023r1-sb5530-enrolled
 sibling_source_sha256: c3332cc421727447ed0a5ffcc2067180da719deca6fc324329e28b92cfe2ba59
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: items-without-stated-total
 appropriated_to: Department of State Police
 fund: General Fund

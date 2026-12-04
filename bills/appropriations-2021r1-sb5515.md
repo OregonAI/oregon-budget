@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2021r1-sb5515
 sibling_snapshot_id: measure-2021r1-sb5515-enrolled
 sibling_source_sha256: 839598d0505ae18fb0d536e4e34f1ebf8ed1c20bbe101847cfba36301c83485e
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: State Department of Energy
 fund: General Fund

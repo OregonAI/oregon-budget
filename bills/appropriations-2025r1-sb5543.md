@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2025r1-sb5543
 sibling_snapshot_id: measure-2025r1-sb5543-enrolled
 sibling_source_sha256: e34a8554eab336aee74fc72d74251002f4bf4362f793d100035afa33405931c6
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: items-without-stated-total
 appropriated_to: Water Resources Department
 fund: General Fund

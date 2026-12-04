@@ -32,6 +32,9 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2019r1-sb173
 sibling_snapshot_id: measure-2019r1-sb173-introduced
 sibling_source_sha256: ab78af1f2e1760792bcfadadec963afed95bca1421a932163d8bd1c7bc2858ca
+enrolled: false
+bill_text_versions_available:
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: Oregon Health Authority
 fund: General Fund
@@ -51,13 +54,17 @@ recipients_in_itemization: []
 > a person. It is not the text of any bill and must not be quoted as an
 > appropriation. The authoritative text is `https://olis.oregonlegislature.gov/liz/2019R1/Downloads/MeasureDocument/SB173/Introduced`.
 
+> **NO ENROLLED DOCUMENT ON FILE.** The legislature mirror has no Enrolled document on file for this measure. The mirror keeps only Introduced and Enrolled documents and drops every other version, so this page does not say how far the bill got, only that no Enrolled document is on file. An Enrolled document means the bill passed both chambers. With no Enrolled document on file, no join to agency spending is built for it. The figures below are read from the mirrored text `measure-2019r1-sb173-introduced`.
+
 # Appropriations in 2019 Regular Session Senate Bill 173
 
 ## At a glance
 
-SB 173 (2019R1): Appropriates moneys from General Fund to Oregon Health Authority and Department of Human Services to expand programs serving behavioral health needs of seniors and persons with disabilities.
+The legislature mirror has no Enrolled document on file for this measure. Documents on file (the mirror keeps only Introduced and Enrolled): Introduced. The figures on this page are read from the mirrored text; nothing here says the bill passed.
 
-Parsed context: appropriated to **Oregon Health Authority**, out of the **General Fund**, for the biennium **beginning 2019** (fiscal years 2020–2021).
+The measure's title as mirrored: “SB 173 (2019R1): Appropriates moneys from General Fund to Oregon Health Authority and Department of Human Services to expand programs serving behavioral health needs of seniors and persons with disabilities.”
+
+Parsed context: recipient parsed from the captured text: **Oregon Health Authority**, out of the **General Fund**, for the biennium **beginning 2019** (fiscal years 2020–2021).
 
 Extraction status: **single-appropriation**. No itemization to reconcile against.
 

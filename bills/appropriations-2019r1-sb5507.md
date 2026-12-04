@@ -32,6 +32,9 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2019r1-sb5507
 sibling_snapshot_id: measure-2019r1-sb5507-introduced
 sibling_source_sha256: de4e45e971a43b5db834948f3f1f311dd7eec68a7f37b0511427c5f886f4f088
+enrolled: false
+bill_text_versions_available:
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: Emergency Board
 fund: General Fund
@@ -51,17 +54,21 @@ recipients_in_itemization: []
 > a person. It is not the text of any bill and must not be quoted as an
 > appropriation. The authoritative text is `https://olis.oregonlegislature.gov/liz/2019R1/Downloads/MeasureDocument/SB5507/Introduced`.
 
+> **NO ENROLLED DOCUMENT ON FILE.** The legislature mirror has no Enrolled document on file for this measure. The mirror keeps only Introduced and Enrolled documents and drops every other version, so this page does not say how far the bill got, only that no Enrolled document is on file. An Enrolled document means the bill passed both chambers. With no Enrolled document on file, no join to agency spending is built for it. The figures below are read from the mirrored text `measure-2019r1-sb5507-introduced`.
+
 # Appropriations in 2019 Regular Session Senate Bill 5507
 
 ## At a glance
 
-SB 5507 (2019R1): Appropriates moneys from General Fund to Emergency Board for allocations during biennium.
+The legislature mirror has no Enrolled document on file for this measure. Documents on file (the mirror keeps only Introduced and Enrolled): Introduced. The figures on this page are read from the mirrored text; nothing here says the bill passed.
 
-Parsed context: appropriated to **Emergency Board**, out of the **General Fund**, for the biennium **beginning 2019** (fiscal years 2020–2021).
+The measure's title as mirrored: “SB 5507 (2019R1): Appropriates moneys from General Fund to Emergency Board for allocations during biennium.”
+
+Parsed context: recipient parsed from the captured text: **Emergency Board**, out of the **General Fund**, for the biennium **beginning 2019** (fiscal years 2020–2021).
 
 Extraction status: **single-appropriation**. No itemization to reconcile against.
 
-This bill appropriates in **9 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
+The mirrored text has dollar amounts in **9 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 
 The full text of this bill lives in the `oregon-legislature` corpus as `measure-2019r1-sb5507` and is referenced, not copied.
 

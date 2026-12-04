@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2025r1-sb5550
 sibling_snapshot_id: measure-2025r1-sb5550-enrolled
 sibling_source_sha256: 5bb98d9ba203f2c7acd2a894548a6752dea4eb0c0aab3d31e8da2499fad98cfe
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: items-without-stated-total
 appropriated_to: Oregon Business Development Department
 fund: General Fund

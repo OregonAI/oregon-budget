@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2021s2-sb5561
 sibling_snapshot_id: measure-2021s2-sb5561-enrolled
 sibling_source_sha256: b021390a2282f4b01ea29d3791adf2a9040f7ffd33eb2517ca98af85688cda4a
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: items-without-stated-total
 appropriated_to: Housing and Community Services Department
 fund: General Fund

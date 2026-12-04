@@ -148,8 +148,16 @@ PR. See toolkit `docs/replication-guide.md`.
 | `STATUS.md` | `corpus-generate-status` | weekly `drift` job |
 | `_meta/line-items.json` | `src/build_story_exports.py` | `generated` job, every PR |
 | `_meta/vendor-concentration.json` | `src/build_story_exports.py` | `generated` job, every PR |
-| `_meta/unresolved-agencies.md` | `src/build_joins.py --unresolved-report` | not in CI (needs the sibling registry); its section 4 must name only bodies `_meta/agency-crosswalk.yml` has decided, and THAT is gated by `link_agency_registry.py --check` |
-| `joins/*.md` | `src/build_joins.py` | `generated` job, every PR — regenerated against the executive-regulatory-frameworks commit pinned in `_meta/erf-registry-pin.yml` (never its live `main`) and diffed for drift (oregon-budget#52). `build_joins.py --check` is a SEPARATE, narrower claim — referential integrity plus biennium coverage (every `document_id` resolves, every `{dataset, key}` selects rows, and every join over part of its biennium carries the partial fields and the PARTIAL BIENNIUM banner, re-derived from the bill and the manifest) — and runs offline in the same job. |
+| `bills/*.md` | `src/extract_appropriations.py --session <S> --sibling <legislature checkout>` | `quotations` job: every quoted line exists in the sibling's snapshot, and every document's `enrolled` agrees with the sibling's `bill_text_versions_available` (a list of which of Introduced / Enrolled are on file; the sibling drops every other version) and with `_meta/closed-sessions.yml`, and each listed session's recorded dates match the sibling (oregon-budget#84) |
+| `_meta/unresolved-agencies.md` | `src/build_joins.py --unresolved-report` | not in CI (needs the sibling registry); section 0 lists every bill with no Enrolled document on file (reason: no Enrolled document on file) and 0b every bill of unknown enrollment (reason: no version list, or session not confirmed closed); both carry a `resolves in registry` column, and only a `no` row can vouch for a crosswalk `unmapped` reason; its section 4 must name only bodies `_meta/agency-crosswalk.yml` has decided, and THAT is gated by `link_agency_registry.py --check` |
+| `joins/*.md` | `src/build_joins.py` (builds a join only for a bill with `enrolled: true`, and DELETES any generated join it no longer produces; a run that would delete more than max(5, 10%) of the joins on disk stops unless given `--allow-prune`) | `generated` job, every PR — regenerated against the executive-regulatory-frameworks commit pinned in `_meta/erf-registry-pin.yml` (never its live `main`) and diffed for drift (oregon-budget#52). `build_joins.py --check` is a SEPARATE, narrower claim — referential integrity plus biennium coverage (every `document_id` resolves, every `{dataset, key}` selects rows, every join rests on a bill with `enrolled: true`, and every join over part of its biennium carries the partial fields and the PARTIAL BIENNIUM banner, re-derived from the bill and the manifest) — and runs offline in the same job. |
+
+`_meta/closed-sessions.yml` is likewise **reviewed source of record, not generated**: the
+sessions whose legislature mirror is treated as final. Only a person adds a session (after it
+is over); the dates beside each key come from
+`extract_appropriations.py --closed-session-basis --sibling <checkout>`, and
+`extract_appropriations.py --check --sibling` fails a listing that no longer matches the
+sibling. A bill in a session not listed is `enrolled: null`, never `false` (oregon-budget#84).
 
 `_meta/agency-crosswalk.yml` is the exception that proves the table: it is **committed
 source of record, not generated**. Nothing rewrites it. Its `das_number` entries were

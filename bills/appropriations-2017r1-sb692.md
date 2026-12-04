@@ -32,6 +32,9 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2017r1-sb692
 sibling_snapshot_id: measure-2017r1-sb692-introduced
 sibling_source_sha256: 04a47282a0d1b0d9581f82d05557e8f42d0c71367afb97748dd8240ca66d9546
+enrolled: false
+bill_text_versions_available:
+- Introduced
 extraction_status: amounts-left-blank
 appropriated_to: Public Defense Services Commission
 fund: General Fund
@@ -51,13 +54,17 @@ recipients_in_itemization: []
 > a person. It is not the text of any bill and must not be quoted as an
 > appropriation. The authoritative text is `https://olis.oregonlegislature.gov/liz/2017R1/Downloads/MeasureDocument/SB692/Introduced`.
 
+> **NO ENROLLED DOCUMENT ON FILE.** The legislature mirror has no Enrolled document on file for this measure. The mirror keeps only Introduced and Enrolled documents and drops every other version, so this page does not say how far the bill got, only that no Enrolled document is on file. An Enrolled document means the bill passed both chambers. With no Enrolled document on file, no join to agency spending is built for it. The figures below are read from the mirrored text `measure-2017r1-sb692-introduced`.
+
 # Appropriations in 2017 Regular Session Senate Bill 692
 
 ## At a glance
 
-SB 692 (2017R1): Appropriates moneys from General Fund to Public Defense Services Commission for pre-entry pilot program.
+The legislature mirror has no Enrolled document on file for this measure. Documents on file (the mirror keeps only Introduced and Enrolled): Introduced. The figures on this page are read from the mirrored text; nothing here says the bill passed.
 
-Parsed context: appropriated to **Public Defense Services Commission**, out of the **General Fund**, for the biennium **beginning 2017** (fiscal years 2018–2019).
+The measure's title as mirrored: “SB 692 (2017R1): Appropriates moneys from General Fund to Public Defense Services Commission for pre-entry pilot program.”
+
+Parsed context: recipient parsed from the captured text: **Public Defense Services Commission**, out of the **General Fund**, for the biennium **beginning 2017** (fiscal years 2018–2019).
 
 Extraction status: **amounts-left-blank**. No itemization to reconcile against.
 
@@ -65,7 +72,7 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Curator notes
 
-**This bill contains 1 appropriation(s) with the dollar figure LEFT BLANK** — the text reads "the amount of $" with no number. Those are appropriations whose sum is unspecified in this version of the bill, not appropriations of zero, and they are counted here rather than in the tables above because there is no figure to report.
+**The mirrored text contains 1 amount(s) LEFT BLANK** — the text reads "the amount of $" with no number. A blank is an unspecified sum, not zero, and these are counted here rather than in the tables above because there is no figure to report.
 
 Summing every dollar figure in an appropriation bill **double-counts**: a bill states an appropriation and then itemizes the same money. The stated appropriation and the line items are separate tables above for exactly that reason, and must never be added together.
 

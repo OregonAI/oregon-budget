@@ -32,6 +32,9 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2019r1-hb2979
 sibling_snapshot_id: measure-2019r1-hb2979-introduced
 sibling_source_sha256: ab80ed66fa84c953fe0c0fae6241956db5c9b214f33b3cd064a381de18cb3859
+enrolled: false
+bill_text_versions_available:
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: Oregon Department of Administrative Services
 fund: General Fund
@@ -51,13 +54,17 @@ recipients_in_itemization: []
 > a person. It is not the text of any bill and must not be quoted as an
 > appropriation. The authoritative text is `https://olis.oregonlegislature.gov/liz/2019R1/Downloads/MeasureDocument/HB2979/Introduced`.
 
+> **NO ENROLLED DOCUMENT ON FILE.** The legislature mirror has no Enrolled document on file for this measure. The mirror keeps only Introduced and Enrolled documents and drops every other version, so this page does not say how far the bill got, only that no Enrolled document is on file. An Enrolled document means the bill passed both chambers. With no Enrolled document on file, no join to agency spending is built for it. The figures below are read from the mirrored text `measure-2019r1-hb2979-introduced`.
+
 # Appropriations in 2019 Regular Session House Bill 2979
 
 ## At a glance
 
-HB 2979 (2019R1): Appropriates moneys to Oregon Department of Administrative Services for distribution to Association of Oregon Counties to obtain and manage contracted services for provision of technical assistance and information for private landowners to facilitate compliance with certain requirements related to replacement or repair of tide gates, with priority given to tide gates with opening size of four feet or smaller.
+The legislature mirror has no Enrolled document on file for this measure. Documents on file (the mirror keeps only Introduced and Enrolled): Introduced. The figures on this page are read from the mirrored text; nothing here says the bill passed.
 
-Parsed context: appropriated to **Oregon Department of Administrative Services**, out of the **General Fund**, for the biennium **beginning 2019** (fiscal years 2020–2021).
+The measure's title as mirrored: “HB 2979 (2019R1): Appropriates moneys to Oregon Department of Administrative Services for distribution to Association of Oregon Counties to obtain and manage contracted services for provision of technical assistance and information for private landowners to facilitate compliance with certain requirements related to replacement or repair of tide gates, with priority given to tide gates with opening size of four feet or smaller.”
+
+Parsed context: recipient parsed from the captured text: **Oregon Department of Administrative Services**, out of the **General Fund**, for the biennium **beginning 2019** (fiscal years 2020–2021).
 
 Extraction status: **single-appropriation**. No itemization to reconcile against.
 

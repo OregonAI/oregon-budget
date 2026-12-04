@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2019r1-sb5502
 sibling_snapshot_id: measure-2019r1-sb5502-enrolled
 sibling_source_sha256: 986052db9b95fac557a8c9902f3383376a140d28b2a48177409c83cadc211d7c
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: items-without-stated-total
 appropriated_to: Oregon Department of Administrative Services
 fund: General Fund

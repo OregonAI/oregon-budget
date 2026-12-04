@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2025r1-hb5025
 sibling_snapshot_id: measure-2025r1-hb5025-enrolled
 sibling_source_sha256: eed04499df9ff1aeeaf269b573c8ac3b9fc11affbe74afaae84032f70d5d8ab0
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: items-without-stated-total
 appropriated_to: Oregon Health Authority
 fund: General Fund

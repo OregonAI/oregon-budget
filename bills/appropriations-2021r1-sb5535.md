@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2021r1-sb5535
 sibling_snapshot_id: measure-2021r1-sb5535-enrolled
 sibling_source_sha256: a394647ab13008268c7b197d1889489212ffa6d7cae4122c3300f90c8fcbb76c
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: items-without-stated-total
 appropriated_to: Oregon Military Department
 fund: General Fund

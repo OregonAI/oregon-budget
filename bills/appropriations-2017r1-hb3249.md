@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2017r1-hb3249
 sibling_snapshot_id: measure-2017r1-hb3249-enrolled
 sibling_source_sha256: 1140c8bb1aed906e3aec5b5bdbf8beb0a44f8ff69ffe1f12e2cc7650016802a8
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: Oregon Watershed Enhancement Board
 fund: General Fund

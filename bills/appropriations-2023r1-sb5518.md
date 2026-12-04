@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2023r1-sb5518
 sibling_snapshot_id: measure-2023r1-sb5518-enrolled
 sibling_source_sha256: d8723a030e7d0ecde2458a5f1c9334df3d98152ee98d7436ef44c1cfa2ab9ccf
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: State Library
 fund: General Fund

@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2021r1-hb5012
 sibling_snapshot_id: measure-2021r1-hb5012-enrolled
 sibling_source_sha256: 0dd0119883b033dda7dd5628d7f7c7b6fff6b16c007e7fb302f3ca76da355245
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: items-without-stated-total
 appropriated_to: Judicial Department
 fund: General Fund

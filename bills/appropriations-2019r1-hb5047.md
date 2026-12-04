@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2019r1-hb5047
 sibling_snapshot_id: measure-2019r1-hb5047-enrolled
 sibling_source_sha256: b42609708c19c01d4a7bffcbcf3df7aab9d74a201ae7aea65b6500fbd49e0199
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: items-without-stated-total
 appropriated_to: Department of Education
 fund: General Fund

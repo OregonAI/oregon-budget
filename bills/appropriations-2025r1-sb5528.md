@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2025r1-sb5528
 sibling_snapshot_id: measure-2025r1-sb5528-enrolled
 sibling_source_sha256: 92b7e8b845f206b85a62794bc489872feae9370675641cd10f19aae65dad4c03
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: items-without-stated-total
 appropriated_to: Department of Land Conservation and Development
 fund: General Fund

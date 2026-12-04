@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2019r1-hb5043
 sibling_snapshot_id: measure-2019r1-hb5043-enrolled
 sibling_source_sha256: b521dd2b13163766f81b789d53461960798c68352b3fbc720079729cb7a2f506
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: items-without-stated-total
 appropriated_to: Water Resources Department
 fund: General Fund

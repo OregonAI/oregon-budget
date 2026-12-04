@@ -32,6 +32,9 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2017r1-sb280
 sibling_snapshot_id: measure-2017r1-sb280-introduced
 sibling_source_sha256: e88fbdc83f6b1f04769dce05558015b189103278bb253292a31ab01f401b57c9
+enrolled: false
+bill_text_versions_available:
+- Introduced
 extraction_status: amounts-left-blank
 appropriated_to: Department of Education
 fund: General Fund
@@ -51,13 +54,17 @@ recipients_in_itemization: []
 > a person. It is not the text of any bill and must not be quoted as an
 > appropriation. The authoritative text is `https://olis.oregonlegislature.gov/liz/2017R1/Downloads/MeasureDocument/SB280/Introduced`.
 
+> **NO ENROLLED DOCUMENT ON FILE.** The legislature mirror has no Enrolled document on file for this measure. The mirror keeps only Introduced and Enrolled documents and drops every other version, so this page does not say how far the bill got, only that no Enrolled document is on file. An Enrolled document means the bill passed both chambers. With no Enrolled document on file, no join to agency spending is built for it. The figures below are read from the mirrored text `measure-2017r1-sb280-introduced`.
+
 # Appropriations in 2017 Regular Session Senate Bill 280
 
 ## At a glance
 
-SB 280 (2017R1): Appropriates moneys to Department of Education for purposes of developing academic content standards for Oregon Studies and preparing materials to support teacher training and classroom instruction in Oregon Studies.
+The legislature mirror has no Enrolled document on file for this measure. Documents on file (the mirror keeps only Introduced and Enrolled): Introduced. The figures on this page are read from the mirrored text; nothing here says the bill passed.
 
-Parsed context: appropriated to **Department of Education**, out of the **General Fund**, for the biennium **beginning 2017** (fiscal years 2018–2019).
+The measure's title as mirrored: “SB 280 (2017R1): Appropriates moneys to Department of Education for purposes of developing academic content standards for Oregon Studies and preparing materials to support teacher training and classroom instruction in Oregon Studies.”
+
+Parsed context: recipient parsed from the captured text: **Department of Education**, out of the **General Fund**, for the biennium **beginning 2017** (fiscal years 2018–2019).
 
 Extraction status: **amounts-left-blank**. No itemization to reconcile against.
 
@@ -65,7 +72,7 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Curator notes
 
-**This bill contains 1 appropriation(s) with the dollar figure LEFT BLANK** — the text reads "the amount of $" with no number. Those are appropriations whose sum is unspecified in this version of the bill, not appropriations of zero, and they are counted here rather than in the tables above because there is no figure to report.
+**The mirrored text contains 1 amount(s) LEFT BLANK** — the text reads "the amount of $" with no number. A blank is an unspecified sum, not zero, and these are counted here rather than in the tables above because there is no figure to report.
 
 Summing every dollar figure in an appropriation bill **double-counts**: a bill states an appropriation and then itemizes the same money. The stated appropriation and the line items are separate tables above for exactly that reason, and must never be added together.
 

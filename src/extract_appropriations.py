@@ -131,6 +131,77 @@ BIENNIUM = re.compile(r"biennium\s+(beginning|ending)\s+\w+\s+\d{1,2},\s*(\d{4})
 BLANK_AMOUNT = re.compile(r"the\s+amount\s+of\s+\$\s*(?![\d])")
 
 
+# The one place the corpus says what an absent Enrolled document does and does not show.
+# The sibling's ingester keeps only an Introduced and an Enrolled document per measure
+# (oregon-legislature `ingest_measures.py` WANTED_VERSIONS) and drops every other version, so
+# an absent Enrolled document cannot say how far a bill got -- every sentence below is a
+# claim about what the MIRROR holds, never about the bill's fate. Reused by the document
+# banner, the get_document warning, the join_lookup note and the unresolved report so a
+# wrong word is fixed once (oregon-budget#84 review A1).
+NO_ENROLLED_FACT = "The legislature mirror has no Enrolled document on file for this measure."
+MIRROR_SCOPE = ("The mirror keeps only Introduced and Enrolled documents and drops every "
+                "other version")
+ENROLLED_MEANS = "An Enrolled document means the bill passed both chambers."
+NO_JOIN_BECAUSE = ("With no Enrolled document on file, no join to agency spending is built "
+                   "for it.")
+
+
+CLOSED_SESSIONS = ROOT / "_meta" / "closed-sessions.yml"
+UNKNOWN_NO_LIST = "no version list"
+UNKNOWN_OPEN_SESSION = "session not confirmed closed"
+
+
+def load_closed_sessions(path: Path | None = None) -> dict[str, dict]:
+    """The reviewed list of sessions whose mirror is treated as final: key -> basis.
+
+    A session NOT in this file is not "a session with no enrolled bills" -- a session still
+    running has none yet -- so its bills are unknown, not "no Enrolled document on file"
+    (owner decision on oregon-budget#84, review A5). Only a person adds a key; the basis
+    beside it is computed from the sibling (`--closed-session-basis`), and `--check
+    --sibling` fails a listing whose basis no longer matches the sibling.
+    """
+    path = path or CLOSED_SESSIONS
+    if not path.is_file():
+        return {}
+    return (yaml.safe_load(path.read_text()) or {}).get("sessions") or {}
+
+
+def session_basis(sibling: Path, session: str) -> dict[str, str]:
+    """What the sibling itself says about a session: the latest date any of its measure
+    documents was retrieved, and the latest `measure_modified_date` (date part) among them.
+    Read from the files, never typed from memory."""
+    retrieved, modified = "", ""
+    for p in sorted((sibling / "measures" / session).glob("*.md")):
+        if p.name.startswith("_"):
+            continue
+        fm = yaml.safe_load(p.read_text().split("---\n", 2)[1])
+        retrieved = max(retrieved, str(fm.get("retrieved") or ""))
+        modified = max(modified, str(fm.get("measure_modified_date") or "")[:10])
+    return {"retrieved": retrieved, "latest_measure_modified_date": modified}
+
+
+def enrollment(versions, session_closed: bool) -> bool | None:
+    """Is an Enrolled document on file? True / False / None (unknown).
+
+    Read from the sibling measure document's `bill_text_versions_available`, which holds
+    only whether an Introduced and an Enrolled document are on file (the sibling drops every
+    other version). An Enrolled document means the bill passed both chambers; the mirror
+    does not record the Governor's action, so this never says "enacted" or "signed"
+    (oregon-budget#84).
+
+    None -- no version list, or no Enrolled document in a session not confirmed closed -- is
+    NOT False. An absent Enrolled document means something only once the session is over, so
+    the corpus keeps the states apart: neither gets a join, but only False is reported as
+    "no Enrolled document on file". An Enrolled document is positive evidence and holds in
+    any session.
+    """
+    if not versions:
+        return None
+    if "Enrolled" in versions:
+        return True
+    return False if session_closed else None
+
+
 def biennium_fiscal_years(word: str, year: str | int) -> list[int]:
     """The two Oregon fiscal years a biennium covers.
 
@@ -429,7 +500,10 @@ def _tables(L: list, sec: dict, e: dict) -> None:
         L.append("")
 
 
-def build_doc(measure: dict, parsed: dict, rec: dict, sibling_sha: str, today: str) -> str:
+def build_doc(measure: dict, parsed: dict, rec: dict, sibling_sha: str, today: str,
+              closed_sessions=None) -> str:
+    if closed_sessions is None:
+        closed_sessions = load_closed_sessions()
     mid = measure["id"]
     doc_id = f"appropriations-{mid.replace('measure-', '')}"
     fm = {
@@ -460,6 +534,15 @@ def build_doc(measure: dict, parsed: dict, rec: dict, sibling_sha: str, today: s
         "sibling_document_id": mid,
         "sibling_snapshot_id": measure["snapshot_id"],
         "sibling_source_sha256": sibling_sha,
+        # Whether the bill got an Enrolled text version, copied from the sibling's measure
+        # document (oregon-budget#84): true / false (no Enrolled document on file, in a
+        # session listed in _meta/closed-sessions.yml) / null (unknown: see
+        # `enrollment_unknown_reason`).
+        # `--check --sibling` fails a document whose value disagrees with the sibling, and
+        # build_joins.py builds a join only where this is true.
+        "enrolled": enrollment(measure.get("versions"),
+                               measure["session"] in closed_sessions),
+        "bill_text_versions_available": measure.get("versions"),
         "extraction_status": rec["status"],
         "appropriated_to": parsed["appropriated_to"],
         "fund": parsed["fund"],
@@ -471,6 +554,10 @@ def build_doc(measure: dict, parsed: dict, rec: dict, sibling_sha: str, today: s
         "amends_prior_law": parsed.get("amends_prior_law", 0),
         "recipients_in_itemization": parsed.get("recipients_in_itemization", []),
     }
+    if fm["enrolled"] is None:
+        # Present ONLY when unknown, so build_joins (offline) can report the reason.
+        fm["enrollment_unknown_reason"] = (
+            UNKNOWN_NO_LIST if not measure.get("versions") else UNKNOWN_OPEN_SESSION)
 
     L = []
     L.append(f"> **{DISCLAIMER} — UNREVIEWED MACHINE EXTRACTION.** Every figure on this")
@@ -478,15 +565,51 @@ def build_doc(measure: dict, parsed: dict, rec: dict, sibling_sha: str, today: s
     L.append("> a person. It is not the text of any bill and must not be quoted as an")
     L.append(f"> appropriation. The authoritative text is `{measure['source_url']}`.")
     L.append("")
+    enrolled = fm["enrolled"]
+    versions = ", ".join(measure.get("versions") or []) or "none listed"
+    if enrolled is False:
+        L.append(f"> **NO ENROLLED DOCUMENT ON FILE.** {NO_ENROLLED_FACT} {MIRROR_SCOPE}, "
+                 f"so this page does not say how far the bill got, only that no Enrolled "
+                 f"document is on file. {ENROLLED_MEANS} {NO_JOIN_BECAUSE} The figures "
+                 f"below are read from the mirrored text `{measure['snapshot_id']}`.")
+        L.append("")
+    elif enrolled is None:
+        if fm["enrollment_unknown_reason"] == UNKNOWN_NO_LIST:
+            why = ("The legislature mirror gives no list of documents on file for this "
+                   "measure, so whether an Enrolled document exists is not known here.")
+        else:
+            why = (f"Session {measure['session']} is not listed in "
+                   f"`_meta/closed-sessions.yml` (reason: {UNKNOWN_OPEN_SESSION}), so the "
+                   f"mirror of it is not confirmed final and an absent Enrolled document "
+                   f"would show nothing yet.")
+        L.append(f"> **ENROLLMENT NOT KNOWN.** {why} No join to agency spending is built "
+                 f"for it.")
+        L.append("")
     L.append(f"# Appropriations in {measure['citation']}")
     L.append("")
     L.append("## At a glance")
     L.append("")
-    L.append(f"{measure['title']}")
+    if enrolled is True:
+        L.append(f"{measure['title']}")
+    elif enrolled is False:
+        L.append(f"{NO_ENROLLED_FACT} Documents on file (the mirror keeps only Introduced "
+                 f"and Enrolled): {versions}. The figures on this page are read from the "
+                 f"mirrored text; nothing here says the bill passed.")
+        L.append("")
+        L.append(f"The measure's title as mirrored: \u201c{measure['title']}\u201d")
+    else:
+        L.append(f"Whether an Enrolled document exists for this measure is not known "
+                 f"(reason: {fm['enrollment_unknown_reason']}). The figures on this page are "
+                 f"read from the text the mirror captured and are not a statement that the "
+                 f"bill passed.")
+        L.append("")
+        L.append(f"The measure's title as mirrored: \u201c{measure['title']}\u201d")
     L.append("")
     bits = []
     if parsed["appropriated_to"]:
-        bits.append(f"appropriated to **{parsed['appropriated_to']}**")
+        bits.append(f"appropriated to **{parsed['appropriated_to']}**" if enrolled is True
+                    else f"recipient parsed from the captured text: "
+                         f"**{parsed['appropriated_to']}**")
     if parsed["fund"]:
         bits.append(f"out of the **{parsed['fund']}**")
     if parsed["biennium"]:
@@ -504,7 +627,11 @@ def build_doc(measure: dict, parsed: dict, rec: dict, sibling_sha: str, today: s
     L.append(f"Extraction status: **{rec['status']}**. {detail}")
     if len(parsed["sections"]) > 1:
         L.append("")
-        L.append(f"This bill appropriates in **{len(parsed['sections'])} separate "
+        # Only an Enrolled document lets the corpus say the bill appropriates; for any other
+        # state it describes the captured text (oregon-budget#84 review A2).
+        lead = ("This bill appropriates in" if enrolled is True
+                else "The mirrored text has dollar amounts in")
+        L.append(f"{lead} **{len(parsed['sections'])} separate "
                  f"sections**. Each is reconciled on its own: item numbering restarts per "
                  f"section, so amounts must never be pooled across them.")
     L.append("")
@@ -534,26 +661,38 @@ def build_doc(measure: dict, parsed: dict, rec: dict, sibling_sha: str, today: s
         what = " and ".join(filter(None, [
             f"{mods} increase/decrease clause(s)" if mods else "",
             f"{amends} section(s) amending a prior chapter" if amends else ""]))
-        L.append(f"**This bill MODIFIES prior session laws** — {what}. The recipient of "
+        lead = ("This bill MODIFIES prior session laws" if enrolled is True
+                else "The mirrored text would MODIFY prior session laws")
+        L.append(f"**{lead}** — {what}. The recipient of "
                  "each amount lives in the amended chapter, not in this bill's own text, "
                  "so `appropriated_to` is accurately null: no agency name could be "
                  "extracted because this bill's appropriation sentences name none.")
         L.append("")
     if parsed.get("recipients_in_itemization"):
         names = ", ".join(f"**{n}**" for n in parsed["recipients_in_itemization"])
-        L.append(f"**This bill appropriates to MULTIPLE recipients in one itemization** — "
+        lead = ("This bill appropriates to MULTIPLE recipients in one itemization"
+                if enrolled is True
+                else "The mirrored text names MULTIPLE recipients in one itemization")
+        L.append(f"**{lead}** — "
                  f"{names}. A single `appropriated_to` field cannot carry that without "
                  "attributing the whole bill to one of them, so it is left null and the "
                  "recipients are listed here. Per-recipient joins are future work; an "
                  "honest none beats a wrong one.")
         L.append("")
     if parsed.get("blank_amounts"):
-        L.append(f"**This bill contains {parsed['blank_amounts']} appropriation(s) with the "
-                 f"dollar figure LEFT BLANK** — the text reads \"the amount of $\" with no "
-                 f"number. Those are appropriations whose sum is unspecified in this "
-                 f"version of the bill, not appropriations of zero, and they are counted "
-                 f"here rather than in the tables above because there is no figure to "
-                 f"report.")
+        if enrolled is True:
+            L.append(f"**This bill contains {parsed['blank_amounts']} appropriation(s) with "
+                     f"the dollar figure LEFT BLANK** — the text reads \"the amount of $\" "
+                     f"with no number. Those are appropriations whose sum is unspecified in "
+                     f"this version of the bill, not appropriations of zero, and they are "
+                     f"counted here rather than in the tables above because there is no "
+                     f"figure to report.")
+        else:
+            L.append(f"**The mirrored text contains {parsed['blank_amounts']} amount(s) "
+                     f"LEFT BLANK** — the text reads \"the amount of $\" with no number. "
+                     f"A blank is an unspecified sum, not zero, and these are counted here "
+                     f"rather than in the tables above because there is no figure to "
+                     f"report.")
         L.append("")
     L.append("Summing every dollar figure in an appropriation bill **double-counts**: a "
              "bill states an appropriation and then itemizes the same money. The stated "
@@ -580,11 +719,42 @@ def load_measures(sibling: Path, session: str) -> list[dict]:
         out.append({"id": fm["id"], "citation": fm["citation"], "title": fm.get("title", ""),
                     "source_url": fm.get("source_url", ""),
                     "snapshot_id": fm.get("snapshot_id"), "session": session,
+                "versions": fm.get("bill_text_versions_available"),
                     "sha256": fm.get("source_sha256", "")})
     return out
 
 
 QUOTE_CELL = re.compile(r"^\|.*?\|\s*\$[\d,]+\s*\|(.+)\|\s*$|^\|\s*\$[\d,]+\s*\|(.+)\|\s*$")
+
+
+def enrollment_problem(fm: dict, sibling: Path, closed=None) -> str | None:
+    """Does this document's `enrolled` (and the version list it was read from) still match
+    the sibling's measure document? None when it does.
+
+    build_joins.py trusts the document's `enrolled` -- it runs offline, with no sibling --
+    so this is the check that keeps that trust honest (oregon-budget#84). A document saying
+    "no Enrolled document" for a bill that has since gained one would leave a real bill
+    without its join; the opposite would keep a join on a bill with no Enrolled document.
+    """
+    if closed is None:
+        closed = load_closed_sessions()
+    session = fm["id"].split("-")[1].upper()
+    mp = sibling / "measures" / session / f"{fm.get('sibling_document_id')}.md"
+    if not mp.is_file():
+        return (f"sibling measure document {mp.relative_to(sibling)} is gone, so `enrolled: "
+                f"{fm.get('enrolled')}` cannot be confirmed")
+    versions = yaml.safe_load(mp.read_text().split("---\n", 2)[1]).get(
+        "bill_text_versions_available")
+    expected = enrollment(versions, session in closed)
+    if fm.get("enrolled") is not expected:
+        return (f"`enrolled: {fm.get('enrolled')}` but the sibling's "
+                f"bill_text_versions_available is {versions} and session {session} is "
+                f"{'' if session in closed else 'not '}listed in _meta/closed-sessions.yml "
+                f"(expected enrolled: {expected})")
+    if fm.get("bill_text_versions_available") != versions:
+        return (f"bill_text_versions_available {fm.get('bill_text_versions_available')} "
+                f"differs from the sibling's {versions}")
+    return None
 
 
 def check(sibling: Path) -> int:
@@ -610,6 +780,14 @@ def check(sibling: Path) -> int:
         return 2
 
     checked = quotes = bad = drifted = 0
+    closed = load_closed_sessions()
+    for session, basis in sorted(closed.items()):
+        now = session_basis(sibling, session)
+        if (basis or {}) != now:
+            print(f"  FAIL _meta/closed-sessions.yml: session {session} records {basis} but "
+                  f"the sibling now says {now}; re-review the listing (`--closed-session-"
+                  f"basis` prints the current basis)")
+            bad += 1
     for p in docs:
         raw = p.read_text()
         fm = yaml.safe_load(raw.split("---\n", 2)[1])
@@ -619,6 +797,10 @@ def check(sibling: Path) -> int:
             bad += 1
             continue
         checked += 1
+        problem = enrollment_problem(fm, sibling, closed)
+        if problem:
+            print(f"  FAIL {p.name}: {problem}")
+            bad += 1
         if hashlib.sha256(snap.read_bytes()).hexdigest() != fm.get("sibling_source_sha256"):
             print(f"  DRIFT {p.name}: the sibling's snapshot has changed since extraction — "
                   f"re-run the extractor; the quotations below may describe text that no "
@@ -645,7 +827,8 @@ def check(sibling: Path) -> int:
           f"{sibling.name}")
     if drifted:
         print(f"  {drifted} document(s) reference a snapshot that has since changed")
-    print("every quotation traces to the sibling's committed bytes" if not bad
+    print("every quotation traces to the sibling's committed bytes, and every `enrolled` "
+          "agrees with the sibling's document list and _meta/closed-sessions.yml" if not bad
           else f"  {bad} problem(s)")
     return 1 if (bad or drifted) else 0
 
@@ -658,7 +841,18 @@ def main() -> int:
     ap.add_argument("--limit", type=int, default=0, help="stop after N bills (for a dry run)")
     ap.add_argument("--check", action="store_true",
                     help="re-verify every quoted line against the sibling; write nothing")
+    ap.add_argument("--closed-session-basis", action="store_true",
+                    help="print, for every session the sibling mirrors, the basis to record "
+                         "in _meta/closed-sessions.yml (retrieved date and latest "
+                         "measure_modified_date, computed from the sibling); write nothing")
     args = ap.parse_args()
+
+    if args.closed_session_basis:
+        sib = Path(args.sibling).resolve()
+        sessions = sorted(d.name for d in (sib / "measures").iterdir() if d.is_dir())
+        print(yaml.safe_dump({"sessions": {k: session_basis(sib, k) for k in sessions}},
+                             sort_keys=True), end="")
+        return 0
 
     if args.check:
         return check(Path(args.sibling).resolve())

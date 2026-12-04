@@ -56,25 +56,45 @@ against, and the easiest possible mistake to make with this data. Answering "was
 appropriation spent?" needs an expenditure record carrying the appropriation's identifier,
 and this dataset has no such column.
 
+**A join is built only for a bill that has an Enrolled document on file.** The legislature
+mirror keeps only whether an Introduced and an Enrolled document of each measure are on
+file; it drops every other version, so it cannot say how far a bill got. A bill with no
+Enrolled document on file gets no join, because a join saying "HB 2408 appropriates to X"
+beside the agency's real spending would state something the mirror gives no sign of
+(oregon-budget#84). Its appropriation document stays in `bills/`, says **NO ENROLLED
+DOCUMENT ON FILE** at the top, carries `enrolled: false` and the list of documents on file,
+and does not say the bill appropriates anything. An Enrolled document means the bill passed
+both chambers; the mirror does not record the Governor's action, so nothing here says a bill
+was enacted or signed, and nothing says a bill without one died. `enrolled: false` is
+recorded only for the sessions listed in `_meta/closed-sessions.yml` (the mirror of a
+session still running has no Enrolled documents yet); a bill in any other session, or with
+no document list at all, is `enrolled: null`, listed apart as *not known* (section 0b of
+`_meta/unresolved-agencies.md`, with its reason), never as having no Enrolled document.
+`_meta/unresolved-agencies.md` lists every bill with none on file by id (section 0).
+
 **Coverage is deliberately small, and the denominator is the point:**
 
 | | |
 |---|---|
-| appropriations extracted | **740** across 18 sessions (2017R1–2026R1) |
-| of those, sums left blank in the bill | 142 — appropriated, amount unspecified |
-| biennium entirely outside the mirrored years (FY2019–FY2026), or none recorded | 6 — 2 end before FY2019, 4 record no biennium |
-| overlapping FY2019–FY2026, wholly or in part | 734 |
-| agency resolves exactly → joined | **648** |
-| agency does not resolve → recorded unresolved, never guessed | 86 — of which 62 are bills that name no agency at all |
+| appropriations extracted | **740** across 16 sessions (2017R1–2026R1) |
+| of those, sums left blank in the bill text | 146 — the amount is blank in the mirrored text; every one is on a bill with no Enrolled document on file, so none is shown to have been appropriated |
+| no Enrolled document on file in the mirror, session listed as closed → `enrolled: false`, no join, document kept | 469 |
+| enrollment not known (no document list, or session not confirmed closed) | 0 |
+| an Enrolled document is on file | 271 |
+| of those, biennium entirely outside the mirrored years (FY2019–FY2026), or none recorded | 2 |
+| of those, overlapping FY2019–FY2026, wholly or in part | 269 |
+| agency resolves exactly → joined | **260** |
+| agency does not resolve → recorded unresolved, never guessed | 9 — the Emergency Board (6), one body with no registry counterpart, one bill that only modifies prior session laws, one probable name variant awaiting a human |
 
-Joins span **all eight mirrored fiscal years** (FY2019–FY2026) across 56 agencies.
+Four of the 469 bills with no Enrolled document also fall outside the mirrored years. Joins span **all
+eight mirrored fiscal years** (FY2019–FY2026) across 54 agencies.
 
-**268 of the 648 joins cover only part of their biennium, and say so.** The mirror's window
+**101 of the 260 joins cover only part of their biennium, and say so.** The mirror's window
 is read from `data/expenditures/manifest.json`, so a biennium the mirror holds one fiscal
-year of is still joined to that year. That is 174 joins for the 2025–27 biennium, which has
-FY2026 actuals and no FY2027 yet, and 94 for 2017–19, which has FY2019 and no FY2018. Each
+year of is still joined to that year. That is 51 joins for the 2025–27 biennium, which has
+FY2026 actuals and no FY2027 yet, and 50 for 2017–19, which has FY2019 and no FY2018. Each
 such document opens with a **PARTIAL BIENNIUM** banner and carries `biennium_coverage: partial`,
-`biennium_fiscal_years` and `fiscal_years_not_mirrored` in its frontmatter; the other 380
+`biennium_fiscal_years` and `fiscal_years_not_mirrored` in its frontmatter; the other 159
 carry none of the three, and no partial join offers a spent-to-appropriated ratio. A tool
 that sets an appropriation beside a join's spending must read `biennium_coverage` first,
 or it compares a full biennium with half of one. `join_lookup` returns the field and a
@@ -86,8 +106,11 @@ script: Oregon's fiscal year runs 1 July–30 June and is named for the year it 
 biennium ending 30 June 2025 covers FY2024–FY2025.
 
 `join_lookup` answering `found: false` means *no join is recorded*, never *no relationship
-exists* — 6 appropriations can never be joined at all (no fiscal year of their biennium is
-mirrored, or none is recorded), and 86 more name no agency that resolves.
+exists*. For a bill with no Enrolled document on file the response says so (`enrolled: false`, the
+documents on file, and the reason); `get_document` on an appropriation document returns the
+same `enrolled` field in its `review_status` block, whether or not a person has reviewed it. 2 enrolled appropriations can never be joined at all (no fiscal
+year of their biennium is mirrored, or none is recorded), and 9 more name no agency that
+resolves.
 
 ### Two provenance clocks, never one
 
@@ -105,7 +128,7 @@ python3 src/ingest_expenditures.py      # mirror SODA -> data/expenditures/*.par
 python3 src/build_documents.py          # 624 agency-year documents
 python3 src/build_dataset_docs.py       # 3 dataset docs
 python3 src/extract_appropriations.py --sibling ../oregon-legislature --session 2025R1
-python3 src/build_joins.py              # 648 appropriation -> spending joins
+python3 src/build_joins.py              # 260 joins, one per enrolled appropriation; prunes the rest
 python3 src/build_graph.py              # _meta/graph.json
 ```
 
@@ -123,8 +146,8 @@ wired into CI. The split is deliberate:
 | `build_graph.py --check` | every PR | offline; catches a document added without rebuilding the graph |
 | `ingest_expenditures.py --check` | weekly | needs the live API; compares row count **and** summed expense per year |
 | `build_dataset_docs.py --check` | weekly | needs the live API; detects upstream schema drift |
-| `build_joins.py --check` | every PR | offline; every `document_id` resolves, every key selects rows, and every join over part of its biennium (2025–27: FY2026 only; 2017–19: FY2019 only) is marked partial (fields, title and PARTIAL BIENNIUM banner), re-derived from the bill and the manifest |
-| `extract_appropriations.py --check` | every PR | clones the sibling; all 1,704 quoted bill lines must still exist |
+| `build_joins.py --check` | every PR | offline; every `document_id` resolves, every key selects rows, every join rests on a bill with `enrolled: true`, and every join over part of its biennium (2025–27: FY2026 only; 2017–19: FY2019 only) is marked partial (fields, title and PARTIAL BIENNIUM banner), re-derived from the bill and the manifest |
+| `extract_appropriations.py --check` | every PR | clones the sibling; all 6,096 quoted bill lines must still exist, and every document's `enrolled` must agree with the sibling's document list and `_meta/closed-sessions.yml`, and every listed session's recorded dates must match the sibling |
 | `link_agency_registry.py --check` | every PR | offline; every agency name string is a recorded decision, and every stamped slug agrees with the crosswalk |
 | `link_agency_registry.py --verify-registry` | locally, in review | resolves every crosswalk slug and DAS number against ERF; **exits 2**, never 0, with no sibling present |
 

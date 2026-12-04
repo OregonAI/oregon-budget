@@ -32,6 +32,9 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2025r1-hb3504
 sibling_snapshot_id: measure-2025r1-hb3504-introduced
 sibling_source_sha256: 18d5a76b6e6b9869af76cf1049a30f2607f7c00fa050c093167bf59f490479bd
+enrolled: false
+bill_text_versions_available:
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: Teacher Standards and Practices Commission
 fund: General Fund
@@ -51,13 +54,17 @@ recipients_in_itemization: []
 > a person. It is not the text of any bill and must not be quoted as an
 > appropriation. The authoritative text is `https://olis.oregonlegislature.gov/liz/2025R1/Downloads/MeasureDocument/HB3504/Introduced`.
 
+> **NO ENROLLED DOCUMENT ON FILE.** The legislature mirror has no Enrolled document on file for this measure. The mirror keeps only Introduced and Enrolled documents and drops every other version, so this page does not say how far the bill got, only that no Enrolled document is on file. An Enrolled document means the bill passed both chambers. With no Enrolled document on file, no join to agency spending is built for it. The figures below are read from the mirrored text `measure-2025r1-hb3504-introduced`.
+
 # Appropriations in 2025 Regular Session House Bill 3504
 
 ## At a glance
 
-HB 3504 (2025R1): Appropriates moneys to the Teacher Standards and Practices Commission to fund nine additional full-time staff positions to support student safety and adult accountability in the education system.
+The legislature mirror has no Enrolled document on file for this measure. Documents on file (the mirror keeps only Introduced and Enrolled): Introduced. The figures on this page are read from the mirrored text; nothing here says the bill passed.
 
-Parsed context: appropriated to **Teacher Standards and Practices Commission**, out of the **General Fund**, for the biennium **beginning 2025** (fiscal years 2026–2027).
+The measure's title as mirrored: “HB 3504 (2025R1): Appropriates moneys to the Teacher Standards and Practices Commission to fund nine additional full-time staff positions to support student safety and adult accountability in the education system.”
+
+Parsed context: recipient parsed from the captured text: **Teacher Standards and Practices Commission**, out of the **General Fund**, for the biennium **beginning 2025** (fiscal years 2026–2027).
 
 Extraction status: **single-appropriation**. No itemization to reconcile against.
 

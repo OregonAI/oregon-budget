@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2017r1-sb5508
 sibling_snapshot_id: measure-2017r1-sb5508-enrolled
 sibling_source_sha256: ed963c8606ec31db05e8e10d4e1ac22e5e465ae7ecf4ea110cabccc523507c0e
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: null
 fund: null

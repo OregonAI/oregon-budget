@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2017r1-hb5015
 sibling_snapshot_id: measure-2017r1-hb5015-enrolled
 sibling_source_sha256: 412020a55d811da6a19f566ddceb7f5351b76c40e71c95ce2bc70441f7d5e293
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: items-without-stated-total
 appropriated_to: Department of Justice
 fund: General Fund

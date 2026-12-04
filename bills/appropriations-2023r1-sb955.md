@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2023r1-sb955
 sibling_snapshot_id: measure-2023r1-sb955-enrolled
 sibling_source_sha256: 823aeac294fc8b06fd7fd0f4acf488978a28868676359928f26f28f852ecd8ad
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: Higher Education Coordinating Commission
 fund: General Fund

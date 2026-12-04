@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2021r1-hb5031
 sibling_snapshot_id: measure-2021r1-hb5031-enrolled
 sibling_source_sha256: 5962f410f497553e1f34512532bc6d294d7f23e4a3a27bc033a086e471e481c1
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: Department of Public Safety Standards and Training
 fund: General Fund

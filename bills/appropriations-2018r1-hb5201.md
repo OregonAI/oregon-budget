@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2018r1-hb5201
 sibling_snapshot_id: measure-2018r1-hb5201-enrolled
 sibling_source_sha256: 08b306f984cd601bf6f6de3a2b70d165ecfe9e305fe715bffbb7eb61d336f8d6
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: items-without-stated-total
 appropriated_to: Chief Education Office
 fund: General Fund

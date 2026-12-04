@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2017r1-sb5516
 sibling_snapshot_id: measure-2017r1-sb5516-enrolled
 sibling_source_sha256: 807d3370ea6f5fd9474203decfced448f6033af69a918af280ad8086201192ef
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: items-without-stated-total
 appropriated_to: Department of Education
 fund: General Fund

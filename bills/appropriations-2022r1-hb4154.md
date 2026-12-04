@@ -32,6 +32,9 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2022r1-hb4154
 sibling_snapshot_id: measure-2022r1-hb4154-introduced
 sibling_source_sha256: 7b379fea9d27f62c4f4b7ffd53cc5d587886d31e009cd4eaa36cd45ba3a46ef2
+enrolled: false
+bill_text_versions_available:
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: Oregon Department of Administrative Services
 fund: General Fund
@@ -51,13 +54,17 @@ recipients_in_itemization: []
 > a person. It is not the text of any bill and must not be quoted as an
 > appropriation. The authoritative text is `https://olis.oregonlegislature.gov/liz/2022R1/Downloads/MeasureDocument/HB4154/Introduced`.
 
+> **NO ENROLLED DOCUMENT ON FILE.** The legislature mirror has no Enrolled document on file for this measure. The mirror keeps only Introduced and Enrolled documents and drops every other version, so this page does not say how far the bill got, only that no Enrolled document is on file. An Enrolled document means the bill passed both chambers. With no Enrolled document on file, no join to agency spending is built for it. The figures below are read from the mirrored text `measure-2022r1-hb4154-introduced`.
+
 # Appropriations in 2022 Regular Session House Bill 4154
 
 ## At a glance
 
-HB 4154 (2022R1): Appropriates moneys from General Fund to Oregon Department of Administrative Services to distribute to La Grande/Union County Airport to expand capacity of airport's fuel farm.
+The legislature mirror has no Enrolled document on file for this measure. Documents on file (the mirror keeps only Introduced and Enrolled): Introduced. The figures on this page are read from the mirrored text; nothing here says the bill passed.
 
-Parsed context: appropriated to **Oregon Department of Administrative Services**, out of the **General Fund**, for the biennium **ending 2023** (fiscal years 2022–2023).
+The measure's title as mirrored: “HB 4154 (2022R1): Appropriates moneys from General Fund to Oregon Department of Administrative Services to distribute to La Grande/Union County Airport to expand capacity of airport's fuel farm.”
+
+Parsed context: recipient parsed from the captured text: **Oregon Department of Administrative Services**, out of the **General Fund**, for the biennium **ending 2023** (fiscal years 2022–2023).
 
 Extraction status: **single-appropriation**. No itemization to reconcile against.
 

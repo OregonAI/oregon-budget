@@ -28,6 +28,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
 import soda  # noqa: E402
+import extract_appropriations as wording  # noqa: E402
 
 MAX_ROWS = 500          # a tool response is read by a model; 758,789 rows is not an answer
 MAX_GROUPS = 200
@@ -92,6 +93,8 @@ def _load_joins():
     import yaml
     from pathlib import Path
     by_doc, by_key = {}, {}
+    bill_enrolled = {r["appropriation_document"]: r["enrolled"]
+                     for r in _load_bill_states().values()}
     joins_dir = Path(__file__).resolve().parent.parent / "joins"
     for p in sorted(joins_dir.glob("*.md")):
         fm = yaml.safe_load(p.read_text().split("---\n", 2)[1])
@@ -111,6 +114,9 @@ def _load_joins():
                                         or fm.get("fiscal_years"),
                "fiscal_years_not_mirrored": fm.get("fiscal_years_not_mirrored") or [],
                "human_reviewed": fm.get("human_reviewed", False),
+               # Every join rests on an enrolled bill (oregon-budget#84; build_joins --check
+               # fails otherwise). Read from the bill so the join documents stay unchanged.
+               "bill_enrolled": bill_enrolled.get(fm.get("appropriation_document")),
                "joins": fm.get("joins") or [],
                "biennium_to_fiscal_year_assumption":
                    fm.get("biennium_to_fiscal_year_assumption")}
@@ -123,9 +129,31 @@ def _load_joins():
     return by_doc, by_key
 
 
+def _load_bill_states() -> dict:
+    """Every appropriation document's enrollment state, keyed by BOTH its own id and its
+    sibling measure id, so `join_lookup` can say WHY a bill has no join (oregon-budget#84).
+
+    A join exists only for a bill with an Enrolled document on file. Without this the tool
+    would answer such a bill with the generic "no join recorded" note, which reads as "not
+    looked at yet" when the real answer is "decided: no join, no Enrolled document on file".
+    """
+    import yaml
+    out = {}
+    for p in sorted((Path(__file__).resolve().parent.parent / "bills").glob("*.md")):
+        fm = yaml.safe_load(p.read_text().split("---\n", 2)[1])
+        rec = {"appropriation_document": fm["id"], "enrolled": fm.get("enrolled"),
+               "enrollment_unknown_reason": fm.get("enrollment_unknown_reason"),
+               "bill_text_versions_available": fm.get("bill_text_versions_available")}
+        for d in (fm["id"], fm.get("sibling_document_id")):
+            if d:
+                out[d] = rec
+    return out
+
+
 def register(mcp, framework):
     """Called by corpus-mcp-serve after every built-in tool."""
     joins_by_doc, joins_by_key = _load_joins()
+    bill_states = _load_bill_states()
 
     @mcp.tool()
     def join_lookup(document_id: str = "",
@@ -143,17 +171,40 @@ def register(mcp, framework):
                         "example_key": "agency=107;fiscal_year=2024"})
         hits = joins_by_doc.get(document_id, []) if document_id \
             else joins_by_key.get(dataset_key, [])
+        state = bill_states.get(document_id) if document_id else None
+        if not hits and state and state["enrolled"] is not True:
+            never = state["enrolled"] is False
+            return framework.with_envelope(
+    {"found": False, "searched": document_id, "join_documents": 0,
+                        "appropriation_document": state["appropriation_document"],
+                        "enrolled": state["enrolled"],
+                        "bill_text_versions_available": state["bill_text_versions_available"],
+                        "note": (
+                            f"No join is built for this bill. {wording.NO_ENROLLED_FACT} "
+                            f"{wording.MIRROR_SCOPE}, so this does not say how far the bill "
+                            f"got. Documents on file for it: "
+                            f"{', '.join(state['bill_text_versions_available'] or [])}. "
+                            f"{wording.ENROLLED_MEANS} {wording.NO_JOIN_BECAUSE} Its "
+                            f"appropriation document stays in the corpus and says so."
+                            if never else
+                            "No join is built for this bill: whether an Enrolled document "
+                            f"is on file is unknown (reason: "
+                            f"{state['enrollment_unknown_reason'] or 'no version list'}). "
+                            "That is not the same as no Enrolled document on file."),
+                        "disclaimer": "non-authoritative"})
         if not hits:
-            # "No mapping recorded" is NOT "no relationship exists". 6 of 740
-            # appropriations fall outside the mirrored fiscal years and can never be
-            # joined, and 86 more name no agency that resolves (2026-12-03; `build_joins.py
-            # --unresolved-report` has the live list). A caller must be able to tell that
+            # "No mapping recorded" is NOT "no relationship exists". Of 740
+            # appropriations, 469 have no Enrolled document on file and are never joined (that case
+            # is answered above, with its reason), 2 enrolled ones fall outside the mirrored
+            # fiscal years, and 9 more name no agency that resolves (2026-12-03;
+            # `build_joins.py --unresolved-report` has the live list). A caller must be able to tell that
             # from a missing document.
             return framework.with_envelope(
     {"found": False, "searched": document_id or dataset_key,
                         "join_documents": 0,
                         "note": ("No join is recorded for this. That is not evidence no "
-                                 "relationship exists: joins are only built where an "
+                                 "relationship exists: joins are only built for bills "
+                                 "with an Enrolled document on file, where an "
                                  "appropriation's biennium overlaps the mirrored fiscal years "
                                  "(the years in data/expenditures/manifest.json) and where "
                                  "the agency name resolves exactly against the sibling "

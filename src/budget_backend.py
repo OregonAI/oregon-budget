@@ -31,9 +31,30 @@ from corpus_toolkit.mcp.backends import FileBackend
 
 sys.path.insert(0, str(Path(__file__).parent))
 import soda  # noqa: E402
+import extract_appropriations as wording  # noqa: E402
 
 EXPENDITURE_DOC = re.compile(r"^expenditures-(\d{3})-fy(\d{4})$")
 DATASET = "y9g9-xsxs"
+
+
+def enrollment_warning(enrolled, reason) -> str | None:
+    """The plain statement for a bill that is not known to have an Enrolled document on file.
+    Says what the mirror holds, never what became of the bill (shared wording, #84)."""
+    if enrolled is True:
+        return None
+    if enrolled is False:
+        return (f"NO ENROLLED DOCUMENT ON FILE: {wording.NO_ENROLLED_FACT} "
+                f"{wording.MIRROR_SCOPE}, so this does not say how far the bill got. "
+                f"{wording.ENROLLED_MEANS} The figures are read from the mirrored text, not "
+                f"from an appropriation the mirror shows was passed. "
+                f"{wording.NO_JOIN_BECAUSE}")
+    if reason == wording.UNKNOWN_OPEN_SESSION:
+        return (f"ENROLLMENT NOT KNOWN ({reason}): the bill's session is not listed in "
+                f"_meta/closed-sessions.yml, so an absent Enrolled document would show "
+                f"nothing yet. No join to agency spending is built for it.")
+    return ("ENROLLMENT NOT KNOWN (no version list): the legislature mirror gave no list of "
+            "documents on file for this bill, so whether it passed both chambers is not "
+            "known here. No join to agency spending is built for it.")
 
 
 class HybridBackend(FileBackend):
@@ -60,7 +81,10 @@ class HybridBackend(FileBackend):
         # wrong answer this corpus could produce.
         fm = self._mirrored_fields(doc.get("path"), keys=("human_reviewed",
                                                           "extraction_status",
-                                                          "sibling_document_id"))
+                                                          "sibling_document_id",
+                                                          "enrolled",
+                                                          "enrollment_unknown_reason",
+                                                          "bill_text_versions_available"))
         if fm.get("human_reviewed") is False:
             doc["review_status"] = {
                 "human_reviewed": False,
@@ -73,6 +97,17 @@ class HybridBackend(FileBackend):
                     "source line beside each figure, or cite the bill itself."),
                 "authoritative_text": fm.get("sibling_document_id"),
             }
+        # oregon-budget#84: whether an Enrolled document is on file for the bill. Present only
+        # on appropriation documents; true / false / null (= unknown). INDEPENDENT of review:
+        # a person checking the figures against the quoted lines has not made the bill pass,
+        # so these ride along whether or not `human_reviewed` is true (review A4).
+        if "enrolled" in fm:
+            rs = doc.setdefault("review_status", {"human_reviewed": fm.get("human_reviewed")})
+            rs["enrolled"] = fm["enrolled"]
+            rs["bill_text_versions_available"] = fm.get("bill_text_versions_available")
+            note = enrollment_warning(fm["enrolled"], fm.get("enrollment_unknown_reason"))
+            if note:
+                rs["warning"] = (rs["warning"] + " " + note) if rs.get("warning") else note
 
         m = EXPENDITURE_DOC.match(doc_id)
         if not m:

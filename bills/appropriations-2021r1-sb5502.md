@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2021r1-sb5502
 sibling_snapshot_id: measure-2021r1-sb5502-enrolled
 sibling_source_sha256: 48da0806aa57bd94a2db199f02c066b6d8ffbec676942f1388ed00eb3626ebd1
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: items-without-stated-total
 appropriated_to: State Department of Agriculture
 fund: General Fund

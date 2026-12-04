@@ -32,6 +32,9 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2024r1-sb1592
 sibling_snapshot_id: measure-2024r1-sb1592-introduced
 sibling_source_sha256: d99932ca6751b5cf3b3b4db9a40d24baec5282be4c0338b26ced09e20412a3c2
+enrolled: false
+bill_text_versions_available:
+- Introduced
 extraction_status: subsections-not-itemized
 appropriated_to: Higher Education Coordinating Commission
 fund: General Fund
@@ -51,13 +54,17 @@ recipients_in_itemization: []
 > a person. It is not the text of any bill and must not be quoted as an
 > appropriation. The authoritative text is `https://olis.oregonlegislature.gov/liz/2024R1/Downloads/MeasureDocument/SB1592/Introduced`.
 
+> **NO ENROLLED DOCUMENT ON FILE.** The legislature mirror has no Enrolled document on file for this measure. The mirror keeps only Introduced and Enrolled documents and drops every other version, so this page does not say how far the bill got, only that no Enrolled document is on file. An Enrolled document means the bill passed both chambers. With no Enrolled document on file, no join to agency spending is built for it. The figures below are read from the mirrored text `measure-2024r1-sb1592-introduced`.
+
 # Appropriations in 2024 Regular Session Senate Bill 1592
 
 ## At a glance
 
-SB 1592 (2024R1): Appropriates moneys from the General Fund to the Higher Education Coordinating Commission for distribution to certain institutions of higher education to expand the behavioral health workforce in Oregon.
+The legislature mirror has no Enrolled document on file for this measure. Documents on file (the mirror keeps only Introduced and Enrolled): Introduced. The figures on this page are read from the mirrored text; nothing here says the bill passed.
 
-Parsed context: appropriated to **Higher Education Coordinating Commission**, out of the **General Fund**, for the biennium **ending 2025** (fiscal years 2024–2025).
+The measure's title as mirrored: “SB 1592 (2024R1): Appropriates moneys from the General Fund to the Higher Education Coordinating Commission for distribution to certain institutions of higher education to expand the behavioral health workforce in Oregon.”
+
+Parsed context: recipient parsed from the captured text: **Higher Education Coordinating Commission**, out of the **General Fund**, for the biennium **ending 2025** (fiscal years 2024–2025).
 
 Extraction status: **subsections-not-itemized**. No itemization to reconcile against.
 

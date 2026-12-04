@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2023r1-hb5013
 sibling_snapshot_id: measure-2023r1-hb5013-enrolled
 sibling_source_sha256: 7042700e1f6026321c4e3daa0c30eae73b021e88afdcb7845e206b13ae91dbfe
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: items-without-stated-total
 appropriated_to: Department of Early Learning and Care
 fund: General Fund

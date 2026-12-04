@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2019r1-sb5509
 sibling_snapshot_id: measure-2019r1-sb5509-enrolled
 sibling_source_sha256: 6f3c0d5932f8245bc3c0238bcd584a627ea110264532774591ec27c2faca2625
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: Employment Relations Board
 fund: General Fund

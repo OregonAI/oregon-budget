@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2023r1-hb5027
 sibling_snapshot_id: measure-2023r1-hb5027-enrolled
 sibling_source_sha256: b4bce4fbfb6f9522e3ab425ac10db22e899f758ca12c34b549d28f458797eddc
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: items-without-stated-total
 appropriated_to: Department of Land Conservation and Development
 fund: General Fund

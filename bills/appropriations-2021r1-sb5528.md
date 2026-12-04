@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2021r1-sb5528
 sibling_snapshot_id: measure-2021r1-sb5528-enrolled
 sibling_source_sha256: 1678f2a7b7772ced7879406f2260bc19d52cde1314207ead4fc6f3be9e7b1ad3
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: items-without-stated-total
 appropriated_to: Higher Education Coordinating Commission
 fund: General Fund

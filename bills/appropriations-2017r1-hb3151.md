@@ -32,6 +32,9 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2017r1-hb3151
 sibling_snapshot_id: measure-2017r1-hb3151-introduced
 sibling_source_sha256: c1927e177de5602894c51caf82268073923fc73571ee60ade560c18314f9fbf4
+enrolled: false
+bill_text_versions_available:
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: State Forestry Department
 fund: General Fund
@@ -51,13 +54,17 @@ recipients_in_itemization: []
 > a person. It is not the text of any bill and must not be quoted as an
 > appropriation. The authoritative text is `https://olis.oregonlegislature.gov/liz/2017R1/Downloads/MeasureDocument/HB3151/Introduced`.
 
+> **NO ENROLLED DOCUMENT ON FILE.** The legislature mirror has no Enrolled document on file for this measure. The mirror keeps only Introduced and Enrolled documents and drops every other version, so this page does not say how far the bill got, only that no Enrolled document is on file. An Enrolled document means the bill passed both chambers. With no Enrolled document on file, no join to agency spending is built for it. The figures below are read from the mirrored text `measure-2017r1-hb3151-introduced`.
+
 # Appropriations in 2017 Regular Session House Bill 3151
 
 ## At a glance
 
-HB 3151 (2017R1): Appropriates moneys to State Forestry Department for 2017-2019 biennium to carry out integrated pest management program to combat Sudden Oak Death.
+The legislature mirror has no Enrolled document on file for this measure. Documents on file (the mirror keeps only Introduced and Enrolled): Introduced. The figures on this page are read from the mirrored text; nothing here says the bill passed.
 
-Parsed context: appropriated to **State Forestry Department**, out of the **General Fund**, for the biennium **beginning 2017** (fiscal years 2018–2019).
+The measure's title as mirrored: “HB 3151 (2017R1): Appropriates moneys to State Forestry Department for 2017-2019 biennium to carry out integrated pest management program to combat Sudden Oak Death.”
+
+Parsed context: recipient parsed from the captured text: **State Forestry Department**, out of the **General Fund**, for the biennium **beginning 2017** (fiscal years 2018–2019).
 
 Extraction status: **single-appropriation**. No itemization to reconcile against.
 

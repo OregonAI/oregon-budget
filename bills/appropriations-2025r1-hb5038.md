@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2025r1-hb5038
 sibling_snapshot_id: measure-2025r1-hb5038-enrolled
 sibling_source_sha256: 0db7d78e5b4952fecbc39b8e4f04e7492351d128ae4df5e890e1680e3d073630
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: items-without-stated-total
 appropriated_to: Department of Veterans’ Affairs
 fund: General Fund

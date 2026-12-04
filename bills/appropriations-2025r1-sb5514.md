@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2025r1-sb5514
 sibling_snapshot_id: measure-2025r1-sb5514-enrolled
 sibling_source_sha256: 039316090934e3bd44d3dcdb0f46377b32d2c7fa85556b68ae5a8eb923141563
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: items-without-stated-total
 appropriated_to: Department of Early Learning and Care
 fund: General Fund

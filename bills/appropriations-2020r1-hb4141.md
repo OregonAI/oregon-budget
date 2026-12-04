@@ -32,6 +32,9 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2020r1-hb4141
 sibling_snapshot_id: measure-2020r1-hb4141-introduced
 sibling_source_sha256: 7c576c61bb754a2deb08e3822efe0246a95ef21614efdc65284f20fb5bf0da3c
+enrolled: false
+bill_text_versions_available:
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: Oregon Department of Administrative Services
 fund: General Fund
@@ -51,13 +54,17 @@ recipients_in_itemization: []
 > a person. It is not the text of any bill and must not be quoted as an
 > appropriation. The authoritative text is `https://olis.oregonlegislature.gov/liz/2020R1/Downloads/MeasureDocument/HB4141/Introduced`.
 
+> **NO ENROLLED DOCUMENT ON FILE.** The legislature mirror has no Enrolled document on file for this measure. The mirror keeps only Introduced and Enrolled documents and drops every other version, so this page does not say how far the bill got, only that no Enrolled document is on file. An Enrolled document means the bill passed both chambers. With no Enrolled document on file, no join to agency spending is built for it. The figures below are read from the mirrored text `measure-2020r1-hb4141-introduced`.
+
 # Appropriations in 2020 Regular Session House Bill 4141
 
 ## At a glance
 
-HB 4141 (2020R1): Appropriates money to Oregon Department of Administrative Services for deposit in Court Appointed Special Advocate Fund and distribution to CASA Volunteer Programs.
+The legislature mirror has no Enrolled document on file for this measure. Documents on file (the mirror keeps only Introduced and Enrolled): Introduced. The figures on this page are read from the mirrored text; nothing here says the bill passed.
 
-Parsed context: appropriated to **Oregon Department of Administrative Services**, out of the **General Fund**, for the biennium **ending 2021** (fiscal years 2020–2021).
+The measure's title as mirrored: “HB 4141 (2020R1): Appropriates money to Oregon Department of Administrative Services for deposit in Court Appointed Special Advocate Fund and distribution to CASA Volunteer Programs.”
+
+Parsed context: recipient parsed from the captured text: **Oregon Department of Administrative Services**, out of the **General Fund**, for the biennium **ending 2021** (fiscal years 2020–2021).
 
 Extraction status: **single-appropriation**. No itemization to reconcile against.
 

@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2025r1-hb5031
 sibling_snapshot_id: measure-2025r1-hb5031-enrolled
 sibling_source_sha256: 4f66f485b576a2b011e5bd2538dcca6f7c608f4c9fe49cbf82668840846e742d
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: items-without-stated-total
 appropriated_to: Oregon Public Defense Commission
 fund: General Fund

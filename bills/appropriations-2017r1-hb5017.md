@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2017r1-hb5017
 sibling_snapshot_id: measure-2017r1-hb5017-enrolled
 sibling_source_sha256: 35f721184e52d3287b209bb9193bdc32b2ade32298ac7c643a61c7231cbeaa6c
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: items-without-stated-total
 appropriated_to: Legislative Administration Committee
 fund: General Fund

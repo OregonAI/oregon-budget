@@ -32,6 +32,9 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2025r1-hb2018
 sibling_snapshot_id: measure-2025r1-hb2018-introduced
 sibling_source_sha256: fe2f1329af24b0b6ccb75ade3d03c9e746be104084f7663232b7eafaeae9787e
+enrolled: false
+bill_text_versions_available:
+- Introduced
 extraction_status: items-without-stated-total
 appropriated_to: Oregon Business Development Department
 fund: General Fund
@@ -51,13 +54,17 @@ recipients_in_itemization: []
 > a person. It is not the text of any bill and must not be quoted as an
 > appropriation. The authoritative text is `https://olis.oregonlegislature.gov/liz/2025R1/Downloads/MeasureDocument/HB2018/Introduced`.
 
+> **NO ENROLLED DOCUMENT ON FILE.** The legislature mirror has no Enrolled document on file for this measure. The mirror keeps only Introduced and Enrolled documents and drops every other version, so this page does not say how far the bill got, only that no Enrolled document is on file. An Enrolled document means the bill passed both chambers. With no Enrolled document on file, no join to agency spending is built for it. The figures below are read from the mirrored text `measure-2025r1-hb2018-introduced`.
+
 # Appropriations in 2025 Regular Session House Bill 2018
 
 ## At a glance
 
-HB 2018 (2025R1): Amends the allowable uses of moneys appropriated to the Oregon Business Development Department for distribution to the City of Madras.
+The legislature mirror has no Enrolled document on file for this measure. Documents on file (the mirror keeps only Introduced and Enrolled): Introduced. The figures on this page are read from the mirrored text; nothing here says the bill passed.
 
-Parsed context: appropriated to **Oregon Business Development Department**, out of the **General Fund**, for the biennium **ending 2025** (fiscal years 2024–2025).
+The measure's title as mirrored: “HB 2018 (2025R1): Amends the allowable uses of moneys appropriated to the Oregon Business Development Department for distribution to the City of Madras.”
+
+Parsed context: recipient parsed from the captured text: **Oregon Business Development Department**, out of the **General Fund**, for the biennium **ending 2025** (fiscal years 2024–2025).
 
 Extraction status: **items-without-stated-total**. No itemization to reconcile against.
 

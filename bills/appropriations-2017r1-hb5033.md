@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2017r1-hb5033
 sibling_snapshot_id: measure-2017r1-hb5033-enrolled
 sibling_source_sha256: 52242e52c01eeccc86543a461143306de3a43934fd64548280a111d09f997836
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: items-without-stated-total
 appropriated_to: Public Defense Services Commission
 fund: General Fund

@@ -112,6 +112,41 @@ def report_bodies(text: str) -> list[str]:
     return out
 
 
+def unjoined_bodies(text: str) -> list[str]:
+    """The recipients named by bills with no join AND not resolved by the registry: the rows
+    of sections 0 (no Enrolled document on file) and 0b (enrollment not known) of
+    _meta/unresolved-agencies.md whose `resolves in registry` cell is `no`.
+
+    Since oregon-budget#84 section 4 lists only ENROLLED bills, so a crosswalk decision about
+    a body that only an unjoined bill names would otherwise look orphaned. The decision is
+    still findable, in section 0 -- but ONLY for a body the registry has no counterpart for,
+    which is exactly what section 4 always held. A `yes` row (the registry resolves the name)
+    must not vouch for a "no registry counterpart" reason, or this gate would be weaker than
+    before #84; so a report without the column vouches for nothing.
+    """
+    out = []
+    for heading in (r"^## 0\..*$", r"^## 0b\..*$"):
+        m = re.search(heading, text, re.M)
+        if not m:
+            continue
+        body = text[m.end():].split("\n## ", 1)[0]
+        col = None
+        for line in body.splitlines():
+            line = line.strip()
+            if not line.startswith("|"):
+                continue
+            cells = [c.strip() for c in line.strip("|").split("|")]
+            if cells and cells[0].lower() == "appropriation document":
+                col = next((i for i, c in enumerate(cells)
+                            if c.lower() == "resolves in registry"), None)
+                continue
+            if col is None or len(cells) <= max(col, 1) or set(cells[0]) <= set("-: "):
+                continue
+            if cells[col] == "no" and cells[1] and cells[1] != "—" and cells[1] not in out:
+                out.append(cells[1])
+    return out
+
+
 def check_report_readable(text: str | None) -> list[str]:
     """The section-4 gate's own precondition, checked separately.
 
@@ -137,7 +172,8 @@ def check_report_readable(text: str | None) -> list[str]:
 
 def check(cw: dict, names: dict[str, int], bills: dict[str, int],
           stamped: list[dict], section_4_bodies: Sequence[str] = (),
-          unslugged: list[dict] = ()) -> list[str]:
+          unslugged: list[dict] = (),
+          unjoined_bodies: Sequence[str] = ()) -> list[str]:
     """Committed-data-only validation. Never touches the sibling.
 
     Returns a list of problems, each NAMING the offending string — a count alone sends
@@ -226,11 +262,12 @@ def check(cw: dict, names: dict[str, int], bills: dict[str, int],
     # a way to pass.
     if section_4_bodies:
         orphaned = sorted(k for k in unmapped
-                          if k in bills and k not in names and k not in set(section_4_bodies))
+                          if k in bills and k not in names
+                          and k not in set(section_4_bodies) | set(unjoined_bodies))
         if orphaned:
             bad.append(f"{len(orphaned)} unmapped entry/entries carry a reason for a bill "
-                       f"string that section 4 of _meta/unresolved-agencies.md no longer "
-                       f"names — regenerate the report, or say in the entry why it is "
+                       f"string that sections 0 and 4 of _meta/unresolved-agencies.md no longer "
+                       f"name — regenerate the report, or say in the entry why it is "
                        f"recorded here: {orphaned[:5]}")
 
     bad += check_stamps(mapping, stamped, unslugged)
@@ -578,7 +615,8 @@ def main() -> int:
         report = ROOT / "_meta" / "unresolved-agencies.md"
         text = report.read_text(encoding="utf-8") if report.is_file() else None
         problems = check_report_readable(text)
-        problems += check(cw, names, bills, docs, report_bodies(text or ""), unslugged)
+        problems += check(cw, names, bills, docs, report_bodies(text or ""), unslugged,
+                          unjoined_bodies=unjoined_bodies(text or ""))
         for p in problems:
             print(f"FAIL  {p}", file=sys.stderr)
         reviewed = sum(1 for v in unmapped.values()

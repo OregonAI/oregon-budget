@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2017r1-hb5026
 sibling_snapshot_id: measure-2017r1-hb5026-enrolled
 sibling_source_sha256: 92c8e49cb46455bb025d4085b7289258c4e5a22d309557cf15bb42431324fac2
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: items-without-stated-total
 appropriated_to: Oregon Health Authority
 fund: General Fund

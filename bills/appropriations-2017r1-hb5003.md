@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2017r1-hb5003
 sibling_snapshot_id: measure-2017r1-hb5003-enrolled
 sibling_source_sha256: a09fb7051c30217cb7a974529bcb869714290d9da0915552b75575c15d38e398
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: Commission for the Blind
 fund: General Fund

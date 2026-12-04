@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2021r1-sb5538
 sibling_snapshot_id: measure-2021r1-sb5538-enrolled
 sibling_source_sha256: 93143d98314f766de192b98af79f06dca593c7732d017eae0bf5e5a10a65ddb0
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: items-without-stated-total
 appropriated_to: Secretary of State
 fund: General Fund

@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2019r1-sb5533
 sibling_snapshot_id: measure-2019r1-sb5533-enrolled
 sibling_source_sha256: 5a481cd7dfd40f5eb1b21274f2c1324cd8cdd03093b89c2c88f046743d6529f2
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: Department of Public Safety Standards and Training
 fund: General Fund

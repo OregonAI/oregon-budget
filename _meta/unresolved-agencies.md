@@ -1,18 +1,495 @@
 # Unresolved agencies
 
-_Generated 2026-12-03 by `python3 src/build_joins.py --unresolved-report`. Do not edit by hand._
+_Generated 2026-12-04 by `python3 src/build_joins.py --unresolved-report`. Do not edit by hand._
 
-**86 appropriations** across **12 distinct names** overlap the FY2019–FY2026 expenditure mirror (wholly or in part — a biennium the mirror holds only one fiscal year of counts) but name an agency that does not resolve against the sibling registry's `das_agency_number`, so no join was built.
+**9 appropriations** across **4 distinct names** overlap the FY2019–FY2026 expenditure mirror (wholly or in part — a biennium the mirror holds only one fiscal year of counts) and have an Enrolled document on file, but name an agency that does not resolve against the sibling registry's `das_agency_number`, so no join was built. Sections 1-4 below list ONLY such bills; a bill with no Enrolled document on file is listed in section 0 and never here, because no agency mapping would give it a join.
 
 Resolution is deliberately exact-only. A near-match attaches an appropriation to the wrong agency and the result reads as a finding — which is how the *Legislative* Revenue Office once got matched to the Department of Revenue. Everything below stays unjoined until a human confirms it.
 
+## 0. No Enrolled document on file — no join, by decision
+
+**465 appropriations.** Reason: **no Enrolled document on file**. The legislature mirror has no Enrolled document on file for this measure. The mirror keeps only Introduced and Enrolled documents and drops every other version, so this section does not say how far any of these bills got, only that no Enrolled document is on file for it. An Enrolled document means the bill passed both chambers. A join stating that a bill "appropriates" to an agency, beside the agency's real spending, would state something the mirror gives no sign of (owner decision, oregon-budget#84). Each bill's appropriation document stays in `bills/`, says so at the top, and carries `enrolled: false`. Only sessions listed in `_meta/closed-sessions.yml` are counted here. By session: 2017R1 60, 2019R1 82, 2020R1 6, 2020S1 1, 2021R1 58, 2022R1 7, 2023R1 99, 2024R1 12, 2025R1 136, 2026R1 4. Counted over the bills whose biennium overlaps the FY2019–FY2026 mirror; a bill with no resolvable agency is listed here too, under the one reason that does not depend on the registry.
+
+| appropriation document | recipient the bill names | documents on file | resolves in registry |
+|---|---|---|---|
+| `appropriations-2017r1-hb2026` | Department of Justice | Introduced | yes |
+| `appropriations-2017r1-hb2043` | State Department of Agriculture | Introduced | yes |
+| `appropriations-2017r1-hb2185` | Higher Education Coordinating Commission | Introduced | yes |
+| `appropriations-2017r1-hb2408` | Oregon Health Authority | Introduced | yes |
+| `appropriations-2017r1-hb2496` | Oregon Department of Administrative Services | Introduced | yes |
+| `appropriations-2017r1-hb2528` | Department of Education | Introduced | yes |
+| `appropriations-2017r1-hb2531` | State Workforce Investment Board | Introduced | no |
+| `appropriations-2017r1-hb2547` | Department of Human Services | Introduced | yes |
+| `appropriations-2017r1-hb2655` | Department of Human Services | Introduced | yes |
+| `appropriations-2017r1-hb2707` | Water Resources Department | Introduced | yes |
+| `appropriations-2017r1-hb2725` | Department of Environmental Quality | Introduced | yes |
+| `appropriations-2017r1-hb2881` | Department of Human Services | Introduced | yes |
+| `appropriations-2017r1-hb2895` | Department of Education | Introduced | yes |
+| `appropriations-2017r1-hb2950` | Oregon Department of Administrative Services | Introduced | yes |
+| `appropriations-2017r1-hb2954` | Oregon Department of Administrative Services | Introduced | yes |
+| `appropriations-2017r1-hb2959` | Department of Human Services | Introduced | yes |
+| `appropriations-2017r1-hb2984` | Oregon Watershed Enhancement Board | Introduced | yes |
+| `appropriations-2017r1-hb3128` | State Forestry Department | Introduced | yes |
+| `appropriations-2017r1-hb3151` | State Forestry Department | Introduced | yes |
+| `appropriations-2017r1-hb3182` | Department of Transportation | Introduced | yes |
+| `appropriations-2017r1-hb3230` | Department of Transportation | Introduced | yes |
+| `appropriations-2017r1-hb3235` | State Department of Agriculture | Introduced | yes |
+| `appropriations-2017r1-hb3373` | Housing and Community Services Department | Introduced | yes |
+| `appropriations-2017r1-hb3433` | Oregon Department of Administrative Services | Introduced | yes |
+| `appropriations-2017r1-hb5046` | — | Introduced | — |
+| `appropriations-2017r1-hb5047` | — | Introduced | — |
+| `appropriations-2017r1-hb5048` | — | Introduced | — |
+| `appropriations-2017r1-hb5049` | — | Introduced | — |
+| `appropriations-2017r1-hb5050` | — | Introduced | — |
+| `appropriations-2017r1-hb5051` | — | Introduced | — |
+| `appropriations-2017r1-hb5052` | — | Introduced | — |
+| `appropriations-2017r1-sb1029` | Oregon Health Authority | Introduced | yes |
+| `appropriations-2017r1-sb1064` | Oregon Department of Administrative Services | Introduced | yes |
+| `appropriations-2017r1-sb139` | Oregon Department of Administrative Services | Introduced | yes |
+| `appropriations-2017r1-sb141` | Department of Education | Introduced | yes |
+| `appropriations-2017r1-sb242` | Oregon Department of Administrative Services | Introduced | yes |
+| `appropriations-2017r1-sb280` | Department of Education | Introduced | yes |
+| `appropriations-2017r1-sb281` | Oregon Ocean Science Trust | Introduced | no |
+| `appropriations-2017r1-sb283` | Oregon Department of Administrative Services | Introduced | yes |
+| `appropriations-2017r1-sb285` | Higher Education Coordinating Commission | Introduced | yes |
+| `appropriations-2017r1-sb320` | Oregon Military Department | Introduced | yes |
+| `appropriations-2017r1-sb383` | Department of Environmental Quality | Introduced | yes |
+| `appropriations-2017r1-sb5546` | — | Introduced | — |
+| `appropriations-2017r1-sb5547` | — | Introduced | — |
+| `appropriations-2017r1-sb5548` | — | Introduced | — |
+| `appropriations-2017r1-sb5549` | — | Introduced | — |
+| `appropriations-2017r1-sb5550` | — | Introduced | — |
+| `appropriations-2017r1-sb5551` | — | Introduced | — |
+| `appropriations-2017r1-sb5552` | — | Introduced | — |
+| `appropriations-2017r1-sb610` | Higher Education Coordinating Commission | Introduced | yes |
+| `appropriations-2017r1-sb635` | State Forestry Department | Introduced | yes |
+| `appropriations-2017r1-sb653` | Higher Education Coordinating Commission | Introduced | yes |
+| `appropriations-2017r1-sb671` | Department of Education | Introduced | yes |
+| `appropriations-2017r1-sb672` | Department of Education | Introduced | yes |
+| `appropriations-2017r1-sb673` | Higher Education Coordinating Commission | Introduced | yes |
+| `appropriations-2017r1-sb674` | Higher Education Coordinating Commission | Introduced | yes |
+| `appropriations-2017r1-sb692` | Public Defense Services Commission | Introduced | yes |
+| `appropriations-2017r1-sb771` | Water Resources Department | Introduced | yes |
+| `appropriations-2017r1-sb805` | Higher Education Coordinating Commission | Introduced | yes |
+| `appropriations-2017r1-sb806` | Oregon Business Development Department | Introduced | yes |
+| `appropriations-2019r1-hb2212` | Oregon Department of Administrative Services | Introduced | yes |
+| `appropriations-2019r1-hb2214` | Higher Education Coordinating Commission | Introduced | yes |
+| `appropriations-2019r1-hb2229` | Department of Education | Introduced | yes |
+| `appropriations-2019r1-hb2302` | Department of Human Services | Introduced | yes |
+| `appropriations-2019r1-hb2350` | Housing and Community Services Department | Introduced | yes |
+| `appropriations-2019r1-hb2365` | State Forestry Department | Introduced | yes |
+| `appropriations-2019r1-hb2376` | State Parks and Recreation Department | Introduced | yes |
+| `appropriations-2019r1-hb2383` | Department of Revenue | Introduced | yes |
+| `appropriations-2019r1-hb2384` | Oregon Department of Administrative Services | Introduced | yes |
+| `appropriations-2019r1-hb2442` | State Department of Agriculture | Introduced | yes |
+| `appropriations-2019r1-hb2562` | Department of Education | Introduced | yes |
+| `appropriations-2019r1-hb2570` | Oregon Department of Administrative Services | Introduced | yes |
+| `appropriations-2019r1-hb2586` | Housing and Community Services Department | Introduced | yes |
+| `appropriations-2019r1-hb2594` | Higher Education Coordinating Commission | Introduced | yes |
+| `appropriations-2019r1-hb2642` | Higher Education Coordinating Commission | Introduced | yes |
+| `appropriations-2019r1-hb2650` | Oregon Military Department | Introduced | yes |
+| `appropriations-2019r1-hb2729` | Oregon Watershed Enhancement Board | Introduced | yes |
+| `appropriations-2019r1-hb2810` | Oregon Department of Administrative Services | Introduced | yes |
+| `appropriations-2019r1-hb2819` | Water Resources Department | Introduced | yes |
+| `appropriations-2019r1-hb2832` | Oregon Department of Administrative Services | Introduced | yes |
+| `appropriations-2019r1-hb2856` | Water Resources Department | Introduced | yes |
+| `appropriations-2019r1-hb2905` | Department of Education | Introduced | yes |
+| `appropriations-2019r1-hb2934` | Oregon Business Development Department | Introduced | yes |
+| `appropriations-2019r1-hb2945` | Oregon Health Authority | Introduced | yes |
+| `appropriations-2019r1-hb2963` | Department of Human Services | Introduced | yes |
+| `appropriations-2019r1-hb2979` | Oregon Department of Administrative Services | Introduced | yes |
+| `appropriations-2019r1-hb3016` | State Department of Fish and Wildlife | Introduced | yes |
+| `appropriations-2019r1-hb3082` | State Department of Agriculture | Introduced | yes |
+| `appropriations-2019r1-hb3170` | Oregon Health Authority | Introduced | yes |
+| `appropriations-2019r1-hb3243` | State Parks and Recreation Department | Introduced | yes |
+| `appropriations-2019r1-hb3326` | Department of Environmental Quality | Introduced | yes |
+| `appropriations-2019r1-hb3378` | Oregon Department of Administrative Services | Introduced | yes |
+| `appropriations-2019r1-hb3408` | Department of Environmental Quality | Introduced | yes |
+| `appropriations-2019r1-hb5044` | Oregon Climate Authority | Introduced | no |
+| `appropriations-2019r1-hb5049` | — | Introduced | — |
+| `appropriations-2019r1-hb5051` | — | Introduced | — |
+| `appropriations-2019r1-hb5052` | — | Introduced | — |
+| `appropriations-2019r1-hb5053` | — | Introduced | — |
+| `appropriations-2019r1-hb5054` | — | Introduced | — |
+| `appropriations-2019r1-hb5055` | — | Introduced | — |
+| `appropriations-2019r1-sb1028` | Department of State Police | Introduced | yes |
+| `appropriations-2019r1-sb1031` | Department of Environmental Quality | Introduced | yes |
+| `appropriations-2019r1-sb173` | Oregon Health Authority | Introduced | yes |
+| `appropriations-2019r1-sb174` | Department of Human Services | Introduced | yes |
+| `appropriations-2019r1-sb255` | Higher Education Coordinating Commission | Introduced | yes |
+| `appropriations-2019r1-sb257` | Higher Education Coordinating Commission | Introduced | yes |
+| `appropriations-2019r1-sb258` | Oregon Business Development Department | Introduced | yes |
+| `appropriations-2019r1-sb260` | State Department of Fish and Wildlife | Introduced | yes |
+| `appropriations-2019r1-sb261` | Oregon Department of Administrative Services | Introduced | yes |
+| `appropriations-2019r1-sb264` | Youth Development Division | Introduced | no |
+| `appropriations-2019r1-sb265` | Department of Education | Introduced | yes |
+| `appropriations-2019r1-sb266` | Higher Education Coordinating Commission | Introduced | yes |
+| `appropriations-2019r1-sb344` | State Workforce and Talent Development Board | Introduced | no |
+| `appropriations-2019r1-sb345` | Higher Education Coordinating Commission | Introduced | yes |
+| `appropriations-2019r1-sb351` | Department of Education | Introduced | yes |
+| `appropriations-2019r1-sb352` | Oregon Department of Administrative Services | Introduced | yes |
+| `appropriations-2019r1-sb436` | Oregon Department of Administrative Services | Introduced | yes |
+| `appropriations-2019r1-sb511` | Water Resources Department | Introduced | yes |
+| `appropriations-2019r1-sb513` | Oregon Department of Administrative Services | Introduced | yes |
+| `appropriations-2019r1-sb536` | State Department of Agriculture | Introduced | yes |
+| `appropriations-2019r1-sb5505` | — | Introduced | — |
+| `appropriations-2019r1-sb5507` | Emergency Board | Introduced | no |
+| `appropriations-2019r1-sb552` | Department of Education | Introduced | yes |
+| `appropriations-2019r1-sb5546` | — | Introduced | — |
+| `appropriations-2019r1-sb5547` | — | Introduced | — |
+| `appropriations-2019r1-sb5548` | — | Introduced | — |
+| `appropriations-2019r1-sb5549` | — | Introduced | — |
+| `appropriations-2019r1-sb5550` | — | Introduced | — |
+| `appropriations-2019r1-sb5551` | — | Introduced | — |
+| `appropriations-2019r1-sb651` | Oregon Military Department | Introduced | yes |
+| `appropriations-2019r1-sb678` | Oregon Department of Administrative Services | Introduced | yes |
+| `appropriations-2019r1-sb709` | Higher Education Coordinating Commission | Introduced | yes |
+| `appropriations-2019r1-sb710` | Department of Education | Introduced | yes |
+| `appropriations-2019r1-sb739` | Higher Education Coordinating Commission | Introduced | yes |
+| `appropriations-2019r1-sb741` | State Department of Agriculture | Introduced | yes |
+| `appropriations-2019r1-sb756` | Department of Environmental Quality | Introduced | yes |
+| `appropriations-2019r1-sb812` | Oregon Watershed Enhancement Board | Introduced | yes |
+| `appropriations-2019r1-sb844` | Higher Education Coordinating Commission | Introduced | yes |
+| `appropriations-2019r1-sb897` | Oregon Department of Administrative Services | Introduced | yes |
+| `appropriations-2019r1-sb904` | Oregon Department of Administrative Services | Introduced | yes |
+| `appropriations-2019r1-sb941` | Oregon Department of Administrative Services | Introduced | yes |
+| `appropriations-2019r1-sb949` | Higher Education Coordinating Commission | Introduced | yes |
+| `appropriations-2020r1-hb4032` | Oregon Health Authority | Introduced | yes |
+| `appropriations-2020r1-hb4070` | Department of Environmental Quality | Introduced | yes |
+| `appropriations-2020r1-hb4120` | Department of Human Services | Introduced | yes |
+| `appropriations-2020r1-hb4141` | Oregon Department of Administrative Services | Introduced | yes |
+| `appropriations-2020r1-hb5204` | — | Introduced | — |
+| `appropriations-2020r1-sb1554` | Higher Education Coordinating Commission | Introduced | yes |
+| `appropriations-2020s1-hb5211` | — | Introduced | — |
+| `appropriations-2021r1-hb2230` | Long Term Care Ombudsman | Introduced | yes |
+| `appropriations-2021r1-hb2257` | Water Resources Department | Introduced | yes |
+| `appropriations-2021r1-hb2271` | Department of Justice | Introduced | yes |
+| `appropriations-2021r1-hb2340` | Department of Human Services | Introduced | yes |
+| `appropriations-2021r1-hb2412` | Higher Education Coordinating Commission | Introduced | yes |
+| `appropriations-2021r1-hb2608` | Department of Education | Introduced | yes |
+| `appropriations-2021r1-hb2661` | State Department of Fish and Wildlife | Introduced | yes |
+| `appropriations-2021r1-hb2662` | Department of Education | Introduced | yes |
+| `appropriations-2021r1-hb2663` | State Forestry Department | Introduced | yes |
+| `appropriations-2021r1-hb2667` | State Forestry Department | Introduced | yes |
+| `appropriations-2021r1-hb2668` | Water Resources Department | Introduced | yes |
+| `appropriations-2021r1-hb2669` | Bureau of Labor and Industries | Introduced | yes |
+| `appropriations-2021r1-hb2670` | Office of Child Care | Introduced | no |
+| `appropriations-2021r1-hb2790` | Oregon Department of Administrative Services | Introduced | yes |
+| `appropriations-2021r1-hb2791` | Department of Human Services | Introduced | yes |
+| `appropriations-2021r1-hb2793` | Department of Education | Introduced | yes |
+| `appropriations-2021r1-hb2795` | State Forestry Department | Introduced | yes |
+| `appropriations-2021r1-hb2805` | Department of Revenue | Introduced | yes |
+| `appropriations-2021r1-hb2833` | Department of Human Services | Introduced | yes |
+| `appropriations-2021r1-hb2892` | Department of State Police | Introduced | yes |
+| `appropriations-2021r1-hb2900` | Bureau of Labor and Industries | Introduced | yes |
+| `appropriations-2021r1-hb2907` | Higher Education Coordinating Commission | Introduced | yes |
+| `appropriations-2021r1-hb2952` | Department of Human Services | Introduced | yes |
+| `appropriations-2021r1-hb2977` | Oregon Health Authority | Introduced | yes |
+| `appropriations-2021r1-hb3090` | Department of Environmental Quality | Introduced | yes |
+| `appropriations-2021r1-hb3105` | Water Resources Department | Introduced | yes |
+| `appropriations-2021r1-hb3158` | State Department of Agriculture | Introduced | yes |
+| `appropriations-2021r1-hb3276` | Department of Human Services | Introduced | yes |
+| `appropriations-2021r1-hb3287` | State Department of Geology and Mineral Industries | Introduced | yes |
+| `appropriations-2021r1-hb3288` | Oregon Department of Administrative Services | Introduced | yes |
+| `appropriations-2021r1-hb3395` | Department of Human Services | Introduced | yes |
+| `appropriations-2021r1-hb3405` | Department of Education | Introduced | yes |
+| `appropriations-2021r1-hb5044` | — | Introduced | — |
+| `appropriations-2021r1-hb5045` | — | Introduced | — |
+| `appropriations-2021r1-hb5046` | — | Introduced | — |
+| `appropriations-2021r1-hb5047` | — | Introduced | — |
+| `appropriations-2021r1-hb5048` | — | Introduced | — |
+| `appropriations-2021r1-hb5049` | — | Introduced | — |
+| `appropriations-2021r1-sb207` | Office of the Governor | Introduced | yes |
+| `appropriations-2021r1-sb227` | Department of Education | Introduced | yes |
+| `appropriations-2021r1-sb345` | Youth Development Division | Introduced | no |
+| `appropriations-2021r1-sb349` | Department of Education | Introduced | yes |
+| `appropriations-2021r1-sb351` | Higher Education Coordinating Commission | Introduced | yes |
+| `appropriations-2021r1-sb354` | Higher Education Coordinating Commission | Introduced | yes |
+| `appropriations-2021r1-sb363` | Oregon Military Department | Introduced | yes |
+| `appropriations-2021r1-sb445` | Department of Education | Introduced | yes |
+| `appropriations-2021r1-sb5548` | — | Introduced | — |
+| `appropriations-2021r1-sb5549` | — | Introduced | — |
+| `appropriations-2021r1-sb5550` | — | Introduced | — |
+| `appropriations-2021r1-sb5551` | — | Introduced | — |
+| `appropriations-2021r1-sb5552` | — | Introduced | — |
+| `appropriations-2021r1-sb5553` | — | Introduced | — |
+| `appropriations-2021r1-sb5554` | — | Introduced | — |
+| `appropriations-2021r1-sb5555` | — | Introduced | — |
+| `appropriations-2021r1-sb642` | State Department of Agriculture | Introduced | yes |
+| `appropriations-2021r1-sb718` | Department of Human Services | Introduced | yes |
+| `appropriations-2021r1-sb826` | Oregon Department of Administrative Services | Introduced | yes |
+| `appropriations-2021r1-sb841` | Department of Justice | Introduced | yes |
+| `appropriations-2022r1-hb4040` | Oregon Business Development Department | Introduced | yes |
+| `appropriations-2022r1-hb4112` | Department of Education | Introduced | yes |
+| `appropriations-2022r1-hb4127` | State Department of Agriculture | Introduced | yes |
+| `appropriations-2022r1-hb4130` | Department of Transportation | Introduced | yes |
+| `appropriations-2022r1-hb4154` | Oregon Department of Administrative Services | Introduced | yes |
+| `appropriations-2022r1-sb1540` | Department of State Police | Introduced | yes |
+| `appropriations-2022r1-sb1573` | State Forestry Department | Introduced | yes |
+| `appropriations-2023r1-hb2166` | Oregon Department of Administrative Services | Introduced | yes |
+| `appropriations-2023r1-hb2175` | Department of Education | Introduced | yes |
+| `appropriations-2023r1-hb2187` | State Forestry Department | Introduced | yes |
+| `appropriations-2023r1-hb2188` | Oregon Department of Administrative Services | Introduced | yes |
+| `appropriations-2023r1-hb2191` | State Parks and Recreation Department | Introduced | yes |
+| `appropriations-2023r1-hb2194` | State Department of Agriculture | Introduced | yes |
+| `appropriations-2023r1-hb2306` | Department of State Police | Introduced | yes |
+| `appropriations-2023r1-hb2391` | Oregon Department of Administrative Services | Introduced | yes |
+| `appropriations-2023r1-hb2392` | Department of Justice | Introduced | yes |
+| `appropriations-2023r1-hb2454` | Housing and Community Services Department | Introduced | yes |
+| `appropriations-2023r1-hb2459` | Oregon Business Development Department | Introduced | yes |
+| `appropriations-2023r1-hb2464` | Oregon Health Authority | Introduced | yes |
+| `appropriations-2023r1-hb2474` | Public Defense Services Commission | Introduced | yes |
+| `appropriations-2023r1-hb2485` | Higher Education Coordinating Commission | Introduced | yes |
+| `appropriations-2023r1-hb2532` | State Department of Fish and Wildlife | Introduced | yes |
+| `appropriations-2023r1-hb2544` | Oregon Health Authority | Introduced | yes |
+| `appropriations-2023r1-hb2588` | State Fire Marshal | Introduced | yes |
+| `appropriations-2023r1-hb2608` | Oregon Health Authority | Introduced | yes |
+| `appropriations-2023r1-hb2613` | Department of Environmental Quality | Introduced | yes |
+| `appropriations-2023r1-hb2635` | Oregon Department of Administrative Services | Introduced | yes |
+| `appropriations-2023r1-hb2651` | Oregon Health Authority | Introduced | yes |
+| `appropriations-2023r1-hb2726` | Early Learning Division of the Department of Education | Introduced | yes |
+| `appropriations-2023r1-hb2743` | Oregon Health Authority | Introduced | yes |
+| `appropriations-2023r1-hb2799` | Department of Transportation | Introduced | yes |
+| `appropriations-2023r1-hb2858` | Department of Land Conservation and Development | Introduced | yes |
+| `appropriations-2023r1-hb2891` | Oregon Patient Safety Commission | Introduced | no |
+| `appropriations-2023r1-hb2907` | State Department of Agriculture | Introduced | yes |
+| `appropriations-2023r1-hb2908` | Oregon Business Development Department | Introduced | yes |
+| `appropriations-2023r1-hb2909` | Oregon Department of Administrative Services | Introduced | yes |
+| `appropriations-2023r1-hb2910` | Oregon Business Development Department | Introduced | yes |
+| `appropriations-2023r1-hb2916` | State Marine Board | Introduced | yes |
+| `appropriations-2023r1-hb2918` | Oregon Health Authority | Introduced | yes |
+| `appropriations-2023r1-hb2933` | Department of Justice | Introduced | yes |
+| `appropriations-2023r1-hb2938` | Oregon Department of Administrative Services | Introduced | yes |
+| `appropriations-2023r1-hb2983` | — | Introduced | — |
+| `appropriations-2023r1-hb3000` | Department of Transportation | Introduced | yes |
+| `appropriations-2023r1-hb3034` | Department of Transportation | Introduced | yes |
+| `appropriations-2023r1-hb3045` | Oregon Department of Administrative Services | Introduced | yes |
+| `appropriations-2023r1-hb3113` | Department of Transportation | Introduced | yes |
+| `appropriations-2023r1-hb3130` | Water Resources Department | Introduced | yes |
+| `appropriations-2023r1-hb3138` | Oregon Department of Administrative Services | Introduced | yes |
+| `appropriations-2023r1-hb3177` | Department of Education | Introduced | yes |
+| `appropriations-2023r1-hb3185` | Oregon Department of Administrative Services | Introduced | yes |
+| `appropriations-2023r1-hb3189` | State Department of Agriculture | Introduced | yes |
+| `appropriations-2023r1-hb3222` | Oregon Department of Administrative Services | Introduced | yes |
+| `appropriations-2023r1-hb3247` | Higher Education Coordinating Commission | Introduced | yes |
+| `appropriations-2023r1-hb3255` | Higher Education Coordinating Commission | Introduced | yes |
+| `appropriations-2023r1-hb3274` | Higher Education Coordinating Commission | Introduced | yes |
+| `appropriations-2023r1-hb3282` | Oregon Department of Administrative Services | Introduced | yes |
+| `appropriations-2023r1-hb3291` | State Department of Fish and Wildlife | Introduced | yes |
+| `appropriations-2023r1-hb3323` | Oregon Department of Administrative Services | Introduced | yes |
+| `appropriations-2023r1-hb3366` | Oregon Watershed Enhancement Board | Introduced | yes |
+| `appropriations-2023r1-hb3416` | Oregon Business Development Department | Introduced | yes |
+| `appropriations-2023r1-hb3466` | Oregon Business Development Department | Introduced | yes |
+| `appropriations-2023r1-hb3488` | Housing and Community Services Department | Introduced | yes |
+| `appropriations-2023r1-hb3516` | Department of Transportation | Introduced | yes |
+| `appropriations-2023r1-hb3547` | Department of Human Services | Introduced | yes |
+| `appropriations-2023r1-hb3613` | Department of Transportation | Introduced | yes |
+| `appropriations-2023r1-hb3627` | Department of Education | Introduced | yes |
+| `appropriations-2023r1-hb5050` | — | Introduced | — |
+| `appropriations-2023r1-hb5051` | — | Introduced | — |
+| `appropriations-2023r1-hb5052` | — | Introduced | — |
+| `appropriations-2023r1-hb5053` | — | Introduced | — |
+| `appropriations-2023r1-sb1003` | Oregon Department of Administrative Services | Introduced | yes |
+| `appropriations-2023r1-sb1006` | Oregon Department of Administrative Services | Introduced | yes |
+| `appropriations-2023r1-sb200` | Oregon Department of Administrative Services | Introduced | yes |
+| `appropriations-2023r1-sb281` | Department of Education | Introduced | yes |
+| `appropriations-2023r1-sb419` | Department of Human Services | Introduced | yes |
+| `appropriations-2023r1-sb431` | Department of Transportation | Introduced | yes |
+| `appropriations-2023r1-sb458` | Higher Education Coordinating Commission | Introduced | yes |
+| `appropriations-2023r1-sb471` | State Department of Agriculture | Introduced | yes |
+| `appropriations-2023r1-sb5547` | — | Introduced | — |
+| `appropriations-2023r1-sb5548` | — | Introduced | — |
+| `appropriations-2023r1-sb5549` | — | Introduced | — |
+| `appropriations-2023r1-sb5550` | — | Introduced | — |
+| `appropriations-2023r1-sb5551` | — | Introduced | — |
+| `appropriations-2023r1-sb564` | Oregon Health Authority | Introduced | yes |
+| `appropriations-2023r1-sb590` | Department of Justice | Introduced | yes |
+| `appropriations-2023r1-sb600` | Higher Education Coordinating Commission | Introduced | yes |
+| `appropriations-2023r1-sb612` | Oregon Department of Administrative Services | Introduced | yes |
+| `appropriations-2023r1-sb621` | Oregon Health Authority | Introduced | yes |
+| `appropriations-2023r1-sb627` | Oregon Department of Administrative Services | Introduced | yes |
+| `appropriations-2023r1-sb653` | State Forestry Department | Introduced | yes |
+| `appropriations-2023r1-sb679` | State Parks and Recreation Department | Introduced | yes |
+| `appropriations-2023r1-sb680` | Oregon Department of Administrative Services | Introduced | yes |
+| `appropriations-2023r1-sb696` | Department of Justice | Introduced | yes |
+| `appropriations-2023r1-sb753` | State Forestry Department | Introduced | yes |
+| `appropriations-2023r1-sb815` | Oregon Department of Administrative Services | Introduced | yes |
+| `appropriations-2023r1-sb828` | State Department of Agriculture | Introduced | yes |
+| `appropriations-2023r1-sb829` | Oregon Department of Administrative Services | Introduced | yes |
+| `appropriations-2023r1-sb841` | Housing and Community Services Department | Introduced | yes |
+| `appropriations-2023r1-sb860` | Housing and Community Services Department | Introduced | yes |
+| `appropriations-2023r1-sb863` | Oregon Department of Administrative Services | Introduced | yes |
+| `appropriations-2023r1-sb885` | State Library | Introduced | yes |
+| `appropriations-2023r1-sb899` | Invasive Species Council | Introduced | no |
+| `appropriations-2023r1-sb924` | Legislative Assembly | Introduced | yes |
+| `appropriations-2023r1-sb948` | Oregon Department of Administrative Services | Introduced | yes |
+| `appropriations-2023r1-sb982` | Oregon Health Authority | Introduced | yes |
+| `appropriations-2023r1-sb983` | Department of Education | Introduced | yes |
+| `appropriations-2024r1-hb4041` | Oregon Business Development Department | Introduced | yes |
+| `appropriations-2024r1-hb4060` | Oregon Watershed Enhancement Board | Introduced | yes |
+| `appropriations-2024r1-hb4105` | Oregon Health Authority | Introduced | yes |
+| `appropriations-2024r1-hb4110` | Oregon Department of Administrative Services | Introduced | yes |
+| `appropriations-2024r1-hb4123` | Department of Justice | Introduced | yes |
+| `appropriations-2024r1-hb4124` | Oregon Business Development Department | Introduced | yes |
+| `appropriations-2024r1-hb4131` | Housing and Community Services Department | Introduced | yes |
+| `appropriations-2024r1-hb4158` | Oregon Business Development Department | Introduced | yes |
+| `appropriations-2024r1-sb1512` | Oregon Department of Administrative Services | Introduced | yes |
+| `appropriations-2024r1-sb1570` | Oregon Department of Administrative Services | Introduced | yes |
+| `appropriations-2024r1-sb1582` | Oregon Business Development Department | Introduced | yes |
+| `appropriations-2024r1-sb1592` | Higher Education Coordinating Commission | Introduced | yes |
+| `appropriations-2025r1-hb2018` | Oregon Business Development Department | Introduced | yes |
+| `appropriations-2025r1-hb2030` | Oregon Department of Administrative Services | Introduced | yes |
+| `appropriations-2025r1-hb2043` | Oregon Department of Administrative Services | Introduced | yes |
+| `appropriations-2025r1-hb2164` | State Department of Agriculture | Introduced | yes |
+| `appropriations-2025r1-hb2165` | Water Resources Department | Introduced | yes |
+| `appropriations-2025r1-hb2167` | Higher Education Coordinating Commission | Introduced | yes |
+| `appropriations-2025r1-hb2257` | Oregon Business Development Department | Introduced | yes |
+| `appropriations-2025r1-hb2401` | Higher Education Coordinating Commission | Introduced | yes |
+| `appropriations-2025r1-hb2405` | Department of Corrections | Introduced | yes |
+| `appropriations-2025r1-hb2408` | Higher Education Coordinating Commission | Introduced | yes |
+| `appropriations-2025r1-hb2527` | Oregon Department of Administrative Services | Introduced | yes |
+| `appropriations-2025r1-hb2531` | Oregon Department of Administrative Services | Introduced | yes |
+| `appropriations-2025r1-hb2532` | Oregon Department of Administrative Services | Introduced | yes |
+| `appropriations-2025r1-hb2543` | Oregon Department of Administrative Services | Introduced | yes |
+| `appropriations-2025r1-hb2546` | Higher Education Coordinating Commission | Introduced | yes |
+| `appropriations-2025r1-hb2588` | Teacher Standards and Practices Commission | Introduced | yes |
+| `appropriations-2025r1-hb2589` | Department of Education | Introduced | yes |
+| `appropriations-2025r1-hb2673` | Department of Education | Introduced | yes |
+| `appropriations-2025r1-hb2675` | Higher Education Coordinating Commission | Introduced | yes |
+| `appropriations-2025r1-hb2681` | Department of Education | Introduced | yes |
+| `appropriations-2025r1-hb2749` | Department of Transportation | Introduced | yes |
+| `appropriations-2025r1-hb2767` | Department of Land Conservation and Development | Introduced | yes |
+| `appropriations-2025r1-hb2772` | Oregon Military Department | Introduced | yes |
+| `appropriations-2025r1-hb2839` | Oregon Military Department | Introduced | yes |
+| `appropriations-2025r1-hb2842` | Oregon Department of Administrative Services | Introduced | yes |
+| `appropriations-2025r1-hb2865` | Department of the State Fire Marshal | Introduced | yes |
+| `appropriations-2025r1-hb2954` | Oregon Health Authority | Introduced | yes |
+| `appropriations-2025r1-hb2976` | Oregon Department of Administrative Services | Introduced | yes |
+| `appropriations-2025r1-hb2979` | Oregon Department of Administrative Services | Introduced | yes |
+| `appropriations-2025r1-hb2984` | State Department of Fish and Wildlife | Introduced | yes |
+| `appropriations-2025r1-hb2991` | Department of Human Services | Introduced | yes |
+| `appropriations-2025r1-hb3001` | Department of Corrections | Introduced | yes |
+| `appropriations-2025r1-hb3006` | Department of Education | Introduced | yes |
+| `appropriations-2025r1-hb3008` | Higher Education Coordinating Commission | Introduced | yes |
+| `appropriations-2025r1-hb3011` | Higher Education Coordinating Commission | Introduced | yes |
+| `appropriations-2025r1-hb3066` | Department of Corrections | Introduced | yes |
+| `appropriations-2025r1-hb3070` | Department of Justice | Introduced | yes |
+| `appropriations-2025r1-hb3109` | Higher Education Coordinating Commission | Introduced | yes |
+| `appropriations-2025r1-hb3116` | Water Resources Department | Introduced | yes |
+| `appropriations-2025r1-hb3131` | Oregon Watershed Enhancement Board | Introduced | yes |
+| `appropriations-2025r1-hb3135` | Oregon Department of Administrative Services | Introduced | yes |
+| `appropriations-2025r1-hb3162` | Department of Education | Introduced | yes |
+| `appropriations-2025r1-hb3180` | Judicial Department | Introduced | yes |
+| `appropriations-2025r1-hb3183` | Higher Education Coordinating Commission | Introduced | yes |
+| `appropriations-2025r1-hb3189` | Oregon Business Development Department | Introduced | yes |
+| `appropriations-2025r1-hb3191` | Oregon Department of Administrative Services | Introduced | yes |
+| `appropriations-2025r1-hb3192` | Oregon Health Authority | Introduced | yes |
+| `appropriations-2025r1-hb3196` | Department of Justice | Introduced | yes |
+| `appropriations-2025r1-hb3219` | Higher Education Coordinating Commission | Introduced | yes |
+| `appropriations-2025r1-hb3239` | Department of Human Services | Introduced | yes |
+| `appropriations-2025r1-hb3273` | Department of the State Fire Marshal | Introduced | yes |
+| `appropriations-2025r1-hb3295` | Department of Transportation | Introduced | yes |
+| `appropriations-2025r1-hb3314` | Higher Education Coordinating Commission | Introduced | yes |
+| `appropriations-2025r1-hb3341` | Oregon Watershed Enhancement Board | Introduced | yes |
+| `appropriations-2025r1-hb3350` | State Forestry Department | Introduced | yes |
+| `appropriations-2025r1-hb3356` | Oregon Department of Administrative Services | Introduced | yes |
+| `appropriations-2025r1-hb3361` | Department of Education | Introduced | yes |
+| `appropriations-2025r1-hb3366` | Oregon Department of Administrative Services | Introduced | yes |
+| `appropriations-2025r1-hb3476` | Oregon Department of Administrative Services | Introduced | yes |
+| `appropriations-2025r1-hb3504` | Teacher Standards and Practices Commission | Introduced | yes |
+| `appropriations-2025r1-hb3528` | Higher Education Coordinating Commission | Introduced | yes |
+| `appropriations-2025r1-hb3543` | Department of Environmental Quality | Introduced | yes |
+| `appropriations-2025r1-hb3567` | Housing and Community Services Department | Introduced | yes |
+| `appropriations-2025r1-hb3568` | Department of Education | Introduced | yes |
+| `appropriations-2025r1-hb3570` | Oregon Business Development Department | Introduced | yes |
+| `appropriations-2025r1-hb3571` | Higher Education Coordinating Commission | Introduced | yes |
+| `appropriations-2025r1-hb3573` | Water Resources Department | Introduced | yes |
+| `appropriations-2025r1-hb3577` | Oregon Department of Administrative Services | Introduced | yes |
+| `appropriations-2025r1-hb3616` | Oregon Department of Administrative Services | Introduced | yes |
+| `appropriations-2025r1-hb3617` | Oregon Department of Administrative Services | Introduced | yes |
+| `appropriations-2025r1-hb3618` | Higher Education Coordinating Commission | Introduced | yes |
+| `appropriations-2025r1-hb3714` | Oregon Department of Administrative Services | Introduced | yes |
+| `appropriations-2025r1-hb3717` | Department of Transportation | Introduced | yes |
+| `appropriations-2025r1-hb3732` | Department of Transportation | Introduced | yes |
+| `appropriations-2025r1-hb3733` | Oregon Department of Administrative Services | Introduced | yes |
+| `appropriations-2025r1-hb3734` | Housing and Community Services Department | Introduced | yes |
+| `appropriations-2025r1-hb3775` | Oregon Department of Administrative Services | Introduced | yes |
+| `appropriations-2025r1-hb3786` | Oregon Ocean Science Trust | Introduced | no |
+| `appropriations-2025r1-hb3837` | Oregon Business Development Department | Introduced | yes |
+| `appropriations-2025r1-hb3842` | Department of Education | Introduced | yes |
+| `appropriations-2025r1-hb3870` | Oregon Business Development Department | Introduced | yes |
+| `appropriations-2025r1-hb3911` | Oregon Department of Administrative Services | Introduced | yes |
+| `appropriations-2025r1-hb3933` | Department of Early Learning and Care | Introduced | yes |
+| `appropriations-2025r1-hb3952` | State Board of Parole and Post-Prison Supervision | Introduced | yes |
+| `appropriations-2025r1-hb5044` | — | Introduced | — |
+| `appropriations-2025r1-hb5045` | — | Introduced | — |
+| `appropriations-2025r1-hb5046` | — | Introduced | — |
+| `appropriations-2025r1-hb5048` | — | Introduced | — |
+| `appropriations-2025r1-sb1000` | Oregon Department of Administrative Services | Introduced | yes |
+| `appropriations-2025r1-sb1001` | Oregon Department of Administrative Services | Introduced | yes |
+| `appropriations-2025r1-sb1013` | Department of Justice | Introduced | yes |
+| `appropriations-2025r1-sb1050` | Oregon Department of Administrative Services | Introduced | yes |
+| `appropriations-2025r1-sb1079` | Housing and Community Services Department | Introduced | yes |
+| `appropriations-2025r1-sb1165` | Oregon Public Defense Commission | Introduced | no |
+| `appropriations-2025r1-sb1167` | Oregon Department of Administrative Services | Introduced | yes |
+| `appropriations-2025r1-sb1183` | State Fire Marshal | Introduced | yes |
+| `appropriations-2025r1-sb1184` | Legislative Assembly | Introduced | yes |
+| `appropriations-2025r1-sb1207` | Oregon Department of Administrative Services | Introduced | yes |
+| `appropriations-2025r1-sb2` | Oregon Department of Administrative Services | Introduced | yes |
+| `appropriations-2025r1-sb231` | Higher Education Coordinating Commission | Introduced | yes |
+| `appropriations-2025r1-sb297` | Department of Transportation | Introduced | yes |
+| `appropriations-2025r1-sb336` | State Department of Agriculture | Introduced | yes |
+| `appropriations-2025r1-sb339` | State Forestry Department | Introduced | yes |
+| `appropriations-2025r1-sb351` | State Department of Fish and Wildlife | Introduced | yes |
+| `appropriations-2025r1-sb353` | State Department of Agriculture | Introduced | yes |
+| `appropriations-2025r1-sb356` | Invasive Species Council | Introduced | no |
+| `appropriations-2025r1-sb361` | Oregon Department of Administrative Services | Introduced | yes |
+| `appropriations-2025r1-sb363` | State Department of Agriculture | Introduced | yes |
+| `appropriations-2025r1-sb420` | Department of Early Learning and Care | Introduced | yes |
+| `appropriations-2025r1-sb424` | Oregon Health Authority | Introduced | yes |
+| `appropriations-2025r1-sb443` | Higher Education Coordinating Commission | Introduced | yes |
+| `appropriations-2025r1-sb452` | Oregon Department of Administrative Services | Introduced | yes |
+| `appropriations-2025r1-sb456` | Department of Education | Introduced | yes |
+| `appropriations-2025r1-sb466` | Oregon Department of Administrative Services | Introduced | yes |
+| `appropriations-2025r1-sb477` | Oregon Criminal Justice Commission | Introduced | yes |
+| `appropriations-2025r1-sb499` | Housing and Community Services Department | Introduced | yes |
+| `appropriations-2025r1-sb515` | Oregon Department of Administrative Services | Introduced | yes |
+| `appropriations-2025r1-sb516` | State Department of Agriculture | Introduced | yes |
+| `appropriations-2025r1-sb520` | Oregon Department of Administrative Services | Introduced | yes |
+| `appropriations-2025r1-sb528` | Oregon Health Authority | Introduced | yes |
+| `appropriations-2025r1-sb5548` | — | Introduced | — |
+| `appropriations-2025r1-sb5549` | — | Introduced | — |
+| `appropriations-2025r1-sb5551` | — | Introduced | — |
+| `appropriations-2025r1-sb5552` | — | Introduced | — |
+| `appropriations-2025r1-sb5553` | — | Introduced | — |
+| `appropriations-2025r1-sb576` | State Department of Agriculture | Introduced | yes |
+| `appropriations-2025r1-sb579` | State Fire Marshal | Introduced | yes |
+| `appropriations-2025r1-sb642` | Department of State Police | Introduced | yes |
+| `appropriations-2025r1-sb720` | Oregon Department of Administrative Services | Introduced | yes |
+| `appropriations-2025r1-sb779` | Higher Education Coordinating Commission | Introduced | yes |
+| `appropriations-2025r1-sb850` | Oregon Health Authority | Introduced | yes |
+| `appropriations-2025r1-sb923` | Oregon Business Development Department | Introduced | yes |
+| `appropriations-2025r1-sb929` | State Parks and Recreation Department | Introduced | yes |
+| `appropriations-2025r1-sb956` | Oregon Department of Administrative Services | Introduced | yes |
+| `appropriations-2025r1-sb985` | State Department of Agriculture | Introduced | yes |
+| `appropriations-2025r1-sb986` | State Department of Agriculture | Introduced | yes |
+| `appropriations-2026r1-hb4056` | State Forestry Department | Introduced | yes |
+| `appropriations-2026r1-hb4117` | Oregon Department of Administrative Services | Introduced | yes |
+| `appropriations-2026r1-hb5201` | — | Introduced | — |
+| `appropriations-2026r1-hb5202` | — | Introduced | — |
+
+## 0b. Enrollment not known — no join
+
+**0 appropriations.** The bill's document records `enrolled: null` and a reason: either the sibling gave no list of documents on file for it (`no version list`), or its session is not listed in `_meta/closed-sessions.yml` (`session not confirmed closed`), where an absent Enrolled document shows nothing yet. That is **not** the same as no Enrolled document on file. No join is built (an honest none beats a wrong one), and it is counted apart.
+
+_None._
+
 ## 1. The BILL leaves the recipient blank — nothing to fix
 
-**62 appropriations.** The text reads `appropriated to ______`. These are HB 5000-series budget templates whose agency has not been filled in yet, so no agency could be extracted because **the bill names none**. Not a parser defect and not a registry gap — there is no fix, only accurate reporting.
+**0 appropriations.** The text reads `appropriated to ______`. These are HB 5000-series budget templates whose agency has not been filled in yet, so no agency could be extracted because **the bill names none**. Not a parser defect and not a registry gap — there is no fix, only accurate reporting.
 
 | captured value | appropriations | example bill |
 |---|---:|---|
-| `(empty)` | 62 | `appropriations-2017r1-hb5046` |
 
 ## 1b. Extraction genuinely failed — the parser
 
@@ -22,50 +499,40 @@ _None._
 
 ## 1c. The bill only MODIFIES prior session laws — the null is accurate
 
-**2 appropriations.** These bills increase, decrease or amend amounts appropriated by earlier session laws ("is increased by $X", "Section 3, chapter 598, Oregon Laws 2023, is amended to read"). The recipient of each amount lives in the amended chapter, not in this bill's own text — no agency name exists here to extract. Joining these means resolving the amended chapter first, which is future work, not parser work.
+**1 appropriations.** These bills increase, decrease or amend amounts appropriated by earlier session laws ("is increased by $X", "Section 3, chapter 598, Oregon Laws 2023, is amended to read"). The recipient of each amount lives in the amended chapter, not in this bill's own text — no agency name exists here to extract. Joining these means resolving the amended chapter first, which is future work, not parser work.
 
 | appropriations | example bill |
 |---:|---|
-| 2 | `appropriations-2020r1-hb5204` |
+| 1 | `appropriations-2024r1-hb5203` |
 
 ## 1d. Multi-recipient itemization — no single recipient exists
 
-**1 appropriations.** The bill appropriates to several bodies in one itemized list ("(1) To the Housing and Community Services Department: ..."). A single `appropriated_to` cannot carry that without attributing the whole bill to one recipient; the names are recorded per document under `recipients_in_itemization`. Per-recipient joins need the join model to carry them — an honest none beats a wrong one.
+**0 appropriations.** The bill appropriates to several bodies in one itemized list ("(1) To the Housing and Community Services Department: ..."). A single `appropriated_to` cannot carry that without attributing the whole bill to one recipient; the names are recorded per document under `recipients_in_itemization`. Per-recipient joins need the join model to carry them — an honest none beats a wrong one.
 
-| recipients (from the bill) | appropriations | example bill |
-|---|---:|---|
-| Housing and Community Services Department; Department of Land Conservation and Development | 1 | `appropriations-2023r1-hb2983` |
+_None._
 
 ## 2. Probable name variant — needs a human to confirm
 
-**2 appropriations.** A registry entry with a `das_agency_number` looks like the same body, usually differing only in word order ("State Forestry Department" vs "Department of Forestry"). **Suggestions are unverified** and were produced by exactly the fuzzy matching `resolve_agency` refuses to apply. Confirm one by recording it in the sibling's registry, not by loosening the matcher.
+**1 appropriations.** A registry entry with a `das_agency_number` looks like the same body, usually differing only in word order ("State Forestry Department" vs "Department of Forestry"). **Suggestions are unverified** and were produced by exactly the fuzzy matching `resolve_agency` refuses to apply. Confirm one by recording it in the sibling's registry, not by loosening the matcher.
 
 | bill says | appropriations | suggested registry entry | code | overlap |
 |---|---:|---|---:|---:|
-| Oregon Public Defense Commission | 2 | `office-of-public-defense-services` | 404 | 0.67 |
+| Oregon Public Defense Commission | 1 | `office-of-public-defense-services` | 404 | 0.67 |
 
 ## 3. In the registry, but no `das_agency_number` — cannot join
 
-**5 appropriations.** The body has a registry entry, so this is NOT a missing agency. It carries no `das_agency_number` — ERF does not track it as a distinct body in the state's financial administration, typically because it is a sub-unit funded through its parent rather than because it fails to appear in the expenditure mirror. Nothing to join to; adding one would mean inventing it.
+**0 appropriations.** The body has a registry entry, so this is NOT a missing agency. It carries no `das_agency_number` — ERF does not track it as a distinct body in the state's financial administration, typically because it is a sub-unit funded through its parent rather than because it fails to appear in the expenditure mirror. Nothing to join to; adding one would mean inventing it.
 
 | bill says | appropriations | registry entry (no `das_agency_number`) |
 |---|---:|---|
-| Youth Development Division | 2 | `oregon-department-of-education-youth-development-division` |
-| Invasive Species Council | 2 | `department-of-agriculture-oregon-invasive-species-council` |
-| Oregon Patient Safety Commission | 1 | `oregon-patient-safety-commission` |
 
 ## 4. No registry counterpart
 
-**14 appropriations.** The exact-only matcher resolved none of these names against the registry, and the content-word suggester below found nothing close enough to propose. THAT IS ALL THIS SECTION MEASURES. Whether a body is absent because it issues no administrative rules and so holds no OAR chapter — the registry is keyed on chapter assignment — or because nobody has looked, is a decision, and decisions live in `_meta/agency-crosswalk.yml`. The last column is that file's, rendered here rather than restated: `reviewed` means somebody established why there is no counterpart, `not-reviewed` means the mechanical check found none and nobody has established why.
+**7 appropriations.** The exact-only matcher resolved none of these names against the registry, and the content-word suggester below found nothing close enough to propose. THAT IS ALL THIS SECTION MEASURES. Whether a body is absent because it issues no administrative rules and so holds no OAR chapter — the registry is keyed on chapter assignment — or because nobody has looked, is a decision, and decisions live in `_meta/agency-crosswalk.yml`. The last column is that file's, rendered here rather than restated: `reviewed` means somebody established why there is no counterpart, `not-reviewed` means the mechanical check found none and nobody has established why.
 
 | bill says | appropriations | closest registry entry (no code / low overlap) | recorded decision (`_meta/agency-crosswalk.yml`) |
 |---|---:|---|---|
-| Emergency Board | 7 | — | `reviewed` — The Emergency Board is a contingency fund that disburses through other agencies, so it issues no administrative rules, holds no OAR chapter, and does not appear in a registry keyed on chapter assignment. Absence here is a fact about the registry's scope, not a gap to fill. |
-| Oregon Ocean Science Trust | 2 | — | `reviewed` — Established by ORS 196.565 as a seven-member appointed body (ORS 196.565 to 196.573). It issues no administrative rules and holds no OAR chapter -- it is named in the Department of State Lands' rules (OAR 141-141-0100, 141-141-0120), which DSL issues. A body that issues no rules correctly does not appear in a registry keyed on chapter assignment. |
-| State Workforce Investment Board | 1 | — | `reviewed` — The predecessor name of the State Workforce and Talent Development Board. It appears in no current ORS section and no OAR rule; the successor name appears in 31 ORS sections. Neither holds an OAR chapter -- the board's programs are established in the Higher Education Coordinating Commission (ORS 660.380, ORS 660.400), which issues the rules. A board that issues no rules has no chapter and correctly does not appear in a registry keyed on chapter assignment. The renaming act was not identified and is deliberately not cited. |
-| Oregon Climate Authority | 1 | — | `reviewed` — No such body was ever created. The single appropriation naming it, HB 5044 (2019 regular session), was never enacted -- it carries no chapter number, no effective date, and remains in the Joint Committee on Ways and Means; only an Introduced version exists. Its companion policy bill, HB 2020 (2019), would have established a "Climate Policy Office" within the Department of Administrative Services -- a differently named body inside an existing department -- and was also not enacted. The string appears in no ORS section and no OAR rule. There is no registry counterpart because there is no body, not because the registry missed one. |
-| State Workforce and Talent Development Board | 1 | — | `reviewed` — Current name of the body formerly called the State Workforce Investment Board (see that entry). Named in 31 ORS sections; holds no OAR chapter of its own -- its programs are established in the Higher Education Coordinating Commission (ORS 660.380, ORS 660.400), which issues the rules. Absence from a chapter-keyed registry is correct by construction, not a gap. |
-| Office of Child Care | 1 | — | `reviewed` — A division within the Department of Early Learning and Care, since renamed -- OAR 414-061-0020 states that the Child Care Licensing Division "is the division within the Department of Early Learning and Care formerly known as the Office of Child Care (OCC)". It holds no OAR chapter of its own; it is named in other bodies' chapters (407, 411, 413, 414, 581), and DELC -- which ERF carries as oregon-department-of-education-early-learning-division (DAS 588, OAR chapter 414) -- issues the rules that govern it. The registry is keyed on chapter assignment, so a division inside a chapter-holder correctly has no entry of its own; mapping this string onto DELC would attribute the parent's rulemaking to one of its divisions. |
+| Emergency Board | 6 | — | `reviewed` — The Emergency Board is a contingency fund that disburses through other agencies, so it issues no administrative rules, holds no OAR chapter, and does not appear in a registry keyed on chapter assignment. Absence here is a fact about the registry's scope, not a gap to fill. |
 | Elliott State Research Forest Authority | 1 | — | `reviewed` — A real, funded body -- its appropriation, HB 5048 (2023 regular session), was enacted as Oregon Laws 2023 chapter 463, effective 2024-01-01. It holds no OAR chapter of its own: the statutes ERF mirrors (ORS 273.830 to 273.840) govern the Elliott State Research Forest and assign management to the State Land Board, and the only rule naming it is in OAR chapter 141, the Department of State Lands. A body that issues no rules under its own chapter correctly has no entry in a registry keyed on chapter assignment. This is NOT the Oregon Climate Authority case: that body was never created; this one exists and is funded, and simply does not hold a chapter. |
 
 ---

@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2025r1-sb5529
 sibling_snapshot_id: measure-2025r1-sb5529-enrolled
 sibling_source_sha256: 54e8ead3a15391cb970a0fc0501388dba90cfbb3aa164e18735039168d392e9d
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: Land Use Board of Appeals
 fund: General Fund

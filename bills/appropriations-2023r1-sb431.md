@@ -32,6 +32,9 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2023r1-sb431
 sibling_snapshot_id: measure-2023r1-sb431-introduced
 sibling_source_sha256: cd038b5c626e74fa814dd5b1ddb27ff25a240999223e9dd27ab7f1eb99eb0bcf
+enrolled: false
+bill_text_versions_available:
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: Department of Transportation
 fund: General Fund
@@ -51,13 +54,17 @@ recipients_in_itemization: []
 > a person. It is not the text of any bill and must not be quoted as an
 > appropriation. The authoritative text is `https://olis.oregonlegislature.gov/liz/2023R1/Downloads/MeasureDocument/SB431/Introduced`.
 
+> **NO ENROLLED DOCUMENT ON FILE.** The legislature mirror has no Enrolled document on file for this measure. The mirror keeps only Introduced and Enrolled documents and drops every other version, so this page does not say how far the bill got, only that no Enrolled document is on file. An Enrolled document means the bill passed both chambers. With no Enrolled document on file, no join to agency spending is built for it. The figures below are read from the mirrored text `measure-2023r1-sb431-introduced`.
+
 # Appropriations in 2023 Regular Session Senate Bill 431
 
 ## At a glance
 
-SB 431 (2023R1): Appropriates moneys from General Fund to Department of Transportation for distribution to Port of Hood River for construction of Hood River-White Salmon Interstate Bridge.
+The legislature mirror has no Enrolled document on file for this measure. Documents on file (the mirror keeps only Introduced and Enrolled): Introduced. The figures on this page are read from the mirrored text; nothing here says the bill passed.
 
-Parsed context: appropriated to **Department of Transportation**, out of the **General Fund**, for the biennium **beginning 2023** (fiscal years 2024–2025).
+The measure's title as mirrored: “SB 431 (2023R1): Appropriates moneys from General Fund to Department of Transportation for distribution to Port of Hood River for construction of Hood River-White Salmon Interstate Bridge.”
+
+Parsed context: recipient parsed from the captured text: **Department of Transportation**, out of the **General Fund**, for the biennium **beginning 2023** (fiscal years 2024–2025).
 
 Extraction status: **single-appropriation**. No itemization to reconcile against.
 

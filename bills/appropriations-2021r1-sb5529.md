@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2021r1-sb5529
 sibling_snapshot_id: measure-2021r1-sb5529-enrolled
 sibling_source_sha256: ce0fb67d648ea0be04f95f2b8a2eee438c297ceb9e7103f354dd8b739162cf59
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: items-without-stated-total
 appropriated_to: Department of Human Services
 fund: General Fund

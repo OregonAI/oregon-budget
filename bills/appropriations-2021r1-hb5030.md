@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2021r1-hb5030
 sibling_snapshot_id: measure-2021r1-hb5030-enrolled
 sibling_source_sha256: 8e76b382aa772cfd873aa52c5370e732cbe1aaa297093134131d9687175f948b
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: items-without-stated-total
 appropriated_to: Public Defense Services Commission
 fund: General Fund

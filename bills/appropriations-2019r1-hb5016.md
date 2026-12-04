@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2019r1-hb5016
 sibling_snapshot_id: measure-2019r1-hb5016-enrolled
 sibling_source_sha256: 6d788a8ab8204ff27e03571d3477f439ce2ab4289e76ac186dd037b58da9d317
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: Department of Education
 fund: General Fund

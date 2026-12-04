@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2023r1-sb5528
 sibling_snapshot_id: measure-2023r1-sb5528-enrolled
 sibling_source_sha256: bb2e35c4955a4f8ebeed9bb995fe101256b5488b5a5630585bc9b56a84275811
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: State Board of Parole and Post-Prison Supervision
 fund: General Fund

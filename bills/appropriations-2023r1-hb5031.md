@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2023r1-hb5031
 sibling_snapshot_id: measure-2023r1-hb5031-enrolled
 sibling_source_sha256: 0fb7b3fedbc1c8525aafc17bbd408ae735a9d640f354d691da656bfa6c220fb4
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: items-without-stated-total
 appropriated_to: Oregon Military Department
 fund: General Fund

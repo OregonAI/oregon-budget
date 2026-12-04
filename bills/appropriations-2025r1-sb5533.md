@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2025r1-sb5533
 sibling_snapshot_id: measure-2025r1-sb5533-enrolled
 sibling_source_sha256: 737225cc7edea3d423d59ef673bf729a678e6047e2c30a0a9b5b1258ba893eba
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: items-without-stated-total
 appropriated_to: Oregon Military Department
 fund: General Fund

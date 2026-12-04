@@ -32,6 +32,9 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2025r1-hb3870
 sibling_snapshot_id: measure-2025r1-hb3870-introduced
 sibling_source_sha256: 97af7f155fc308e63320977e20eb7fdf40e9fea1d2c5489df94a333fba58ec20
+enrolled: false
+bill_text_versions_available:
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: Oregon Business Development Department
 fund: General Fund
@@ -51,17 +54,21 @@ recipients_in_itemization: []
 > a person. It is not the text of any bill and must not be quoted as an
 > appropriation. The authoritative text is `https://olis.oregonlegislature.gov/liz/2025R1/Downloads/MeasureDocument/HB3870/Introduced`.
 
+> **NO ENROLLED DOCUMENT ON FILE.** The legislature mirror has no Enrolled document on file for this measure. The mirror keeps only Introduced and Enrolled documents and drops every other version, so this page does not say how far the bill got, only that no Enrolled document is on file. An Enrolled document means the bill passed both chambers. With no Enrolled document on file, no join to agency spending is built for it. The figures below are read from the mirrored text `measure-2025r1-hb3870-introduced`.
+
 # Appropriations in 2025 Regular Session House Bill 3870
 
 ## At a glance
 
-HB 3870 (2025R1): Appropriates moneys from the General Fund to the Oregon Business Development Department for distribution to local governments and other entities for purposes related to public safety.
+The legislature mirror has no Enrolled document on file for this measure. Documents on file (the mirror keeps only Introduced and Enrolled): Introduced. The figures on this page are read from the mirrored text; nothing here says the bill passed.
 
-Parsed context: appropriated to **Oregon Business Development Department**, out of the **General Fund**, for the biennium **beginning 2025** (fiscal years 2026–2027).
+The measure's title as mirrored: “HB 3870 (2025R1): Appropriates moneys from the General Fund to the Oregon Business Development Department for distribution to local governments and other entities for purposes related to public safety.”
+
+Parsed context: recipient parsed from the captured text: **Oregon Business Development Department**, out of the **General Fund**, for the biennium **beginning 2025** (fiscal years 2026–2027).
 
 Extraction status: **single-appropriation**. No itemization to reconcile against.
 
-This bill appropriates in **18 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
+The mirrored text has dollar amounts in **18 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 
 The full text of this bill lives in the `oregon-legislature` corpus as `measure-2025r1-hb3870` and is referenced, not copied.
 

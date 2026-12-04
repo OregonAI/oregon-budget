@@ -409,7 +409,9 @@ def unmatched_bill(tmp_path):
     bills.mkdir()
     fm = {"id": "appropriations-test-hb0001",
           "appropriated_to": "State Forestry Department",
-          "biennium_fiscal_years": [2024, 2025]}
+          "biennium_fiscal_years": [2024, 2025],
+          # #84: the agency sections of the report list only enrolled bills.
+          "enrolled": True}
     (bills / "appropriations-test-hb0001.md").write_text(
         "---\n" + yaml.safe_dump(fm) + "---\nbody\n", encoding="utf-8")
     return bills

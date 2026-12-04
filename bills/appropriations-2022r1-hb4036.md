@@ -32,6 +32,9 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2022r1-hb4036
 sibling_snapshot_id: measure-2022r1-hb4036-introduced
 sibling_source_sha256: d69b3e539dd34c62736ea23dab123e647c553d7de62cc5ea5d35f3ff3af92f93
+enrolled: false
+bill_text_versions_available:
+- Introduced
 extraction_status: amounts-left-blank
 appropriated_to: Department of Revenue
 fund: General Fund
@@ -49,13 +52,17 @@ recipients_in_itemization: []
 > a person. It is not the text of any bill and must not be quoted as an
 > appropriation. The authoritative text is `https://olis.oregonlegislature.gov/liz/2022R1/Downloads/MeasureDocument/HB4036/Introduced`.
 
+> **NO ENROLLED DOCUMENT ON FILE.** The legislature mirror has no Enrolled document on file for this measure. The mirror keeps only Introduced and Enrolled documents and drops every other version, so this page does not say how far the bill got, only that no Enrolled document is on file. An Enrolled document means the bill passed both chambers. With no Enrolled document on file, no join to agency spending is built for it. The figures below are read from the mirrored text `measure-2022r1-hb4036-introduced`.
+
 # Appropriations in 2022 Regular Session House Bill 4036
 
 ## At a glance
 
-HB 4036 (2022R1): Provides for annual appropriation from General Fund for distribution to City of Salem to fund public safety services provided by city.
+The legislature mirror has no Enrolled document on file for this measure. Documents on file (the mirror keeps only Introduced and Enrolled): Introduced. The figures on this page are read from the mirrored text; nothing here says the bill passed.
 
-Parsed context: appropriated to **Department of Revenue**, out of the **General Fund**.
+The measure's title as mirrored: “HB 4036 (2022R1): Provides for annual appropriation from General Fund for distribution to City of Salem to fund public safety services provided by city.”
+
+Parsed context: recipient parsed from the captured text: **Department of Revenue**, out of the **General Fund**.
 
 Extraction status: **amounts-left-blank**. No itemization to reconcile against.
 
@@ -63,7 +70,7 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Curator notes
 
-**This bill contains 1 appropriation(s) with the dollar figure LEFT BLANK** — the text reads "the amount of $" with no number. Those are appropriations whose sum is unspecified in this version of the bill, not appropriations of zero, and they are counted here rather than in the tables above because there is no figure to report.
+**The mirrored text contains 1 amount(s) LEFT BLANK** — the text reads "the amount of $" with no number. A blank is an unspecified sum, not zero, and these are counted here rather than in the tables above because there is no figure to report.
 
 Summing every dollar figure in an appropriation bill **double-counts**: a bill states an appropriation and then itemizes the same money. The stated appropriation and the line items are separate tables above for exactly that reason, and must never be added together.
 

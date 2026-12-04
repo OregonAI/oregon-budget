@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2025r1-hb5026
 sibling_snapshot_id: measure-2025r1-hb5026-enrolled
 sibling_source_sha256: ea252d23580fdac7a5aa432af1e2a499753e7ec5292da165bddebc9a1c1be062
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: State Parks and Recreation Department
 fund: General Fund

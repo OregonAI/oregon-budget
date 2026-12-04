@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2019r1-hb2006
 sibling_snapshot_id: measure-2019r1-hb2006-enrolled
 sibling_source_sha256: a20608b8644b48191bc9cc742e65e311b6e3df24a2df5b89f01568e5f7f205af
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: Housing and Community Services Department
 fund: General Fund

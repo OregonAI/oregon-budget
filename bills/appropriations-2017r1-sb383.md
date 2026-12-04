@@ -32,6 +32,9 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2017r1-sb383
 sibling_snapshot_id: measure-2017r1-sb383-introduced
 sibling_source_sha256: 3a96d1230ea5c11250de687bf52d11603f94dca7702950de426ee2f915ff1b38
+enrolled: false
+bill_text_versions_available:
+- Introduced
 extraction_status: subsections-not-itemized
 appropriated_to: Department of Environmental Quality
 fund: General Fund
@@ -51,13 +54,17 @@ recipients_in_itemization: []
 > a person. It is not the text of any bill and must not be quoted as an
 > appropriation. The authoritative text is `https://olis.oregonlegislature.gov/liz/2017R1/Downloads/MeasureDocument/SB383/Introduced`.
 
+> **NO ENROLLED DOCUMENT ON FILE.** The legislature mirror has no Enrolled document on file for this measure. The mirror keeps only Introduced and Enrolled documents and drops every other version, so this page does not say how far the bill got, only that no Enrolled document is on file. An Enrolled document means the bill passed both chambers. With no Enrolled document on file, no join to agency spending is built for it. The figures below are read from the mirrored text `measure-2017r1-sb383-introduced`.
+
 # Appropriations in 2017 Regular Session Senate Bill 383
 
 ## At a glance
 
-SB 383 (2017R1): Appropriates moneys from General Fund to Department of Environmental Quality for purposes of awarding grants to develop and administer loan programs to provide low-interest loans for purposes related to on-site septic system repairs, replacements, upgrades and evaluations.
+The legislature mirror has no Enrolled document on file for this measure. Documents on file (the mirror keeps only Introduced and Enrolled): Introduced. The figures on this page are read from the mirrored text; nothing here says the bill passed.
 
-Parsed context: appropriated to **Department of Environmental Quality**, out of the **General Fund**, for the biennium **beginning 2017** (fiscal years 2018–2019).
+The measure's title as mirrored: “SB 383 (2017R1): Appropriates moneys from General Fund to Department of Environmental Quality for purposes of awarding grants to develop and administer loan programs to provide low-interest loans for purposes related to on-site septic system repairs, replacements, upgrades and evaluations.”
+
+Parsed context: recipient parsed from the captured text: **Department of Environmental Quality**, out of the **General Fund**, for the biennium **beginning 2017** (fiscal years 2018–2019).
 
 Extraction status: **subsections-not-itemized**. No itemization to reconcile against.
 

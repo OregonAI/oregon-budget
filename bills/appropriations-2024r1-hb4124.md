@@ -32,6 +32,9 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2024r1-hb4124
 sibling_snapshot_id: measure-2024r1-hb4124-introduced
 sibling_source_sha256: d2295af208c6868a10f8f2149da91dafac36272af7a9b1f07e2c028915c69b61
+enrolled: false
+bill_text_versions_available:
+- Introduced
 extraction_status: items-without-stated-total
 appropriated_to: Oregon Business Development Department
 fund: General Fund
@@ -51,17 +54,21 @@ recipients_in_itemization: []
 > a person. It is not the text of any bill and must not be quoted as an
 > appropriation. The authoritative text is `https://olis.oregonlegislature.gov/liz/2024R1/Downloads/MeasureDocument/HB4124/Introduced`.
 
+> **NO ENROLLED DOCUMENT ON FILE.** The legislature mirror has no Enrolled document on file for this measure. The mirror keeps only Introduced and Enrolled documents and drops every other version, so this page does not say how far the bill got, only that no Enrolled document is on file. An Enrolled document means the bill passed both chambers. With no Enrolled document on file, no join to agency spending is built for it. The figures below are read from the mirrored text `measure-2024r1-hb4124-introduced`.
+
 # Appropriations in 2024 Regular Session House Bill 4124
 
 ## At a glance
 
-HB 4124 (2024R1): Appropriates moneys to the Oregon Business Development Department to distribute to Oregon cultural organizations in response to the negative impact of the COVID-19 pandemic on organization finances.
+The legislature mirror has no Enrolled document on file for this measure. Documents on file (the mirror keeps only Introduced and Enrolled): Introduced. The figures on this page are read from the mirrored text; nothing here says the bill passed.
 
-Parsed context: appropriated to **Oregon Business Development Department**, out of the **General Fund**, for the biennium **ending 2025** (fiscal years 2024–2025).
+The measure's title as mirrored: “HB 4124 (2024R1): Appropriates moneys to the Oregon Business Development Department to distribute to Oregon cultural organizations in response to the negative impact of the COVID-19 pandemic on organization finances.”
+
+Parsed context: recipient parsed from the captured text: **Oregon Business Development Department**, out of the **General Fund**, for the biennium **ending 2025** (fiscal years 2024–2025).
 
 Extraction status: **items-without-stated-total**. No itemization to reconcile against.
 
-This bill appropriates in **3 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
+The mirrored text has dollar amounts in **3 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 
 The full text of this bill lives in the `oregon-legislature` corpus as `measure-2024r1-hb4124` and is referenced, not copied.
 

@@ -32,6 +32,9 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2019r1-sb174
 sibling_snapshot_id: measure-2019r1-sb174-introduced
 sibling_source_sha256: b375f40c551a58424eaa6952697bf10a4142fc0a370cb094124915c13b5917ab
+enrolled: false
+bill_text_versions_available:
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: Department of Human Services
 fund: General Fund
@@ -51,13 +54,17 @@ recipients_in_itemization: []
 > a person. It is not the text of any bill and must not be quoted as an
 > appropriation. The authoritative text is `https://olis.oregonlegislature.gov/liz/2019R1/Downloads/MeasureDocument/SB174/Introduced`.
 
+> **NO ENROLLED DOCUMENT ON FILE.** The legislature mirror has no Enrolled document on file for this measure. The mirror keeps only Introduced and Enrolled documents and drops every other version, so this page does not say how far the bill got, only that no Enrolled document is on file. An Enrolled document means the bill passed both chambers. With no Enrolled document on file, no join to agency spending is built for it. The figures below are read from the mirrored text `measure-2019r1-sb174-introduced`.
+
 # Appropriations in 2019 Regular Session Senate Bill 174
 
 ## At a glance
 
-SB 174 (2019R1): Appropriates moneys to Department of Human Services to collaborate with Oregon Health Authority to establish Center of Excellence on Behavioral Health for Older Adults and People with Disabilities.
+The legislature mirror has no Enrolled document on file for this measure. Documents on file (the mirror keeps only Introduced and Enrolled): Introduced. The figures on this page are read from the mirrored text; nothing here says the bill passed.
 
-Parsed context: appropriated to **Department of Human Services**, out of the **General Fund**, for the biennium **beginning 2019** (fiscal years 2020–2021).
+The measure's title as mirrored: “SB 174 (2019R1): Appropriates moneys to Department of Human Services to collaborate with Oregon Health Authority to establish Center of Excellence on Behavioral Health for Older Adults and People with Disabilities.”
+
+Parsed context: recipient parsed from the captured text: **Department of Human Services**, out of the **General Fund**, for the biennium **beginning 2019** (fiscal years 2020–2021).
 
 Extraction status: **single-appropriation**. No itemization to reconcile against.
 

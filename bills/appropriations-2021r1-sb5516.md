@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2021r1-sb5516
 sibling_snapshot_id: measure-2021r1-sb5516-enrolled
 sibling_source_sha256: 0535765768c26d9aaac89b04a42324cf249a2e3552c92a166472818bf3905fb3
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: items-without-stated-total
 appropriated_to: Department of Environmental Quality
 fund: General Fund

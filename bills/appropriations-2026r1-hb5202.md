@@ -32,6 +32,9 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2026r1-hb5202
 sibling_snapshot_id: measure-2026r1-hb5202-introduced
 sibling_source_sha256: 7f789ebb1a27391d4ccb75e624c4aa1ba3179e1027c1847e27eda74486b98426
+enrolled: false
+bill_text_versions_available:
+- Introduced
 extraction_status: amounts-left-blank
 appropriated_to: null
 fund: General Fund
@@ -51,11 +54,15 @@ recipients_in_itemization: []
 > a person. It is not the text of any bill and must not be quoted as an
 > appropriation. The authoritative text is `https://olis.oregonlegislature.gov/liz/2026R1/Downloads/MeasureDocument/HB5202/Introduced`.
 
+> **NO ENROLLED DOCUMENT ON FILE.** The legislature mirror has no Enrolled document on file for this measure. The mirror keeps only Introduced and Enrolled documents and drops every other version, so this page does not say how far the bill got, only that no Enrolled document is on file. An Enrolled document means the bill passed both chambers. With no Enrolled document on file, no join to agency spending is built for it. The figures below are read from the mirrored text `measure-2026r1-hb5202-introduced`.
+
 # Appropriations in 2026 Regular Session House Bill 5202
 
 ## At a glance
 
-HB 5202 (2026R1): Establishes biennial appropriations and expenditure limitations for ______ for the biennium ending June 30, 2027.
+The legislature mirror has no Enrolled document on file for this measure. Documents on file (the mirror keeps only Introduced and Enrolled): Introduced. The figures on this page are read from the mirrored text; nothing here says the bill passed.
+
+The measure's title as mirrored: “HB 5202 (2026R1): Establishes biennial appropriations and expenditure limitations for ______ for the biennium ending June 30, 2027.”
 
 Parsed context: out of the **General Fund**, for the biennium **ending 2027** (fiscal years 2026–2027).
 
@@ -67,7 +74,7 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 **This bill leaves the RECIPIENT blank** — the text reads "appropriated to ______". It is a budget-bill template whose agency has not been filled in yet. No agency could be extracted because the bill names none; this is not an extraction failure.
 
-**This bill contains 3 appropriation(s) with the dollar figure LEFT BLANK** — the text reads "the amount of $" with no number. Those are appropriations whose sum is unspecified in this version of the bill, not appropriations of zero, and they are counted here rather than in the tables above because there is no figure to report.
+**The mirrored text contains 3 amount(s) LEFT BLANK** — the text reads "the amount of $" with no number. A blank is an unspecified sum, not zero, and these are counted here rather than in the tables above because there is no figure to report.
 
 Summing every dollar figure in an appropriation bill **double-counts**: a bill states an appropriation and then itemizes the same money. The stated appropriation and the line items are separate tables above for exactly that reason, and must never be added together.
 

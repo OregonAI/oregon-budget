@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2021r1-sb5520
 sibling_snapshot_id: measure-2021r1-sb5520-enrolled
 sibling_source_sha256: e0d5f51e5e336eae2a19d0a2419f4ab96637236a858a3a9e1cb0fefc6fa01161
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: Office of the Governor
 fund: General Fund

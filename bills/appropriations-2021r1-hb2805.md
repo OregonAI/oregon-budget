@@ -32,6 +32,9 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2021r1-hb2805
 sibling_snapshot_id: measure-2021r1-hb2805-introduced
 sibling_source_sha256: 3c578059dc7763d47add4348847eba32e16775298908613b374e15b223849fd7
+enrolled: false
+bill_text_versions_available:
+- Introduced
 extraction_status: items-without-stated-total
 appropriated_to: Department of Revenue
 fund: General Fund
@@ -51,17 +54,21 @@ recipients_in_itemization: []
 > a person. It is not the text of any bill and must not be quoted as an
 > appropriation. The authoritative text is `https://olis.oregonlegislature.gov/liz/2021R1/Downloads/MeasureDocument/HB2805/Introduced`.
 
+> **NO ENROLLED DOCUMENT ON FILE.** The legislature mirror has no Enrolled document on file for this measure. The mirror keeps only Introduced and Enrolled documents and drops every other version, so this page does not say how far the bill got, only that no Enrolled document is on file. An Enrolled document means the bill passed both chambers. With no Enrolled document on file, no join to agency spending is built for it. The figures below are read from the mirrored text `measure-2021r1-hb2805-introduced`.
+
 # Appropriations in 2021 Regular Session House Bill 2805
 
 ## At a glance
 
-HB 2805 (2021R1): Appropriates moneys for distribution to Curry County assessor for pilot program to increase employment in assessor's office in order to achieve assessment rotation of seven years for taxable property.
+The legislature mirror has no Enrolled document on file for this measure. Documents on file (the mirror keeps only Introduced and Enrolled): Introduced. The figures on this page are read from the mirrored text; nothing here says the bill passed.
 
-Parsed context: appropriated to **Department of Revenue**, out of the **General Fund**, for the biennium **beginning 2021** (fiscal years 2022–2023).
+The measure's title as mirrored: “HB 2805 (2021R1): Appropriates moneys for distribution to Curry County assessor for pilot program to increase employment in assessor's office in order to achieve assessment rotation of seven years for taxable property.”
+
+Parsed context: recipient parsed from the captured text: **Department of Revenue**, out of the **General Fund**, for the biennium **beginning 2021** (fiscal years 2022–2023).
 
 Extraction status: **items-without-stated-total**. No itemization to reconcile against.
 
-This bill appropriates in **2 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
+The mirrored text has dollar amounts in **2 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 
 The full text of this bill lives in the `oregon-legislature` corpus as `measure-2021r1-hb2805` and is referenced, not copied.
 

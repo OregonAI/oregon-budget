@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2017r1-hb5008
 sibling_snapshot_id: measure-2017r1-hb5008-enrolled
 sibling_source_sha256: d77fc386e659992c027ea42823ba3cfbebf73ba2d9c75893a10acc96384bdae4
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: Employment Relations Board
 fund: General Fund

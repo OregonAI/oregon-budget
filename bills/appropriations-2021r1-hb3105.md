@@ -32,6 +32,9 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2021r1-hb3105
 sibling_snapshot_id: measure-2021r1-hb3105-introduced
 sibling_source_sha256: bb3c88ce0919a9599accb349866b80b517ef6f71e297f40c895256617da3509b
+enrolled: false
+bill_text_versions_available:
+- Introduced
 extraction_status: subsections-not-itemized
 appropriated_to: Water Resources Department
 fund: General Fund
@@ -51,13 +54,17 @@ recipients_in_itemization: []
 > a person. It is not the text of any bill and must not be quoted as an
 > appropriation. The authoritative text is `https://olis.oregonlegislature.gov/liz/2021R1/Downloads/MeasureDocument/HB3105/Introduced`.
 
+> **NO ENROLLED DOCUMENT ON FILE.** The legislature mirror has no Enrolled document on file for this measure. The mirror keeps only Introduced and Enrolled documents and drops every other version, so this page does not say how far the bill got, only that no Enrolled document is on file. An Enrolled document means the bill passed both chambers. With no Enrolled document on file, no join to agency spending is built for it. The figures below are read from the mirrored text `measure-2021r1-hb3105-introduced`.
+
 # Appropriations in 2021 Regular Session House Bill 3105
 
 ## At a glance
 
-HB 3105 (2021R1): Appropriates moneys to Water Resources Department to assist with completion of place-based integrated water resources strategy, to periodically update place-based integrated water resources strategy to inform updates to state integrated water resources strategy or to facilitate implementation of place-based integrated water resources strategy.
+The legislature mirror has no Enrolled document on file for this measure. Documents on file (the mirror keeps only Introduced and Enrolled): Introduced. The figures on this page are read from the mirrored text; nothing here says the bill passed.
 
-Parsed context: appropriated to **Water Resources Department**, out of the **General Fund**, for the biennium **beginning 2021** (fiscal years 2022–2023).
+The measure's title as mirrored: “HB 3105 (2021R1): Appropriates moneys to Water Resources Department to assist with completion of place-based integrated water resources strategy, to periodically update place-based integrated water resources strategy to inform updates to state integrated water resources strategy or to facilitate implementation of place-based integrated water resources strategy.”
+
+Parsed context: recipient parsed from the captured text: **Water Resources Department**, out of the **General Fund**, for the biennium **beginning 2021** (fiscal years 2022–2023).
 
 Extraction status: **subsections-not-itemized**. No itemization to reconcile against.
 

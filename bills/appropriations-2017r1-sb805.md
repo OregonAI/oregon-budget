@@ -32,6 +32,9 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2017r1-sb805
 sibling_snapshot_id: measure-2017r1-sb805-introduced
 sibling_source_sha256: ef8a7417c47814cf393858fceca7fad6b798e5ae502228a74c427f1910430802
+enrolled: false
+bill_text_versions_available:
+- Introduced
 extraction_status: reconciled
 appropriated_to: Higher Education Coordinating Commission
 fund: General Fund
@@ -51,13 +54,17 @@ recipients_in_itemization: []
 > a person. It is not the text of any bill and must not be quoted as an
 > appropriation. The authoritative text is `https://olis.oregonlegislature.gov/liz/2017R1/Downloads/MeasureDocument/SB805/Introduced`.
 
+> **NO ENROLLED DOCUMENT ON FILE.** The legislature mirror has no Enrolled document on file for this measure. The mirror keeps only Introduced and Enrolled documents and drops every other version, so this page does not say how far the bill got, only that no Enrolled document is on file. An Enrolled document means the bill passed both chambers. With no Enrolled document on file, no join to agency spending is built for it. The figures below are read from the mirrored text `measure-2017r1-sb805-introduced`.
+
 # Appropriations in 2017 Regular Session Senate Bill 805
 
 ## At a glance
 
-SB 805 (2017R1): Appropriates moneys to Higher Education Coordinating Commission for biennium beginning July 1, 2017, for agricultural experiment station and branch stations, Oregon State University Extension Service and Forest Research Laboratory programs of Oregon State University.
+The legislature mirror has no Enrolled document on file for this measure. Documents on file (the mirror keeps only Introduced and Enrolled): Introduced. The figures on this page are read from the mirrored text; nothing here says the bill passed.
 
-Parsed context: appropriated to **Higher Education Coordinating Commission**, out of the **General Fund**, for the biennium **beginning 2017** (fiscal years 2018–2019).
+The measure's title as mirrored: “SB 805 (2017R1): Appropriates moneys to Higher Education Coordinating Commission for biennium beginning July 1, 2017, for agricultural experiment station and branch stations, Oregon State University Extension Service and Forest Research Laboratory programs of Oregon State University.”
+
+Parsed context: recipient parsed from the captured text: **Higher Education Coordinating Commission**, out of the **General Fund**, for the biennium **beginning 2017** (fiscal years 2018–2019).
 
 Extraction status: **reconciled**. Every itemized section sums to its own stated appropriation.
 

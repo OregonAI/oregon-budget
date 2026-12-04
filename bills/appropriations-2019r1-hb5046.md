@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2019r1-hb5046
 sibling_snapshot_id: measure-2019r1-hb5046-enrolled
 sibling_source_sha256: 237c7e0f81d2160ff854f30ebed78e68ad48dbb7924fe3a46b18e0487c1486ff
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: Department of Justice
 fund: General Fund

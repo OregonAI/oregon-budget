@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2023r1-sb5525
 sibling_snapshot_id: measure-2023r1-sb5525-enrolled
 sibling_source_sha256: e72e49f088e6f5cffc970dcf207b9a5b6dd677385eebcf3d6152e1ede4a58e0f
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: items-without-stated-total
 appropriated_to: Oregon Health Authority
 fund: General Fund

@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2019r1-hb5009
 sibling_snapshot_id: measure-2019r1-hb5009-enrolled
 sibling_source_sha256: 62ffb448e3cbfc50f249035203a40efac2e5c5a91affdaeee4fdaaf75ebc6acc
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: Columbia River Gorge Commission
 fund: General Fund

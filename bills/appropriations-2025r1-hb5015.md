@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2025r1-hb5015
 sibling_snapshot_id: measure-2025r1-hb5015-enrolled
 sibling_source_sha256: 33b07d042e432347d45922057ef63e78f31c348b81149eebba54f0a080889129
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: Bureau of Labor and Industries
 fund: General Fund

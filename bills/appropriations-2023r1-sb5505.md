@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2023r1-sb5505
 sibling_snapshot_id: measure-2023r1-sb5505-enrolled
 sibling_source_sha256: 8e23ba8315850af622c2fb13a99c9c25752ab3b84f79e5e35f170dd1d3049654
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: Oregon Criminal Justice Commission
 fund: General Fund

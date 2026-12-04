@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2021r1-hb3114
 sibling_snapshot_id: measure-2021r1-hb3114-enrolled
 sibling_source_sha256: 5ceedfb57307bb98e142016c45803c4168b805e9aa683a183fd725407426a2b8
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: partly-reconciled
 appropriated_to: Department of State Lands
 fund: General Fund
