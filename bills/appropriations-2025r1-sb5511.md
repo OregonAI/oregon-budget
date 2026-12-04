@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2025r1-sb5511
 sibling_snapshot_id: measure-2025r1-sb5511-enrolled
 sibling_source_sha256: 9a894d8f5aaed3b618048638b36db0271dc9b409ae2b1516770494d49ad87d99
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: Department of Consumer and Business Services
 fund: General Fund

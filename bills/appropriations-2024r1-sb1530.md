@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2024r1-sb1530
 sibling_snapshot_id: measure-2024r1-sb1530-enrolled
 sibling_source_sha256: 8c2d43633b45dc151a1e27d078c13f2e0f740dbbeef34a9055cbbbc1af0354db
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: items-without-stated-total
 appropriated_to: Housing and Community Services Department
 fund: General Fund

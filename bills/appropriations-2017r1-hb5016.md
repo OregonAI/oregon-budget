@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2017r1-hb5016
 sibling_snapshot_id: measure-2017r1-hb5016-enrolled
 sibling_source_sha256: 3405ec10cf22ef7b8e57165d8c59b1c5aef358b6f56b2d672579fba428ba1968
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: Bureau of Labor and Industries
 fund: General Fund

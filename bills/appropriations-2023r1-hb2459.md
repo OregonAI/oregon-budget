@@ -32,6 +32,9 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2023r1-hb2459
 sibling_snapshot_id: measure-2023r1-hb2459-introduced
 sibling_source_sha256: d95542dd3e41dcbe5e2de529ad996f2c5b9aeccd1a157be12d10d99eb7eb7cd1
+enrolled: false
+bill_text_versions_available:
+- Introduced
 extraction_status: items-without-stated-total
 appropriated_to: Oregon Business Development Department
 fund: General Fund
@@ -51,13 +54,17 @@ recipients_in_itemization: []
 > a person. It is not the text of any bill and must not be quoted as an
 > appropriation. The authoritative text is `https://olis.oregonlegislature.gov/liz/2023R1/Downloads/MeasureDocument/HB2459/Introduced`.
 
+> **NEVER ENROLLED — INTRODUCED VERSION ONLY.** The legislature mirror lists these text versions for this measure: Introduced. No Enrolled version exists in the mirror, so no join to agency spending is built for it. "Enrolled" means a bill passed both chambers; the mirror records which text versions exist, not what the Governor did.
+
 # Appropriations in 2023 Regular Session House Bill 2459
 
 ## At a glance
 
-HB 2459 (2023R1): Appropriates moneys to Oregon Business Development Department to distribute to Oregon cultural organizations in response to negative impact of COVID-19 pandemic on organization finances.
+No Enrolled version exists in the legislature mirror for this measure (versions listed: Introduced). The figures on this page are what the Introduced text would have appropriated had it been enrolled as introduced; nothing here says it passed.
 
-Parsed context: appropriated to **Oregon Business Development Department**, out of the **General Fund**, for the biennium **beginning 2023** (fiscal years 2024–2025).
+The measure's title as mirrored: “HB 2459 (2023R1): Appropriates moneys to Oregon Business Development Department to distribute to Oregon cultural organizations in response to negative impact of COVID-19 pandemic on organization finances.”
+
+Parsed context: recipient parsed from the captured text: **Oregon Business Development Department**, out of the **General Fund**, for the biennium **beginning 2023** (fiscal years 2024–2025).
 
 Extraction status: **items-without-stated-total**. No itemization to reconcile against.
 

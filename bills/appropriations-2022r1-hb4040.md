@@ -32,6 +32,9 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2022r1-hb4040
 sibling_snapshot_id: measure-2022r1-hb4040-introduced
 sibling_source_sha256: 88e71e87db9296b65ab44f75d4f57af722c4ee679fa6b2eb2167e1d6abdadc4e
+enrolled: false
+bill_text_versions_available:
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: Oregon Business Development Department
 fund: General Fund
@@ -51,13 +54,17 @@ recipients_in_itemization: []
 > a person. It is not the text of any bill and must not be quoted as an
 > appropriation. The authoritative text is `https://olis.oregonlegislature.gov/liz/2022R1/Downloads/MeasureDocument/HB4040/Introduced`.
 
+> **NEVER ENROLLED — INTRODUCED VERSION ONLY.** The legislature mirror lists these text versions for this measure: Introduced. No Enrolled version exists in the mirror, so no join to agency spending is built for it. "Enrolled" means a bill passed both chambers; the mirror records which text versions exist, not what the Governor did.
+
 # Appropriations in 2022 Regular Session House Bill 4040
 
 ## At a glance
 
-HB 4040 (2022R1): Appropriates moneys to Oregon Business Development Department to develop and implement program to award grants to Oregon cultural organizations in response to negative impact of COVID-19 pandemic on organizations' earned revenue.
+No Enrolled version exists in the legislature mirror for this measure (versions listed: Introduced). The figures on this page are what the Introduced text would have appropriated had it been enrolled as introduced; nothing here says it passed.
 
-Parsed context: appropriated to **Oregon Business Development Department**, out of the **General Fund**, for the biennium **ending 2023** (fiscal years 2022–2023).
+The measure's title as mirrored: “HB 4040 (2022R1): Appropriates moneys to Oregon Business Development Department to develop and implement program to award grants to Oregon cultural organizations in response to negative impact of COVID-19 pandemic on organizations' earned revenue.”
+
+Parsed context: recipient parsed from the captured text: **Oregon Business Development Department**, out of the **General Fund**, for the biennium **ending 2023** (fiscal years 2022–2023).
 
 Extraction status: **single-appropriation**. No itemization to reconcile against.
 

@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2021r1-sb5508
 sibling_snapshot_id: measure-2021r1-sb5508-enrolled
 sibling_source_sha256: 7115cf27f2132d4a8912bc988ec9ecbce08af7ec09d4181cbc9af17a3a6c2f2d
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: Columbia River Gorge Commission
 fund: General Fund

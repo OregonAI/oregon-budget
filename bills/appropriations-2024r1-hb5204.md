@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2024r1-hb5204
 sibling_snapshot_id: measure-2024r1-hb5204-enrolled
 sibling_source_sha256: c3fc616e299060c238f0f7111038b1986228f417082716d28fe7c7c8cf0e0a46
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: items-without-stated-total
 appropriated_to: Higher Education Coordinating Commission
 fund: General Fund

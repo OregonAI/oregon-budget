@@ -32,6 +32,9 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2023r1-hb2891
 sibling_snapshot_id: measure-2023r1-hb2891-introduced
 sibling_source_sha256: bc02a584ec49077d813d563590ccc6b79bbfe4facf443e343f57e039efe050b6
+enrolled: false
+bill_text_versions_available:
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: Oregon Patient Safety Commission
 fund: General Fund
@@ -51,13 +54,17 @@ recipients_in_itemization: []
 > a person. It is not the text of any bill and must not be quoted as an
 > appropriation. The authoritative text is `https://olis.oregonlegislature.gov/liz/2023R1/Downloads/MeasureDocument/HB2891/Introduced`.
 
+> **NEVER ENROLLED — INTRODUCED VERSION ONLY.** The legislature mirror lists these text versions for this measure: Introduced. No Enrolled version exists in the mirror, so no join to agency spending is built for it. "Enrolled" means a bill passed both chambers; the mirror records which text versions exist, not what the Governor did.
+
 # Appropriations in 2023 Regular Session House Bill 2891
 
 ## At a glance
 
-HB 2891 (2023R1): Appropriates moneys from General Fund to Oregon Patient Safety Commission for purposes of implementing program related to resolution of adverse health care incidents.
+No Enrolled version exists in the legislature mirror for this measure (versions listed: Introduced). The figures on this page are what the Introduced text would have appropriated had it been enrolled as introduced; nothing here says it passed.
 
-Parsed context: appropriated to **Oregon Patient Safety Commission**, out of the **General Fund**, for the biennium **beginning 2023** (fiscal years 2024–2025).
+The measure's title as mirrored: “HB 2891 (2023R1): Appropriates moneys from General Fund to Oregon Patient Safety Commission for purposes of implementing program related to resolution of adverse health care incidents.”
+
+Parsed context: recipient parsed from the captured text: **Oregon Patient Safety Commission**, out of the **General Fund**, for the biennium **beginning 2023** (fiscal years 2024–2025).
 
 Extraction status: **single-appropriation**. No itemization to reconcile against.
 

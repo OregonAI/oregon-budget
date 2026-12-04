@@ -32,6 +32,9 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2019r1-sb351
 sibling_snapshot_id: measure-2019r1-sb351-introduced
 sibling_source_sha256: 636d09c302bfab4ec353abc714921e0f05ca4ceb53c1682b7da0a7d36e136a19
+enrolled: false
+bill_text_versions_available:
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: Department of Education
 fund: General Fund
@@ -51,13 +54,17 @@ recipients_in_itemization: []
 > a person. It is not the text of any bill and must not be quoted as an
 > appropriation. The authoritative text is `https://olis.oregonlegislature.gov/liz/2019R1/Downloads/MeasureDocument/SB351/Introduced`.
 
+> **NEVER ENROLLED — INTRODUCED VERSION ONLY.** The legislature mirror lists these text versions for this measure: Introduced. No Enrolled version exists in the mirror, so no join to agency spending is built for it. "Enrolled" means a bill passed both chambers; the mirror records which text versions exist, not what the Governor did.
+
 # Appropriations in 2019 Regular Session Senate Bill 351
 
 ## At a glance
 
-SB 351 (2019R1): Appropriates to Department of Education for deposit in High School Graduation and College and Career Readiness Fund amount prescribed to be deposited under High School Graduation and College and Career Readiness Act (Ballot Measure 98 (2016)).
+No Enrolled version exists in the legislature mirror for this measure (versions listed: Introduced). The figures on this page are what the Introduced text would have appropriated had it been enrolled as introduced; nothing here says it passed.
 
-Parsed context: appropriated to **Department of Education**, out of the **General Fund**, for the biennium **beginning 2019** (fiscal years 2020–2021).
+The measure's title as mirrored: “SB 351 (2019R1): Appropriates to Department of Education for deposit in High School Graduation and College and Career Readiness Fund amount prescribed to be deposited under High School Graduation and College and Career Readiness Act (Ballot Measure 98 (2016)).”
+
+Parsed context: recipient parsed from the captured text: **Department of Education**, out of the **General Fund**, for the biennium **beginning 2019** (fiscal years 2020–2021).
 
 Extraction status: **single-appropriation**. No itemization to reconcile against.
 

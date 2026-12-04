@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2017r1-hb5005
 sibling_snapshot_id: measure-2017r1-hb5005-enrolled
 sibling_source_sha256: 24cd596f0a655ea8f4347834d6cc53164c9a42f04c0655bc9e8491e7b820b578
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: Oregon Criminal Justice Commission
 fund: General Fund

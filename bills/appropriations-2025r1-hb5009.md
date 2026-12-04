@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2025r1-hb5009
 sibling_snapshot_id: measure-2025r1-hb5009-enrolled
 sibling_source_sha256: 5205eb2d91b753f4e227aed23d3eb177d20fdc1642574af3a8e2013b17a506dd
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: items-without-stated-total
 appropriated_to: State Department of Fish and Wildlife
 fund: General Fund

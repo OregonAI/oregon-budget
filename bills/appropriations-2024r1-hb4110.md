@@ -32,6 +32,9 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2024r1-hb4110
 sibling_snapshot_id: measure-2024r1-hb4110-introduced
 sibling_source_sha256: ada4733aaf12980da2767f7b1c99df1ff1468220e7fbb5b26023d5fa60862f7f
+enrolled: false
+bill_text_versions_available:
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: Oregon Department of Administrative Services
 fund: General Fund
@@ -51,13 +54,17 @@ recipients_in_itemization: []
 > a person. It is not the text of any bill and must not be quoted as an
 > appropriation. The authoritative text is `https://olis.oregonlegislature.gov/liz/2024R1/Downloads/MeasureDocument/HB4110/Introduced`.
 
+> **NEVER ENROLLED — INTRODUCED VERSION ONLY.** The legislature mirror lists these text versions for this measure: Introduced. No Enrolled version exists in the mirror, so no join to agency spending is built for it. "Enrolled" means a bill passed both chambers; the mirror records which text versions exist, not what the Governor did.
+
 # Appropriations in 2024 Regular Session House Bill 4110
 
 ## At a glance
 
-HB 4110 (2024R1): Appropriates moneys from the General Fund to the Oregon Department of Administrative Services for expenses related to the Bridge of the Gods seismic analysis and strengthening project.
+No Enrolled version exists in the legislature mirror for this measure (versions listed: Introduced). The figures on this page are what the Introduced text would have appropriated had it been enrolled as introduced; nothing here says it passed.
 
-Parsed context: appropriated to **Oregon Department of Administrative Services**, out of the **General Fund**, for the biennium **ending 2025** (fiscal years 2024–2025).
+The measure's title as mirrored: “HB 4110 (2024R1): Appropriates moneys from the General Fund to the Oregon Department of Administrative Services for expenses related to the Bridge of the Gods seismic analysis and strengthening project.”
+
+Parsed context: recipient parsed from the captured text: **Oregon Department of Administrative Services**, out of the **General Fund**, for the biennium **ending 2025** (fiscal years 2024–2025).
 
 Extraction status: **single-appropriation**. No itemization to reconcile against.
 

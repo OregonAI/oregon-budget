@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2023r1-sb5527
 sibling_snapshot_id: measure-2023r1-sb5527-enrolled
 sibling_source_sha256: e0726b438d44aca7495a0e3c246590fd20dc37434d0bab7cba0118dcaf190436
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: State Parks and Recreation Department
 fund: General Fund

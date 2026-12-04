@@ -32,6 +32,9 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2022r1-sb1540
 sibling_snapshot_id: measure-2022r1-sb1540-introduced
 sibling_source_sha256: 4b0cf42913ccd3c6e2209aa2c7aa6452e1d7b71566b0df57b6678c5efc5b8536
+enrolled: false
+bill_text_versions_available:
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: Department of State Police
 fund: General Fund
@@ -51,13 +54,17 @@ recipients_in_itemization: []
 > a person. It is not the text of any bill and must not be quoted as an
 > appropriation. The authoritative text is `https://olis.oregonlegislature.gov/liz/2022R1/Downloads/MeasureDocument/SB1540/Introduced`.
 
+> **NEVER ENROLLED — INTRODUCED VERSION ONLY.** The legislature mirror lists these text versions for this measure: Introduced. No Enrolled version exists in the mirror, so no join to agency spending is built for it. "Enrolled" means a bill passed both chambers; the mirror records which text versions exist, not what the Governor did.
+
 # Appropriations in 2022 Regular Session Senate Bill 1540
 
 ## At a glance
 
-SB 1540 (2022R1): Appropriates moneys to Department of State Police to fund Firearms Instant Check System unit.
+No Enrolled version exists in the legislature mirror for this measure (versions listed: Introduced). The figures on this page are what the Introduced text would have appropriated had it been enrolled as introduced; nothing here says it passed.
 
-Parsed context: appropriated to **Department of State Police**, out of the **General Fund**, for the biennium **ending 2023** (fiscal years 2022–2023).
+The measure's title as mirrored: “SB 1540 (2022R1): Appropriates moneys to Department of State Police to fund Firearms Instant Check System unit.”
+
+Parsed context: recipient parsed from the captured text: **Department of State Police**, out of the **General Fund**, for the biennium **ending 2023** (fiscal years 2022–2023).
 
 Extraction status: **single-appropriation**. No itemization to reconcile against.
 

@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2017r1-hb5006
 sibling_snapshot_id: measure-2017r1-hb5006-enrolled
 sibling_source_sha256: 0a55d731ff6a8815c89c8e46d37287815c55390251dd37bb1dbcf8b2b57d898f
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: items-without-stated-total
 appropriated_to: Emergency Board
 fund: General Fund

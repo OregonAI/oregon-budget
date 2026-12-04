@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2019r1-sb5538
 sibling_snapshot_id: measure-2019r1-sb5538-enrolled
 sibling_source_sha256: 270304612c740d30943b16da1a9581c56542dcc948f666e9b35fc17f945bc990
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: items-without-stated-total
 appropriated_to: Department of Veterans’ Affairs
 fund: General Fund

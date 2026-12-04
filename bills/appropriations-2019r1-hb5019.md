@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2019r1-hb5019
 sibling_snapshot_id: measure-2019r1-hb5019-enrolled
 sibling_source_sha256: a21eb9b7069a9ed3734d9f801a04923d310deda68641ddcb1b813bdd1e8341d0
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: items-without-stated-total
 appropriated_to: State Forestry Department
 fund: General Fund

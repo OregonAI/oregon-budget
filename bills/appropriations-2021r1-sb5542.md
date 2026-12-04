@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2021r1-sb5542
 sibling_snapshot_id: measure-2021r1-sb5542-enrolled
 sibling_source_sha256: e1160ab173357267bdaee6f709e1aa9be9a7e13eb8b1c534fa9102ac02a40d78
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: Department of Transportation
 fund: General Fund

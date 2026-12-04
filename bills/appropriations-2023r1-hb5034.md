@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2023r1-hb5034
 sibling_snapshot_id: measure-2023r1-hb5034-enrolled
 sibling_source_sha256: 115d7db49b96ac713252b6b6ba48604697c11b7cd656d3e3f385426852b0e2c1
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: items-without-stated-total
 appropriated_to: Department of Revenue
 fund: General Fund

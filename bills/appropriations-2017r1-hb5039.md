@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2017r1-hb5039
 sibling_snapshot_id: measure-2017r1-hb5039-enrolled
 sibling_source_sha256: e855431cbf2b80001d00fa324877aedbc6774993a0af4b209078f687226fcd29
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: items-without-stated-total
 appropriated_to: Department of Veterans’ Affairs
 fund: General Fund

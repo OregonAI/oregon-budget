@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2023r1-sb5506
 sibling_snapshot_id: measure-2023r1-sb5506-enrolled
 sibling_source_sha256: 073c6731c08bf63ecf38a9c33f130679571efa57fd2b195563f60afe653388ec
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: items-without-stated-total
 appropriated_to: Emergency Board
 fund: General Fund

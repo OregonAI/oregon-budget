@@ -32,6 +32,9 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2023r1-hb2909
 sibling_snapshot_id: measure-2023r1-hb2909-introduced
 sibling_source_sha256: 1ce385123837b81b8c1d7b257eec18d73e659733ac0ccbf87c5ab563569bdb4c
+enrolled: false
+bill_text_versions_available:
+- Introduced
 extraction_status: items-without-stated-total
 appropriated_to: Oregon Department of Administrative Services
 fund: General Fund
@@ -51,13 +54,17 @@ recipients_in_itemization: []
 > a person. It is not the text of any bill and must not be quoted as an
 > appropriation. The authoritative text is `https://olis.oregonlegislature.gov/liz/2023R1/Downloads/MeasureDocument/HB2909/Introduced`.
 
+> **NEVER ENROLLED — INTRODUCED VERSION ONLY.** The legislature mirror lists these text versions for this measure: Introduced. No Enrolled version exists in the mirror, so no join to agency spending is built for it. "Enrolled" means a bill passed both chambers; the mirror records which text versions exist, not what the Governor did.
+
 # Appropriations in 2023 Regular Session House Bill 2909
 
 ## At a glance
 
-HB 2909 (2023R1): Appropriates moneys to Oregon Department of Administrative Services for distribution to Oregon Coast Visitors Association to be expended on various projects.
+No Enrolled version exists in the legislature mirror for this measure (versions listed: Introduced). The figures on this page are what the Introduced text would have appropriated had it been enrolled as introduced; nothing here says it passed.
 
-Parsed context: appropriated to **Oregon Department of Administrative Services**, out of the **General Fund**, for the biennium **beginning 2023** (fiscal years 2024–2025).
+The measure's title as mirrored: “HB 2909 (2023R1): Appropriates moneys to Oregon Department of Administrative Services for distribution to Oregon Coast Visitors Association to be expended on various projects.”
+
+Parsed context: recipient parsed from the captured text: **Oregon Department of Administrative Services**, out of the **General Fund**, for the biennium **beginning 2023** (fiscal years 2024–2025).
 
 Extraction status: **items-without-stated-total**. No itemization to reconcile against.
 

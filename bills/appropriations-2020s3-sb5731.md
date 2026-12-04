@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2020s3-sb5731
 sibling_snapshot_id: measure-2020s3-sb5731-enrolled
 sibling_source_sha256: f399488604f89c7a16ef1823bd54c6dcbf05795e0c0259bab26f7b78d7176b1a
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: multiple-totals-no-itemization
 appropriated_to: Emergency Board
 fund: General Fund

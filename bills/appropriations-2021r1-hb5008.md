@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2021r1-hb5008
 sibling_snapshot_id: measure-2021r1-hb5008-enrolled
 sibling_source_sha256: 5ee5ca0f6f5e2bd99e736940d0207f4f5dbc1017fca52bfccc0a78174966f8c9
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: Employment Relations Board
 fund: General Fund

@@ -32,6 +32,9 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2019r1-hb5053
 sibling_snapshot_id: measure-2019r1-hb5053-introduced
 sibling_source_sha256: db7d65a5ba347837d9aca5dbf61a116910633c9c9ea9766b3b17135955a8cb80
+enrolled: false
+bill_text_versions_available:
+- Introduced
 extraction_status: amounts-left-blank
 appropriated_to: null
 fund: General Fund
@@ -51,11 +54,15 @@ recipients_in_itemization: []
 > a person. It is not the text of any bill and must not be quoted as an
 > appropriation. The authoritative text is `https://olis.oregonlegislature.gov/liz/2019R1/Downloads/MeasureDocument/HB5053/Introduced`.
 
+> **NEVER ENROLLED — INTRODUCED VERSION ONLY.** The legislature mirror lists these text versions for this measure: Introduced. No Enrolled version exists in the mirror, so no join to agency spending is built for it. "Enrolled" means a bill passed both chambers; the mirror records which text versions exist, not what the Governor did.
+
 # Appropriations in 2019 Regular Session House Bill 5053
 
 ## At a glance
 
-HB 5053 (2019R1): Appropriates moneys from General Fund to _____ for biennial expenses.
+No Enrolled version exists in the legislature mirror for this measure (versions listed: Introduced). The figures on this page are what the Introduced text would have appropriated had it been enrolled as introduced; nothing here says it passed.
+
+The measure's title as mirrored: “HB 5053 (2019R1): Appropriates moneys from General Fund to _____ for biennial expenses.”
 
 Parsed context: out of the **General Fund**, for the biennium **beginning 2019** (fiscal years 2020–2021).
 

@@ -32,6 +32,9 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2020r1-hb5204
 sibling_snapshot_id: measure-2020r1-hb5204-introduced
 sibling_source_sha256: 1726a6223599fa2856d7d7834d9c433a033ef143d481b2305d0c71a31e7a50af
+enrolled: false
+bill_text_versions_available:
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: null
 fund: null
@@ -51,11 +54,15 @@ recipients_in_itemization: []
 > a person. It is not the text of any bill and must not be quoted as an
 > appropriation. The authoritative text is `https://olis.oregonlegislature.gov/liz/2020R1/Downloads/MeasureDocument/HB5204/Introduced`.
 
+> **NEVER ENROLLED — INTRODUCED VERSION ONLY.** The legislature mirror lists these text versions for this measure: Introduced. No Enrolled version exists in the mirror, so no join to agency spending is built for it. "Enrolled" means a bill passed both chambers; the mirror records which text versions exist, not what the Governor did.
+
 # Appropriations in 2020 Regular Session House Bill 5204
 
 ## At a glance
 
-HB 5204 (2020R1): Appropriates moneys from General Fund to Emergency Board for allocations during biennium.
+No Enrolled version exists in the legislature mirror for this measure (versions listed: Introduced). The figures on this page are what the Introduced text would have appropriated had it been enrolled as introduced; nothing here says it passed.
+
+The measure's title as mirrored: “HB 5204 (2020R1): Appropriates moneys from General Fund to Emergency Board for allocations during biennium.”
 
 Parsed context: for the biennium **ending 2021** (fiscal years 2020–2021).
 

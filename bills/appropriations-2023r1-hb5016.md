@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2023r1-hb5016
 sibling_snapshot_id: measure-2023r1-hb5016-enrolled
 sibling_source_sha256: e8efca76b1414c105012fe3a4baa3120de8a9135ceaa514c9f8ce2c703b56d35
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: items-without-stated-total
 appropriated_to: State Department of Energy
 fund: General Fund

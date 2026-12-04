@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2017r1-sb5540
 sibling_snapshot_id: measure-2017r1-sb5540-enrolled
 sibling_source_sha256: 9bae466c13a78b8d05c750503661c1f5a9ad660326b1bc86dc0dbfaf429c9813
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: Department of Transportation
 fund: General Fund

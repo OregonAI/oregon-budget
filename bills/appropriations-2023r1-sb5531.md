@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2023r1-sb5531
 sibling_snapshot_id: measure-2023r1-sb5531-enrolled
 sibling_source_sha256: f7da886a501dd60e3f3a434aa2c5f188195f74fd3e3eb0818216608237a47bbc
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: Psychiatric Security Review Board
 fund: General Fund

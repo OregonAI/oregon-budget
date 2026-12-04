@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2025r1-hb5037
 sibling_snapshot_id: measure-2025r1-hb5037-enrolled
 sibling_source_sha256: e44bdb8c365d585f9700f428dd61b52f853c0d66c68c1fd692b5df8105354ace
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: Teacher Standards and Practices Commission
 fund: General Fund

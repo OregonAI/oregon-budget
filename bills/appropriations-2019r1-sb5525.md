@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2019r1-sb5525
 sibling_snapshot_id: measure-2019r1-sb5525-enrolled
 sibling_source_sha256: 458f9bf409aa4595166652a36a1a81035a53dac472666b48f575a8b784717285
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: items-without-stated-total
 appropriated_to: Oregon Health Authority
 fund: General Fund

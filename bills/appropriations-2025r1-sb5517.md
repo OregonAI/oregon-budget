@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2025r1-sb5517
 sibling_snapshot_id: measure-2025r1-sb5517-enrolled
 sibling_source_sha256: 4a66adf331041f657c592ce1a235e187513c2ff689b1298ae70cac7034c27d27
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: items-without-stated-total
 appropriated_to: Oregon Department of Emergency Management
 fund: General Fund

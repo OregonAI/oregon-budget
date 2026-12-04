@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2020s1-sb5711
 sibling_snapshot_id: measure-2020s1-sb5711-enrolled
 sibling_source_sha256: b2c8ac4eee664b85e3c3a9edcbbfe6c2ad9c4e8fd08d3699698c415956c4f6dc
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: Office of the Governor
 fund: General Fund

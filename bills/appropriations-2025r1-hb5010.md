@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2025r1-hb5010
 sibling_snapshot_id: measure-2025r1-hb5010-enrolled
 sibling_source_sha256: 064e072e4f62ca8a511c11d8b53cf7b47d7b70469449876de90bce8686d46983
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: items-without-stated-total
 appropriated_to: State Department of Geology and Mineral Industries
 fund: General Fund

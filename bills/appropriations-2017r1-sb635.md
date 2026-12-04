@@ -32,6 +32,9 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2017r1-sb635
 sibling_snapshot_id: measure-2017r1-sb635-introduced
 sibling_source_sha256: 07c217f6f13dc55cd0583a56666689344a59b8210602798a7752fa68256bb087
+enrolled: false
+bill_text_versions_available:
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: State Forestry Department
 fund: General Fund
@@ -51,13 +54,17 @@ recipients_in_itemization: []
 > a person. It is not the text of any bill and must not be quoted as an
 > appropriation. The authoritative text is `https://olis.oregonlegislature.gov/liz/2017R1/Downloads/MeasureDocument/SB635/Introduced`.
 
+> **NEVER ENROLLED — INTRODUCED VERSION ONLY.** The legislature mirror lists these text versions for this measure: Introduced. No Enrolled version exists in the mirror, so no join to agency spending is built for it. "Enrolled" means a bill passed both chambers; the mirror records which text versions exist, not what the Governor did.
+
 # Appropriations in 2017 Regular Session Senate Bill 635
 
 ## At a glance
 
-SB 635 (2017R1): Appropriates moneys from General Fund to State Forestry Department for Federal Forest Health Program.
+No Enrolled version exists in the legislature mirror for this measure (versions listed: Introduced). The figures on this page are what the Introduced text would have appropriated had it been enrolled as introduced; nothing here says it passed.
 
-Parsed context: appropriated to **State Forestry Department**, out of the **General Fund**, for the biennium **beginning 2017** (fiscal years 2018–2019).
+The measure's title as mirrored: “SB 635 (2017R1): Appropriates moneys from General Fund to State Forestry Department for Federal Forest Health Program.”
+
+Parsed context: recipient parsed from the captured text: **State Forestry Department**, out of the **General Fund**, for the biennium **beginning 2017** (fiscal years 2018–2019).
 
 Extraction status: **single-appropriation**. No itemization to reconcile against.
 

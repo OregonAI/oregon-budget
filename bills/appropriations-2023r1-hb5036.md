@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2023r1-hb5036
 sibling_snapshot_id: measure-2023r1-hb5036-enrolled
 sibling_source_sha256: 4cd6d7bd62c11477d1d198bb975f52bf15834ce8c68b2db26252651e714a4ea0
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: Department of the State Fire Marshal
 fund: General Fund

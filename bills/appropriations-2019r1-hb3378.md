@@ -32,6 +32,9 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2019r1-hb3378
 sibling_snapshot_id: measure-2019r1-hb3378-introduced
 sibling_source_sha256: 45f08951536b0db7fd2a5a1063b415f78a4a9ce8482d3e10849ca1f6bc02d7f3
+enrolled: false
+bill_text_versions_available:
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: Oregon Department of Administrative Services
 fund: General Fund
@@ -51,13 +54,17 @@ recipients_in_itemization: []
 > a person. It is not the text of any bill and must not be quoted as an
 > appropriation. The authoritative text is `https://olis.oregonlegislature.gov/liz/2019R1/Downloads/MeasureDocument/HB3378/Introduced`.
 
+> **NEVER ENROLLED — INTRODUCED VERSION ONLY.** The legislature mirror lists these text versions for this measure: Introduced. No Enrolled version exists in the mirror, so no join to agency spending is built for it. "Enrolled" means a bill passed both chambers; the mirror records which text versions exist, not what the Governor did.
+
 # Appropriations in 2019 Regular Session House Bill 3378
 
 ## At a glance
 
-HB 3378 (2019R1): Appropriates moneys to fund engineering and design work necessary for adding bicycle and pedestrian lane to Bridge of the Gods.
+No Enrolled version exists in the legislature mirror for this measure (versions listed: Introduced). The figures on this page are what the Introduced text would have appropriated had it been enrolled as introduced; nothing here says it passed.
 
-Parsed context: appropriated to **Oregon Department of Administrative Services**, out of the **General Fund**, for the biennium **beginning 2019** (fiscal years 2020–2021).
+The measure's title as mirrored: “HB 3378 (2019R1): Appropriates moneys to fund engineering and design work necessary for adding bicycle and pedestrian lane to Bridge of the Gods.”
+
+Parsed context: recipient parsed from the captured text: **Oregon Department of Administrative Services**, out of the **General Fund**, for the biennium **beginning 2019** (fiscal years 2020–2021).
 
 Extraction status: **single-appropriation**. No itemization to reconcile against.
 

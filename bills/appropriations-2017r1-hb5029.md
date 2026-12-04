@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2017r1-hb5029
 sibling_snapshot_id: measure-2017r1-hb5029-enrolled
 sibling_source_sha256: 824cf921fb423a67bf7bcb68f420a0dec788acc3e66200e7e30dfcbc95d47966
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: State Board of Parole and Post-Prison Supervision
 fund: General Fund

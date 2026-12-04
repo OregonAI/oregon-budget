@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2023r1-hb5040
 sibling_snapshot_id: measure-2023r1-hb5040-enrolled
 sibling_source_sha256: f38c81df0360ab85415e17411d0ee6e0c54093c945c63f04410847af5f58fb63
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: Department of Transportation
 fund: General Fund

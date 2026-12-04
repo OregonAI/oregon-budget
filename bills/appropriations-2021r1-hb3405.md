@@ -32,6 +32,9 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2021r1-hb3405
 sibling_snapshot_id: measure-2021r1-hb3405-introduced
 sibling_source_sha256: 1dfddcaa335a0d9276bdd0b98a30720bb650d5b2971e0ea6eacaad134781f275
+enrolled: false
+bill_text_versions_available:
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: Department of Education
 fund: General Fund
@@ -51,13 +54,17 @@ recipients_in_itemization: []
 > a person. It is not the text of any bill and must not be quoted as an
 > appropriation. The authoritative text is `https://olis.oregonlegislature.gov/liz/2021R1/Downloads/MeasureDocument/HB3405/Introduced`.
 
+> **NEVER ENROLLED — INTRODUCED VERSION ONLY.** The legislature mirror lists these text versions for this measure: Introduced. No Enrolled version exists in the mirror, so no join to agency spending is built for it. "Enrolled" means a bill passed both chambers; the mirror records which text versions exist, not what the Governor did.
+
 # Appropriations in 2021 Regular Session House Bill 3405
 
 ## At a glance
 
-HB 3405 (2021R1): Appropriates moneys from General Fund to Department of Education for State School Fund.
+No Enrolled version exists in the legislature mirror for this measure (versions listed: Introduced). The figures on this page are what the Introduced text would have appropriated had it been enrolled as introduced; nothing here says it passed.
 
-Parsed context: appropriated to **Department of Education**, out of the **General Fund**, for the biennium **beginning 2021** (fiscal years 2022–2023).
+The measure's title as mirrored: “HB 3405 (2021R1): Appropriates moneys from General Fund to Department of Education for State School Fund.”
+
+Parsed context: recipient parsed from the captured text: **Department of Education**, out of the **General Fund**, for the biennium **beginning 2021** (fiscal years 2022–2023).
 
 Extraction status: **single-appropriation**. No itemization to reconcile against.
 

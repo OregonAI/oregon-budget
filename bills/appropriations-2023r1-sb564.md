@@ -32,6 +32,9 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2023r1-sb564
 sibling_snapshot_id: measure-2023r1-sb564-introduced
 sibling_source_sha256: 4594eda9b1dca2f290c5e28b439a1c14dedf98d2b95f5ebc3556907031d88efa
+enrolled: false
+bill_text_versions_available:
+- Introduced
 extraction_status: subsections-not-itemized
 appropriated_to: Oregon Health Authority
 fund: General Fund
@@ -51,13 +54,17 @@ recipients_in_itemization: []
 > a person. It is not the text of any bill and must not be quoted as an
 > appropriation. The authoritative text is `https://olis.oregonlegislature.gov/liz/2023R1/Downloads/MeasureDocument/SB564/Introduced`.
 
+> **NEVER ENROLLED — INTRODUCED VERSION ONLY.** The legislature mirror lists these text versions for this measure: Introduced. No Enrolled version exists in the mirror, so no join to agency spending is built for it. "Enrolled" means a bill passed both chambers; the mirror records which text versions exist, not what the Governor did.
+
 # Appropriations in 2023 Regular Session Senate Bill 564
 
 ## At a glance
 
-SB 564 (2023R1): Appropriates moneys to be used for regional health equity coalitions.
+No Enrolled version exists in the legislature mirror for this measure (versions listed: Introduced). The figures on this page are what the Introduced text would have appropriated had it been enrolled as introduced; nothing here says it passed.
 
-Parsed context: appropriated to **Oregon Health Authority**, out of the **General Fund**, for the biennium **beginning 2023** (fiscal years 2024–2025).
+The measure's title as mirrored: “SB 564 (2023R1): Appropriates moneys to be used for regional health equity coalitions.”
+
+Parsed context: recipient parsed from the captured text: **Oregon Health Authority**, out of the **General Fund**, for the biennium **beginning 2023** (fiscal years 2024–2025).
 
 Extraction status: **subsections-not-itemized**. No itemization to reconcile against.
 

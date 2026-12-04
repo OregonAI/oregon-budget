@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2025r1-hb5032
 sibling_snapshot_id: measure-2025r1-hb5032-enrolled
 sibling_source_sha256: 306c6ae92f9e3291997ff1d7cf1ced6e1c8ead97338216ec6decb594a3a315ee
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: items-without-stated-total
 appropriated_to: Department of Public Safety Standards and Training
 fund: General Fund

@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2017r1-sb5528
 sibling_snapshot_id: measure-2017r1-sb5528-enrolled
 sibling_source_sha256: c25c281577487245197a60d68d1625ef78ea0d8d4d3aeb2918e1376e99f0c679
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: Land Use Board of Appeals
 fund: General Fund

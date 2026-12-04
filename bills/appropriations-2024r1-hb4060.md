@@ -32,6 +32,9 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2024r1-hb4060
 sibling_snapshot_id: measure-2024r1-hb4060-introduced
 sibling_source_sha256: feca310c2e80f873b0d4143c69d2ae4b8087582e9a89b5665666c7ba2a629543
+enrolled: false
+bill_text_versions_available:
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: Oregon Watershed Enhancement Board
 fund: General Fund
@@ -51,13 +54,17 @@ recipients_in_itemization: []
 > a person. It is not the text of any bill and must not be quoted as an
 > appropriation. The authoritative text is `https://olis.oregonlegislature.gov/liz/2024R1/Downloads/MeasureDocument/HB4060/Introduced`.
 
+> **NEVER ENROLLED — INTRODUCED VERSION ONLY.** The legislature mirror lists these text versions for this measure: Introduced. No Enrolled version exists in the mirror, so no join to agency spending is built for it. "Enrolled" means a bill passed both chambers; the mirror records which text versions exist, not what the Governor did.
+
 # Appropriations in 2024 Regular Session House Bill 4060
 
 ## At a glance
 
-HB 4060 (2024R1): Appropriates moneys to the Oregon Watershed Enhancement Board, out of the General Fund, for deposit in the Oregon Agricultural Heritage Fund.
+No Enrolled version exists in the legislature mirror for this measure (versions listed: Introduced). The figures on this page are what the Introduced text would have appropriated had it been enrolled as introduced; nothing here says it passed.
 
-Parsed context: appropriated to **Oregon Watershed Enhancement Board**, out of the **General Fund**, for the biennium **ending 2025** (fiscal years 2024–2025).
+The measure's title as mirrored: “HB 4060 (2024R1): Appropriates moneys to the Oregon Watershed Enhancement Board, out of the General Fund, for deposit in the Oregon Agricultural Heritage Fund.”
+
+Parsed context: recipient parsed from the captured text: **Oregon Watershed Enhancement Board**, out of the **General Fund**, for the biennium **ending 2025** (fiscal years 2024–2025).
 
 Extraction status: **single-appropriation**. No itemization to reconcile against.
 

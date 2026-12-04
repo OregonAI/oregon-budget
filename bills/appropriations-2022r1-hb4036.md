@@ -32,6 +32,9 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2022r1-hb4036
 sibling_snapshot_id: measure-2022r1-hb4036-introduced
 sibling_source_sha256: d69b3e539dd34c62736ea23dab123e647c553d7de62cc5ea5d35f3ff3af92f93
+enrolled: false
+bill_text_versions_available:
+- Introduced
 extraction_status: amounts-left-blank
 appropriated_to: Department of Revenue
 fund: General Fund
@@ -49,13 +52,17 @@ recipients_in_itemization: []
 > a person. It is not the text of any bill and must not be quoted as an
 > appropriation. The authoritative text is `https://olis.oregonlegislature.gov/liz/2022R1/Downloads/MeasureDocument/HB4036/Introduced`.
 
+> **NEVER ENROLLED — INTRODUCED VERSION ONLY.** The legislature mirror lists these text versions for this measure: Introduced. No Enrolled version exists in the mirror, so no join to agency spending is built for it. "Enrolled" means a bill passed both chambers; the mirror records which text versions exist, not what the Governor did.
+
 # Appropriations in 2022 Regular Session House Bill 4036
 
 ## At a glance
 
-HB 4036 (2022R1): Provides for annual appropriation from General Fund for distribution to City of Salem to fund public safety services provided by city.
+No Enrolled version exists in the legislature mirror for this measure (versions listed: Introduced). The figures on this page are what the Introduced text would have appropriated had it been enrolled as introduced; nothing here says it passed.
 
-Parsed context: appropriated to **Department of Revenue**, out of the **General Fund**.
+The measure's title as mirrored: “HB 4036 (2022R1): Provides for annual appropriation from General Fund for distribution to City of Salem to fund public safety services provided by city.”
+
+Parsed context: recipient parsed from the captured text: **Department of Revenue**, out of the **General Fund**.
 
 Extraction status: **amounts-left-blank**. No itemization to reconcile against.
 

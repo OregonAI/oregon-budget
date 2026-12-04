@@ -32,6 +32,9 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2025r1-sb466
 sibling_snapshot_id: measure-2025r1-sb466-introduced
 sibling_source_sha256: d01b74b81771ddb27b792abe4ba199f964b7e746b479d31b1483266d14009086
+enrolled: false
+bill_text_versions_available:
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: Oregon Department of Administrative Services
 fund: General Fund
@@ -51,13 +54,17 @@ recipients_in_itemization: []
 > a person. It is not the text of any bill and must not be quoted as an
 > appropriation. The authoritative text is `https://olis.oregonlegislature.gov/liz/2025R1/Downloads/MeasureDocument/SB466/Introduced`.
 
+> **NEVER ENROLLED — INTRODUCED VERSION ONLY.** The legislature mirror lists these text versions for this measure: Introduced. No Enrolled version exists in the mirror, so no join to agency spending is built for it. "Enrolled" means a bill passed both chambers; the mirror records which text versions exist, not what the Governor did.
+
 # Appropriations in 2025 Regular Session Senate Bill 466
 
 ## At a glance
 
-SB 466 (2025R1): Appropriates moneys from the General Fund to the Oregon Department of Administrative Services for distribution to the Tsuga Community Commission for the Oregon Summer Star program.
+No Enrolled version exists in the legislature mirror for this measure (versions listed: Introduced). The figures on this page are what the Introduced text would have appropriated had it been enrolled as introduced; nothing here says it passed.
 
-Parsed context: appropriated to **Oregon Department of Administrative Services**, out of the **General Fund**, for the biennium **beginning 2025** (fiscal years 2026–2027).
+The measure's title as mirrored: “SB 466 (2025R1): Appropriates moneys from the General Fund to the Oregon Department of Administrative Services for distribution to the Tsuga Community Commission for the Oregon Summer Star program.”
+
+Parsed context: recipient parsed from the captured text: **Oregon Department of Administrative Services**, out of the **General Fund**, for the biennium **beginning 2025** (fiscal years 2026–2027).
 
 Extraction status: **single-appropriation**. No itemization to reconcile against.
 

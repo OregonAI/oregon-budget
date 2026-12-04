@@ -32,6 +32,9 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2019r1-hb2586
 sibling_snapshot_id: measure-2019r1-hb2586-introduced
 sibling_source_sha256: 84ca043cf5533b161474506226ed2046a100f2d1b73feea91d7239a79bbd9520
+enrolled: false
+bill_text_versions_available:
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: Housing and Community Services Department
 fund: General Fund
@@ -51,14 +54,18 @@ recipients_in_itemization: []
 > a person. It is not the text of any bill and must not be quoted as an
 > appropriation. The authoritative text is `https://olis.oregonlegislature.gov/liz/2019R1/Downloads/MeasureDocument/HB2586/Introduced`.
 
+> **NEVER ENROLLED — INTRODUCED VERSION ONLY.** The legislature mirror lists these text versions for this measure: Introduced. No Enrolled version exists in the mirror, so no join to agency spending is built for it. "Enrolled" means a bill passed both chambers; the mirror records which text versions exist, not what the Governor did.
+
 # Appropriations in 2019 Regular Session House Bill 2586
 
 ## At a glance
 
-HB 2586 (2019R1): Requires Housing and Community Services Department to provide grants to nonprofit organizations for providing housing services to low income people undergoing treatment for HIV. 
-	Appropriates moneys to department for grants.
+No Enrolled version exists in the legislature mirror for this measure (versions listed: Introduced). The figures on this page are what the Introduced text would have appropriated had it been enrolled as introduced; nothing here says it passed.
 
-Parsed context: appropriated to **Housing and Community Services Department**, out of the **General Fund**, for the biennium **beginning 2019** (fiscal years 2020–2021).
+The measure's title as mirrored: “HB 2586 (2019R1): Requires Housing and Community Services Department to provide grants to nonprofit organizations for providing housing services to low income people undergoing treatment for HIV. 
+	Appropriates moneys to department for grants.”
+
+Parsed context: recipient parsed from the captured text: **Housing and Community Services Department**, out of the **General Fund**, for the biennium **beginning 2019** (fiscal years 2020–2021).
 
 Extraction status: **single-appropriation**. No itemization to reconcile against.
 

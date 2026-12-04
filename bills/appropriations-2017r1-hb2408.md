@@ -32,6 +32,9 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2017r1-hb2408
 sibling_snapshot_id: measure-2017r1-hb2408-introduced
 sibling_source_sha256: cf2ab7bea881f686f93f91322ceeb146557e8b4591851b531d3eff7afdc3aee1
+enrolled: false
+bill_text_versions_available:
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: Oregon Health Authority
 fund: General Fund
@@ -51,13 +54,17 @@ recipients_in_itemization: []
 > a person. It is not the text of any bill and must not be quoted as an
 > appropriation. The authoritative text is `https://olis.oregonlegislature.gov/liz/2017R1/Downloads/MeasureDocument/HB2408/Introduced`.
 
+> **NEVER ENROLLED — INTRODUCED VERSION ONLY.** The legislature mirror lists these text versions for this measure: Introduced. No Enrolled version exists in the mirror, so no join to agency spending is built for it. "Enrolled" means a bill passed both chambers; the mirror records which text versions exist, not what the Governor did.
+
 # Appropriations in 2017 Regular Session House Bill 2408
 
 ## At a glance
 
-HB 2408 (2017R1): Appropriates moneys to plan, establish and operate new school-based health centers, to increase student access to school-based mental health providers and to fund pilot program that uses trauma-informed approaches.
+No Enrolled version exists in the legislature mirror for this measure (versions listed: Introduced). The figures on this page are what the Introduced text would have appropriated had it been enrolled as introduced; nothing here says it passed.
 
-Parsed context: appropriated to **Oregon Health Authority**, out of the **General Fund**, for the biennium **beginning 2017** (fiscal years 2018–2019).
+The measure's title as mirrored: “HB 2408 (2017R1): Appropriates moneys to plan, establish and operate new school-based health centers, to increase student access to school-based mental health providers and to fund pilot program that uses trauma-informed approaches.”
+
+Parsed context: recipient parsed from the captured text: **Oregon Health Authority**, out of the **General Fund**, for the biennium **beginning 2017** (fiscal years 2018–2019).
 
 Extraction status: **single-appropriation**. No itemization to reconcile against.
 

@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2025r1-sb5538
 sibling_snapshot_id: measure-2025r1-sb5538-enrolled
 sibling_source_sha256: d99432224da94b5b295b620859f9a30163072ec06e563e36da6bf6ac676dff1d
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: items-without-stated-total
 appropriated_to: Department of the State Fire Marshal
 fund: General Fund

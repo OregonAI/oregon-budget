@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2023r1-hb5018
 sibling_snapshot_id: measure-2023r1-hb5018-enrolled
 sibling_source_sha256: be2cee632181ddcfa2f2c4dfe39989ea7c9828fb7b8faba25fcfe050829b5a6e
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: items-without-stated-total
 appropriated_to: Department of Environmental Quality
 fund: General Fund

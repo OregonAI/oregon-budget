@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2019r1-sb5545
 sibling_snapshot_id: measure-2019r1-sb5545-enrolled
 sibling_source_sha256: 33ae5aab119e6aa3b181f4f1561c501d39d8817d67c2f15953e2c2ec363aec94
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: State Department of Energy
 fund: General Fund

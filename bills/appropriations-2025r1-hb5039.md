@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2025r1-hb5039
 sibling_snapshot_id: measure-2025r1-hb5039-enrolled
 sibling_source_sha256: e98f69337d56344ac581770503d4f2902716ed057f3e37f926e6f25be981561f
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: items-without-stated-total
 appropriated_to: Oregon Watershed Enhancement Board
 fund: General Fund

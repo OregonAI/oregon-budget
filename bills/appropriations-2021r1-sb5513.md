@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2021r1-sb5513
 sibling_snapshot_id: measure-2021r1-sb5513-enrolled
 sibling_source_sha256: 94156ab956cd1f2f3207d3bdba06dc940056acb8d114574331e21b84250c37b4
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: items-without-stated-total
 appropriated_to: Department of Education
 fund: General Fund

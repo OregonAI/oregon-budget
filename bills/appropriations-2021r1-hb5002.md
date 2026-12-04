@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2021r1-hb5002
 sibling_snapshot_id: measure-2021r1-hb5002-enrolled
 sibling_source_sha256: d8a69243230f17a9112584f2dbd7dd13231f2728e4caf9098fa37839ac667c63
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: items-without-stated-total
 appropriated_to: Oregon Department of Administrative Services
 fund: General Fund

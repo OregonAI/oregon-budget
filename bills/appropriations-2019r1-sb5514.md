@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2019r1-sb5514
 sibling_snapshot_id: measure-2019r1-sb5514-enrolled
 sibling_source_sha256: 3379974dd2d4db57a72d993633b39e023f01f518fd246a652f3991efc903a642
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: items-without-stated-total
 appropriated_to: Commission on Judicial Fitness and Disability
 fund: General Fund

@@ -32,6 +32,9 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2020r1-sb1554
 sibling_snapshot_id: measure-2020r1-sb1554-introduced
 sibling_source_sha256: c231536e904bf4571680a63adf9c2da789f26b3f8390147f55d9dd01117393c9
+enrolled: false
+bill_text_versions_available:
+- Introduced
 extraction_status: items-without-stated-total
 appropriated_to: Higher Education Coordinating Commission
 fund: General Fund
@@ -51,13 +54,17 @@ recipients_in_itemization: []
 > a person. It is not the text of any bill and must not be quoted as an
 > appropriation. The authoritative text is `https://olis.oregonlegislature.gov/liz/2020R1/Downloads/MeasureDocument/SB1554/Introduced`.
 
+> **NEVER ENROLLED — INTRODUCED VERSION ONLY.** The legislature mirror lists these text versions for this measure: Introduced. No Enrolled version exists in the mirror, so no join to agency spending is built for it. "Enrolled" means a bill passed both chambers; the mirror records which text versions exist, not what the Governor did.
+
 # Appropriations in 2020 Regular Session Senate Bill 1554
 
 ## At a glance
 
-SB 1554 (2020R1): Appropriates moneys from General Fund to Oregon Ocean Science Fund, State Department of Fish and Wildlife, Higher Education Coordinating Commission and Oregon Department of Administrative Services for certain ocean program purposes.
+No Enrolled version exists in the legislature mirror for this measure (versions listed: Introduced). The figures on this page are what the Introduced text would have appropriated had it been enrolled as introduced; nothing here says it passed.
 
-Parsed context: appropriated to **Higher Education Coordinating Commission**, out of the **General Fund**, for the biennium **ending 2021** (fiscal years 2020–2021).
+The measure's title as mirrored: “SB 1554 (2020R1): Appropriates moneys from General Fund to Oregon Ocean Science Fund, State Department of Fish and Wildlife, Higher Education Coordinating Commission and Oregon Department of Administrative Services for certain ocean program purposes.”
+
+Parsed context: recipient parsed from the captured text: **Higher Education Coordinating Commission**, out of the **General Fund**, for the biennium **ending 2021** (fiscal years 2020–2021).
 
 Extraction status: **items-without-stated-total**. No itemization to reconcile against.
 

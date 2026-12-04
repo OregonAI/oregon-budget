@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2023r1-sb5502
 sibling_snapshot_id: measure-2023r1-sb5502-enrolled
 sibling_source_sha256: d7b5e08476b17bec59182b31bd1873071470ba8aaf4f6d7d9b4767e118e6512d
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: items-without-stated-total
 appropriated_to: Oregon Department of Administrative Services
 fund: General Fund

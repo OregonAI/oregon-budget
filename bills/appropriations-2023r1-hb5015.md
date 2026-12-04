@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2023r1-hb5015
 sibling_snapshot_id: measure-2023r1-hb5015-enrolled
 sibling_source_sha256: 5b94eded4c1353023bcb8814993e19a14a0bbe8c4b863cc8a0be2a832dcb9c6a
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: Department of Education
 fund: General Fund

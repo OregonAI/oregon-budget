@@ -32,6 +32,9 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2023r1-sb281
 sibling_snapshot_id: measure-2023r1-sb281-introduced
 sibling_source_sha256: 356e21f7a0d31bafd9a286296e873b5c35430f702be6c3f2d944a625f60a8445
+enrolled: false
+bill_text_versions_available:
+- Introduced
 extraction_status: amounts-left-blank
 appropriated_to: Department of Education
 fund: General Fund
@@ -51,13 +54,17 @@ recipients_in_itemization: []
 > a person. It is not the text of any bill and must not be quoted as an
 > appropriation. The authoritative text is `https://olis.oregonlegislature.gov/liz/2023R1/Downloads/MeasureDocument/SB281/Introduced`.
 
+> **NEVER ENROLLED — INTRODUCED VERSION ONLY.** The legislature mirror lists these text versions for this measure: Introduced. No Enrolled version exists in the mirror, so no join to agency spending is built for it. "Enrolled" means a bill passed both chambers; the mirror records which text versions exist, not what the Governor did.
+
 # Appropriations in 2023 Regular Session Senate Bill 281
 
 ## At a glance
 
-SB 281 (2023R1): Appropriates moneys from General Fund to Department of Education for purposes of conducting comprehensive review of and updating Quality Education Model.
+No Enrolled version exists in the legislature mirror for this measure (versions listed: Introduced). The figures on this page are what the Introduced text would have appropriated had it been enrolled as introduced; nothing here says it passed.
 
-Parsed context: appropriated to **Department of Education**, out of the **General Fund**, for the biennium **beginning 2023** (fiscal years 2024–2025).
+The measure's title as mirrored: “SB 281 (2023R1): Appropriates moneys from General Fund to Department of Education for purposes of conducting comprehensive review of and updating Quality Education Model.”
+
+Parsed context: recipient parsed from the captured text: **Department of Education**, out of the **General Fund**, for the biennium **beginning 2023** (fiscal years 2024–2025).
 
 Extraction status: **amounts-left-blank**. No itemization to reconcile against.
 

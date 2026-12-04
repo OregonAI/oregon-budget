@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2021r1-hb5007
 sibling_snapshot_id: measure-2021r1-hb5007-enrolled
 sibling_source_sha256: bb78cb6d3268dec1ea3031257fdb45d10563c4e12b8d367f46193e5ba8498668
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: items-without-stated-total
 appropriated_to: Employment Department
 fund: General Fund

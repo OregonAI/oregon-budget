@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2017r1-sb5533
 sibling_snapshot_id: measure-2017r1-sb5533-enrolled
 sibling_source_sha256: c8ebfe1e75c799f8a6d76ae5ed26f14771ce178f3b4e961de6b97336adf0e9fd
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: Oregon Department of Administrative Services
 fund: General Fund

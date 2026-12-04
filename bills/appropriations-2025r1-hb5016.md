@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2025r1-hb5016
 sibling_snapshot_id: measure-2025r1-hb5016-enrolled
 sibling_source_sha256: ae03b6e053b19fb031d84c855e0d881b49dcace27a20a697a0407e30b437c257
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: items-without-stated-total
 appropriated_to: Legislative Administration Committee
 fund: General Fund

@@ -32,6 +32,9 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2019r1-hb2945
 sibling_snapshot_id: measure-2019r1-hb2945-introduced
 sibling_source_sha256: 3ed563b7e57a3e681d03ba7f687fccf8a5ae8b0cad300039468668f7bffb54b0
+enrolled: false
+bill_text_versions_available:
+- Introduced
 extraction_status: amounts-left-blank
 appropriated_to: Oregon Health Authority
 fund: General Fund
@@ -51,13 +54,17 @@ recipients_in_itemization: []
 > a person. It is not the text of any bill and must not be quoted as an
 > appropriation. The authoritative text is `https://olis.oregonlegislature.gov/liz/2019R1/Downloads/MeasureDocument/HB2945/Introduced`.
 
+> **NEVER ENROLLED — INTRODUCED VERSION ONLY.** The legislature mirror lists these text versions for this measure: Introduced. No Enrolled version exists in the mirror, so no join to agency spending is built for it. "Enrolled" means a bill passed both chambers; the mirror records which text versions exist, not what the Governor did.
+
 # Appropriations in 2019 Regular Session House Bill 2945
 
 ## At a glance
 
-HB 2945 (2019R1): Requires Oregon Health Authority to increase staff resources dedicated to enforcement of staffing requirements for hospital nurses and appropriates moneys to do so.
+No Enrolled version exists in the legislature mirror for this measure (versions listed: Introduced). The figures on this page are what the Introduced text would have appropriated had it been enrolled as introduced; nothing here says it passed.
 
-Parsed context: appropriated to **Oregon Health Authority**, out of the **General Fund**, for the biennium **beginning 2019** (fiscal years 2020–2021).
+The measure's title as mirrored: “HB 2945 (2019R1): Requires Oregon Health Authority to increase staff resources dedicated to enforcement of staffing requirements for hospital nurses and appropriates moneys to do so.”
+
+Parsed context: recipient parsed from the captured text: **Oregon Health Authority**, out of the **General Fund**, for the biennium **beginning 2019** (fiscal years 2020–2021).
 
 Extraction status: **amounts-left-blank**. No itemization to reconcile against.
 

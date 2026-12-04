@@ -32,6 +32,9 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2025r1-sb2
 sibling_snapshot_id: measure-2025r1-sb2-introduced
 sibling_source_sha256: 2311a368d5cf1c6ca7e1e4d94050fe2421d5a485597daaf52e3816f11ba69d6b
+enrolled: false
+bill_text_versions_available:
+- Introduced
 extraction_status: reconciled
 appropriated_to: Oregon Department of Administrative Services
 fund: General Fund
@@ -51,13 +54,17 @@ recipients_in_itemization: []
 > a person. It is not the text of any bill and must not be quoted as an
 > appropriation. The authoritative text is `https://olis.oregonlegislature.gov/liz/2025R1/Downloads/MeasureDocument/SB2/Introduced`.
 
+> **NEVER ENROLLED — INTRODUCED VERSION ONLY.** The legislature mirror lists these text versions for this measure: Introduced. No Enrolled version exists in the mirror, so no join to agency spending is built for it. "Enrolled" means a bill passed both chambers; the mirror records which text versions exist, not what the Governor did.
+
 # Appropriations in 2025 Regular Session Senate Bill 2
 
 ## At a glance
 
-SB 2 (2025R1): Appropriates moneys from the General Fund to the Oregon Department of Administrative Services for distribution to the Salvage Chief (LSM380) Foundation for the purpose of repairing and upgrading a salvage vessel.
+No Enrolled version exists in the legislature mirror for this measure (versions listed: Introduced). The figures on this page are what the Introduced text would have appropriated had it been enrolled as introduced; nothing here says it passed.
 
-Parsed context: appropriated to **Oregon Department of Administrative Services**, out of the **General Fund**, for the biennium **beginning 2025** (fiscal years 2026–2027).
+The measure's title as mirrored: “SB 2 (2025R1): Appropriates moneys from the General Fund to the Oregon Department of Administrative Services for distribution to the Salvage Chief (LSM380) Foundation for the purpose of repairing and upgrading a salvage vessel.”
+
+Parsed context: recipient parsed from the captured text: **Oregon Department of Administrative Services**, out of the **General Fund**, for the biennium **beginning 2025** (fiscal years 2026–2027).
 
 Extraction status: **reconciled**. Every itemized section sums to its own stated appropriation.
 

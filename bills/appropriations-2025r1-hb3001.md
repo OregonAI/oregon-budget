@@ -32,6 +32,9 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2025r1-hb3001
 sibling_snapshot_id: measure-2025r1-hb3001-introduced
 sibling_source_sha256: aaa25586995cedf92e51f33f5489f0c2ec2c95c20fa386b45f352c53a309a41d
+enrolled: false
+bill_text_versions_available:
+- Introduced
 extraction_status: amounts-left-blank
 appropriated_to: Department of Corrections
 fund: General Fund
@@ -51,13 +54,17 @@ recipients_in_itemization: []
 > a person. It is not the text of any bill and must not be quoted as an
 > appropriation. The authoritative text is `https://olis.oregonlegislature.gov/liz/2025R1/Downloads/MeasureDocument/HB3001/Introduced`.
 
+> **NEVER ENROLLED — INTRODUCED VERSION ONLY.** The legislature mirror lists these text versions for this measure: Introduced. No Enrolled version exists in the mirror, so no join to agency spending is built for it. "Enrolled" means a bill passed both chambers; the mirror records which text versions exist, not what the Governor did.
+
 # Appropriations in 2025 Regular Session House Bill 3001
 
 ## At a glance
 
-HB 3001 (2025R1): Appropriates moneys out of the General Fund to the Department of Corrections to provide housing and employment reentry services to Black adults in custody.
+No Enrolled version exists in the legislature mirror for this measure (versions listed: Introduced). The figures on this page are what the Introduced text would have appropriated had it been enrolled as introduced; nothing here says it passed.
 
-Parsed context: appropriated to **Department of Corrections**, out of the **General Fund**, for the biennium **beginning 2025** (fiscal years 2026–2027).
+The measure's title as mirrored: “HB 3001 (2025R1): Appropriates moneys out of the General Fund to the Department of Corrections to provide housing and employment reentry services to Black adults in custody.”
+
+Parsed context: recipient parsed from the captured text: **Department of Corrections**, out of the **General Fund**, for the biennium **beginning 2025** (fiscal years 2026–2027).
 
 Extraction status: **amounts-left-blank**. No itemization to reconcile against.
 

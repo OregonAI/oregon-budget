@@ -32,6 +32,9 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2021r1-hb2412
 sibling_snapshot_id: measure-2021r1-hb2412-introduced
 sibling_source_sha256: cd147577dcd7b59d7e148c4ad82f4072da2136eb2487ea523748edf5d424dcb0
+enrolled: false
+bill_text_versions_available:
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: Higher Education Coordinating Commission
 fund: General Fund
@@ -51,13 +54,17 @@ recipients_in_itemization: []
 > a person. It is not the text of any bill and must not be quoted as an
 > appropriation. The authoritative text is `https://olis.oregonlegislature.gov/liz/2021R1/Downloads/MeasureDocument/HB2412/Introduced`.
 
+> **NEVER ENROLLED — INTRODUCED VERSION ONLY.** The legislature mirror lists these text versions for this measure: Introduced. No Enrolled version exists in the mirror, so no join to agency spending is built for it. "Enrolled" means a bill passed both chambers; the mirror records which text versions exist, not what the Governor did.
+
 # Appropriations in 2021 Regular Session House Bill 2412
 
 ## At a glance
 
-HB 2412 (2021R1): Appropriates $5,000,000 to Higher Education Coordinating Commission to award grants to certain organizations.
+No Enrolled version exists in the legislature mirror for this measure (versions listed: Introduced). The figures on this page are what the Introduced text would have appropriated had it been enrolled as introduced; nothing here says it passed.
 
-Parsed context: appropriated to **Higher Education Coordinating Commission**, out of the **General Fund**, for the biennium **beginning 2021** (fiscal years 2022–2023).
+The measure's title as mirrored: “HB 2412 (2021R1): Appropriates $5,000,000 to Higher Education Coordinating Commission to award grants to certain organizations.”
+
+Parsed context: recipient parsed from the captured text: **Higher Education Coordinating Commission**, out of the **General Fund**, for the biennium **beginning 2021** (fiscal years 2022–2023).
 
 Extraction status: **single-appropriation**. No itemization to reconcile against.
 

@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2021r1-hb5042
 sibling_snapshot_id: measure-2021r1-hb5042-enrolled
 sibling_source_sha256: 5f08fb1906029c7db12c893f01af498a03cac23cbeb759234554c3ce58c22bc3
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: items-without-stated-total
 appropriated_to: State Forestry Department
 fund: General Fund

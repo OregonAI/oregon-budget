@@ -32,6 +32,9 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2017r1-sb5552
 sibling_snapshot_id: measure-2017r1-sb5552-introduced
 sibling_source_sha256: 6ca9e7584823b7268abde228331e22351e74e2e418bfd6f61f3f094be6858fc5
+enrolled: false
+bill_text_versions_available:
+- Introduced
 extraction_status: amounts-left-blank
 appropriated_to: null
 fund: General Fund
@@ -51,11 +54,15 @@ recipients_in_itemization: []
 > a person. It is not the text of any bill and must not be quoted as an
 > appropriation. The authoritative text is `https://olis.oregonlegislature.gov/liz/2017R1/Downloads/MeasureDocument/SB5552/Introduced`.
 
+> **NEVER ENROLLED — INTRODUCED VERSION ONLY.** The legislature mirror lists these text versions for this measure: Introduced. No Enrolled version exists in the mirror, so no join to agency spending is built for it. "Enrolled" means a bill passed both chambers; the mirror records which text versions exist, not what the Governor did.
+
 # Appropriations in 2017 Regular Session Senate Bill 5552
 
 ## At a glance
 
-SB 5552 (2017R1): Appropriates moneys from General Fund to _____ for biennial expenses.
+No Enrolled version exists in the legislature mirror for this measure (versions listed: Introduced). The figures on this page are what the Introduced text would have appropriated had it been enrolled as introduced; nothing here says it passed.
+
+The measure's title as mirrored: “SB 5552 (2017R1): Appropriates moneys from General Fund to _____ for biennial expenses.”
 
 Parsed context: out of the **General Fund**, for the biennium **beginning 2017** (fiscal years 2018–2019).
 

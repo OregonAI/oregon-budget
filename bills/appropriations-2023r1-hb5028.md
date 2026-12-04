@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2023r1-hb5028
 sibling_snapshot_id: measure-2023r1-hb5028-enrolled
 sibling_source_sha256: 1e0e4316abc75ec6a0d60e8e3673191ec10a442a6d8bf3b6eb3a7e20152ea96c
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: Land Use Board of Appeals
 fund: General Fund

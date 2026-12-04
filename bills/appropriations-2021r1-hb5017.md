@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2021r1-hb5017
 sibling_snapshot_id: measure-2021r1-hb5017-enrolled
 sibling_source_sha256: 5e8dd4bffc33cf61322b663d4f2bf32ca827d74b4b6a0bf84d98db97f11d86b4
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: State Library
 fund: General Fund

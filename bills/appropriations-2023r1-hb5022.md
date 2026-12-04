@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2023r1-hb5022
 sibling_snapshot_id: measure-2023r1-hb5022-enrolled
 sibling_source_sha256: cf8480f6aecb0d4a6855184ac4b1413f2b6880ad3d27528d03219f5348c3922f
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: Office of the Governor
 fund: General Fund

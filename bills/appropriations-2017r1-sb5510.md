@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2017r1-sb5510
 sibling_snapshot_id: measure-2017r1-sb5510-enrolled
 sibling_source_sha256: 24db98cf6902637f25b66d0628dbf729628c5bbde6c5aa61d2f7a9ae1044f33b
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: Columbia River Gorge Commission
 fund: General Fund

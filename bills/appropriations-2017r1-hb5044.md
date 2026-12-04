@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2017r1-hb5044
 sibling_snapshot_id: measure-2017r1-hb5044-enrolled
 sibling_source_sha256: 0c7f3627952a5f14b37788761be647a613f0ba4dcb015db04c0b7cf32e748cbc
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: State Forestry Department
 fund: General Fund

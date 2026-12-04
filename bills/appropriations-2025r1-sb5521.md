@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2025r1-sb5521
 sibling_snapshot_id: measure-2025r1-sb5521-enrolled
 sibling_source_sha256: e6023b86857f8900a8acad41abeef6be836d3b7700a7d1a7550a7190f1df2467
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: items-without-stated-total
 appropriated_to: State Forestry Department
 fund: General Fund

@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2023r1-hb5049
 sibling_snapshot_id: measure-2023r1-hb5049-enrolled
 sibling_source_sha256: 448a99c94e144f0c7c0dbd3fb36dffe39e0ed0fd615a25628cc257f85c26a748
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: Employment Department
 fund: General Fund

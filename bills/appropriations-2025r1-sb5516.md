@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2025r1-sb5516
 sibling_snapshot_id: measure-2025r1-sb5516-enrolled
 sibling_source_sha256: 0b7daf82ad7594a55f015a5792c438da21878fcaf339a4ca59d2cf8c04ec098a
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: Department of Education
 fund: General Fund

@@ -32,6 +32,9 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2023r1-hb2613
 sibling_snapshot_id: measure-2023r1-hb2613-introduced
 sibling_source_sha256: 8202a1f59f9d214496c45556189e1a6f80cd5ebc53f52c209c792f024d9a5114
+enrolled: false
+bill_text_versions_available:
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: Department of Environmental Quality
 fund: General Fund
@@ -51,13 +54,17 @@ recipients_in_itemization: []
 > a person. It is not the text of any bill and must not be quoted as an
 > appropriation. The authoritative text is `https://olis.oregonlegislature.gov/liz/2023R1/Downloads/MeasureDocument/HB2613/Introduced`.
 
+> **NEVER ENROLLED — INTRODUCED VERSION ONLY.** The legislature mirror lists these text versions for this measure: Introduced. No Enrolled version exists in the mirror, so no join to agency spending is built for it. "Enrolled" means a bill passed both chambers; the mirror records which text versions exist, not what the Governor did.
+
 # Appropriations in 2023 Regular Session House Bill 2613
 
 ## At a glance
 
-HB 2613 (2023R1): Appropriates $30,000,000 to Department of Environmental Quality for deposit in Zero-Emission Incentive Fund.
+No Enrolled version exists in the legislature mirror for this measure (versions listed: Introduced). The figures on this page are what the Introduced text would have appropriated had it been enrolled as introduced; nothing here says it passed.
 
-Parsed context: appropriated to **Department of Environmental Quality**, out of the **General Fund**, for the biennium **beginning 2023** (fiscal years 2024–2025).
+The measure's title as mirrored: “HB 2613 (2023R1): Appropriates $30,000,000 to Department of Environmental Quality for deposit in Zero-Emission Incentive Fund.”
+
+Parsed context: recipient parsed from the captured text: **Department of Environmental Quality**, out of the **General Fund**, for the biennium **beginning 2023** (fiscal years 2024–2025).
 
 Extraction status: **single-appropriation**. No itemization to reconcile against.
 

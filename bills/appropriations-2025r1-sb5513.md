@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2025r1-sb5513
 sibling_snapshot_id: measure-2025r1-sb5513-enrolled
 sibling_source_sha256: 13b40de5ac4e024864e1f15e8e800e3d04d568a9f260448c8f069d2d2ea1cd25
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: Department of Justice
 fund: General Fund

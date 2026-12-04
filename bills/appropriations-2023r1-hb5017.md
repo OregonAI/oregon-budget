@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2023r1-hb5017
 sibling_snapshot_id: measure-2023r1-hb5017-enrolled
 sibling_source_sha256: e96c071a8746c8d87606363cbcf67409fcaab14996278b3de95336e4d9b891d8
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: items-without-stated-total
 appropriated_to: Oregon Department of Emergency Management
 fund: General Fund

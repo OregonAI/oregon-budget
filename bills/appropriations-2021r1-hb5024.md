@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2021r1-hb5024
 sibling_snapshot_id: measure-2021r1-hb5024-enrolled
 sibling_source_sha256: 0dbe6479450e76067f10f6395af562fc7fd96aeedbe3d193fcf452400493d2c2
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: items-without-stated-total
 appropriated_to: Oregon Health Authority
 fund: General Fund

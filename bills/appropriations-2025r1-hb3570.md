@@ -32,6 +32,9 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2025r1-hb3570
 sibling_snapshot_id: measure-2025r1-hb3570-introduced
 sibling_source_sha256: 914c27017ac8e2893ff5642019785db650bf882e8ad831055db2e5e1e784a761
+enrolled: false
+bill_text_versions_available:
+- Introduced
 extraction_status: amounts-left-blank
 appropriated_to: Oregon Business Development Department
 fund: General Fund
@@ -51,13 +54,17 @@ recipients_in_itemization: []
 > a person. It is not the text of any bill and must not be quoted as an
 > appropriation. The authoritative text is `https://olis.oregonlegislature.gov/liz/2025R1/Downloads/MeasureDocument/HB3570/Introduced`.
 
+> **NEVER ENROLLED — INTRODUCED VERSION ONLY.** The legislature mirror lists these text versions for this measure: Introduced. No Enrolled version exists in the mirror, so no join to agency spending is built for it. "Enrolled" means a bill passed both chambers; the mirror records which text versions exist, not what the Governor did.
+
 # Appropriations in 2025 Regular Session House Bill 3570
 
 ## At a glance
 
-HB 3570 (2025R1): Appropriates moneys to the Oregon Business Development Department to update the inventory of community infrastructure project needs related to the production of new housing and prepare reports on the inventory update and the processes and programs for maintaining inventories of, and providing funding for, drinking water, wastewater and stormwater infrastructure projects.
+No Enrolled version exists in the legislature mirror for this measure (versions listed: Introduced). The figures on this page are what the Introduced text would have appropriated had it been enrolled as introduced; nothing here says it passed.
 
-Parsed context: appropriated to **Oregon Business Development Department**, out of the **General Fund**, for the biennium **ending 2025** (fiscal years 2024–2025).
+The measure's title as mirrored: “HB 3570 (2025R1): Appropriates moneys to the Oregon Business Development Department to update the inventory of community infrastructure project needs related to the production of new housing and prepare reports on the inventory update and the processes and programs for maintaining inventories of, and providing funding for, drinking water, wastewater and stormwater infrastructure projects.”
+
+Parsed context: recipient parsed from the captured text: **Oregon Business Development Department**, out of the **General Fund**, for the biennium **ending 2025** (fiscal years 2024–2025).
 
 Extraction status: **amounts-left-blank**. No itemization to reconcile against.
 

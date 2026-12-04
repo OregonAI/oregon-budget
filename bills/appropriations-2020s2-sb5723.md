@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2020s2-sb5723
 sibling_snapshot_id: measure-2020s2-sb5723-enrolled
 sibling_source_sha256: 4c7469e22e06ca22525263e3c5eeef8de9e00c5999c3292cfdc67ab82af77a2b
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: Oregon Department of Administrative Services
 fund: General Fund

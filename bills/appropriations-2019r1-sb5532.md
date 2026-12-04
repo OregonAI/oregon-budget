@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2019r1-sb5532
 sibling_snapshot_id: measure-2019r1-sb5532-enrolled
 sibling_source_sha256: e1a835ccd58f55237a723fb122b4b3903b1863e779a66111920a5b91f6d683c4
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: items-without-stated-total
 appropriated_to: Public Defense Services Commission
 fund: General Fund

@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2023r1-hb5035
 sibling_snapshot_id: measure-2023r1-hb5035-enrolled
 sibling_source_sha256: ccfab895f51e98cf8123eb01064d950a37c024dce540c94c1b77de5a12e99421
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: items-without-stated-total
 appropriated_to: Secretary of State
 fund: General Fund

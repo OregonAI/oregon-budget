@@ -32,6 +32,9 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2025r1-hb3341
 sibling_snapshot_id: measure-2025r1-hb3341-introduced
 sibling_source_sha256: 1172cdbd3aca202f6275400f49309e2db90e421673ab41645ff58378a143989c
+enrolled: false
+bill_text_versions_available:
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: Oregon Watershed Enhancement Board
 fund: General Fund
@@ -51,13 +54,17 @@ recipients_in_itemization: []
 > a person. It is not the text of any bill and must not be quoted as an
 > appropriation. The authoritative text is `https://olis.oregonlegislature.gov/liz/2025R1/Downloads/MeasureDocument/HB3341/Introduced`.
 
+> **NEVER ENROLLED — INTRODUCED VERSION ONLY.** The legislature mirror lists these text versions for this measure: Introduced. No Enrolled version exists in the mirror, so no join to agency spending is built for it. "Enrolled" means a bill passed both chambers; the mirror records which text versions exist, not what the Governor did.
+
 # Appropriations in 2025 Regular Session House Bill 3341
 
 ## At a glance
 
-HB 3341 (2025R1): Appropriates moneys from the General Fund to the Oregon Watershed Enhancement Board for deposit in the Community Drinking Water Enhancement and Protection Fund.
+No Enrolled version exists in the legislature mirror for this measure (versions listed: Introduced). The figures on this page are what the Introduced text would have appropriated had it been enrolled as introduced; nothing here says it passed.
 
-Parsed context: appropriated to **Oregon Watershed Enhancement Board**, out of the **General Fund**, for the biennium **beginning 2025** (fiscal years 2026–2027).
+The measure's title as mirrored: “HB 3341 (2025R1): Appropriates moneys from the General Fund to the Oregon Watershed Enhancement Board for deposit in the Community Drinking Water Enhancement and Protection Fund.”
+
+Parsed context: recipient parsed from the captured text: **Oregon Watershed Enhancement Board**, out of the **General Fund**, for the biennium **beginning 2025** (fiscal years 2026–2027).
 
 Extraction status: **single-appropriation**. No itemization to reconcile against.
 

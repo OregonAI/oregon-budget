@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2021r1-sb5530
 sibling_snapshot_id: measure-2021r1-sb5530-enrolled
 sibling_source_sha256: c1b6e52a2e966ad15ab74261ed011cf2e0daaf3f731a9760c2afe24de42d3c53
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: items-without-stated-total
 appropriated_to: Department of Land Conservation and Development
 fund: General Fund

@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2019r1-sb5520
 sibling_snapshot_id: measure-2019r1-sb5520-enrolled
 sibling_source_sha256: 9df37dfac7fdcdc95620545630d668bb6c0be8ad40ee748fb0edc17e1efa4b40
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: items-without-stated-total
 appropriated_to: Long Term Care Ombudsman
 fund: General Fund

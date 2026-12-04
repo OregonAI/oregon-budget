@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2017r1-sb5541
 sibling_snapshot_id: measure-2017r1-sb5541-enrolled
 sibling_source_sha256: a55e02e66a2a80ce1d499fa9491b313388730dce4b028df39d89397064e3abfb
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: items-without-stated-total
 appropriated_to: State Treasurer
 fund: General Fund

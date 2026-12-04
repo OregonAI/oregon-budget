@@ -32,6 +32,9 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2023r1-hb3466
 sibling_snapshot_id: measure-2023r1-hb3466-introduced
 sibling_source_sha256: d6134ec8c3e92c1922825928a0cfb4b5f77a0e9b7ed1a942c5958de9fbec7e1d
+enrolled: false
+bill_text_versions_available:
+- Introduced
 extraction_status: subsections-not-itemized
 appropriated_to: Oregon Business Development Department
 fund: General Fund
@@ -51,13 +54,17 @@ recipients_in_itemization: []
 > a person. It is not the text of any bill and must not be quoted as an
 > appropriation. The authoritative text is `https://olis.oregonlegislature.gov/liz/2023R1/Downloads/MeasureDocument/HB3466/Introduced`.
 
+> **NEVER ENROLLED — INTRODUCED VERSION ONLY.** The legislature mirror lists these text versions for this measure: Introduced. No Enrolled version exists in the mirror, so no join to agency spending is built for it. "Enrolled" means a bill passed both chambers; the mirror records which text versions exist, not what the Governor did.
+
 # Appropriations in 2023 Regular Session House Bill 3466
 
 ## At a glance
 
-HB 3466 (2023R1): Appropriates moneys to Oregon Business Development Department to award grants to cities and Oregon Indian tribes with high poverty rates for purpose of developing local poverty reduction plans.
+No Enrolled version exists in the legislature mirror for this measure (versions listed: Introduced). The figures on this page are what the Introduced text would have appropriated had it been enrolled as introduced; nothing here says it passed.
 
-Parsed context: appropriated to **Oregon Business Development Department**, out of the **General Fund**, for the biennium **ending 2023** (fiscal years 2022–2023).
+The measure's title as mirrored: “HB 3466 (2023R1): Appropriates moneys to Oregon Business Development Department to award grants to cities and Oregon Indian tribes with high poverty rates for purpose of developing local poverty reduction plans.”
+
+Parsed context: recipient parsed from the captured text: **Oregon Business Development Department**, out of the **General Fund**, for the biennium **ending 2023** (fiscal years 2022–2023).
 
 Extraction status: **subsections-not-itemized**. No itemization to reconcile against.
 

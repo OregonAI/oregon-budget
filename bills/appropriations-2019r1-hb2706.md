@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2019r1-hb2706
 sibling_snapshot_id: measure-2019r1-hb2706-enrolled
 sibling_source_sha256: abfd3eb13de1cc5e60bdc40131844ba2b31d5bc8a767a385f30d45c425cd572a
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: Department of Consumer and Business Services
 fund: General Fund

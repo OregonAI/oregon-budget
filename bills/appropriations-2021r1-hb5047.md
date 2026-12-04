@@ -32,6 +32,9 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2021r1-hb5047
 sibling_snapshot_id: measure-2021r1-hb5047-introduced
 sibling_source_sha256: 07e63c31a8dc7d93bd7b916f66f8b6bc4b8f8b8524882e59eedd0907c5b858f3
+enrolled: false
+bill_text_versions_available:
+- Introduced
 extraction_status: amounts-left-blank
 appropriated_to: null
 fund: General Fund
@@ -51,11 +54,15 @@ recipients_in_itemization: []
 > a person. It is not the text of any bill and must not be quoted as an
 > appropriation. The authoritative text is `https://olis.oregonlegislature.gov/liz/2021R1/Downloads/MeasureDocument/HB5047/Introduced`.
 
+> **NEVER ENROLLED — INTRODUCED VERSION ONLY.** The legislature mirror lists these text versions for this measure: Introduced. No Enrolled version exists in the mirror, so no join to agency spending is built for it. "Enrolled" means a bill passed both chambers; the mirror records which text versions exist, not what the Governor did.
+
 # Appropriations in 2021 Regular Session House Bill 5047
 
 ## At a glance
 
-HB 5047 (2021R1): Appropriates moneys from General Fund to _____ for biennial expenses.
+No Enrolled version exists in the legislature mirror for this measure (versions listed: Introduced). The figures on this page are what the Introduced text would have appropriated had it been enrolled as introduced; nothing here says it passed.
+
+The measure's title as mirrored: “HB 5047 (2021R1): Appropriates moneys from General Fund to _____ for biennial expenses.”
 
 Parsed context: out of the **General Fund**, for the biennium **beginning 2021** (fiscal years 2022–2023).
 

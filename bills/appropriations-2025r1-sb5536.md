@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2025r1-sb5536
 sibling_snapshot_id: measure-2025r1-sb5536-enrolled
 sibling_source_sha256: 2ad7b8fbb558a006ffa606c697c20c741c9fa0e028adf283f63a28636c5e8cbd
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: items-without-stated-total
 appropriated_to: Department of Revenue
 fund: General Fund

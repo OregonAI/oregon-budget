@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2019r1-sb5511
 sibling_snapshot_id: measure-2019r1-sb5511-enrolled
 sibling_source_sha256: 1fed16d12ca05af46d21bb2fc48571fb58d79cc1b83ae490b98841508ec108ae
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: State Department of Geology and Mineral Industries
 fund: General Fund

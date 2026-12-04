@@ -32,6 +32,9 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2023r1-hb3291
 sibling_snapshot_id: measure-2023r1-hb3291-introduced
 sibling_source_sha256: 8924ce738ab2394a217dbacb72f6ea57739e2564adb9c3fef09a3c454a47fa25
+enrolled: false
+bill_text_versions_available:
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: State Department of Fish and Wildlife
 fund: General Fund
@@ -51,13 +54,17 @@ recipients_in_itemization: []
 > a person. It is not the text of any bill and must not be quoted as an
 > appropriation. The authoritative text is `https://olis.oregonlegislature.gov/liz/2023R1/Downloads/MeasureDocument/HB3291/Introduced`.
 
+> **NEVER ENROLLED — INTRODUCED VERSION ONLY.** The legislature mirror lists these text versions for this measure: Introduced. No Enrolled version exists in the mirror, so no join to agency spending is built for it. "Enrolled" means a bill passed both chambers; the mirror records which text versions exist, not what the Governor did.
+
 # Appropriations in 2023 Regular Session House Bill 3291
 
 ## At a glance
 
-HB 3291 (2023R1): Appropriates moneys to State Department of Fish and Wildlife for purpose of funding programs that award $5 for each take of pikeminnow, if take complies with wildlife laws.
+No Enrolled version exists in the legislature mirror for this measure (versions listed: Introduced). The figures on this page are what the Introduced text would have appropriated had it been enrolled as introduced; nothing here says it passed.
 
-Parsed context: appropriated to **State Department of Fish and Wildlife**, out of the **General Fund**, for the biennium **beginning 2023** (fiscal years 2024–2025).
+The measure's title as mirrored: “HB 3291 (2023R1): Appropriates moneys to State Department of Fish and Wildlife for purpose of funding programs that award $5 for each take of pikeminnow, if take complies with wildlife laws.”
+
+Parsed context: recipient parsed from the captured text: **State Department of Fish and Wildlife**, out of the **General Fund**, for the biennium **beginning 2023** (fiscal years 2024–2025).
 
 Extraction status: **single-appropriation**. No itemization to reconcile against.
 

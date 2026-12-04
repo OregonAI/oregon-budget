@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2026r1-hb5204
 sibling_snapshot_id: measure-2026r1-hb5204-enrolled
 sibling_source_sha256: d4872c6b4c1949387d574a0f4a1322b2aa65c17b78266168c290283a1c1d2922
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: MISMATCH
 appropriated_to: Oregon Department of Administrative Services
 fund: General Fund

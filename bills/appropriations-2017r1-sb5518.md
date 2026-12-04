@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2017r1-sb5518
 sibling_snapshot_id: measure-2017r1-sb5518-enrolled
 sibling_source_sha256: b7640cb3dc672da1497d6b8f122d07d7ada1b394b7d6702df41036185d21e495
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: items-without-stated-total
 appropriated_to: Department of Environmental Quality
 fund: General Fund

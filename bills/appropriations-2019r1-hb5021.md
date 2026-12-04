@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2019r1-hb5021
 sibling_snapshot_id: measure-2019r1-hb5021-enrolled
 sibling_source_sha256: ed76cb8301c4c0a9a0d91804b49f8852650f11e56a69b3f0a35638eec699d5e3
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: Office of the Governor
 fund: General Fund

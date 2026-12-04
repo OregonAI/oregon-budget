@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2023r1-sb5508
 sibling_snapshot_id: measure-2023r1-sb5508-enrolled
 sibling_source_sha256: dfe1a51ff866eb0f823161de09b9a29704b7437d3331423cf5e051995b93db70
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: Employment Relations Board
 fund: General Fund

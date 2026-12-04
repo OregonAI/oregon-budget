@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2017r1-sb5536
 sibling_snapshot_id: measure-2017r1-sb5536-enrolled
 sibling_source_sha256: ee158c59f52af10494d054b4203f86736744da6f9626132de65bfc5ae3d474ef
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: items-without-stated-total
 appropriated_to: Secretary of State
 fund: General Fund

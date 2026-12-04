@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2023r1-sb5514
 sibling_snapshot_id: measure-2023r1-sb5514-enrolled
 sibling_source_sha256: dc2ca303f75118f8d57f4dff3f42eda1fd539708868b4b6a5f4b135a49909911
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: items-without-stated-total
 appropriated_to: Department of Justice
 fund: General Fund

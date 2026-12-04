@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2025r1-hb5030
 sibling_snapshot_id: measure-2025r1-hb5030-enrolled
 sibling_source_sha256: a6cdca06b2e763edec1a63e79eec2c09d3bbf0f75d56c77d7219779dae0d08de
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: Psychiatric Security Review Board
 fund: General Fund

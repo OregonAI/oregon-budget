@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2017r1-sb5519
 sibling_snapshot_id: measure-2017r1-sb5519-enrolled
 sibling_source_sha256: 505e91e2c1c0f6b9d89567d2071ff71a817a45dbb196420aa7e4c0b7592ca403
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: items-without-stated-total
 appropriated_to: State Forestry Department
 fund: General Fund

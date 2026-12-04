@@ -32,6 +32,9 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2024r1-sb1582
 sibling_snapshot_id: measure-2024r1-sb1582-introduced
 sibling_source_sha256: 171721846a5f0e8d40386a9d7cd53a0eace9ce807c497b1a50050539eb4fcac2
+enrolled: false
+bill_text_versions_available:
+- Introduced
 extraction_status: items-without-stated-total
 appropriated_to: Oregon Business Development Department
 fund: General Fund
@@ -51,13 +54,17 @@ recipients_in_itemization: []
 > a person. It is not the text of any bill and must not be quoted as an
 > appropriation. The authoritative text is `https://olis.oregonlegislature.gov/liz/2024R1/Downloads/MeasureDocument/SB1582/Introduced`.
 
+> **NEVER ENROLLED — INTRODUCED VERSION ONLY.** The legislature mirror lists these text versions for this measure: Introduced. No Enrolled version exists in the mirror, so no join to agency spending is built for it. "Enrolled" means a bill passed both chambers; the mirror records which text versions exist, not what the Governor did.
+
 # Appropriations in 2024 Regular Session Senate Bill 1582
 
 ## At a glance
 
-SB 1582 (2024R1): Appropriates moneys to the Oregon Business Development Department to distribute to Oregon cultural organizations in response to the negative impact of the COVID-19 pandemic on organization finances.
+No Enrolled version exists in the legislature mirror for this measure (versions listed: Introduced). The figures on this page are what the Introduced text would have appropriated had it been enrolled as introduced; nothing here says it passed.
 
-Parsed context: appropriated to **Oregon Business Development Department**, out of the **General Fund**, for the biennium **ending 2025** (fiscal years 2024–2025).
+The measure's title as mirrored: “SB 1582 (2024R1): Appropriates moneys to the Oregon Business Development Department to distribute to Oregon cultural organizations in response to the negative impact of the COVID-19 pandemic on organization finances.”
+
+Parsed context: recipient parsed from the captured text: **Oregon Business Development Department**, out of the **General Fund**, for the biennium **ending 2025** (fiscal years 2024–2025).
 
 Extraction status: **items-without-stated-total**. No itemization to reconcile against.
 

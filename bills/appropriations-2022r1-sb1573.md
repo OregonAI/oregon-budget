@@ -32,6 +32,9 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2022r1-sb1573
 sibling_snapshot_id: measure-2022r1-sb1573-introduced
 sibling_source_sha256: aa845134f4841fae7c2c34d1bd82840e8808c76e0d82385ee0330d2355c25325
+enrolled: false
+bill_text_versions_available:
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: State Forestry Department
 fund: General Fund
@@ -51,13 +54,17 @@ recipients_in_itemization: []
 > a person. It is not the text of any bill and must not be quoted as an
 > appropriation. The authoritative text is `https://olis.oregonlegislature.gov/liz/2022R1/Downloads/MeasureDocument/SB1573/Introduced`.
 
+> **NEVER ENROLLED — INTRODUCED VERSION ONLY.** The legislature mirror lists these text versions for this measure: Introduced. No Enrolled version exists in the mirror, so no join to agency spending is built for it. "Enrolled" means a bill passed both chambers; the mirror records which text versions exist, not what the Governor did.
+
 # Appropriations in 2022 Regular Session Senate Bill 1573
 
 ## At a glance
 
-SB 1573 (2022R1): Appropriates $50 million to State Forestry Department to fund increased forest thinning operations in specified wildfire-prone counties.
+No Enrolled version exists in the legislature mirror for this measure (versions listed: Introduced). The figures on this page are what the Introduced text would have appropriated had it been enrolled as introduced; nothing here says it passed.
 
-Parsed context: appropriated to **State Forestry Department**, out of the **General Fund**, for the biennium **ending 2023** (fiscal years 2022–2023).
+The measure's title as mirrored: “SB 1573 (2022R1): Appropriates $50 million to State Forestry Department to fund increased forest thinning operations in specified wildfire-prone counties.”
+
+Parsed context: recipient parsed from the captured text: **State Forestry Department**, out of the **General Fund**, for the biennium **ending 2023** (fiscal years 2022–2023).
 
 Extraction status: **single-appropriation**. No itemization to reconcile against.
 

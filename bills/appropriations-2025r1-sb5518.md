@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2025r1-sb5518
 sibling_snapshot_id: measure-2025r1-sb5518-enrolled
 sibling_source_sha256: 4405b4860d5895ae4b12fd73bdbac10d072a81d1180fed4dc9b5561751026683
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: items-without-stated-total
 appropriated_to: State Department of Energy
 fund: General Fund

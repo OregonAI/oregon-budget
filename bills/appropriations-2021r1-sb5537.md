@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2021r1-sb5537
 sibling_snapshot_id: measure-2021r1-sb5537-enrolled
 sibling_source_sha256: 8a6c1efda047e0fb1b268a29a7107ac2936738977078f07e544100dd9c2634f0
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: items-without-stated-total
 appropriated_to: Department of Revenue
 fund: General Fund

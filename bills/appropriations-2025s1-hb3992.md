@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2025s1-hb3992
 sibling_snapshot_id: measure-2025s1-hb3992-enrolled
 sibling_source_sha256: f62b48f67a5147a13b48c7462834c077a9fcc0544fbcaa66b077d6f276646c15
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: Legislative Policy and Research Committee
 fund: General Fund

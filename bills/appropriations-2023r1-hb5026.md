@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2023r1-hb5026
 sibling_snapshot_id: measure-2023r1-hb5026-enrolled
 sibling_source_sha256: 8afe2e44c612d5e68faa367909eb2ec7cf9ca6f4e0d656f48f7d1a97414ed4d5
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: items-without-stated-total
 appropriated_to: Department of Human Services
 fund: General Fund

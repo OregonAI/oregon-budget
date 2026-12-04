@@ -32,6 +32,9 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2023r1-hb3516
 sibling_snapshot_id: measure-2023r1-hb3516-introduced
 sibling_source_sha256: 7faaf6f7673b7988dd3e2575cda533c3eab281f60a6e29f578c340c56415fbd7
+enrolled: false
+bill_text_versions_available:
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: Department of Transportation
 fund: General Fund
@@ -51,13 +54,17 @@ recipients_in_itemization: []
 > a person. It is not the text of any bill and must not be quoted as an
 > appropriation. The authoritative text is `https://olis.oregonlegislature.gov/liz/2023R1/Downloads/MeasureDocument/HB3516/Introduced`.
 
+> **NEVER ENROLLED — INTRODUCED VERSION ONLY.** The legislature mirror lists these text versions for this measure: Introduced. No Enrolled version exists in the mirror, so no join to agency spending is built for it. "Enrolled" means a bill passed both chambers; the mirror records which text versions exist, not what the Governor did.
+
 # Appropriations in 2023 Regular Session House Bill 3516
 
 ## At a glance
 
-HB 3516 (2023R1): Appropriates moneys from General Fund to Department of Transportation, for biennium beginning July 1, 2023, for improving safety and increasing access to walking, biking and transit on state highways that serve as community main streets.
+No Enrolled version exists in the legislature mirror for this measure (versions listed: Introduced). The figures on this page are what the Introduced text would have appropriated had it been enrolled as introduced; nothing here says it passed.
 
-Parsed context: appropriated to **Department of Transportation**, out of the **General Fund**, for the biennium **beginning 2023** (fiscal years 2024–2025).
+The measure's title as mirrored: “HB 3516 (2023R1): Appropriates moneys from General Fund to Department of Transportation, for biennium beginning July 1, 2023, for improving safety and increasing access to walking, biking and transit on state highways that serve as community main streets.”
+
+Parsed context: recipient parsed from the captured text: **Department of Transportation**, out of the **General Fund**, for the biennium **beginning 2023** (fiscal years 2024–2025).
 
 Extraction status: **single-appropriation**. No itemization to reconcile against.
 

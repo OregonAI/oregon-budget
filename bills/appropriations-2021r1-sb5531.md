@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2021r1-sb5531
 sibling_snapshot_id: measure-2021r1-sb5531-enrolled
 sibling_source_sha256: 4ec13463a440e1a93173c816837f309ddfd699c90da9467f4beb4be86a9aaace
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: Land Use Board of Appeals
 fund: General Fund

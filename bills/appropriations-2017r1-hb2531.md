@@ -32,6 +32,9 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2017r1-hb2531
 sibling_snapshot_id: measure-2017r1-hb2531-introduced
 sibling_source_sha256: 44f84ea01ba7fbec448b2aad8a947de759fa30e7008aa877e33d62336ad41a18
+enrolled: false
+bill_text_versions_available:
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: State Workforce Investment Board
 fund: General Fund
@@ -51,13 +54,17 @@ recipients_in_itemization: []
 > a person. It is not the text of any bill and must not be quoted as an
 > appropriation. The authoritative text is `https://olis.oregonlegislature.gov/liz/2017R1/Downloads/MeasureDocument/HB2531/Introduced`.
 
+> **NEVER ENROLLED — INTRODUCED VERSION ONLY.** The legislature mirror lists these text versions for this measure: Introduced. No Enrolled version exists in the mirror, so no join to agency spending is built for it. "Enrolled" means a bill passed both chambers; the mirror records which text versions exist, not what the Governor did.
+
 # Appropriations in 2017 Regular Session House Bill 2531
 
 ## At a glance
 
-HB 2531 (2017R1): Appropriates moneys from General Fund to State Workforce Investment Board for distribution to Worksystems, Inc.
+No Enrolled version exists in the legislature mirror for this measure (versions listed: Introduced). The figures on this page are what the Introduced text would have appropriated had it been enrolled as introduced; nothing here says it passed.
 
-Parsed context: appropriated to **State Workforce Investment Board**, out of the **General Fund**, for the biennium **beginning 2017** (fiscal years 2018–2019).
+The measure's title as mirrored: “HB 2531 (2017R1): Appropriates moneys from General Fund to State Workforce Investment Board for distribution to Worksystems, Inc.”
+
+Parsed context: recipient parsed from the captured text: **State Workforce Investment Board**, out of the **General Fund**, for the biennium **beginning 2017** (fiscal years 2018–2019).
 
 Extraction status: **single-appropriation**. No itemization to reconcile against.
 

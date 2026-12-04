@@ -32,6 +32,9 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2024r1-hb4123
 sibling_snapshot_id: measure-2024r1-hb4123-introduced
 sibling_source_sha256: 29c03e4fc595685c221b83510fdc2fffb5794b4659dae9afa4246082be3a3776
+enrolled: false
+bill_text_versions_available:
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: Department of Justice
 fund: General Fund
@@ -51,13 +54,17 @@ recipients_in_itemization: []
 > a person. It is not the text of any bill and must not be quoted as an
 > appropriation. The authoritative text is `https://olis.oregonlegislature.gov/liz/2024R1/Downloads/MeasureDocument/HB4123/Introduced`.
 
+> **NEVER ENROLLED — INTRODUCED VERSION ONLY.** The legislature mirror lists these text versions for this measure: Introduced. No Enrolled version exists in the mirror, so no join to agency spending is built for it. "Enrolled" means a bill passed both chambers; the mirror records which text versions exist, not what the Governor did.
+
 # Appropriations in 2024 Regular Session House Bill 4123
 
 ## At a glance
 
-HB 4123 (2024R1): Appropriates moneys to the Department of Justice to fund the management of the Oregon SAE/SANE Certification Commission by the Attorney General's Sexual Assault Task Force.
+No Enrolled version exists in the legislature mirror for this measure (versions listed: Introduced). The figures on this page are what the Introduced text would have appropriated had it been enrolled as introduced; nothing here says it passed.
 
-Parsed context: appropriated to **Department of Justice**, out of the **General Fund**, for the biennium **ending 2025** (fiscal years 2024–2025).
+The measure's title as mirrored: “HB 4123 (2024R1): Appropriates moneys to the Department of Justice to fund the management of the Oregon SAE/SANE Certification Commission by the Attorney General's Sexual Assault Task Force.”
+
+Parsed context: recipient parsed from the captured text: **Department of Justice**, out of the **General Fund**, for the biennium **ending 2025** (fiscal years 2024–2025).
 
 Extraction status: **single-appropriation**. No itemization to reconcile against.
 

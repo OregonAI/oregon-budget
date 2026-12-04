@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2017r1-hb5034
 sibling_snapshot_id: measure-2017r1-hb5034-enrolled
 sibling_source_sha256: 3bd53e0a284c50221f31266c407d3d0d951397550e022c86880f62384933e885
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: single-appropriation
 appropriated_to: Department of Public Safety Standards and Training
 fund: General Fund

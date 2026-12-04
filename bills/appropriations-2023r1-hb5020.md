@@ -32,6 +32,10 @@ sibling_corpus: oregon-legislature
 sibling_document_id: measure-2023r1-hb5020
 sibling_snapshot_id: measure-2023r1-hb5020-enrolled
 sibling_source_sha256: d87ace2d99a567ac0e9dc08cdf12de7af954f7e4aed64e38251165ea25a934c7
+enrolled: true
+bill_text_versions_available:
+- Enrolled
+- Introduced
 extraction_status: items-without-stated-total
 appropriated_to: State Forestry Department
 fund: General Fund
