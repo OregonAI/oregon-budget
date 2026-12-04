@@ -6,6 +6,44 @@ Repo-curation dates only — official effective dates live in frontmatter.
 
 ## [Unreleased]
 
+### Removed
+- 2026-12-03 — **388 joins retired: a join is built only for a bill with an Enrolled
+  version (#84).** Of the 648 join documents, 388 rested on a bill whose sibling measure
+  document lists `bill_text_versions_available: [Introduced]` and nothing else, and each said
+  the bill "appropriates" to an agency beside that agency's real spending. Owner decision:
+  such a bill gets no join. `joins/` now holds 260 documents (419 entries); the 260 that
+  remain are byte-identical to before. `build_joins.py` now deletes the joins it no longer
+  produces, instead of leaving them for a hand `rm`. 469 of the 740 appropriation documents
+  have no Enrolled version (271 do); none has an unknown state.
+  - **The bill documents stay and say so.** Each of the 469 opens with a NEVER ENROLLED
+    banner, carries `enrolled: false` and `bill_text_versions_available`, and its summary no
+    longer says the bill "appropriates": the Introduced text *would have appropriated*, and
+    no Enrolled version exists in the mirror. The 271 others carry `enrolled: true` and the
+    version list and are otherwise unchanged. "Enrolled" means passed both chambers; no
+    document says "enacted" or "signed", because the mirror records text versions, not the
+    Governor's action. All 146 documents with a blank amount are among the 469.
+  - **The drop is listed.** `_meta/unresolved-agencies.md` section 0 names the 465 in-window
+    never-enrolled bills by id with the reason "never enrolled"; section 0b is the (empty)
+    list of bills whose enrollment is unknown, kept apart because unknown is not dead.
+    Sections 1-4 now list only enrolled bills (9), so the agency-curation work no longer
+    includes bills no mapping could join. The crosswalk's orphan check also reads section 0.
+  - **Gates.** `build_joins.py --check` fails a join whose bill is not `enrolled: true`;
+    `extract_appropriations.py --check --sibling` fails a document whose `enrolled` or
+    version list disagrees with the sibling's measure document, or whose measure is gone.
+    No bill is of unknown enrollment in the committed mirror (0 of 740); the state is handled
+    and tested all the same.
+  - **Tools and exports.** `join_lookup` on a never-enrolled bill (by appropriation id or
+    measure id) answers `found: false, enrolled: false` with the reason; every join record
+    carries `bill_enrolled`; `get_document`'s `review_status` carries `enrolled`.
+    `_meta/line-items.json` rows carry `bill_enrolled`. `_meta/vendor-concentration.json` now
+    takes an agency's registry slug from the crosswalk instead of from a join document (two
+    agencies would otherwise have lost theirs), which also fills the slug for 24 agencies that
+    had none: 187 of 624 rows change null -> slug, none changes the other way, and 9 stay null.
+  - **Numbers re-measured.** README, llms.txt and the `build_joins.py` docstring now say 260
+    joins (101 partial: 51 for 2025-27, 50 for 2017-19), 54 agencies, 16 sessions (the README
+    said 18), 146 blank-amount bills (it said 142), and 6,096 quoted lines. `STATUS.md` and
+    `_meta/graph.json` are regenerated (1,628 documents, down from 2,016).
+
 ### Source-Updated
 - 2026-12-02 — **FY2026 agency expenditures mirrored: 89,883 rows, $35,627,950,026.52,
   80 new agency-year documents.** `data.oregon.gov` dataset `y9g9-xsxs` gained fiscal year
