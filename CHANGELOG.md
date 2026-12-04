@@ -7,6 +7,36 @@ Repo-curation dates only — official effective dates live in frontmatter.
 ## [Unreleased]
 
 ### Fixed
+- 2026-12-03 — **Review of #85-#87: a join states only what the section says (blockers B1-B3).**
+  Measured against the legislature mirror, bill by bill. (B1) An expenditure limitation ("the
+  amount of $N is established ... as the maximum limit for payment of expenses") is not an
+  appropriation: 680 such figures in 205 bills are no longer in any recipient's total and the
+  bill page shows them apart, labelled, in the bill's words. (B2) The biennium comes from the
+  section that states the amount, not the bill's first: `join-2023r1-hb5019-agency-100` is
+  now FY2024-FY2025 and 6 joins that printed another biennium's amounts are corrected; a
+  recipient named for a second biennium in one bill gets a second join whose id ends `-fyNNNN`
+  (6 such). (B3) A section that "is amended to read" an earlier Act's section credits no one:
+  14 sections in 7 Enrolled bills. Deleted (never on main): `hb5006-agency-914` (2025),
+  `hb5201-agency-524` (2018), `hb5202-agency-581` (2022; its sections state a period, not a biennium),
+  and the same-biennium cases `sb5550-107`, `sb5550-525`, `hb5045-107`, `hb5045-581`
+  for the owner to confirm. Result: 432 joins, 715 entries, 267 bills; vs main 259 of the 260
+  kept (1 deleted), 173 added. Scripts confirm per bill that recipient totals never exceed the
+  bill's own appropriation sections and that every printed amount is an appropriation clause of
+  the join's biennium.
+- S5 coverage wording: adjustments to earlier appropriations ("is increased by", "is decreased by")
+  are NOT read. 2,763 such sections in 37 Enrolled bills are counted per bill in
+  `_meta/unresolved-agencies.md` section 5; README, llms.txt and AGENTS.md say so. A parser is a follow-up.
+- S6: `_meta/line-items.json` rows now carry the recipient of their own section (`appropriated_to`,
+  null with `appropriated_to_reason` where the section names none or several, or is an
+  amending/limitation/adjustment section); added `section`, `section_recipients`, `section_kind`.
+- S7: the Board of Psychology and the LPCT board are in the registry by exact name with no
+  `das_agency_number`; the report lists them in section 3 and the crosswalk says so.
+- S8: `link_agency_registry.py --verify-registry` fails when a registry `name` equals or normalises
+  to another row's name/alias or is a single generic word (minimum 2 words, justified from the
+  registry: 3 real coded bodies have 2); CI runs it on the pin.
+- The 90-day completeness margin (`YEAR_CLOSE_MARGIN_DAYS`) is a chosen margin, not a derived one.
+- `_meta/corpus.yml` counts re-measured (1,800 documents).
+
 - 2026-12-03 — **A bill that appropriates to several bodies is joined to each of them (#85).**
   Re-measured against the current tree: of the 271 bills with an Enrolled document, 46 name
   more than one recipient in separate "there is appropriated to the X" sentences (the issue
@@ -19,7 +49,7 @@ Repo-curation dates only — official effective dates live in frontmatter.
   (`appropriated_to` is unchanged and still the first). `build_joins.py` builds one join per
   registry body: **433 join documents (717 entries) from 261 (260 on main plus HB 5031 from the pin
   bump): +172 new, 0 deleted; the 260 on main differ only in the intended ways** (checked by
-  script against main). 267 of the 269
+  script against main; the figures were corrected by the next entry). 267 of the 269
   in-range enrolled bills have a join; 2 have none (an Elliott State Research Forest
   Authority bill, a modifies-only bill). A section that names two recipients attributes its
   amount to neither and the join says so; a recipient with no stated total says the bill

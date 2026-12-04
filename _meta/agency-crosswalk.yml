@@ -522,22 +522,29 @@ unmapped:
       2026-09-11; ERF statute and rule mirrors, searched 2026-09-10.
   'Oregon Board of Licensed Professional Counselors and Therapists':
     basis: not-reviewed
-    checked: Exact match (case and apostrophe style ignored, plus a leading "Oregon" or "State") of
-      this bill wording against the oar_name, every alias and the name of each ERF registry organization
-      that carries a das_agency_number, at ERF 6f139e5 on 2026-12-03 -- no match. The closest registry
-      row by content words, `mental-health-regulatory-agency-oregon-board-of-licensed-professional-counselors-and-therapists`,
-      carries no das_agency_number.
-    reason: The mechanical check found no registry body with a das_agency_number for this name, and
-      nobody has established why. Named by a bill that also names other bodies (2022R1 HB 5202,
-      Enrolled document on file); recorded here when oregon-budget#85 began reading every recipient
-      a bill names.
+    checked: Looked up the bill wording against every row of the ERF registry at 6f139e5 on 2026-12-03,
+      not only the rows that carry a das_agency_number. Exactly one row has this string as its `name`,
+      `mental-health-regulatory-agency-oregon-board-of-licensed-professional-counselors-and-therapists`
+      (its oar_name is "Mental Health Regulatory Agency, Oregon Board of Licensed Professional Counselors
+      and Therapists"), and that row carries no das_agency_number. The parent row, `mental-health-regulatory-agency`,
+      is DAS 108 in this crosswalk (key `MENTAL HEALTH REGULATORY AGY`).
+    reason: The registry HAS this body, by exact name, and records no das_agency_number for it, so
+      there is no number to join spending through; it is listed in section 3 of
+      _meta/unresolved-agencies.md, not section 4. Whether the board's spending is recorded under its
+      parent's number (108) has not been established, and nobody has reviewed it. Named by a bill
+      that also names other bodies (2022R1 HB 5202, Enrolled document on file); recorded here when
+      oregon-budget#85 began reading every recipient a bill names.
   'Oregon Board of Psychology':
     basis: not-reviewed
-    checked: Exact match (case and apostrophe style ignored, plus a leading "Oregon" or "State") of
-      this bill wording against the oar_name, every alias and the name of each ERF registry organization
-      that carries a das_agency_number, at ERF 6f139e5 on 2026-12-03 -- no match, and the content-word
-      suggester proposed nothing.
-    reason: The mechanical check found no registry body with a das_agency_number for this name, and
-      nobody has established why. Named by a bill that also names other bodies (2022R1 HB 5202,
-      Enrolled document on file); recorded here when oregon-budget#85 began reading every recipient
-      a bill names.
+    checked: Looked up the bill wording against every row of the ERF registry at 6f139e5 on 2026-12-03,
+      not only the rows that carry a das_agency_number. Exactly one row has this string as its `name`,
+      `mental-health-regulatory-agency-oregon-board-of-psychology` (its oar_name is "Mental Health
+      Regulatory Agency, Oregon Board of Psychology"), and that row carries no das_agency_number. The
+      parent row, `mental-health-regulatory-agency`, is DAS 108 in this crosswalk (key `MENTAL HEALTH
+      REGULATORY AGY`).
+    reason: The registry HAS this body, by exact name, and records no das_agency_number for it, so
+      there is no number to join spending through; it is listed in section 3 of
+      _meta/unresolved-agencies.md, not section 4. Whether the board's spending is recorded under its
+      parent's number (108) has not been established, and nobody has reviewed it. Named by a bill
+      that also names other bodies (2022R1 HB 5202, Enrolled document on file); recorded here when
+      oregon-budget#85 began reading every recipient a bill names.

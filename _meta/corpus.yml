@@ -5,10 +5,12 @@ corpus:
   jurisdiction: "oregon"   # e.g. oregon | oregon/marion-county | oregon/salem
   archetype: "hybrid"         # document | api | hybrid
   # WHERE THE OFFICIAL RECORD LIVES. This corpus has two upstreams and this names the
-  # larger: 1,214 of its 1,762 documents carry a source_url on OLIS, the Legislature's
-  # information system, which is where the enacted appropriation bills are published.
-  # The other 548 come from data.oregon.gov, the state's open-data portal, which is where
-  # the expenditure data lives. Per-document `source_url` remains the authority for any
+  # larger: 1,172 of its 1,800 documents carry a source_url on OLIS, the Legislature's
+  # information system, which is where the appropriation bills are published. Of the other 628, 627 come from
+  # data.oregon.gov, the state's open-data portal, which is where the expenditure data lives,
+  # and 1 from www.oregon.gov. (Measured 2026-12-03: 740 bills + 432 joins carry the OLIS
+  # link; 624 agency-year + 3 dataset documents the portal; 1 dataset document www.oregon.gov.)
+  # Per-document `source_url` remains the authority for any
   # single document; this is the corpus-level pointer, not a claim that one host holds
   # everything.
   authoritative_source: "https://olis.oregonlegislature.gov/"
@@ -57,7 +59,7 @@ plugins:
   # healthcheck asserts availability rather than trusting a green container.
   semantic_search_module: "corpus_toolkit.semantic.search"
   # Mirrored documents + a live SODA proxy. Overrides only get/health/overview; search and
-  # the FTS index are FileBackend's, unchanged — the 547 documents are ordinary markdown.
+  # the FTS index are FileBackend's, unchanged — the 1,800 documents are ordinary markdown.
   # Live figures attach under a separate `live` key and are never merged into mirrored
   # fields, because this corpus has two provenance clocks and an answer must show both.
   retrieval_module: "src.budget_backend:HybridBackend"
@@ -73,14 +75,13 @@ plugins:
   # is visible; a zero is not (OregonAI/oregon-budget#40).
   #
   # Measured 2026-08-22 before declaring it: 474 of 1,762 documents carried the field, ALL
-  # of them under `joins/`. RE-MEASURED 2026-09-10 (#42): stamping extended the same slug
-  # onto `expenditures/*.md` (previously it stopped at joins/), so this is now 1,010 of
-  # 1,762 — 474 `joins/` + 536 `expenditures/` — and 80 distinct slugs, all still resolving
-  # against ERF's 190-entry registry with zero unknown slugs and no sentinel values in use.
-  # The 752 that carry nothing are `bills/` (740), `expenditures/` (8, the two crosswalk
-  # strings recorded as `unmapped`) and `datasets/` (4): legislative and dataset documents
-  # that name no single agency, which `attribution` now reports as a COUNT rather than
-  # leaving to be inferred from a total.
+  # of them under `joins/`. RE-MEASURED 2026-12-03 (#42, #85): 1,047 of 1,800 — 432 `joins/` +
+  # 615 `expenditures/` — and 80 distinct slugs, all resolving against ERF's 231-entry registry
+  # (pinned commit 6f139e5) with zero unknown slugs and no sentinel values in use. The 753 that
+  # carry nothing are `bills/` (740), `expenditures/` (9, whose agency string the crosswalk
+  # records as `unmapped`) and `datasets/` (4): legislative and dataset documents that name no
+  # single agency, which `attribution` now reports as a COUNT rather than leaving to be
+  # inferred from a total.
   #
   # NO REGISTRY IS DECLARED BELOW, deliberately. The toolkit answers `slug_in_registry: null`
   # and says it did not check, which is true — the crosswalk lives in the consumer by design
