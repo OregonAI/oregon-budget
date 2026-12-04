@@ -63,6 +63,11 @@ non_appropriation_sections:
   '2': limitation
   '3': limitation
   '4': limitation
+section_bienniums:
+  '1': beginning 2019
+  '2': beginning 2019
+  '3': beginning 2019
+  '4': beginning 2019
 adjustment_sections: 0
 appropriation_adjustment_sections: 0
 ---
@@ -103,7 +108,7 @@ Line items sum to **$10,275,406** — which matches NO stated appropriation in t
 
 ## Section 2 — subsections-not-itemized
 
-**Amounts in this section are expenditure limitations, not appropriations** — the section sets them as "maximum limits for payment of expenses". They are counted in no recipient's total and must never be summed with an appropriation or with each other.
+**Amounts in this section are expenditure limitations, not appropriations.** The bill's own words: “are established for the biennium beginning July 1, 2019, as the maximum limits for payment of expenses”. They are counted in no recipient's total and must never be summed with an appropriation or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|
@@ -113,13 +118,13 @@ Line items sum to **$10,275,406** — which matches NO stated appropriation in t
 
 ## Section 3 — subsections-not-itemized
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2019, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
 | $104,611,079 | $104,611,079 is established for the biennium beginning July 1, 2019, as the  maximum limit for payment of expenses from fees, moneys or other revenues, including Miscellaneous Receipts |
 
-**Amounts in this section are expenditure limitations, not appropriations** — the section sets them as "maximum limits for payment of expenses". They are counted in no recipient's total and must never be summed with an appropriation or with each other.
+**Amounts in this section are expenditure limitations, not appropriations.** The bill's own words: “is established for the biennium beginning July 1, 2019, as the maximum limit for payment of expenses”. They are counted in no recipient's total and must never be summed with an appropriation or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|
@@ -127,7 +132,7 @@ Line items sum to **$10,275,406** — which matches NO stated appropriation in t
 
 ## Section 4 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2019, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|

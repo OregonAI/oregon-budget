@@ -62,6 +62,10 @@ amended_sections: []
 non_appropriation_sections:
   '2': limitation
   '3': limitation
+section_bienniums:
+  '1': beginning 2023
+  '2': beginning 2023
+  '3': beginning 2023
 adjustment_sections: 0
 appropriation_adjustment_sections: 0
 ---
@@ -107,7 +111,7 @@ Line items sum to **$5,637,837,273** — which matches NO stated appropriation i
 
 ## Section 2 — subsections-not-itemized
 
-**Amounts in this section are expenditure limitations, not appropriations** — the section sets them as "maximum limits for payment of expenses". They are counted in no recipient's total and must never be summed with an appropriation or with each other.
+**Amounts in this section are expenditure limitations, not appropriations.** The bill's own words: “are established for the biennium beginning July 1, 2023, as the maximum limits for payment of expenses”. They are counted in no recipient's total and must never be summed with an appropriation or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|
@@ -124,7 +128,7 @@ Line items sum to **$5,637,837,273** — which matches NO stated appropriation i
 
 ## Section 3 — subsections-not-itemized
 
-**Amounts in this section are expenditure limitations, not appropriations** — the section sets them as "maximum limits for payment of expenses". They are counted in no recipient's total and must never be summed with an appropriation or with each other.
+**Amounts in this section are expenditure limitations, not appropriations.** The bill's own words: “are established for the biennium beginning July 1, 2023, as the maximum limits for payment of expenses”. They are counted in no recipient's total and must never be summed with an appropriation or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|

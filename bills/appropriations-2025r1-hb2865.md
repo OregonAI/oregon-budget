@@ -82,6 +82,11 @@ appropriation_recipients:
   - 2027
 amended_sections: []
 non_appropriation_sections: {}
+section_bienniums:
+  '1': beginning 2025
+  '2': beginning 2025
+  '3': beginning 2025
+  '4': beginning 2025
 adjustment_sections: 0
 appropriation_adjustment_sections: 0
 ---
@@ -105,7 +110,7 @@ Parsed context: first of 3 recipients named: **Department of the State Fire Mars
 
 Extraction status: **single-appropriation**. No itemization to reconcile against.
 
-The mirrored text names **3 recipients** in separate sections: **Department of the State Fire Marshal** (sections 1, 3, biennium beginning 2025); **Water Resources Department** (section 2, biennium beginning 2025); **Oregon Department of Emergency Management** (section 4, biennium beginning 2025). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
+In the mirrored text, 3 recipients are named in the appropriation sections this page reads: **Department of the State Fire Marshal** (sections 1, 3, biennium beginning 2025); **Water Resources Department** (section 2, biennium beginning 2025); **Oregon Department of Emergency Management** (section 4, biennium beginning 2025). Adjustment sections ("is increased by" / "is decreased by") are not read: 0 on this bill. Each section below says which recipient it names. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 The mirrored text has dollar amounts in **4 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 

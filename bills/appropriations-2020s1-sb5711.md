@@ -75,6 +75,13 @@ non_appropriation_sections:
   '5': adjustment
   '6': adjustment
   '7': adjustment
+section_bienniums:
+  '2': ending 2021
+  '3': ending 2021
+  '4': ending 2021
+  '5': ending 2021
+  '6': ending 2021
+  '7': ending 2021
 adjustment_sections: 5
 appropriation_adjustment_sections: 4
 ---
@@ -94,7 +101,7 @@ Parsed context: first of 2 recipients named: **Office of the Governor**, out of 
 
 Extraction status: **single-appropriation**. No itemization to reconcile against.
 
-This bill names **2 recipients** in separate sections: **Office of the Governor** (section 2, biennium ending 2021); **State Forestry Department** (section 3, biennium ending 2021). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
+2 recipients are named in the appropriation sections this page reads: **Office of the Governor** (section 2, biennium ending 2021); **State Forestry Department** (section 3, biennium ending 2021). Adjustment sections ("is increased by" / "is decreased by") are not read: 5 on this bill. Each section below says which recipient it names. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 This bill appropriates in **6 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 
@@ -122,7 +129,7 @@ Recipient named in this section: **State Forestry Department**.
 
 ## Section 4 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2021, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|

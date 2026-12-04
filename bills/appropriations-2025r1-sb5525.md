@@ -72,6 +72,19 @@ non_appropriation_sections:
   '10': limitation
   '11': limitation
   '12': limitation
+section_bienniums:
+  '1': beginning 2025
+  '2': beginning 2025
+  '3': beginning 2025
+  '4': beginning 2025
+  '5': beginning 2025
+  '6': beginning 2025
+  '7': beginning 2025
+  '8': beginning 2025
+  '9': beginning 2025
+  '10': beginning 2025
+  '11': beginning 2025
+  '12': beginning 2025
 adjustment_sections: 0
 appropriation_adjustment_sections: 0
 ---
@@ -118,7 +131,7 @@ Line items sum to **$2,192,385,020** — which matches NO stated appropriation i
 
 ## Section 2 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2025, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -126,7 +139,7 @@ Line items sum to **$2,192,385,020** — which matches NO stated appropriation i
 
 ## Section 3 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2025, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -134,7 +147,7 @@ Line items sum to **$2,192,385,020** — which matches NO stated appropriation i
 
 ## Section 4 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2025, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -142,7 +155,7 @@ Line items sum to **$2,192,385,020** — which matches NO stated appropriation i
 
 ## Section 5 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2025, as the maximum limit for payment of expenses by the Higher Education Coordinating Commission”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -150,7 +163,7 @@ Line items sum to **$2,192,385,020** — which matches NO stated appropriation i
 
 ## Section 6 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2025, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -168,7 +181,7 @@ Recipient named in this section: **Higher Education Coordinating Commission**.
 
 ## Section 8 — subsections-not-itemized
 
-**Amounts in this section are expenditure limitations, not appropriations** — the section sets them as "maximum limits for payment of expenses". They are counted in no recipient's total and must never be summed with an appropriation or with each other.
+**Amounts in this section are expenditure limitations, not appropriations.** The bill's own words: “are established for the biennium beginning July 1, 2025, as the maximum limits for payment of expenses”. They are counted in no recipient's total and must never be summed with an appropriation or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|
@@ -177,7 +190,7 @@ Recipient named in this section: **Higher Education Coordinating Commission**.
 
 ## Section 9 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2025, as the maximum limit for payment of expenses by the Higher Education Coordinating Commission”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -185,7 +198,7 @@ Recipient named in this section: **Higher Education Coordinating Commission**.
 
 ## Section 10 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2025, as the maximum limit for payment of expenses by the Higher Education Coordinating Commission”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -193,7 +206,7 @@ Recipient named in this section: **Higher Education Coordinating Commission**.
 
 ## Section 11 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2025, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -201,7 +214,7 @@ Recipient named in this section: **Higher Education Coordinating Commission**.
 
 ## Section 12 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2025, as the maximum limit for payment of expenses by the Higher Education Coordinating Commission”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|

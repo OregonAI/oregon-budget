@@ -53,6 +53,8 @@ amended_sections:
   - Oregon Business Development Department
 non_appropriation_sections:
   '1': amends
+section_bienniums:
+  '1': ending 2025
 adjustment_sections: 0
 appropriation_adjustment_sections: 0
 ---

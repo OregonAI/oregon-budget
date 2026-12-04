@@ -70,6 +70,10 @@ appropriation_recipients:
   - 2027
 amended_sections: []
 non_appropriation_sections: {}
+section_bienniums:
+  '1': beginning 2025
+  '2': null
+  '3': beginning 2025
 adjustment_sections: 0
 appropriation_adjustment_sections: 0
 ---
@@ -93,7 +97,7 @@ Parsed context: first of 2 recipients named: **Department of Education**, out of
 
 Extraction status: **items-without-stated-total**. No itemization to reconcile against.
 
-The mirrored text names **2 recipients** in separate sections: **Department of Education** (section 1, biennium beginning 2025); **State Department of Agriculture** (section 3, biennium beginning 2025). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
+In the mirrored text, 2 recipients are named in the appropriation sections this page reads: **Department of Education** (section 1, biennium beginning 2025); **State Department of Agriculture** (section 3, biennium beginning 2025). Adjustment sections ("is increased by" / "is decreased by") are not read: 0 on this bill. Each section below says which recipient it names. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 The mirrored text has dollar amounts in **3 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 

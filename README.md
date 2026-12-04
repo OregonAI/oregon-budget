@@ -92,9 +92,10 @@ appropriated to <body>, for the biennium ..., ... the amount of $N". Four kinds 
 
 - *an expenditure limitation* ("the amount of $N is established for the biennium ... as the maximum
   limit for payment of expenses"): 680 figures in 205 bills. Shown on the bill's page apart, labelled,
-  in the bill's own words; counted in no recipient's total;
+  quoting each section's own clause (not a paraphrase of what the money is limited to); counted in no
+  recipient's total;
 - *a section that restates an earlier Act* ("Section 275, chapter 669, Oregon Laws 2021, is amended to
-  read"): 14 sections in 7 Enrolled bills credit no recipient (`_meta/unresolved-agencies.md` section 6);
+  read"): 15 sections in 7 Enrolled bills credit no recipient (`_meta/unresolved-agencies.md` section 6);
 - *a section whose biennium is not stated* (a continuing appropriation, or a "period" such as "beginning on the
   effective date of this 2022 Act and ending January 1, 2023"): 2 recipient entries in 2 Enrolled bills,
   named in the join but credited with no amount (section 7);

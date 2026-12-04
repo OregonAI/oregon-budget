@@ -79,6 +79,10 @@ appropriation_recipients:
   - 2023
 amended_sections: []
 non_appropriation_sections: {}
+section_bienniums:
+  '1': beginning 2021
+  '2': beginning 2021
+  '3': beginning 2021
 adjustment_sections: 0
 appropriation_adjustment_sections: 0
 ---
@@ -98,7 +102,7 @@ Parsed context: first of 3 recipients named: **Department of State Lands**, out 
 
 Extraction status: **partly-reconciled**. Some sections reconcile; others state an amount with no itemization to check it against.
 
-This bill names **3 recipients** in separate sections: **Department of State Lands** (section 1, biennium beginning 2021); **State Department of Fish and Wildlife** (section 2, biennium beginning 2021); **Higher Education Coordinating Commission** (section 3, biennium beginning 2021). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
+3 recipients are named in the appropriation sections this page reads: **Department of State Lands** (section 1, biennium beginning 2021); **State Department of Fish and Wildlife** (section 2, biennium beginning 2021); **Higher Education Coordinating Commission** (section 3, biennium beginning 2021). Adjustment sections ("is increased by" / "is decreased by") are not read: 0 on this bill. Each section below says which recipient it names. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 This bill appropriates in **3 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 

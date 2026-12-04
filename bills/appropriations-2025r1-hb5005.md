@@ -76,6 +76,17 @@ non_appropriation_sections:
   '2': limitation
   '3': limitation
   '4': limitation
+section_bienniums:
+  '1': beginning 2025
+  '2': beginning 2025
+  '3': beginning 2025
+  '4': beginning 2025
+  '5': beginning 2025
+  '6': beginning 2025
+  '7': beginning 2025
+  '8': beginning 2025
+  '9': beginning 2025
+  '10': beginning 2025
 adjustment_sections: 0
 appropriation_adjustment_sections: 0
 ---
@@ -111,7 +122,7 @@ Recipient named in this section: **Oregon Criminal Justice Commission**.
 
 ## Section 2 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2025, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -119,7 +130,7 @@ Recipient named in this section: **Oregon Criminal Justice Commission**.
 
 ## Section 3 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2025, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -127,7 +138,7 @@ Recipient named in this section: **Oregon Criminal Justice Commission**.
 
 ## Section 4 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2025, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|

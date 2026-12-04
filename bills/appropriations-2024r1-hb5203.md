@@ -55,6 +55,13 @@ non_appropriation_sections:
   '11': amends
   '12': amends
   '13': amends
+section_bienniums:
+  '1': beginning 2023
+  '8': beginning 2023
+  '10': beginning 2023
+  '11': beginning 2023
+  '12': beginning 2023
+  '13': beginning 2023
 adjustment_sections: 0
 appropriation_adjustment_sections: 0
 ---

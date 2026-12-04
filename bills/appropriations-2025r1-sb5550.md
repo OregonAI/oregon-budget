@@ -194,6 +194,92 @@ non_appropriation_sections:
   '207': amends
   '208': amends
   '209': amends
+section_bienniums:
+  '1': ending 2025
+  '4': ending 2025
+  '8': ending 2025
+  '10': ending 2025
+  '13': ending 2025
+  '15': ending 2025
+  '18': ending 2025
+  '22': ending 2025
+  '25': ending 2025
+  '28': ending 2025
+  '30': ending 2025
+  '33': ending 2025
+  '35': ending 2025
+  '38': ending 2025
+  '40': ending 2025
+  '42': ending 2025
+  '44': ending 2025
+  '45': ending 2025
+  '46': ending 2025
+  '47': ending 2025
+  '48': ending 2025
+  '52': ending 2025
+  '53': ending 2025
+  '54': ending 2025
+  '55': ending 2025
+  '56': ending 2025
+  '57': ending 2025
+  '58': ending 2025
+  '63': ending 2025
+  '64': ending 2025
+  '65': ending 2025
+  '67': ending 2025
+  '73': ending 2025
+  '74': ending 2025
+  '75': ending 2025
+  '78': ending 2025
+  '79': ending 2025
+  '80': ending 2025
+  '81': ending 2025
+  '93': ending 2025
+  '94': ending 2025
+  '95': ending 2025
+  '96': ending 2025
+  '97': ending 2025
+  '98': ending 2025
+  '101': ending 2025
+  '109': ending 2025
+  '110': ending 2025
+  '115': ending 2025
+  '116': ending 2025
+  '117': ending 2025
+  '121': ending 2025
+  '122': ending 2025
+  '123': ending 2025
+  '124': ending 2025
+  '126': ending 2025
+  '127': ending 2025
+  '128': ending 2025
+  '129': ending 2025
+  '130': ending 2025
+  '131': ending 2025
+  '135': ending 2025
+  '136': ending 2025
+  '137': ending 2025
+  '138': ending 2025
+  '139': ending 2025
+  '140': ending 2025
+  '141': ending 2025
+  '147': ending 2025
+  '165': ending 2025
+  '167': ending 2025
+  '171': ending 2025
+  '172': ending 2025
+  '173': ending 2025
+  '174': ending 2025
+  '175': ending 2025
+  '176': ending 2025
+  '195': ending 2025
+  '197': ending 2025
+  '198': ending 2025
+  '203': ending 2025
+  '204': ending 2025
+  '207': ending 2025
+  '208': ending 2025
+  '209': ending 2025
 adjustment_sections: 194
 appropriation_adjustment_sections: 83
 ---
@@ -213,7 +299,7 @@ Parsed context: first of 4 recipients named: **Oregon Business Development Depar
 
 Extraction status: **items-without-stated-total**. No itemization to reconcile against.
 
-This bill names **4 recipients** in separate sections: **Oregon Business Development Department** (sections 109, 110, biennium ending 2025); **State Forestry Department** (section 116, biennium ending 2025); **Housing and Community Services Department** (sections 197, 198, biennium ending 2025); **Legislative Policy and Research Office** (section 203, biennium ending 2025). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
+4 recipients are named in the appropriation sections this page reads: **Oregon Business Development Department** (sections 109, 110, biennium ending 2025); **State Forestry Department** (section 116, biennium ending 2025); **Housing and Community Services Department** (sections 197, 198, biennium ending 2025); **Legislative Policy and Research Office** (section 203, biennium ending 2025). Adjustment sections ("is increased by" / "is decreased by") are not read: 194 on this bill. Each section below says which recipient it names. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 This bill appropriates in **85 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 
@@ -721,7 +807,7 @@ Recipient named in this section: **State Forestry Department**.
 
 ## Section 117 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2025, as the maximum limit for payment of expenses by the State Forestry Department pursuant to ORS 526”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -829,7 +915,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 135 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2025, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -1027,7 +1113,7 @@ Recipient named in this section: **Legislative Policy and Research Office**.
 
 ## Section 204 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established, for the biennium ending June 30, 2025, as the maximum limit for payment of expenses by the Department of Education”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|

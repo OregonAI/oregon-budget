@@ -553,6 +553,227 @@ non_appropriation_sections:
   '444': adjustment
   '464': limitation
   '468': amends
+section_bienniums:
+  '6': ending 2023
+  '7': ending 2023
+  '9': ending 2023
+  '12': ending 2023
+  '14': ending 2023
+  '19': ending 2023
+  '22': ending 2023
+  '23': ending 2023
+  '24': ending 2023
+  '27': ending 2023
+  '28': ending 2023
+  '29': ending 2023
+  '37': ending 2023
+  '58': ending 2023
+  '61': ending 2023
+  '62': ending 2023
+  '63': ending 2023
+  '64': ending 2023
+  '67': ending 2023
+  '71': ending 2023
+  '72': ending 2023
+  '73': ending 2023
+  '74': ending 2023
+  '75': ending 2023
+  '78': ending 2023
+  '79': ending 2023
+  '80': ending 2023
+  '82': ending 2023
+  '83': ending 2023
+  '84': ending 2023
+  '92': ending 2023
+  '93': ending 2023
+  '95': ending 2023
+  '96': ending 2023
+  '101': ending 2023
+  '105': ending 2023
+  '106': ending 2023
+  '107': ending 2023
+  '108': ending 2023
+  '118': ending 2023
+  '119': ending 2023
+  '120': ending 2023
+  '122': ending 2023
+  '135': ending 2023
+  '136': ending 2023
+  '137': ending 2023
+  '140': ending 2023
+  '144': ending 2023
+  '146': ending 2023
+  '148': ending 2023
+  '149': ending 2023
+  '152': ending 2023
+  '157': ending 2023
+  '160': ending 2023
+  '163': ending 2023
+  '166': ending 2023
+  '169': ending 2023
+  '172': ending 2023
+  '176': ending 2023
+  '179': ending 2023
+  '180': ending 2023
+  '181': ending 2023
+  '185': ending 2023
+  '188': ending 2023
+  '190': ending 2023
+  '191': ending 2023
+  '192': ending 2023
+  '193': ending 2023
+  '197': ending 2023
+  '198': ending 2023
+  '204': ending 2023
+  '206': ending 2023
+  '207': ending 2023
+  '208': ending 2023
+  '214': ending 2023
+  '216': ending 2023
+  '218': ending 2023
+  '219': ending 2023
+  '220': ending 2023
+  '221': ending 2023
+  '223': ending 2023
+  '224': ending 2023
+  '225': ending 2023
+  '226': ending 2023
+  '228': ending 2023
+  '229': ending 2023
+  '230': ending 2023
+  '233': ending 2023
+  '234': ending 2023
+  '235': ending 2023
+  '236': ending 2023
+  '237': ending 2023
+  '238': ending 2023
+  '240': ending 2023
+  '241': ending 2023
+  '244': ending 2023
+  '246': ending 2023
+  '248': ending 2023
+  '250': ending 2023
+  '253': ending 2023
+  '254': ending 2023
+  '255': ending 2023
+  '256': ending 2023
+  '258': ending 2023
+  '259': ending 2023
+  '260': ending 2023
+  '271': ending 2023
+  '275': ending 2023
+  '277': ending 2023
+  '280': ending 2023
+  '282': ending 2023
+  '286': ending 2023
+  '288': ending 2023
+  '290': ending 2023
+  '291': ending 2023
+  '293': ending 2023
+  '294': ending 2023
+  '296': ending 2023
+  '297': ending 2023
+  '298': ending 2023
+  '299': ending 2023
+  '302': ending 2023
+  '303': ending 2023
+  '304': ending 2023
+  '305': ending 2023
+  '306': ending 2023
+  '307': ending 2023
+  '312': ending 2023
+  '314': ending 2023
+  '315': ending 2023
+  '316': ending 2023
+  '317': ending 2023
+  '318': ending 2023
+  '320': ending 2023
+  '321': ending 2023
+  '322': beginning 2021
+  '323': ending 2023
+  '324': ending 2023
+  '325': ending 2023
+  '329': ending 2023
+  '330': ending 2023
+  '334': ending 2023
+  '335': ending 2023
+  '336': ending 2023
+  '342': ending 2023
+  '343': ending 2023
+  '344': ending 2023
+  '345': ending 2023
+  '346': ending 2023
+  '349': ending 2023
+  '350': ending 2023
+  '352': ending 2023
+  '353': ending 2023
+  '354': ending 2023
+  '355': ending 2023
+  '356': ending 2023
+  '357': ending 2023
+  '358': null
+  '359': null
+  '360': null
+  '364': ending 2023
+  '365': ending 2023
+  '367': ending 2023
+  '368': ending 2023
+  '369': ending 2023
+  '371': ending 2023
+  '373': ending 2023
+  '375': ending 2023
+  '377': ending 2023
+  '378': ending 2023
+  '379': ending 2023
+  '380': ending 2023
+  '381': ending 2023
+  '382': ending 2023
+  '383': ending 2023
+  '384': ending 2023
+  '385': ending 2023
+  '387': ending 2023
+  '389': ending 2023
+  '390': ending 2023
+  '391': ending 2023
+  '392': ending 2023
+  '393': ending 2023
+  '395': ending 2023
+  '397': ending 2023
+  '399': ending 2023
+  '401': ending 2023
+  '403': ending 2023
+  '404': ending 2023
+  '405': ending 2023
+  '409': ending 2023
+  '411': ending 2023
+  '412': ending 2023
+  '415': ending 2023
+  '416': ending 2023
+  '417': ending 2023
+  '418': ending 2023
+  '422': ending 2023
+  '423': ending 2023
+  '425': ending 2023
+  '427': ending 2023
+  '429': ending 2023
+  '432': ending 2023
+  '433': ending 2023
+  '435': ending 2023
+  '436': ending 2023
+  '439': ending 2023
+  '443': ending 2023
+  '444': ending 2023
+  '445': ending 2023
+  '446': ending 2023
+  '447': ending 2023
+  '449': ending 2023
+  '451': ending 2023
+  '455': ending 2023
+  '456': ending 2023
+  '457': ending 2023
+  '458': ending 2023
+  '464': ending 2023
+  '468': beginning 2021
 adjustment_sections: 331
 appropriation_adjustment_sections: 148
 ---
@@ -572,7 +793,7 @@ Parsed context: first of 25 recipients named: **Public Defense Services Commissi
 
 Extraction status: **items-without-stated-total**. No itemization to reconcile against.
 
-This bill names **25 recipients** in separate sections: **Public Defense Services Commission** (sections 28, 122, 188, biennium ending 2023); **Judicial Department** (sections 79, 293, 294, 336, biennium ending 2023); **Oregon Business Development Department** (sections 82, 296, 297, 298, 299, 321, 415, 418, biennium ending 2023); **Oregon Board of Licensed Professional Counselors and Therapists** (section 92, biennium ending 2023); **Oregon Board of Psychology** (section 93, biennium ending 2023); **Department of Justice** (sections 105, 216, 225, 226, 320, biennium ending 2023); **State Department of Energy** (sections 135, 393, biennium ending 2023); **Water Resources Department** (section 140, biennium ending 2023); **Department of Transportation** (sections 144, 342, 404, biennium ending 2023); **Emergency Board** (sections 148, 312, 385, 447, 455, biennium ending 2023); **Public Employees Retirement System** (section 193, biennium ending 2023); **Oregon Department of Administrative Services** (sections 221, 223, 323, 324, 325, 334, 343, 344, 345, 346, 379, 380, 381, 382, 383, 384, 423, 425, 445, 446, 451, biennium ending 2023); **Oregon Department of Emergency Management** (sections 233, 236, 241, 390, biennium ending 2023); **Housing and Community Services Department** (sections 246, 248, 250, 352, 353, 354, 355, 356, 357, 392, biennium ending 2023); **State Department of Agriculture** (section 253, biennium ending 2023); **Department of State Lands** (section 286, biennium ending 2023); **Department of State Police** (section 291, biennium ending 2023); **Oregon Watershed Enhancement Board** (sections 302, 303, 304, 306, biennium ending 2023); **Department of Education** (sections 358, 359, 360, no biennium stated); **Oregon Health Authority** (sections 364, 368, biennium ending 2023); **Department of Environmental Quality** (sections 395, 397, biennium ending 2023); **State Department of Fish and Wildlife** (section 401, biennium ending 2023); **Higher Education Coordinating Commission** (section 412, biennium ending 2023); **Department of Revenue** (section 449, biennium ending 2023); **Oregon Department of Aviation** (sections 456, 457, 458, biennium ending 2023). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
+25 recipients are named in the appropriation sections this page reads: **Public Defense Services Commission** (sections 28, 122, 188, biennium ending 2023); **Judicial Department** (sections 79, 293, 294, 336, biennium ending 2023); **Oregon Business Development Department** (sections 82, 296, 297, 298, 299, 321, 415, 418, biennium ending 2023); **Oregon Board of Licensed Professional Counselors and Therapists** (section 92, biennium ending 2023); **Oregon Board of Psychology** (section 93, biennium ending 2023); **Department of Justice** (sections 105, 216, 225, 226, 320, biennium ending 2023); **State Department of Energy** (sections 135, 393, biennium ending 2023); **Water Resources Department** (section 140, biennium ending 2023); **Department of Transportation** (sections 144, 342, 404, biennium ending 2023); **Emergency Board** (sections 148, 312, 385, 447, 455, biennium ending 2023); **Public Employees Retirement System** (section 193, biennium ending 2023); **Oregon Department of Administrative Services** (sections 221, 223, 323, 324, 325, 334, 343, 344, 345, 346, 379, 380, 381, 382, 383, 384, 423, 425, 445, 446, 451, biennium ending 2023); **Oregon Department of Emergency Management** (sections 233, 236, 241, 390, biennium ending 2023); **Housing and Community Services Department** (sections 246, 248, 250, 352, 353, 354, 355, 356, 357, 392, biennium ending 2023); **State Department of Agriculture** (section 253, biennium ending 2023); **Department of State Lands** (section 286, biennium ending 2023); **Department of State Police** (section 291, biennium ending 2023); **Oregon Watershed Enhancement Board** (sections 302, 303, 304, 306, biennium ending 2023); **Department of Education** (sections 358, 359, 360, no biennium stated); **Oregon Health Authority** (sections 364, 368, biennium ending 2023); **Department of Environmental Quality** (sections 395, 397, biennium ending 2023); **State Department of Fish and Wildlife** (section 401, biennium ending 2023); **Higher Education Coordinating Commission** (section 412, biennium ending 2023); **Department of Revenue** (section 449, biennium ending 2023); **Oregon Department of Aviation** (sections 456, 457, 458, biennium ending 2023). Adjustment sections ("is increased by" / "is decreased by") are not read: 331 on this bill. Each section below says which recipient it names. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 This bill appropriates in **220 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 
@@ -710,7 +931,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 58 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2023, as the maximum limit for payment of expenses by the Department of Human Services”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -758,7 +979,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 67 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2023, as the maximum limit for payment of expenses by the Department of Justice”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -766,7 +987,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 71 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2023, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -794,7 +1015,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 74 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2023, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -802,7 +1023,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 75 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2023, as the maximum limit for payment of expenses by the Judicial Department”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -810,7 +1031,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 78 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2023, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -848,7 +1069,7 @@ Recipient named in this section: **Oregon Business Development Department**.
 
 ## Section 83 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2023, as the maximum limit for payment of expenses by the Oregon Business Development Department”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -856,7 +1077,7 @@ Recipient named in this section: **Oregon Business Development Department**.
 
 ## Section 84 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2023, as the maximum limit for payment of expenses by the Oregon Business Development Department”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -884,7 +1105,7 @@ Recipient named in this section: **Oregon Board of Psychology**.
 
 ## Section 95 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2023, as the maximum limit for payment of expenses by the State Department of Fish and Wildlife”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -892,7 +1113,7 @@ Recipient named in this section: **Oregon Board of Psychology**.
 
 ## Section 96 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2023, as the maximum limit for payment of expenses by the State Marine Board”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -900,7 +1121,7 @@ Recipient named in this section: **Oregon Board of Psychology**.
 
 ## Section 101 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2023, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -918,7 +1139,7 @@ Recipient named in this section: **Department of Justice**.
 
 ## Section 106 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2023, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -926,7 +1147,7 @@ Recipient named in this section: **Department of Justice**.
 
 ## Section 107 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2023, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -994,7 +1215,7 @@ Recipient named in this section: **State Department of Energy**.
 
 ## Section 136 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2023, as the maximum limit for payment of expenses by the State Department of Energy”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -1142,7 +1363,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 179 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2023, as the maximum limit for payment of expenses by the Department of Human Services”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -1150,7 +1371,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 180 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2023, as the maximum limit for payment of expenses by the Department of Human Services”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -1188,7 +1409,7 @@ Recipient named in this section: **Public Defense Services Commission**.
 
 ## Section 190 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2023, as the maximum limit for payment of expenses by the Land Conservation and Development Commission”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -1196,7 +1417,7 @@ Recipient named in this section: **Public Defense Services Commission**.
 
 ## Section 191 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2023, as the maximum limit for payment of expenses by the State Parks and Recreation Department”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -1254,7 +1475,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 206 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2023, as the maximum limit for payment of expenses by the Oregon Health Authority”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -1322,7 +1543,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 220 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2023, as the maximum limit for payment of expenses by the Oregon Department of Administrative Services”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -1350,7 +1571,7 @@ Recipient named in this section: **Oregon Department of Administrative Services*
 
 ## Section 224 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2023, as the maximum limit for payment of expenses by the Oregon Department of Administrative Services”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -1378,7 +1599,7 @@ Recipient named in this section: **Department of Justice**.
 
 ## Section 228 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2023, as the maximum limit for payment of expenses by the Department of Justice”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -1416,7 +1637,7 @@ Recipient named in this section: **Oregon Department of Emergency Management**.
 
 ## Section 234 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2023, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -1424,7 +1645,7 @@ Recipient named in this section: **Oregon Department of Emergency Management**.
 
 ## Section 235 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2023, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -1442,7 +1663,7 @@ Recipient named in this section: **Oregon Department of Emergency Management**.
 
 ## Section 237 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2023, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -1450,7 +1671,7 @@ Recipient named in this section: **Oregon Department of Emergency Management**.
 
 ## Section 238 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2023, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -1458,7 +1679,7 @@ Recipient named in this section: **Oregon Department of Emergency Management**.
 
 ## Section 240 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2023, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -1476,7 +1697,7 @@ Recipient named in this section: **Oregon Department of Emergency Management**.
 
 ## Section 244 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2023, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -1764,7 +1985,7 @@ Recipient named in this section: **Oregon Watershed Enhancement Board**.
 
 ## Section 305 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2023, as the maximum limit for payment of expenses by the Oregon Watershed Enhancement Board”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -1782,7 +2003,7 @@ Recipient named in this section: **Oregon Watershed Enhancement Board**.
 
 ## Section 307 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2023, as the maximum limit for payment of expenses by the Oregon Watershed Enhancement Board”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -2388,7 +2609,7 @@ Recipient named in this section: **Oregon Department of Emergency Management**.
 
 ## Section 391 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2023, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -2476,7 +2697,7 @@ Recipient named in this section: **Department of Transportation**.
 
 ## Section 405 — subsections-not-itemized
 
-**Amounts in this section are expenditure limitations, not appropriations** — the section sets them as "maximum limits for payment of expenses". They are counted in no recipient's total and must never be summed with an appropriation or with each other.
+**Amounts in this section are expenditure limitations, not appropriations.** The bill's own words: “are established for the biennium ending June 30, 2023, as the maximum limits for payment of expenses by the Department of Transportation”. They are counted in no recipient's total and must never be summed with an appropriation or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|
@@ -2540,7 +2761,7 @@ Recipient named in this section: **Oregon Business Development Department**.
 
 ## Section 416 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2023, as the maximum limit for payment of expenses by the Oregon Business Development Department”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -2548,7 +2769,7 @@ Recipient named in this section: **Oregon Business Development Department**.
 
 ## Section 417 — subsections-not-itemized
 
-**Amounts in this section are expenditure limitations, not appropriations** — the section sets them as "maximum limits for payment of expenses". They are counted in no recipient's total and must never be summed with an appropriation or with each other.
+**Amounts in this section are expenditure limitations, not appropriations.** The bill's own words: “are established for the biennium ending June 30, 2023, as the maximum limits for payment of expenses by the Oregon Business Development Department”. They are counted in no recipient's total and must never be summed with an appropriation or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|
@@ -2575,7 +2796,7 @@ Recipient named in this section: **Oregon Business Development Department**.
 
 ## Section 422 — subsections-not-itemized
 
-**Amounts in this section are expenditure limitations, not appropriations** — the section sets them as "maximum limits for payment of expenses". They are counted in no recipient's total and must never be summed with an appropriation or with each other.
+**Amounts in this section are expenditure limitations, not appropriations.** The bill's own words: “are established for the biennium ending June 30, 2023, as the maximum limit for payment of expenses”. They are counted in no recipient's total and must never be summed with an appropriation or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|
@@ -2757,7 +2978,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 443 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2023, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -2871,7 +3092,7 @@ Recipient named in this section: **Oregon Department of Aviation**.
 
 ## Section 464 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2023, as the maximum limit for payment of expenses by the Department of Transportation”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|

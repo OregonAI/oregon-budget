@@ -298,3 +298,17 @@ def test_unresolved_report_derives_its_window_from_the_mirror(tmp_path, monkeypa
     text = (tmp_path / "_meta" / "unresolved-agencies.md").read_text()
     assert "**1 appropriations** across **1 distinct names**" in text
     assert "FY2019–FY2026" in text and "FY2019–FY2025" not in text
+
+
+def test_check_fails_a_join_whose_recipient_entry_is_not_in_its_bill(tree, capsys):
+    """`check()` must run the recipient comparison, not only `check_recipients` alone: the
+    join names a recipient entry its bill does not have."""
+    def foreign(fm):
+        fm["bill_recipients"] = [{"name": "Department of Revenue", "sections": ["9"],
+                                  "stated_amounts": [10], "shared_sections": [],
+                                  "biennium": "beginning 2025",
+                                  "biennium_fiscal_years": [2026, 2027]}]
+    tree([2024, 2025], foreign)
+    assert run_check() == 1
+    assert "is not in appropriations-test-hb0000's appropriation_recipients" \
+        in capsys.readouterr().out

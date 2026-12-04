@@ -311,3 +311,191 @@ def test_a_limitation_section_is_labelled_for_what_it_is_in_the_page():
     _, body = page(text)
     assert "expenditure limitations, not appropriations" in body
     assert "Other amounts in this section" not in body
+
+
+# ---- second review, finding 1 -------------------------------------------------------------
+
+# 2024R1 SB 5701 section 501, whole. A same-session amendment cites its target as "chapter
+# ___" (the Act was not yet chaptered when this one was enrolled).
+SB5701_2024_S501 = (
+    "SECTION 501. Section 40, chapter ___, Oregon Laws 2024 (Enrolled House Bill 5204), is "
+    "amended to read: Sec. 40. (1) In addition to and not in lieu of any other appropriation, "
+    "there is appropriated to the Emergency Board, for the biennium ending June 30, 2025, out "
+    "of the General Fund, the amount of $4,700,000, to be allocated to the Oregon Health "
+    "Authority for payments to employers of behavioral health care providers, as described in "
+    "section 20, chapter ___, Oregon Laws 2024 (Enrolled House Bill 4002), following the "
+    "submission of requests for required approval [ by] to the Centers for Medicare and "
+    "Medicaid Services of the use of Federal Medical Assistance matching funds by the Oregon "
+    "Health Authority for this purpose.\n"
+    "(2) If any of the moneys appropriated under subsection (1) of this section are not "
+    "allocated by the Emergency Board prior to December 1, 2024, the moneys remaining on that "
+    "date become available for any purpose for which the Emergency Board lawfully may "
+    "allocate funds.\n")
+
+
+def test_an_amending_section_that_cites_a_blank_chapter_is_still_an_amending_section():
+    """SB 5701 (2024) section 501 amends section 40, chapter ___, Oregon Laws 2024. It was
+    printed as this bill's $4,700,000 appropriation to the Emergency Board."""
+    p = parsed(SB5701_2024_S501)
+    assert p["recipients"] == []
+    assert [s["kind"] for s in p["sections"]] == ["amends"]
+    assert p["amended_sections"][0]["section"] == "501"
+    assert p["amended_sections"][0]["names"] == ["Emergency Board"]
+    assert p["biennium"] is None
+
+
+# ---- second review, finding 5: the limitation label quotes the bill, never paraphrases -----
+
+# 2017R1 HB 5016 section 3 and 2019R1 HB 5047 section 4, whole: neither says "maximum limit for
+# payment of expenses ... from other revenue", and the second limits a spending account.
+HB5016_2017_S3 = (
+    "SECTION 3. (1) Notwithstanding any other law limiting expenditures, the amount of "
+    "$2,832,533 is established for the biennium beginning July 1, 2017, as the maximum limit "
+    "for payment of administrative expenses by the Bureau of Labor and Industries from the "
+    "Wage Security Fund.\n"
+    "(2) For the biennium beginning July 1, 2017, expenditures by the Bureau of Labor and "
+    "Industries for wage claim payments from the Wage Security Fund are not limited.\n")
+HB5047_2019_S4 = (
+    "SECTION 4. Notwithstanding any other law limiting expenditures, the amount of "
+    "$472,740,000 is established for the biennium beginning July 1, 2019, as the maximum "
+    "limit for payments of grant-in-aid, program costs and purchased services by the "
+    "Department of Education from the Student Investment Account established by section 8, "
+    "chapter 122, Oregon Laws 2019 (Enrolled House Bill 3427).\n")
+# 2023R1 SB 5503 wording for federal funds, cut to one sentence.
+FEDERAL_LIMIT = (
+    "SECTION 5. Notwithstanding any other law limiting expenditures, the amount of $1,000 is "
+    "established for the biennium beginning July 1, 2023, as the maximum limit for payment of "
+    "expenses from federal funds collected or received by the Commission for the Blind.\n")
+
+
+def limitation_paragraph(text):
+    _, body = page(text)
+    return body.split("**Expenditure limitation")[1].split("\n\n")[0]
+
+
+def test_the_limitation_label_does_not_say_where_the_money_comes_from():
+    for text in (HB5016_2017_S3, HB5047_2019_S4, FEDERAL_LIMIT):
+        para = limitation_paragraph(text)
+        assert para.startswith(" — not an appropriation") or "not an appropriation" in para
+        assert "other revenue" not in para
+        assert "payment of expenses\" from" not in para
+
+
+def test_the_limitation_description_is_the_bills_own_words():
+    para = limitation_paragraph(HB5016_2017_S3)
+    assert "is established for the biennium beginning July 1, 2017, as the maximum limit for " \
+        "payment of administrative expenses by the Bureau of Labor and Industries" in para
+    para = limitation_paragraph(HB5047_2019_S4)
+    assert "maximum limit for payments of grant-in-aid" in para
+    para = limitation_paragraph(FEDERAL_LIMIT)
+    assert "as the maximum limit for payment of expenses" in para
+    assert "federal funds" not in para
+
+
+def test_a_limitation_sections_line_items_are_described_in_the_sections_words():
+    text = ("SECTION 2. Notwithstanding any other law limiting expenditures, the following "
+            "amounts are established for the biennium beginning July 1, 2017, as the maximum "
+            "limits for payment of expenses from fees, moneys or other revenues, collected or "
+            "received by the Oregon Department of Administrative Services, for the following "
+            "purposes:\n"
+            "(1) Chief Operating Office .............. $ 19,412,859\n"
+            "(2) Chief Financial Office ............... $ 14,074,569\n")
+    _, body = page(text)
+    assert "as the maximum limits for payment of expenses" in body
+    assert "from other revenue" not in body
+
+
+# ---- second review, finding 3: the page claims only what it read ---------------------------
+
+TWO_RECIPIENTS = SB5701_S121 + (
+    "SECTION 122. In addition to and not in lieu of any other appropriation, there is "
+    "appropriated to the Department of Revenue, for the biennium beginning July 1, 2023, out "
+    "of the General Fund, the amount of $10.\n"
+    "SECTION 123. In addition to and not in lieu of any other appropriation, there is "
+    "appropriated to the Department of Justice, for the biennium beginning July 1, 2023, out "
+    "of the General Fund, the amount of $20.\n")
+
+
+def test_a_multi_recipient_page_does_not_claim_to_name_every_recipient():
+    """SB 5701 (2024) page said "This bill names 15 recipients" and carried 264 unread "is
+    increased by" sections naming others. The sentence says what was read and what was not."""
+    _, body = page(TWO_RECIPIENTS)
+    assert "This bill names" not in body and "names **" not in body
+    assert ("2 recipients are named in the appropriation sections this page reads" in body)
+    assert "Adjustment sections" in body and "are not read: 1 on this bill" in body
+    assert "**Department of Revenue** (section 122" in body
+
+
+def test_a_not_enrolled_page_says_the_same_about_the_mirrored_text():
+    _, body = page(TWO_RECIPIENTS, versions=("Introduced",))
+    assert "This bill names" not in body
+    assert "2 recipients are named in the appropriation sections this page reads" in body
+
+
+def test_a_limitation_adjustment_is_counted_though_it_is_not_of_an_appropriation():
+    """HB 5006 (2017) section 54 (1) DECREASES a limitation by $16,707,354: an adjustment
+    section, but not an adjustment to an "appropriation made to" a body."""
+    p = parsed(HB5006_2017_S54)
+    assert p["adjustment_sections"] == 1
+    assert p["appropriation_adjustment_sections"] == 0
+
+
+# ---- second review, finding 6: rules the first fix pass left untested ----------------------
+
+def test_a_body_named_only_in_the_digest_is_not_a_recipient():
+    """2019R1 SB 894's digest reads "Makes continuing appropriation to Water Resources
+    Department for purpose of issuing grants ..." ahead of "SECTION 1.": text that is not law.
+    CONSTRUCTED: the real section 1 also appropriates to that body, so it could not show the
+    rule; here the section appropriates to another body and the digest's must not appear."""
+    text = ("80th OREGON LEGISLATIVE ASSEMBLY--2019 Regular Session Senate Bill 894 SUMMARY "
+            "Makes continuing appropriation to Water Resources Department for purpose of "
+            "issuing grants for capital costs. A BILL FOR AN ACT Relating to capital "
+            "construction projects involving dams. Be It Enacted by the People of the State "
+            "of Oregon:\n"
+            "SECTION 1. There is appropriated to the Department of Revenue, out of the "
+            "General Fund, the amount of $44,000,000 for the purpose of issuing grants.\n")
+    assert [r["name"] for r in recipients(text)] == ["Department of Revenue"]
+    assert parsed(text)["appropriated_to"] == "Department of Revenue"
+
+
+# One section, two bienniums, a figure under each. CONSTRUCTED from the wording of 2023R1 HB
+# 5019 sections 9 and 10 (no section in the mirror states two bienniums today, measured over all
+# 740 documents), so the rule that each figure takes its OWN biennium is pinned here.
+TWO_BIENNIUMS_ONE_SECTION = (
+    "SECTION 9. In addition to and not in lieu of any other appropriation, there is "
+    "appropriated to the Oregon Department of Emergency Management, for the biennium ending "
+    "June 30, 2023, out of the General Fund, the amount of $923,925 for the coordination of "
+    "efforts to address homelessness. In addition, for the biennium beginning July 1, 2023, "
+    "out of the General Fund, the amount of $722,631 for the same purpose.\n")
+
+
+def test_each_figure_of_one_section_takes_the_biennium_stated_before_it():
+    by = {e["biennium"]: e for e in recipients(TWO_BIENNIUMS_ONE_SECTION)}
+    assert set(by) == {"ending 2023", "beginning 2023"}
+    assert by["ending 2023"]["stated_amounts"] == [923925]
+    assert by["beginning 2023"]["stated_amounts"] == [722631]
+    assert by["ending 2023"]["biennium_fiscal_years"] == [2022, 2023]
+    assert by["beginning 2023"]["biennium_fiscal_years"] == [2024, 2025]
+
+
+def test_a_biennium_stated_only_after_the_figure_is_the_figures_biennium():
+    text = ("SECTION 2. There is appropriated to the Department of Revenue, out of the General "
+            "Fund, the amount of $10 for the biennium beginning July 1, 2023.\n")
+    (rev,) = recipients(text)
+    assert rev["biennium"] == "beginning 2023" and rev["stated_amounts"] == [10]
+
+
+def test_an_amending_sentence_inside_an_appropriating_section_does_not_make_it_amending():
+    """Only a section that OPENS with the amending phrase restates an earlier Act. CONSTRUCTED:
+    a later subsection says "Section 275, chapter 669, Oregon Laws 2021, is amended to read"
+    (no section of the mirror does), and the section still appropriates."""
+    text = ("SECTION 4. In addition to and not in lieu of any other appropriation, there is "
+            "appropriated to the Department of Revenue, for the biennium beginning July 1, "
+            "2023, out of the General Fund, the amount of $10.\n"
+            "(2) Section 275, chapter 669, Oregon Laws 2021, is amended to read: Sec. 275. "
+            "There is appropriated to the Department of Justice, for the biennium beginning "
+            "July 1, 2021, out of the General Fund, the amount of $3,000,000.\n")
+    p = parsed(text)
+    assert p["amended_sections"] == []
+    assert p["sections"][0]["kind"] == "appropriation"
+    assert "Department of Revenue" in [r["name"] for r in p["recipients"]]

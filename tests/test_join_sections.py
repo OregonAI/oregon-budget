@@ -238,3 +238,32 @@ def test_an_enrolled_bill_that_only_restates_earlier_acts_is_reported_not_called
     plan = build_joins.plan_joins([fm], BY_NAME, MIRROR)
     assert plan["out_of_range"] == [] and plan["joins"] == []
     assert [u["id"] for u in plan["unresolved"]] == [fm["id"]]
+
+
+# ---- second review, finding 6: rules the first fix pass left untested ---------------------
+
+def test_the_recipient_count_is_of_bodies_not_of_entries(mirror_glob):
+    """HB 5019 (2023) names three bodies; Housing and Emergency Management are each named for
+    two bienniums, so the bill has five recipient ENTRIES."""
+    assert len(HB5019["appropriation_recipients"]) == 5
+    _, joins = built(HB5019)
+    counts = {fm["bill_recipient_count"] for fm, _ in joins.values()}
+    assert counts == {3}
+
+
+def test_a_biennium_outside_the_mirror_gets_no_join_though_the_body_has_others(mirror_glob):
+    """CONSTRUCTED: HB 5019's section 16 plus the same body for "the biennium ending June 30,
+    2015" (FY2014-FY2015, before the mirror's FY2019). One join, for the biennium the mirror
+    holds; none is built to nothing."""
+    text = (
+        "SECTION 16. In addition to and not in lieu of any other appropriation, there is "
+        "appropriated to the Department of Human Services, for the biennium beginning July 1, "
+        "2023, out of the General Fund, the amount of $12,500,000 for grants.\n"
+        "SECTION 17. In addition to and not in lieu of any other appropriation, there is "
+        "appropriated to the Department of Human Services, for the biennium ending June 30, "
+        "2015, out of the General Fund, the amount of $5,000 for grants.\n")
+    fm = bill(text, "measure-2023r1-hb9999", "2023 Regular Session House Bill 9999")
+    assert len(fm["appropriation_recipients"]) == 2
+    plan, joins = built(fm)
+    assert [fm_["biennium"] for fm_, _ in joins.values()] == ["beginning 2023"]
+    assert list(joins) == ["join-2023r1-hb9999-agency-100"]

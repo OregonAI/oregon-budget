@@ -131,6 +131,22 @@ non_appropriation_sections:
   '9': limitation
   '12': limitation
   '18': limitation
+section_bienniums:
+  '1': beginning 2021
+  '2': beginning 2021
+  '4': beginning 2021
+  '5': beginning 2021
+  '6': beginning 2021
+  '7': beginning 2021
+  '8': beginning 2021
+  '9': beginning 2021
+  '11': beginning 2021
+  '12': beginning 2021
+  '14': beginning 2021
+  '15': beginning 2021
+  '16': beginning 2021
+  '17': beginning 2021
+  '18': beginning 2021
 adjustment_sections: 0
 appropriation_adjustment_sections: 0
 ---
@@ -150,7 +166,7 @@ Parsed context: first of 7 recipients named: **Legislative Administration Commit
 
 Extraction status: **items-without-stated-total**. No itemization to reconcile against.
 
-This bill names **7 recipients** in separate sections: **Legislative Administration Committee** (section 1, biennium beginning 2021); **Legislative Assembly** (sections 6, 7, 8, biennium beginning 2021); **Legislative Counsel Committee** (section 11, biennium beginning 2021); **Legislative Fiscal Officer** (section 14, biennium beginning 2021); **Legislative Policy and Research Committee** (section 15, biennium beginning 2021); **Legislative Revenue Officer** (section 16, biennium beginning 2021); **Commission on Indian Services** (section 17, biennium beginning 2021). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
+7 recipients are named in the appropriation sections this page reads: **Legislative Administration Committee** (section 1, biennium beginning 2021); **Legislative Assembly** (sections 6, 7, 8, biennium beginning 2021); **Legislative Counsel Committee** (section 11, biennium beginning 2021); **Legislative Fiscal Officer** (section 14, biennium beginning 2021); **Legislative Policy and Research Committee** (section 15, biennium beginning 2021); **Legislative Revenue Officer** (section 16, biennium beginning 2021); **Commission on Indian Services** (section 17, biennium beginning 2021). Adjustment sections ("is increased by" / "is decreased by") are not read: 0 on this bill. Each section below says which recipient it names. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 This bill appropriates in **15 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 
@@ -171,7 +187,7 @@ Line items sum to **$77,144,551** — which matches NO stated appropriation in t
 
 ## Section 2 — subsections-not-itemized
 
-**Amounts in this section are expenditure limitations, not appropriations** — the section sets them as "maximum limits for payment of expenses". They are counted in no recipient's total and must never be summed with an appropriation or with each other.
+**Amounts in this section are expenditure limitations, not appropriations.** The bill's own words: “are established for the biennium beginning July 1, 2021, as the maximum limits for payment of expenses”. They are counted in no recipient's total and must never be summed with an appropriation or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|
@@ -180,7 +196,7 @@ Line items sum to **$77,144,551** — which matches NO stated appropriation in t
 
 ## Section 4 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2021, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -188,7 +204,7 @@ Line items sum to **$77,144,551** — which matches NO stated appropriation in t
 
 ## Section 5 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2021, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -234,7 +250,7 @@ Recipient named in this section: **Legislative Assembly**.
 
 ## Section 9 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2021, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -252,7 +268,7 @@ Recipient named in this section: **Legislative Counsel Committee**.
 
 ## Section 12 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2021, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -268,7 +284,7 @@ Recipient named in this section: **Legislative Fiscal Officer**.
 |---:|---|
 | $8,383,386 | beginning July 1, 2021, out of the General Fund, the amount of $8,383,386. |
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2021, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -313,7 +329,7 @@ Recipient named in this section: **Commission on Indian Services**.
 
 ## Section 18 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2021, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|

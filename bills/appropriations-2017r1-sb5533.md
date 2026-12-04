@@ -63,6 +63,10 @@ amended_sections: []
 non_appropriation_sections:
   '2': limitation
   '3': limitation
+section_bienniums:
+  '1': beginning 2017
+  '2': beginning 2017
+  '3': beginning 2017
 adjustment_sections: 0
 appropriation_adjustment_sections: 0
 ---
@@ -98,7 +102,7 @@ Recipient named in this section: **Oregon Department of Administrative Services*
 
 ## Section 2 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2017, as the maximum limit for payment of expenses by the Oregon Department of Administrative Services”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -106,7 +110,7 @@ Recipient named in this section: **Oregon Department of Administrative Services*
 
 ## Section 3 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2017, as the maximum limit for payment of expenses by the Oregon Department of Administrative Services for debt service on outstanding general obligation bonds issued pursuant to Article XI-F (1) of the Oregon Constitution for the benefit of Oregon Health and Science University and paid with resources received”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|

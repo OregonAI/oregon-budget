@@ -58,6 +58,15 @@ non_appropriation_sections:
   '25': adjustment
   '27': adjustment
   '29': adjustment
+section_bienniums:
+  '6': ending 2021
+  '9': ending 2021
+  '10': ending 2021
+  '22': ending 2021
+  '23': ending 2021
+  '25': ending 2021
+  '27': ending 2021
+  '29': ending 2021
 adjustment_sections: 33
 appropriation_adjustment_sections: 8
 ---
@@ -87,7 +96,7 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 6 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2021, as the maximum limit for payment of expenses by the Department of State Lands”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -115,7 +124,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 22 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2021, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|

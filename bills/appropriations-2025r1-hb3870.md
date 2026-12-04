@@ -92,6 +92,25 @@ appropriation_recipients:
   - 2027
 amended_sections: []
 non_appropriation_sections: {}
+section_bienniums:
+  '1': beginning 2025
+  '2': beginning 2025
+  '3': beginning 2025
+  '4': beginning 2025
+  '5': beginning 2025
+  '6': beginning 2025
+  '7': beginning 2025
+  '8': beginning 2025
+  '9': beginning 2025
+  '10': beginning 2025
+  '11': beginning 2025
+  '12': beginning 2025
+  '13': beginning 2025
+  '14': beginning 2025
+  '15': beginning 2025
+  '16': beginning 2025
+  '17': beginning 2025
+  '18': beginning 2025
 adjustment_sections: 0
 appropriation_adjustment_sections: 0
 ---

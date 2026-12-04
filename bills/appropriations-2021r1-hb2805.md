@@ -60,6 +60,9 @@ appropriation_recipients:
   - 2023
 amended_sections: []
 non_appropriation_sections: {}
+section_bienniums:
+  '1': beginning 2021
+  '2': beginning 2021
 adjustment_sections: 0
 appropriation_adjustment_sections: 0
 ---

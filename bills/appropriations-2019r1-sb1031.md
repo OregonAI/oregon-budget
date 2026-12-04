@@ -62,6 +62,10 @@ amended_sections: []
 non_appropriation_sections:
   '2': limitation
   '3': limitation
+section_bienniums:
+  '1': beginning 2019
+  '2': null
+  '3': null
 adjustment_sections: 0
 appropriation_adjustment_sections: 0
 ---
@@ -101,7 +105,7 @@ Recipient named in this section: **Department of Environmental Quality**.
 
 ## Section 2 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the fiscal year beginning July 1, 2019, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -109,7 +113,7 @@ Recipient named in this section: **Department of Environmental Quality**.
 
 ## Section 3 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the fiscal year beginning July 1, 2020, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|

@@ -151,6 +151,55 @@ non_appropriation_sections:
   '117': adjustment
   '118': adjustment
   '122': amends
+section_bienniums:
+  '2': ending 2023
+  '18': ending 2023
+  '19': ending 2023
+  '27': ending 2023
+  '29': ending 2023
+  '31': ending 2023
+  '33': ending 2023
+  '35': ending 2023
+  '39': ending 2023
+  '43': ending 2023
+  '46': ending 2023
+  '49': ending 2023
+  '52': ending 2023
+  '55': ending 2023
+  '58': ending 2023
+  '61': ending 2023
+  '62': ending 2023
+  '63': ending 2023
+  '64': null
+  '65': ending 2023
+  '66': ending 2023
+  '67': ending 2023
+  '72': ending 2023
+  '81': ending 2023
+  81a: ending 2023
+  81b: ending 2023
+  '82': ending 2023
+  '83': ending 2023
+  '84': ending 2023
+  '85': ending 2023
+  '90': ending 2023
+  '91': ending 2023
+  '93': ending 2023
+  '101': ending 2023
+  '103': ending 2023
+  '104': ending 2023
+  '107': ending 2023
+  '109': ending 2023
+  '110': ending 2023
+  '111': ending 2023
+  '112': ending 2023
+  '113': ending 2023
+  '114': ending 2023
+  '115': ending 2023
+  '116': ending 2023
+  '117': ending 2023
+  '118': ending 2023
+  '122': ending 2023
 adjustment_sections: 105
 appropriation_adjustment_sections: 47
 ---
@@ -170,7 +219,7 @@ Parsed context: first of 4 recipients named: **Housing and Community Services De
 
 Extraction status: **items-without-stated-total**. No itemization to reconcile against.
 
-This bill names **4 recipients** in separate sections: **Housing and Community Services Department** (sections 27, 29, 31, 33, 35, biennium ending 2023); **Commission for the Blind** (section 39, biennium ending 2023); **Public Defense Services Commission** (sections 81, 81a, 81b, 109, 110, biennium ending 2023); **Oregon Business Development Department** (section 103, biennium ending 2023). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
+4 recipients are named in the appropriation sections this page reads: **Housing and Community Services Department** (sections 27, 29, 31, 33, 35, biennium ending 2023); **Commission for the Blind** (section 39, biennium ending 2023); **Public Defense Services Commission** (sections 81, 81a, 81b, 109, 110, biennium ending 2023); **Oregon Business Development Department** (section 103, biennium ending 2023). Adjustment sections ("is increased by" / "is decreased by") are not read: 105 on this bill. Each section below says which recipient it names. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 This bill appropriates in **48 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 
@@ -508,7 +557,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 101 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2023, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -526,7 +575,7 @@ Recipient named in this section: **Oregon Business Development Department**.
 
 ## Section 104 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2023, as the maximum limit for payment of expenses by the Oregon Business Development Department”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|

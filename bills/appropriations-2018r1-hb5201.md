@@ -184,6 +184,77 @@ non_appropriation_sections:
   '174': adjustment
   '175': adjustment
   '177': adjustment
+section_bienniums:
+  '23': ending 2019
+  '25': ending 2019
+  '26': ending 2019
+  '28': ending 2019
+  '33': ending 2019
+  '34': ending 2019
+  '35': ending 2019
+  '37': ending 2019
+  '40': ending 2019
+  '45': ending 2019
+  '54': ending 2019
+  '65': ending 2019
+  '67': ending 2019
+  '69': ending 2019
+  '75': ending 2019
+  '76': ending 2019
+  '77': ending 2019
+  '80': ending 2019
+  '81': ending 2019
+  '82': ending 2019
+  '83': ending 2019
+  '91': ending 2019
+  '92': ending 2019
+  '100': ending 2019
+  '101': ending 2019
+  '103': ending 2019
+  '104': ending 2019
+  '105': ending 2019
+  '106': ending 2019
+  '110': ending 2019
+  '118': ending 2019
+  '124': ending 2019
+  '126': ending 2019
+  '127': ending 2019
+  '128': ending 2019
+  '130': ending 2019
+  '131': ending 2019
+  '132': ending 2019
+  '136': ending 2019
+  '137': ending 2019
+  '139': ending 2019
+  '141': ending 2019
+  '142': ending 2019
+  '145': ending 2019
+  '147': ending 2019
+  '148': ending 2019
+  '149': ending 2019
+  '150': ending 2019
+  '151': ending 2019
+  '152': ending 2019
+  '153': ending 2019
+  '154': ending 2019
+  '155': ending 2019
+  '156': ending 2019
+  '157': ending 2019
+  '158': ending 2019
+  '159': ending 2019
+  '160': ending 2019
+  '161': ending 2019
+  '165': ending 2019
+  '166': ending 2019
+  '168': ending 2019
+  '169': ending 2019
+  '170': ending 2019
+  '172': ending 2019
+  '173': ending 2019
+  '174': ending 2019
+  '175': ending 2019
+  '177': ending 2019
+  '179': ending 2019
 adjustment_sections: 156
 appropriation_adjustment_sections: 66
 ---
@@ -203,7 +274,7 @@ Parsed context: first of 6 recipients named: **Emergency Board**, out of the **G
 
 Extraction status: **items-without-stated-total**. No itemization to reconcile against.
 
-This bill names **6 recipients** in separate sections: **Emergency Board** (sections 127, 130, 132, 156, 169, 179, biennium ending 2019); **Oregon Department of Administrative Services** (sections 150, 173, biennium ending 2019); **Public Defense Services Commission** (section 154, biennium ending 2019); **Secretary of State** (section 155, biennium ending 2019); **Office of the Governor** (section 157, biennium ending 2019); **Housing and Community Services Department** (section 165, biennium ending 2019). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
+6 recipients are named in the appropriation sections this page reads: **Emergency Board** (sections 127, 130, 132, 156, 169, 179, biennium ending 2019); **Oregon Department of Administrative Services** (sections 150, 173, biennium ending 2019); **Public Defense Services Commission** (section 154, biennium ending 2019); **Secretary of State** (section 155, biennium ending 2019); **Office of the Governor** (section 157, biennium ending 2019); **Housing and Community Services Department** (section 165, biennium ending 2019). Adjustment sections ("is increased by" / "is decreased by") are not read: 156 on this bill. Each section below says which recipient it names. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 This bill appropriates in **70 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 
@@ -211,7 +282,7 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 23 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2019, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -312,13 +383,13 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 54 — subsections-not-itemized
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2019, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
 | $1,250,000 | $1,250,000 for the Strategic Reserve Fund. ⚠ this amount appears more than once in the bill |
 
-**Amounts in this section are expenditure limitations, not appropriations** — the section sets them as "maximum limits for payment of expenses". They are counted in no recipient's total and must never be summed with an appropriation or with each other.
+**Amounts in this section are expenditure limitations, not appropriations.** The bill's own words: “is established for the biennium ending June 30, 2019, as the maximum limit for payment of expenses”. They are counted in no recipient's total and must never be summed with an appropriation or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|
@@ -356,7 +427,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 75 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2019, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -364,7 +435,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 76 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2019, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -372,7 +443,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 77 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2019, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -420,7 +491,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 91 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2019, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -428,7 +499,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 92 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2019, as the maximum limit for payment of expenses by the Higher Education Coordinating Commission for debt service on outstanding general obligation bonds issued pursuant to Article XI-F (1) of the Oregon Constitution for the benefit of Oregon Health and Science University and paid with resources received”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -519,13 +590,13 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 124 — subsections-not-itemized
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2019, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
 | $1,371,293 | (4) Notwithstanding any other law limiting expenditures, the amount  of $1,371,293 is es- tablished for the biennium ending  June 30, 2019, as the maximum limit for payment of ex- |
 
-**Amounts in this section are expenditure limitations, not appropriations** — the section sets them as "maximum limits for payment of expenses". They are counted in no recipient's total and must never be summed with an appropriation or with each other.
+**Amounts in this section are expenditure limitations, not appropriations.** The bill's own words: “is established for the biennium ending June 30, 2019, as the maximum limit for payment of expenses”. They are counted in no recipient's total and must never be summed with an appropriation or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|
@@ -706,7 +777,7 @@ Line items sum to **$5,295,000** — which matches NO stated appropriation in th
 
 ## Section 151 — subsections-not-itemized
 
-**Amounts in this section are expenditure limitations, not appropriations** — the section sets them as "maximum limits for payment of expenses". They are counted in no recipient's total and must never be summed with an appropriation or with each other.
+**Amounts in this section are expenditure limitations, not appropriations.** The bill's own words: “are established for the biennium ending June 30, 2019, as the maximum limits for payment of expenses”. They are counted in no recipient's total and must never be summed with an appropriation or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|
@@ -715,7 +786,7 @@ Line items sum to **$5,295,000** — which matches NO stated appropriation in th
 
 ## Section 152 — subsections-not-itemized
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2019, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -723,7 +794,7 @@ Line items sum to **$5,295,000** — which matches NO stated appropriation in th
 | $500,000 | or received by the Department  of Veterans’ Affairs, is increased by $500,000 for transporta- tion of veterans in highly rural areas. ⚠ this amount appears more than once in the bill |
 | $500,000 | or received by the Department  of Veterans’ Affairs, is increased by $500,000 for transporta- tion of veterans in highly rural areas. ⚠ this amount appears more than once in the bill |
 
-**Amounts in this section are expenditure limitations, not appropriations** — the section sets them as "maximum limits for payment of expenses". They are counted in no recipient's total and must never be summed with an appropriation or with each other.
+**Amounts in this section are expenditure limitations, not appropriations.** The bill's own words: “is established for the biennium ending June 30, 2019, as the maximum limit for payment of expenses”. They are counted in no recipient's total and must never be summed with an appropriation or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|
@@ -880,7 +951,7 @@ Recipient named in this section: **Emergency Board**.
 
 ## Section 170 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2019, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|

@@ -78,6 +78,15 @@ non_appropriation_sections:
   '6': limitation
   '7': limitation
   '8': limitation
+section_bienniums:
+  '1': beginning 2019
+  '2': beginning 2019
+  '3': beginning 2019
+  '4': beginning 2019
+  '5': beginning 2019
+  '6': beginning 2019
+  '7': beginning 2019
+  '8': beginning 2019
 adjustment_sections: 1
 appropriation_adjustment_sections: 0
 ---
@@ -97,7 +106,7 @@ Parsed context: first of 2 recipients named: **Department of Education**, out of
 
 Extraction status: **items-without-stated-total**. No itemization to reconcile against.
 
-This bill names **2 recipients** in separate sections: **Department of Education** (section 1, biennium beginning 2019); **Department of Revenue** (sections 2, 3, biennium beginning 2019). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
+2 recipients are named in the appropriation sections this page reads: **Department of Education** (section 1, biennium beginning 2019); **Department of Revenue** (sections 2, 3, biennium beginning 2019). Adjustment sections ("is increased by" / "is decreased by") are not read: 1 on this bill. Each section below says which recipient it names. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 This bill appropriates in **8 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 
@@ -135,7 +144,7 @@ Recipient named in this section: **Department of Revenue**.
 
 ## Section 4 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2019, as the maximum limit for payments of grant-in-aid”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -143,7 +152,7 @@ Recipient named in this section: **Department of Revenue**.
 
 ## Section 5 — subsections-not-itemized
 
-**Amounts in this section are expenditure limitations, not appropriations** — the section sets them as "maximum limits for payment of expenses". They are counted in no recipient's total and must never be summed with an appropriation or with each other.
+**Amounts in this section are expenditure limitations, not appropriations.** The bill's own words: “are established for the biennium beginning July 1, 2019, as the maximum limits for payments of grant-in-aid”. They are counted in no recipient's total and must never be summed with an appropriation or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|
@@ -157,7 +166,7 @@ Recipient named in this section: **Department of Revenue**.
 
 ## Section 6 — items-without-stated-total
 
-These line items are expenditure limitations, not appropriations: the section sets them as "maximum limits for payment of expenses".
+These line items are expenditure limitations, not appropriations. The bill's own words: “are established for the biennium beginning July 1, 2019, as the maximum limits for payment of expenses by the Department of Education”.
 
 **Line items**
 
@@ -170,7 +179,7 @@ Line items sum to **$14,533,387** — which matches NO stated expenditure limita
 
 ## Section 7 — subsections-not-itemized
 
-**Amounts in this section are expenditure limitations, not appropriations** — the section sets them as "maximum limits for payment of expenses". They are counted in no recipient's total and must never be summed with an appropriation or with each other.
+**Amounts in this section are expenditure limitations, not appropriations.** The bill's own words: “are established for the biennium beginning July 1, 2019, as the maximum limits for payments of grant-in-aid”. They are counted in no recipient's total and must never be summed with an appropriation or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|
@@ -186,7 +195,7 @@ Line items sum to **$14,533,387** — which matches NO stated expenditure limita
 
 ## Section 8 — subsections-not-itemized
 
-**Amounts in this section are expenditure limitations, not appropriations** — the section sets them as "maximum limits for payment of expenses". They are counted in no recipient's total and must never be summed with an appropriation or with each other.
+**Amounts in this section are expenditure limitations, not appropriations.** The bill's own words: “are established for the biennium beginning July 1, 2019, as the maximum limits for payment of expenses by the Department of Education”. They are counted in no recipient's total and must never be summed with an appropriation or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|

@@ -69,6 +69,7 @@ appropriation_recipients:
   - 2027
 amended_sections: []
 non_appropriation_sections: {}
+section_bienniums: {}
 adjustment_sections: 0
 appropriation_adjustment_sections: 0
 ---
@@ -92,7 +93,7 @@ Parsed context: first of 2 recipients named: **Higher Education Coordinating Com
 
 Extraction status: **amounts-left-blank**. No itemization to reconcile against.
 
-The mirrored text names **2 recipients** in separate sections: **Higher Education Coordinating Commission** (section 1, biennium beginning 2025); **Oregon Department of Administrative Services** (sections 2, 3, biennium beginning 2025). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
+In the mirrored text, 2 recipients are named in the appropriation sections this page reads: **Higher Education Coordinating Commission** (section 1, biennium beginning 2025); **Oregon Department of Administrative Services** (sections 2, 3, biennium beginning 2025). Adjustment sections ("is increased by" / "is decreased by") are not read: 0 on this bill. Each section below says which recipient it names. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 The full text of this bill lives in the `oregon-legislature` corpus as `measure-2025r1-hb3008` and is referenced, not copied.
 

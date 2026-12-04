@@ -71,6 +71,9 @@ appropriation_recipients:
   - 2019
 amended_sections: []
 non_appropriation_sections: {}
+section_bienniums:
+  '1': beginning 2017
+  '2': beginning 2017
 adjustment_sections: 0
 appropriation_adjustment_sections: 0
 ---
@@ -90,7 +93,7 @@ Parsed context: first of 2 recipients named: **Chief Education Office**, out of 
 
 Extraction status: **single-appropriation**. No itemization to reconcile against.
 
-This bill names **2 recipients** in separate sections: **Chief Education Office** (section 1, biennium beginning 2017); **Emergency Board** (section 2, biennium beginning 2017). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
+2 recipients are named in the appropriation sections this page reads: **Chief Education Office** (section 1, biennium beginning 2017); **Emergency Board** (section 2, biennium beginning 2017). Adjustment sections ("is increased by" / "is decreased by") are not read: 0 on this bill. Each section below says which recipient it names. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 This bill appropriates in **2 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 

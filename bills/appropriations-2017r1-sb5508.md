@@ -67,6 +67,24 @@ non_appropriation_sections:
   '40': adjustment
   '41': adjustment
   '42': limitation
+section_bienniums:
+  '2': ending 2017
+  '3': ending 2017
+  '10': ending 2017
+  '12': ending 2017
+  '13': ending 2017
+  '15': ending 2017
+  '16': ending 2017
+  '19': ending 2017
+  '20': ending 2017
+  '21': ending 2017
+  '23': ending 2017
+  '32': ending 2017
+  '39': ending 2017
+  '40': ending 2017
+  '41': ending 2017
+  '42': ending 2017
+  '43': ending 2017
 adjustment_sections: 40
 appropriation_adjustment_sections: 19
 ---
@@ -134,7 +152,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 13 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2017, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -242,7 +260,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 42 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2017, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|

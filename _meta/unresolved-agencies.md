@@ -586,7 +586,7 @@ _None._
 
 ## 6. Sections that restate an earlier Act -- excluded
 
-**14 sections in 7 Enrolled bills** open "Section N, chapter M, Oregon Laws YYYY, is amended to read" and restate that Act's appropriation. The recipient, amount and biennium are the earlier Act's, so this bill is not credited with them: the body is no recipient of the bill and no join rests on the section. The wording is the bill's own.
+**15 sections in 7 Enrolled bills** open "Section N, chapter M, Oregon Laws YYYY, is amended to read" and restate that Act's appropriation. The recipient, amount and biennium are the earlier Act's, so this bill is not credited with them: the body is no recipient of the bill and no join rests on the section. The wording is the bill's own.
 
 | appropriation document | section | the section opens | body it names |
 |---|---|---|---|
@@ -597,6 +597,7 @@ _None._
 | `appropriations-2024r1-sb5701` | 121a | Section 2, chapter 475, Oregon Laws 2023, is amended to read | Oregon Business Development Department |
 | `appropriations-2024r1-sb5701` | 168 | Section 232, chapter 605, Oregon Laws 2023, is amended to read | Water Resources Department |
 | `appropriations-2024r1-sb5701` | 483 | Section 87, chapter 605, Oregon Laws 2023, is amended to read | Oregon Department of Administrative Services |
+| `appropriations-2024r1-sb5701` | 501 | Section 40, chapter ___, Oregon Laws 2024 (Enrolled House Bill 5204), is amended to read | Emergency Board |
 | `appropriations-2025r1-hb5006` | 165 | Section 275, chapter 669, Oregon Laws 2021, is amended to read | Housing and Community Services Department |
 | `appropriations-2025r1-sb5550` | 136 | Section 311, chapter 114, Oregon Laws 2024, is amended to read | Higher Education Coordinating Commission |
 | `appropriations-2025r1-sb5550` | 137 | Section 312, chapter 114, Oregon Laws 2024, is amended to read | Higher Education Coordinating Commission |

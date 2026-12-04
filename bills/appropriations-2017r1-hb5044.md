@@ -61,6 +61,9 @@ appropriation_recipients:
   - 2017
 amended_sections: []
 non_appropriation_sections: {}
+section_bienniums:
+  '1': ending 2017
+  '2': ending 2017
 adjustment_sections: 1
 appropriation_adjustment_sections: 0
 ---

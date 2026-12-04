@@ -169,6 +169,40 @@ non_appropriation_sections:
   '29': adjustment
   '33': adjustment
   '34': adjustment
+section_bienniums:
+  '4': ending 2023
+  4a: ending 2023
+  '5': ending 2023
+  '6': ending 2023
+  '7': ending 2023
+  '9': ending 2023
+  '10': ending 2023
+  '11': ending 2023
+  '12': ending 2023
+  '13': ending 2023
+  '14': ending 2023
+  '15': ending 2023
+  '16': ending 2023
+  '17': ending 2023
+  '18': ending 2023
+  '19': ending 2023
+  19a: ending 2023
+  '20': ending 2023
+  '21': ending 2023
+  '22': ending 2023
+  '23': ending 2023
+  23a: ending 2023
+  '24': ending 2023
+  '26': ending 2023
+  '27': ending 2023
+  '28': ending 2023
+  '29': ending 2023
+  '30': ending 2023
+  '31': ending 2023
+  '32': ending 2023
+  '33': ending 2021
+  '34': ending 2021
+  '35': ending 2023
 adjustment_sections: 13
 appropriation_adjustment_sections: 8
 ---
@@ -188,7 +222,7 @@ Parsed context: first of 8 recipients named: **Housing and Community Services De
 
 Extraction status: **items-without-stated-total**. No itemization to reconcile against.
 
-This bill names **8 recipients** in separate sections: **Housing and Community Services Department** (section 4a, biennium ending 2023); **State Department of Agriculture** (sections 5, 7, biennium ending 2023); **Oregon Department of Administrative Services** (sections 9, 10, 11, 12, 13, 14, 15, 32, 35, biennium ending 2023); **Water Resources Department** (sections 18, 23a, 26, biennium ending 2023); **Oregon Watershed Enhancement Board** (sections 19, 19a, 20, 21, 22, 23, biennium ending 2023); **Oregon Criminal Justice Commission** (section 24, biennium ending 2023); **Oregon Business Development Department** (section 30, biennium ending 2023); **Department of Education** (section 31, biennium ending 2023). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
+8 recipients are named in the appropriation sections this page reads: **Housing and Community Services Department** (section 4a, biennium ending 2023); **State Department of Agriculture** (sections 5, 7, biennium ending 2023); **Oregon Department of Administrative Services** (sections 9, 10, 11, 12, 13, 14, 15, 32, 35, biennium ending 2023); **Water Resources Department** (sections 18, 23a, 26, biennium ending 2023); **Oregon Watershed Enhancement Board** (sections 19, 19a, 20, 21, 22, 23, biennium ending 2023); **Oregon Criminal Justice Commission** (section 24, biennium ending 2023); **Oregon Business Development Department** (section 30, biennium ending 2023); **Department of Education** (section 31, biennium ending 2023). Adjustment sections ("is increased by" / "is decreased by") are not read: 13 on this bill. Each section below says which recipient it names. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 This bill appropriates in **33 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 
@@ -196,7 +230,7 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 4 — subsections-not-itemized
 
-**Amounts in this section are expenditure limitations, not appropriations** — the section sets them as "maximum limits for payment of expenses". They are counted in no recipient's total and must never be summed with an appropriation or with each other.
+**Amounts in this section are expenditure limitations, not appropriations.** The bill's own words: “are established for the biennium ending June 30, 2023, as the maximum limits for payment of expenses by the Housing and Community Services Department”. They are counted in no recipient's total and must never be summed with an appropriation or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|
@@ -225,7 +259,7 @@ Recipient named in this section: **State Department of Agriculture**.
 
 ## Section 6 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2023, as the maximum limit for payment of expenses by the Department of Agriculture”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|

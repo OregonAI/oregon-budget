@@ -130,6 +130,17 @@ appropriation_recipients:
   - 2025
 amended_sections: []
 non_appropriation_sections: {}
+section_bienniums:
+  '1': ending 2025
+  '2': ending 2025
+  '3': ending 2025
+  '4': ending 2025
+  '5': ending 2025
+  '8': ending 2025
+  '9': ending 2025
+  '10': ending 2025
+  '11': ending 2025
+  '12': ending 2025
 adjustment_sections: 3
 appropriation_adjustment_sections: 0
 ---
@@ -149,7 +160,7 @@ Parsed context: first of 8 recipients named: **Housing and Community Services De
 
 Extraction status: **items-without-stated-total**. No itemization to reconcile against.
 
-This bill names **8 recipients** in separate sections: **Housing and Community Services Department** (section 1, biennium ending 2025); **Oregon Department of Administrative Services** (section 2, biennium ending 2025); **Oregon Health Authority** (sections 3, 8, biennium ending 2025); **State Department of Energy** (section 4, biennium ending 2025); **Department of Human Services** (section 5, biennium ending 2025); **Oregon Business Development Department** (sections 9, 10, biennium ending 2025); **Department of Transportation** (section 11, biennium ending 2025); **Water Resources Department** (section 12, biennium ending 2025). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
+8 recipients are named in the appropriation sections this page reads: **Housing and Community Services Department** (section 1, biennium ending 2025); **Oregon Department of Administrative Services** (section 2, biennium ending 2025); **Oregon Health Authority** (sections 3, 8, biennium ending 2025); **State Department of Energy** (section 4, biennium ending 2025); **Department of Human Services** (section 5, biennium ending 2025); **Oregon Business Development Department** (sections 9, 10, biennium ending 2025); **Department of Transportation** (section 11, biennium ending 2025); **Water Resources Department** (section 12, biennium ending 2025). Adjustment sections ("is increased by" / "is decreased by") are not read: 3 on this bill. Each section below says which recipient it names. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 This bill appropriates in **10 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 

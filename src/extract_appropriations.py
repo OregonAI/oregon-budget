@@ -112,9 +112,15 @@ AMENDS_PRIOR = re.compile(r"chapter\s+\d+,\s+Oregon\s+Laws\s+\d{4},\s+is\s+amend
 # OPENS this way is read as one: the phrase must be the first words of the section. The cited
 # section may itself have been amended before ("as amended by section 122, chapter 21, Oregon
 # Laws 2023 (Enrolled House Bill 5045), is amended to read"), so what lies between is
-# unconstrained but may not cross a sentence end.
+# unconstrained but may not cross a sentence end. The chapter is a number, or a blank run when
+# the amended Act was enrolled in the same session and not yet chaptered (2024R1 SB 5701 section
+# 501: "Section 40, chapter ___, Oregon Laws 2024 (Enrolled House Bill 5204), is amended to
+# read"). Forms of "is amended to read" opening a section, over all 271 Enrolled bills: 38
+# "Section N, chapter N, Oregon Laws"; 2 "... chapter ___, Oregon Laws"; 2 "... as amended by
+# section N, chapter N ..."; and 2 "ORS N" (statute text, 2019R1 HB 2006 sections 1 and 5, which
+# carry no figure and name no body, so they are not read as a restated appropriation).
 AMENDS_HEAD = re.compile(
-    r"SECTION\s+\d+[a-z]?\.\s+(?P<amends>Sections?\s+[^.]{0,400}?chapter\s+\d+,\s+Oregon\s+"
+    r"SECTION\s+\d+[a-z]?\.\s+(?P<amends>Sections?\s+[^.]{0,400}?chapter\s+(?:\d+|_+),\s+Oregon\s+"
     r"Laws\s+\d{4}[^.]{0,300}?\bis\s+amended\s+to\s+read)", re.I)
 
 # The MULTI-RECIPIENT construction (2023R1 HB 2983): "there is appropriated: (1) To the
@@ -146,6 +152,25 @@ LIMITATION_AFTER = re.compile(r"\s*is\s+established\b")
 # limits too.
 LIMITATION_SECTION = re.compile(r"\b(?:is|are)\s+established\b[^.]{0,200}?\bmaximum\s+limits?\b",
                                 re.I)
+# The bill's OWN WORDS for a limitation, quoted on the page instead of a paraphrase of them
+# (second review, finding 5): from "is established" to the end of the clause that says what the
+# limit is for, e.g. "is established for the biennium beginning July 1, 2017, as the maximum
+# limit for payment of administrative expenses by the Bureau of Labor and Industries". It stops
+# before "from", where the bill names the fund, so the quote never claims a funding source. 214 of the 680
+# figures limit federal funds or lottery moneys and 13 do not say "payment of expenses", so no
+# fixed wording describes them all.
+LIMITATION_WORDS = re.compile(
+    r"\b(?:is|are)\s+established\b[^.]{0,250}?\bmaximum\s+limits?\s+for\s+[^,;.]*?"
+    r"(?=\s+from\b|[,;.])")
+
+
+def limitation_words(text: str) -> str | None:
+    """The bill's own words establishing a limitation in `text`, whitespace collapsed; None when
+    the text has no such clause (the verbatim line is then the only description)."""
+    m = LIMITATION_WORDS.search(text)
+    return " ".join(m.group(0).split()) if m else None
+
+
 # An ADJUSTMENT to an earlier appropriation or limitation, which this extractor does NOT read:
 # "the General Fund appropriation made to the Oregon Health Authority by section 1 (7), chapter
 # 591, Oregon Laws 2023, for the biennium ending June 30, 2025, ..., is increased by $N".
@@ -471,6 +496,8 @@ def parse_bill(flowed: str, raw_lines: list[str]) -> dict:
                            "_biennium": biennium_at(chunk, m.start()),
                            "kind": ("limitation" if LIMITATION_AFTER.match(chunk, m.end())
                                     else "appropriation")})
+            if totals[-1]["kind"] == "limitation":
+                totals[-1]["words"] = limitation_words(chunk[m.end():])
         # ONLY read sub-items after an explicit itemization lead-in. Without this, "(1)"
         # and "(2)" statutory subsections were parsed as addends: HB3837's (1) IS the
         # appropriation and its (2) caps administration at $200,000 out of that same money;
@@ -529,7 +556,13 @@ def parse_bill(flowed: str, raw_lines: list[str]) -> dict:
                              "amends": " ".join(amends.group("amends").split())
                              if amends else None,
                              "stated_totals": totals, "line_items": items,
-                             "subsections": subsections})
+                             "subsections": subsections,
+                             "limitation_words": limitation_words(chunk),
+                             # The biennium this section's own text states where its figures
+                             # begin (the line items', where it itemizes): the nearest one
+                             # stated before them, else the first after. None when it states
+                             # none. An amending section states the EARLIER Act's.
+                             "biennium": biennium_at(chunk, lead.end() if lead else 0)})
 
     recipients = recipients_by_section(seen)
     return {
@@ -608,6 +641,11 @@ def reconcile(parsed: dict) -> dict:
     return r
 
 
+def _bills_words(words: list[str]) -> str:
+    """The bill's own clause, quoted, for a limitation (second review, finding 5)."""
+    return "The bill's own words: " + "; ".join(f"\u201c{w}\u201d" for w in words) + "."
+
+
 def _tables(L: list, sec: dict, e: dict) -> None:
     """The two tables for one section, kept SEPARATE on purpose.
 
@@ -630,9 +668,12 @@ def _tables(L: list, sec: dict, e: dict) -> None:
             L.append(f"| ${t['amount']:,} | {q}{flag} |")
         L.append("")
     if limits:
-        L.append("**Expenditure limitation** — not an appropriation. The bill sets each amount "
-                 "below as \"the maximum limit for payment of expenses\" from other revenue; "
-                 "it appropriates no money, and the figure is counted in no recipient's total.")
+        words = list(dict.fromkeys(t["words"] for t in limits if t.get("words")))
+        L.append("**Expenditure limitation — not an appropriation.** "
+                 + (_bills_words(words) if words else
+                    "The section's words are in the verbatim source line beside each amount.")
+                 + " It appropriates no money, and the figure is counted in no recipient's "
+                   "total.")
         L.append("")
         L.append("| Amount | Verbatim source line |")
         L.append("|---:|---|")
@@ -643,8 +684,9 @@ def _tables(L: list, sec: dict, e: dict) -> None:
         L.append("")
     if sec["line_items"]:
         if sec.get("kind") == "limitation":
-            L.append("These line items are expenditure limitations, not appropriations: the "
-                     "section sets them as \"maximum limits for payment of expenses\".")
+            L.append("These line items are expenditure limitations, not appropriations. "
+                     + (_bills_words([sec["limitation_words"]]) if sec.get("limitation_words")
+                        else "See the section's own words in the verbatim source lines."))
             L.append("")
         L.append("**Line items**")
         L.append("")
@@ -664,10 +706,11 @@ def _tables(L: list, sec: dict, e: dict) -> None:
             L.append(f"Line items sum to **${e['items_sum']:,}** — {verdict}.")
             L.append("")
     if sec.get("subsections") and sec.get("kind") == "limitation":
-        L.append("**Amounts in this section are expenditure limitations, not appropriations** "
-                 "— the section sets them as \"maximum limits for payment of expenses\". "
-                 "They are counted in no recipient's total and must never be summed with an "
-                 "appropriation or with each other.")
+        L.append("**Amounts in this section are expenditure limitations, not appropriations.** "
+                 + (_bills_words([sec["limitation_words"]]) if sec.get("limitation_words")
+                    else "See the section's own words in the verbatim source lines.")
+                 + " They are counted in no recipient's total and must never be summed with an "
+                   "appropriation or with each other.")
         L.append("")
         L.append("| Subsection | Text (parsed) | Amount | Verbatim source line |")
         L.append("|---|---|---:|---|")
@@ -759,6 +802,11 @@ def build_doc(measure: dict, parsed: dict, rec: dict, sibling_sha: str, today: s
         "non_appropriation_sections": {
             sec["section"]: sec["kind"] for sec in parsed["sections"]
             if sec.get("kind", "appropriation") != "appropriation"},
+        # The biennium each section with figures states in its own text ("beginning 2023"), or
+        # null when it states none: what the line-items export gives a row, not the bill's
+        # first biennium (second review, finding 4).
+        "section_bienniums": {sec["section"]: (sec["biennium"][0] if sec.get("biennium")
+                                               else None) for sec in parsed["sections"]},
         # Sections this extractor does NOT read ("the General Fund appropriation made to X ...
         # is increased by $N"), counted so the gap is measurable (review, finding 4).
         "adjustment_sections": parsed.get("adjustment_sections", 0),
@@ -850,14 +898,20 @@ def build_doc(measure: dict, parsed: dict, rec: dict, sibling_sha: str, today: s
     L.append(f"Extraction status: **{rec['status']}**. {detail}")
     if len(distinct) > 1:
         L.append("")
-        lead = ("This bill names" if enrolled is True else "The mirrored text names")
+        # Claims only what was read (second review, finding 3): the bill may name others in
+        # sections this page does not read (adjustments: "is increased by"), so "this bill
+        # names N recipients" would be a completeness claim the parser cannot back.
         where = "; ".join(
             f"**{r['name']}** (section{'s' if len(r['sections']) > 1 else ''} "
             f"{', '.join(r['sections'])}"
             + (f", biennium {r['biennium']}" if r.get("biennium") else
                ", no biennium stated" if "biennium" in r else "") + ")" for r in recips)
-        L.append(f"{lead} **{len(distinct)} recipients** in separate sections: {where}. Each "
-                 f"section below says which. Where one section names more than one "
+        adj = parsed.get("adjustment_sections", 0)
+        L.append(f"{'' if enrolled is True else 'In the mirrored text, '}"
+                 f"{len(distinct)} recipients are named in the appropriation sections this "
+                 f"page reads: {where}. Adjustment sections (\"is increased by\" / \"is "
+                 f"decreased by\") are not read: {adj} on this bill. Each section below says "
+                 f"which recipient it names. Where one section names more than one "
                  f"recipient, the parsed text does not divide its amounts between them.")
     if len(parsed["sections"]) > 1:
         L.append("")

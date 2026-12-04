@@ -68,6 +68,10 @@ appropriation_recipients:
   - 2021
 amended_sections: []
 non_appropriation_sections: {}
+section_bienniums:
+  '1': ending 2021
+  '2': ending 2021
+  '3': ending 2021
 adjustment_sections: 0
 appropriation_adjustment_sections: 0
 ---
@@ -91,7 +95,7 @@ Parsed context: first of 2 recipients named: **Higher Education Coordinating Com
 
 Extraction status: **items-without-stated-total**. No itemization to reconcile against.
 
-The mirrored text names **2 recipients** in separate sections: **Higher Education Coordinating Commission** (section 3, biennium ending 2021); **Oregon Department of Administrative Services** (section 4, biennium ending 2021). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
+In the mirrored text, 2 recipients are named in the appropriation sections this page reads: **Higher Education Coordinating Commission** (section 3, biennium ending 2021); **Oregon Department of Administrative Services** (section 4, biennium ending 2021). Adjustment sections ("is increased by" / "is decreased by") are not read: 0 on this bill. Each section below says which recipient it names. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 The mirrored text has dollar amounts in **3 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 

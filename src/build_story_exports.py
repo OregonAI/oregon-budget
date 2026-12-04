@@ -66,8 +66,9 @@ SECTION_HEADING = re.compile(r"^## Section (\S+) \u2014 ")
 KIND_REASON = {
     "amends": "the section restates an earlier Act's section (\"... is amended to read\"); "
               "it appropriates nothing new",
-    "limitation": "the section sets expenditure limitations (\"the maximum limit for payment "
-                  "of expenses\"), not an appropriation",
+    "limitation": "the section establishes expenditure limitations, not an appropriation "
+                  "(the bill's own words for them are quoted on the bill's page, under "
+                  "this section)",
     "adjustment": "the section raises or lowers an earlier appropriation or limitation "
                   "(\"is increased by\" / \"is decreased by\"); it is not read as an "
                   "appropriation",
@@ -96,6 +97,20 @@ def section_recipient(fm: dict, section) -> tuple:
             names, kind
     return None, ("the section names no recipient this corpus reads (no \"there is "
                   "appropriated to <body>\" sentence in it)"), names, kind
+
+
+def section_biennium(fm: dict, section) -> tuple:
+    """(biennium, reason) for a line item sitting in `section`: the biennium that section's own
+    text states, which is not the bill's first one (2023R1 SB 5506 section 319 amends an
+    appropriation "for the biennium ending June 30, 2023" in a bill whose own sections say
+    "beginning July 1, 2023"). None, with a reason, where the section states none. A document
+    written before the sections' bienniums were recorded keeps the bill's."""
+    stated = fm.get("section_bienniums")
+    if stated is None:
+        return fm.get("biennium"), None
+    if stated.get(section):
+        return stated[section], None
+    return None, "the section states no biennium (\"for the biennium beginning/ending ...\")"
 
 
 def build_line_items() -> dict:
@@ -142,10 +157,14 @@ def build_line_items() -> dict:
         by_status[status] = by_status.get(status, 0) + len(rows)
         for r in rows:
             recipient, reason, named, kind = section_recipient(fm, r["section"])
+            biennium, biennium_reason = section_biennium(fm, r["section"])
             items.append({
                 "bill_id": fm.get("id", p.stem),
                 "session": session,
-                "biennium": fm.get("biennium"),
+                # The biennium the row's OWN section states (null with `biennium_reason` where
+                # it states none), not the bill's first one (second review, finding 4).
+                "biennium": biennium,
+                "biennium_reason": biennium_reason,
                 # The recipient of THIS item's section, where exactly one is named; else null
                 # with `appropriated_to_reason`. It used to be the bill's first recipient for
                 # every item (oregon-budget#85 review, finding 5). The name is unchanged.
@@ -169,7 +188,10 @@ def build_line_items() -> dict:
             "bill_enrolled (false = no Enrolled document on file in the mirror, which "
             "keeps only Introduced and Enrolled documents: the rows are read from the "
             "mirrored text and are not shown to have passed). appropriated_to is the "
-            "recipient of the item's OWN section where that section names exactly one body; "
+            "recipient of the item's OWN section where that section names exactly one body, "
+            "and the biennium is the one the row's OWN section states (null, with "
+            "biennium_reason, where it states none; an amending section states the earlier "
+            "Act's); "
             "otherwise null, with appropriated_to_reason. section_kind says whether the "
             "section appropriates (\"appropriation\") or is an expenditure limitation, a "
             "restated earlier section or an adjustment -- those are not appropriations. NEVER "

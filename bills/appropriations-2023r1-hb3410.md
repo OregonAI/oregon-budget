@@ -88,6 +88,18 @@ non_appropriation_sections:
   '3': limitation
   '9': limitation
   '11': limitation
+section_bienniums:
+  '1': beginning 2023
+  '2': null
+  '3': beginning 2023
+  '8': beginning 2023
+  '9': beginning 2023
+  '10': null
+  '11': beginning 2023
+  '12': beginning 2023
+  '13': null
+  '14': beginning 2023
+  '18': beginning 2023
 adjustment_sections: 0
 appropriation_adjustment_sections: 0
 ---
@@ -107,7 +119,7 @@ Parsed context: first of 3 recipients named: **Higher Education Coordinating Com
 
 Extraction status: **items-without-stated-total**. No itemization to reconcile against.
 
-This bill names **3 recipients** in separate sections: **Higher Education Coordinating Commission** (sections 1, 18, biennium beginning 2023); **Oregon Department of Administrative Services** (sections 8, 12, biennium beginning 2023); **State Department of Agriculture** (section 14, biennium beginning 2023). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
+3 recipients are named in the appropriation sections this page reads: **Higher Education Coordinating Commission** (sections 1, 18, biennium beginning 2023); **Oregon Department of Administrative Services** (sections 8, 12, biennium beginning 2023); **State Department of Agriculture** (section 14, biennium beginning 2023). Adjustment sections ("is increased by" / "is decreased by") are not read: 0 on this bill. Each section below says which recipient it names. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 This bill appropriates in **11 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 
@@ -137,7 +149,7 @@ Line items sum to **$500,003** — which matches NO stated appropriation in this
 
 ## Section 3 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2023, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -155,7 +167,7 @@ Recipient named in this section: **Oregon Department of Administrative Services*
 
 ## Section 9 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2023, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -175,7 +187,7 @@ Line items sum to **$9** — which matches NO stated appropriation in this secti
 
 ## Section 11 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2023, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|

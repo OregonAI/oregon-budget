@@ -92,3 +92,72 @@ def test_the_existing_fields_are_unchanged_in_name(items):
                   "bill_enrolled", "human_reviewed", "n", "purpose", "amount_text",
                   "amount_usd", "verbatim"):
         assert field in row
+
+
+# ---- second review, finding 4: a row carries the biennium ITS section states ---------------
+
+# 2023R1 SB 5506 section 319 (first two items) and 2023R1 HB 3410 sections 1 and 2 (first item),
+# preceded by a section of its own biennium. SB 5506's section amends a 2022 appropriation "for
+# the biennium ending June 30, 2023"; the bill's own sections are "beginning July 1, 2023".
+MIXED_BIENNIUMS = (
+    "SECTION 100. In addition to and not in lieu of any other appropriation, there is "
+    "appropriated to the Oregon Department of Administrative Services, for the biennium "
+    "beginning July 1, 2023, out of the General Fund, the following amounts for the following "
+    "purposes:\n"
+    "(1) Eugene Civic Alliance Civic Park ........ $ 777\n"
+    "SECTION 319. Section 423, chapter 110, Oregon Laws 2022, as amended by section 122, "
+    "chapter 21, Oregon Laws 2023 (Enrolled House Bill 5045), is amended to read: Sec. 423. In "
+    "addition to and not in lieu of any other appropriation, there is appropriated to the "
+    "Oregon Department of Administrative Services, for the biennium ending June 30, 2023, out "
+    "of the General Fund, the following amounts for distribution to the following entities for "
+    "the following purposes:\n"
+    "(1) Grande Ronde Hospital Foundation for [hospital equipment ............... $ 5,000,000] "
+    "capacity building initiatives...... $ 5,000,000\n"
+    "(2) City of Ashland for the Briscoe School Rehabilitation ........ $ 1,300,000\n"
+    "SECTION 1. There is appropriated to the Higher Education Coordinating Commission, for the "
+    "biennium beginning July 1, 2023, out of the General Fund, the amount of $3,500,000 for "
+    "distribution in accordance with section 2 of this 2023 Act.\n"
+    "SECTION 2. The Higher Education Coordinating Commission shall distribute the moneys "
+    "appropriated under section 1 of this 2023 Act as follows:\n"
+    "(1) $2 million to the Oregon State University Extension Service for distribution to the "
+    "Center for the Outdoor Recreation Economy.\n")
+
+
+@pytest.fixture
+def mixed(tmp_path, monkeypatch):
+    fm, body = page(MIXED_BIENNIUMS)
+    fm["biennium"] = "beginning 2023"
+    (tmp_path / "appropriations-2023r1-hb9999.md").write_text(
+        "---\n" + yaml.safe_dump(fm, sort_keys=False, allow_unicode=True) + "---\n" + body)
+    monkeypatch.setattr(exports, "BILLS", tmp_path)
+    return {i["amount_usd"]: i for i in exports.build_line_items()["items"]}
+
+
+def test_a_row_carries_the_biennium_its_own_section_states(mixed):
+    assert mixed[777]["biennium"] == "beginning 2023"
+    assert mixed[777]["biennium_reason"] is None
+
+
+def test_a_row_of_an_amending_section_carries_the_earlier_acts_biennium_it_states(mixed):
+    """SB 5506 section 319 says "for the biennium ending June 30, 2023". The row said the
+    bill's "beginning 2023"."""
+    row = mixed[1300000]
+    assert row["section_kind"] == "amends"
+    assert row["biennium"] == "ending 2023" and row["biennium_reason"] is None
+
+
+def test_a_row_of_a_section_that_states_no_biennium_has_none_and_says_why(mixed):
+    row = mixed[2]
+    assert row["section"] == "2" and row["biennium"] is None
+    assert "states no biennium" in row["biennium_reason"]
+
+
+def test_the_note_says_which_biennium_a_row_carries(mixed):
+    note = exports.build_line_items()["note"]
+    assert "biennium is the one the row's OWN section states" in note
+
+
+def test_the_limitation_reason_does_not_paraphrase_where_the_money_comes_from():
+    reason = exports.KIND_REASON["limitation"]
+    assert "maximum limit" not in reason and "other revenue" not in reason
+    assert "not an appropriation" in reason

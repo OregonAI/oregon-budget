@@ -410,6 +410,187 @@ non_appropriation_sections:
   '316': limitation
   '317': limitation
   '319': amends
+section_bienniums:
+  '1': beginning 2023
+  '2': beginning 2023
+  '3': beginning 2023
+  '4': beginning 2023
+  '5': beginning 2023
+  '6': beginning 2023
+  '7': beginning 2023
+  '8': beginning 2023
+  '9': beginning 2023
+  '10': beginning 2023
+  '11': beginning 2023
+  '12': beginning 2023
+  '13': beginning 2023
+  '15': beginning 2023
+  '17': beginning 2023
+  '18': beginning 2023
+  '19': beginning 2023
+  '20': beginning 2023
+  '26': beginning 2023
+  '27': beginning 2023
+  '28': beginning 2023
+  '29': beginning 2023
+  '30': beginning 2023
+  '32': beginning 2023
+  '34': beginning 2023
+  '35': beginning 2023
+  '49': beginning 2023
+  '50': beginning 2023
+  '52': beginning 2023
+  '53': beginning 2023
+  '54': beginning 2023
+  '55': beginning 2023
+  '57': beginning 2023
+  '58': beginning 2023
+  '59': beginning 2023
+  '61': beginning 2023
+  '64': beginning 2023
+  '68': beginning 2023
+  '71': beginning 2023
+  '72': beginning 2023
+  '73': beginning 2023
+  '74': beginning 2023
+  '75': beginning 2023
+  '76': beginning 2023
+  '77': beginning 2023
+  '78': beginning 2023
+  '79': beginning 2023
+  '83': beginning 2023
+  '84': beginning 2023
+  '85': beginning 2023
+  '87': beginning 2023
+  '88': beginning 2023
+  '89': beginning 2023
+  '90': beginning 2023
+  '91': beginning 2023
+  '92': beginning 2023
+  '93': beginning 2023
+  '94': beginning 2023
+  '96': beginning 2023
+  '97': beginning 2023
+  '98': beginning 2023
+  '104': beginning 2023
+  '107': beginning 2023
+  '109': beginning 2023
+  '113': beginning 2023
+  '115': beginning 2023
+  '117': beginning 2023
+  '118': beginning 2023
+  '125': beginning 2023
+  '127': beginning 2023
+  '128': beginning 2023
+  '129': beginning 2023
+  '130': beginning 2023
+  '133': beginning 2023
+  '134': beginning 2023
+  '135': beginning 2023
+  '136': beginning 2023
+  '137': beginning 2023
+  '138': beginning 2023
+  '139': beginning 2023
+  '140': beginning 2023
+  '141': beginning 2023
+  '142': beginning 2023
+  '143': beginning 2023
+  '144': beginning 2023
+  '145': beginning 2023
+  '146': beginning 2023
+  '148': beginning 2023
+  '149': beginning 2023
+  '150': beginning 2023
+  '151': beginning 2023
+  '152': beginning 2023
+  '154': beginning 2023
+  '155': beginning 2023
+  '156': beginning 2023
+  '157': beginning 2023
+  '158': beginning 2023
+  '166': beginning 2023
+  '167': beginning 2023
+  '170': beginning 2023
+  '171': beginning 2023
+  '172': beginning 2023
+  '173': beginning 2023
+  '174': beginning 2023
+  '175': beginning 2023
+  '176': beginning 2023
+  '179': beginning 2023
+  '180': beginning 2023
+  '181': beginning 2023
+  '182': beginning 2023
+  '183': beginning 2023
+  '184': beginning 2023
+  '185': beginning 2023
+  '186': beginning 2023
+  '187': beginning 2023
+  '190': beginning 2023
+  '191': beginning 2023
+  '193': beginning 2023
+  '194': beginning 2023
+  '195': beginning 2023
+  '197': beginning 2023
+  '201': beginning 2023
+  '202': beginning 2023
+  '203': beginning 2023
+  '210': beginning 2023
+  '211': beginning 2023
+  '212': beginning 2023
+  '219': beginning 2023
+  '223': beginning 2023
+  '224': beginning 2023
+  '226': beginning 2023
+  '227': beginning 2023
+  '228': beginning 2023
+  '229': beginning 2023
+  '230': beginning 2023
+  '232': beginning 2023
+  '245': beginning 2023
+  '246': beginning 2023
+  '248': beginning 2023
+  '251': beginning 2023
+  '254': beginning 2023
+  '255': beginning 2023
+  '256': beginning 2023
+  '259': beginning 2023
+  '261': beginning 2023
+  '263': beginning 2023
+  '264': beginning 2023
+  '267': beginning 2023
+  '270': beginning 2023
+  '271': ending 2023
+  '272': beginning 2023
+  '273': beginning 2023
+  '274': beginning 2023
+  '275': beginning 2023
+  '276': beginning 2023
+  '277': beginning 2023
+  '278': beginning 2023
+  '279': beginning 2023
+  '280': beginning 2023
+  '282': beginning 2023
+  '283': beginning 2023
+  '287': beginning 2023
+  '290': beginning 2023
+  '292': beginning 2023
+  '294': beginning 2023
+  '296': beginning 2023
+  '298': beginning 2023
+  '301': beginning 2023
+  '302': beginning 2023
+  '303': beginning 2023
+  '305': beginning 2023
+  '306': beginning 2023
+  '307': beginning 2023
+  '308': beginning 2023
+  '309': beginning 2023
+  '310': beginning 2023
+  '312': beginning 2023
+  '316': beginning 2023
+  '317': beginning 2023
+  '319': ending 2023
 adjustment_sections: 196
 appropriation_adjustment_sections: 81
 ---
@@ -429,7 +610,7 @@ Parsed context: first of 14 recipients named: **Emergency Board**, out of the **
 
 Extraction status: **items-without-stated-total**. No itemization to reconcile against.
 
-This bill names **14 recipients** in separate sections: **Emergency Board** (sections 1, 2, 3, 4, 5, 6, 7, 8, 9, 89, 90, 113, 152, 278, 290, 292, biennium beginning 2023); **Oregon Criminal Justice Commission** (sections 12, 15, 32, biennium beginning 2023); **Department of Justice** (sections 17, 19, 136, 276, biennium beginning 2023); **Judicial Department** (sections 30, 277, 282, biennium beginning 2023); **Oregon Department of Administrative Services** (sections 71, 72, 73, 74, 75, 76, 77, 78, 83, 84, 85, 87, 263, 264, 274, 308, 309, 310, 312, biennium beginning 2023); **Department of Land Conservation and Development** (sections 148, 210, biennium beginning 2023); **Department of Transportation** (sections 154, 155, 156, 157, 158, 279, biennium beginning 2023); **Department of the State Fire Marshal** (section 166, biennium beginning 2023); **State Department of Energy** (sections 172, 174, biennium beginning 2023); **Water Resources Department** (sections 226, 232, biennium beginning 2023); **Oregon Business Development Department** (sections 254, 255, biennium beginning 2023); **Department of Consumer and Business Services** (section 270, biennium beginning 2023); **Housing and Community Services Department** (section 283, biennium beginning 2023); **Oregon Health Authority** (sections 305, 306, 307, biennium beginning 2023). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
+14 recipients are named in the appropriation sections this page reads: **Emergency Board** (sections 1, 2, 3, 4, 5, 6, 7, 8, 9, 89, 90, 113, 152, 278, 290, 292, biennium beginning 2023); **Oregon Criminal Justice Commission** (sections 12, 15, 32, biennium beginning 2023); **Department of Justice** (sections 17, 19, 136, 276, biennium beginning 2023); **Judicial Department** (sections 30, 277, 282, biennium beginning 2023); **Oregon Department of Administrative Services** (sections 71, 72, 73, 74, 75, 76, 77, 78, 83, 84, 85, 87, 263, 264, 274, 308, 309, 310, 312, biennium beginning 2023); **Department of Land Conservation and Development** (sections 148, 210, biennium beginning 2023); **Department of Transportation** (sections 154, 155, 156, 157, 158, 279, biennium beginning 2023); **Department of the State Fire Marshal** (section 166, biennium beginning 2023); **State Department of Energy** (sections 172, 174, biennium beginning 2023); **Water Resources Department** (sections 226, 232, biennium beginning 2023); **Oregon Business Development Department** (sections 254, 255, biennium beginning 2023); **Department of Consumer and Business Services** (section 270, biennium beginning 2023); **Housing and Community Services Department** (section 283, biennium beginning 2023); **Oregon Health Authority** (sections 305, 306, 307, biennium beginning 2023). Adjustment sections ("is increased by" / "is decreased by") are not read: 196 on this bill. Each section below says which recipient it names. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 This bill appropriates in **180 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 
@@ -527,7 +708,7 @@ Recipient named in this section: **Emergency Board**.
 
 ## Section 10 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2023, as the maximum limit for payment of expenses by the Department of Corrections”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -555,7 +736,7 @@ Recipient named in this section: **Oregon Criminal Justice Commission**.
 
 ## Section 13 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2023, as the maximum limit for payment of expenses by the Oregon Criminal Justice Commission”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -583,7 +764,7 @@ Recipient named in this section: **Department of Justice**.
 
 ## Section 18 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2023, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -621,7 +802,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 27 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2023, as the maximum limit for payment of expenses by the Judicial Department”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -629,7 +810,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 28 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2023, as the maximum limit for payment of expenses by the Judicial Department”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -637,7 +818,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 29 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2023, as the maximum limit for payment of expenses by the Judicial Department”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -685,7 +866,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 49 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2023, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -793,7 +974,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 68 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2023, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -881,7 +1062,7 @@ Recipient named in this section: **Oregon Department of Administrative Services*
 
 ## Section 79 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2023, as the maximum limit for payment of expenses by the Oregon Department of Administrative Services”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -985,7 +1166,7 @@ Line items sum to **$51,005,000** — which matches NO stated appropriation in t
 
 ## Section 88 — subsections-not-itemized
 
-**Amounts in this section are expenditure limitations, not appropriations** — the section sets them as "maximum limits for payment of expenses". They are counted in no recipient's total and must never be summed with an appropriation or with each other.
+**Amounts in this section are expenditure limitations, not appropriations.** The bill's own words: “are established for the biennium beginning July 1, 2023, as the maximum limits for payment of expenses”. They are counted in no recipient's total and must never be summed with an appropriation or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|
@@ -1116,7 +1297,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 109 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2023, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -1144,7 +1325,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 117 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2023, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -1152,7 +1333,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 118 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2023, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -1160,7 +1341,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 125 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2023, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -1208,7 +1389,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 133 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2023, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -1216,7 +1397,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 134 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2023, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -1224,7 +1405,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 135 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2023, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -1242,7 +1423,7 @@ Recipient named in this section: **Department of Justice**.
 
 ## Section 137 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2023, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -1250,7 +1431,7 @@ Recipient named in this section: **Department of Justice**.
 
 ## Section 138 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2023, as the maximum limit for payment of expenses by the Judicial Department”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -1258,7 +1439,7 @@ Recipient named in this section: **Department of Justice**.
 
 ## Section 139 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2023, as the maximum limit for payment of expenses by the Judicial Department”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -1266,7 +1447,7 @@ Recipient named in this section: **Department of Justice**.
 
 ## Section 140 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2023, as the maximum limit for payment of expenses by the Judicial Department”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -1274,7 +1455,7 @@ Recipient named in this section: **Department of Justice**.
 
 ## Section 141 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2023, as the maximum limit for payment of expenses by the Judicial Department”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -1282,7 +1463,7 @@ Recipient named in this section: **Department of Justice**.
 
 ## Section 142 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2023, as the maximum limit for payment of expenses by the Judicial Department”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -1290,7 +1471,7 @@ Recipient named in this section: **Department of Justice**.
 
 ## Section 143 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2023, as the maximum limit for payment of expenses by the Judicial Department”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -1298,7 +1479,7 @@ Recipient named in this section: **Department of Justice**.
 
 ## Section 144 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2023, as the maximum limit for payment of expenses by the Judicial Department”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -1306,7 +1487,7 @@ Recipient named in this section: **Department of Justice**.
 
 ## Section 145 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2023, as the maximum limit for payment of expenses by the Judicial Department”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -1314,7 +1495,7 @@ Recipient named in this section: **Department of Justice**.
 
 ## Section 146 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2023, as the maximum limit for payment of expenses by the Judicial Department”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -1342,7 +1523,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 150 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2023, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -1430,7 +1611,7 @@ Recipient named in this section: **Department of the State Fire Marshal**.
 
 ## Section 167 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2023, as the maximum limit for payment of expenses by the Department of the State Fire Marshal”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -1468,7 +1649,7 @@ Recipient named in this section: **State Department of Energy**.
 
 ## Section 173 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2023, as the maximum limit for payment of expenses by the State Department of Energy”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -1486,7 +1667,7 @@ Recipient named in this section: **State Department of Energy**.
 
 ## Section 175 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2023, as the maximum limit for payment of expenses by the State Department of Energy”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -1554,7 +1735,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 184 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2023, as the maximum limit for payment of expenses by the State Department of Fish and Wildlife”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -1562,7 +1743,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 185 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2023, as the maximum limit for payment of expenses by the State Department of Fish and Wildlife”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -1600,7 +1781,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 191 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2023, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -1618,7 +1799,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 194 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2023, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -1626,7 +1807,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 195 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2023, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -1664,7 +1845,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 203 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2023, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -1682,7 +1863,7 @@ Recipient named in this section: **Department of Land Conservation and Developme
 
 ## Section 211 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2023, as the maximum limit for payment of expenses by the Department of Land Conservation and Development”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -1700,7 +1881,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 219 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2023, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -1718,7 +1899,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 224 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2023, as the maximum limit for payment of expenses by the Department of State Lands”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -1802,7 +1983,7 @@ Line items sum to **$8,652,750** — which matches NO stated appropriation in th
 
 ## Section 245 — subsections-not-itemized
 
-**Amounts in this section are expenditure limitations, not appropriations** — the section sets them as "maximum limits for payment of expenses". They are counted in no recipient's total and must never be summed with an appropriation or with each other.
+**Amounts in this section are expenditure limitations, not appropriations.** The bill's own words: “are established for the biennium beginning July 1, 2023, as the maximum limits for payment of expenses”. They are counted in no recipient's total and must never be summed with an appropriation or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|
@@ -1811,7 +1992,7 @@ Line items sum to **$8,652,750** — which matches NO stated appropriation in th
 
 ## Section 246 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2023, as the maximum limit for payment of expenses by the Oregon Business Development Department for the provision of grants and loans”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -1841,7 +2022,7 @@ Line items sum to **$38,325,000** — which matches NO stated appropriation in t
 
 ## Section 251 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2023, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -1953,7 +2134,7 @@ Recipient named in this section: **Oregon Business Development Department**.
 
 ## Section 256 — subsections-not-itemized
 
-**Amounts in this section are expenditure limitations, not appropriations** — the section sets them as "maximum limits for payment of expenses". They are counted in no recipient's total and must never be summed with an appropriation or with each other.
+**Amounts in this section are expenditure limitations, not appropriations.** The bill's own words: “are established for the biennium beginning July 1, 2023, as the maximum limit for payment of expenses”. They are counted in no recipient's total and must never be summed with an appropriation or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|
@@ -2009,7 +2190,7 @@ Recipient named in this section: **Oregon Department of Administrative Services*
 
 ## Section 267 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2023, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -2047,7 +2228,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 273 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2023, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -2145,7 +2326,7 @@ Recipient named in this section: **Housing and Community Services Department**.
 
 ## Section 287 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2023, as the maximum limit for payment of expenses for operations”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -2303,7 +2484,7 @@ Recipient named in this section: **Oregon Department of Administrative Services*
 
 ## Section 316 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2023, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -2311,7 +2492,7 @@ Recipient named in this section: **Oregon Department of Administrative Services*
 
 ## Section 317 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2023, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|

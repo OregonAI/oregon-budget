@@ -72,6 +72,11 @@ amended_sections: []
 non_appropriation_sections:
   '2': limitation
   '3': limitation
+section_bienniums:
+  '1': beginning 2017
+  '2': beginning 2017
+  '3': beginning 2017
+  '5': beginning 2017
 adjustment_sections: 0
 appropriation_adjustment_sections: 0
 ---
@@ -91,7 +96,7 @@ Parsed context: first of 2 recipients named: **Department of Human Services**, o
 
 Extraction status: **items-without-stated-total**. No itemization to reconcile against.
 
-This bill names **2 recipients** in separate sections: **Department of Human Services** (section 1, biennium beginning 2017); **Emergency Board** (section 5, biennium beginning 2017). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
+2 recipients are named in the appropriation sections this page reads: **Department of Human Services** (section 1, biennium beginning 2017); **Emergency Board** (section 5, biennium beginning 2017). Adjustment sections ("is increased by" / "is decreased by") are not read: 0 on this bill. Each section below says which recipient it names. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 This bill appropriates in **4 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 
@@ -114,7 +119,7 @@ Line items sum to **$3,106,909,923** — which matches NO stated appropriation i
 
 ## Section 2 — subsections-not-itemized
 
-**Amounts in this section are expenditure limitations, not appropriations** — the section sets them as "maximum limits for payment of expenses". They are counted in no recipient's total and must never be summed with an appropriation or with each other.
+**Amounts in this section are expenditure limitations, not appropriations.** The bill's own words: “are established for the biennium beginning July 1, 2017, as the maximum limits for payment of expenses”. They are counted in no recipient's total and must never be summed with an appropriation or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|
@@ -125,7 +130,7 @@ Line items sum to **$3,106,909,923** — which matches NO stated appropriation i
 
 ## Section 3 — subsections-not-itemized
 
-**Amounts in this section are expenditure limitations, not appropriations** — the section sets them as "maximum limits for payment of expenses". They are counted in no recipient's total and must never be summed with an appropriation or with each other.
+**Amounts in this section are expenditure limitations, not appropriations.** The bill's own words: “are established for the biennium beginning July 1, 2017, as the maximum limits for payment of expenses”. They are counted in no recipient's total and must never be summed with an appropriation or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|

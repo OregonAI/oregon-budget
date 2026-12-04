@@ -126,6 +126,25 @@ appropriation_recipients:
 amended_sections: []
 non_appropriation_sections:
   '14': limitation
+section_bienniums:
+  '1': ending 2023
+  '2': beginning 2023
+  '3': ending 2023
+  '4': ending 2023
+  '5': beginning 2023
+  '6': beginning 2023
+  '7': ending 2023
+  '8': beginning 2023
+  '9': ending 2023
+  '10': beginning 2023
+  '11': beginning 2023
+  '12': beginning 2023
+  '13': beginning 2023
+  '14': beginning 2023
+  '15': beginning 2023
+  '16': beginning 2023
+  '17': beginning 2023
+  '18': beginning 2023
 adjustment_sections: 2
 appropriation_adjustment_sections: 2
 ---
@@ -145,7 +164,7 @@ Parsed context: first of 3 recipients named: **Housing and Community Services De
 
 Extraction status: **single-appropriation**. No itemization to reconcile against.
 
-This bill names **3 recipients** in separate sections: **Housing and Community Services Department** (sections 1, 3, 4, 7, biennium ending 2023); **Housing and Community Services Department** (sections 2, 5, 6, 8, 11, 12, 13, 15, biennium beginning 2023); **Oregon Department of Emergency Management** (section 9, biennium ending 2023); **Oregon Department of Emergency Management** (section 10, biennium beginning 2023); **Department of Human Services** (sections 16, 17, 18, biennium beginning 2023). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
+3 recipients are named in the appropriation sections this page reads: **Housing and Community Services Department** (sections 1, 3, 4, 7, biennium ending 2023); **Housing and Community Services Department** (sections 2, 5, 6, 8, 11, 12, 13, 15, biennium beginning 2023); **Oregon Department of Emergency Management** (section 9, biennium ending 2023); **Oregon Department of Emergency Management** (section 10, biennium beginning 2023); **Department of Human Services** (sections 16, 17, 18, biennium beginning 2023). Adjustment sections ("is increased by" / "is decreased by") are not read: 2 on this bill. Each section below says which recipient it names. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 This bill appropriates in **18 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 
@@ -283,7 +302,7 @@ Recipient named in this section: **Housing and Community Services Department**.
 
 ## Section 14 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2023, as the maximum limit for payment of expenses by the Housing and Community Services Department”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|

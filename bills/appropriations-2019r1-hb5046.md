@@ -73,6 +73,23 @@ non_appropriation_sections:
   '30': adjustment
   '31': adjustment
   '40': adjustment
+section_bienniums:
+  '2': beginning 2017
+  '4': ending 2019
+  '5': ending 2019
+  '7': null
+  7a: null
+  '22': ending 2019
+  '23': ending 2019
+  '24': ending 2019
+  '25': ending 2019
+  '27': ending 2019
+  '28': ending 2019
+  '29': ending 2019
+  '30': ending 2019
+  '31': ending 2019
+  '40': ending 2019
+  '44': ending 2019
 adjustment_sections: 38
 appropriation_adjustment_sections: 15
 ---

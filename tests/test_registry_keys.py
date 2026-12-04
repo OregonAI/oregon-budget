@@ -71,3 +71,65 @@ def test_the_shortest_real_names_pass():
     word that names something. Three words would have refused three real bodies."""
     reg = [row("j", "Judicial Department", "198"), row("l", "Legislative Assembly", "155")]
     assert lar.registry_key_problems(reg) == []
+
+
+def test_a_one_word_name_that_is_not_generic_is_still_too_short():
+    """MIN_NAME_WORDS is 2 on its own, not only through the generic-word list: "Treasury" has
+    no generic word and would equal a bill's wording of any body that calls itself that."""
+    reg = CLEAN + [row("t", "Treasury", "170")]
+    (p,) = lar.registry_key_problems(reg)
+    assert "'Treasury'" in p and "too short" in p
+
+
+# ---- second review, finding 9: aliases, and rows that are not join keys themselves ---------
+
+def test_a_coded_alias_equal_to_an_uncoded_rows_name_is_a_collision():
+    """A bill naming the uncoded board would resolve, silently, to the coded body whose alias
+    it is. CLEAN already holds the uncoded row "Oregon Board of Psychology"."""
+    reg = CLEAN + [row("m", "Mental Health Regulatory Agency", "836",
+                       aliases=["Oregon Board of Psychology"])]
+    (p,) = lar.registry_key_problems(reg)
+    assert "oregon board of psychology" in p.lower() and "m" in p and "u" in p
+
+
+def test_a_coded_alias_that_differs_from_an_uncoded_name_only_by_oregon_or_state_collides():
+    reg = CLEAN + [row("m", "Mental Health Regulatory Agency", "836",
+                       aliases=["Board of Psychology"])]
+    assert any("Board of Psychology" in p for p in lar.registry_key_problems(reg))
+    reg = [r for r in CLEAN if r["slug"] != "u"] + [
+        row("u", "Board of Psychology", None),
+        row("m", "Mental Health Regulatory Agency", "836",
+            aliases=["Oregon Board of Psychology"])]
+    assert any("Board of Psychology" in p for p in lar.registry_key_problems(reg))
+
+
+def test_an_uncoded_alias_equal_to_a_coded_name_is_a_collision():
+    reg = CLEAN + [row("v", "Some Uncoded Body", None, aliases=["Department of Revenue"])]
+    assert any("department of revenue" in p.lower() for p in lar.registry_key_problems(reg))
+
+
+def test_an_uncoded_row_that_shares_nothing_with_a_coded_one_still_passes():
+    reg = CLEAN + [row("v", "Some Uncoded Body", None, aliases=["Uncoded Body Alias"])]
+    assert lar.registry_key_problems(reg) == []
+
+
+def test_a_generic_alias_or_oar_name_is_refused_like_a_generic_name():
+    for alias in ("Board", "State Department", "The Commission", "Oregon"):
+        reg = CLEAN + [row("g", "Mental Health Regulatory Agency", "836", aliases=[alias])]
+        assert any(repr(alias.lower()) in p or "generic" in p for p in
+                   lar.registry_key_problems(reg)), alias
+    reg = CLEAN + [row("g", "Mental Health Regulatory Agency", "836", oar="Board")]
+    assert any("too generic" in p for p in lar.registry_key_problems(reg))
+
+
+def test_an_acronym_alias_is_a_legitimate_one_word_key():
+    """The pinned registry's acronym aliases ("OHA", "DAS", "PERS") are single words; the
+    generic-word rule refuses an alias of kind-of-body words only, never a short one."""
+    reg = CLEAN + [row("g", "Mental Health Regulatory Agency", "836", aliases=["MHRA"])]
+    assert lar.registry_key_problems(reg) == []
+
+
+def test_a_real_looking_multi_word_alias_passes():
+    reg = CLEAN + [row("g", "Mental Health Regulatory Agency", "836",
+                       aliases=["Mental Health Regulatory Board"])]
+    assert lar.registry_key_problems(reg) == []

@@ -223,6 +223,75 @@ non_appropriation_sections:
   '138': adjustment
   '139': adjustment
   '144': adjustment
+section_bienniums:
+  '1': beginning 2017
+  '2': beginning 2017
+  '3': beginning 2017
+  '4': beginning 2017
+  '5': beginning 2017
+  '7': beginning 2017
+  '9': beginning 2017
+  '10': beginning 2017
+  '11': beginning 2017
+  '31': beginning 2017
+  '32': beginning 2017
+  '33': beginning 2017
+  '34': beginning 2017
+  '35': beginning 2017
+  '36': beginning 2017
+  '40': beginning 2017
+  '41': beginning 2017
+  '42': beginning 2017
+  '43': beginning 2017
+  '50': beginning 2017
+  '51': beginning 2017
+  '52': beginning 2017
+  '54': beginning 2017
+  '55': beginning 2017
+  '57': ending 2017
+  '59': beginning 2017
+  '60': beginning 2017
+  '62': beginning 2017
+  '63': beginning 2017
+  '64': beginning 2017
+  '65': beginning 2017
+  '66': beginning 2017
+  '69': beginning 2017
+  '70': beginning 2017
+  '71': beginning 2017
+  '73': beginning 2017
+  '75': beginning 2017
+  '77': beginning 2017
+  '78': beginning 2017
+  '82': beginning 2017
+  '85': beginning 2017
+  '86': beginning 2017
+  '89': beginning 2017
+  '90': beginning 2017
+  '91': beginning 2017
+  '97': beginning 2017
+  '98': beginning 2017
+  '99': beginning 2017
+  '104': beginning 2017
+  '105': beginning 2017
+  '108': beginning 2017
+  '113': beginning 2017
+  '115': beginning 2017
+  '118': beginning 2017
+  '119': beginning 2017
+  '120': beginning 2017
+  '122': beginning 2017
+  '123': beginning 2017
+  '124': beginning 2017
+  '127': beginning 2017
+  '131': beginning 2017
+  '132': beginning 2017
+  '133': beginning 2017
+  '138': beginning 2017
+  '139': beginning 2017
+  '140': beginning 2017
+  '144': beginning 2017
+  '145': beginning 2017
 adjustment_sections: 104
 appropriation_adjustment_sections: 49
 ---
@@ -242,7 +311,7 @@ Parsed context: first of 11 recipients named: **Emergency Board**, out of the **
 
 Extraction status: **items-without-stated-total**. No itemization to reconcile against.
 
-This bill names **11 recipients** in separate sections: **Emergency Board** (sections 1, 2, 3, biennium beginning 2017); **Oregon Department of Administrative Services** (sections 4, 85, 140, biennium beginning 2017); **Higher Education Coordinating Commission** (sections 9, 31, 32, 50, 51, biennium beginning 2017); **Department of Revenue** (section 40, biennium beginning 2017); **Department of Education** (section 52, biennium beginning 2017); **Judicial Department** (section 54, biennium beginning 2017); **Oregon Business Development Department** (section 55, biennium beginning 2017); **Oregon Military Department** (section 71, biennium beginning 2017); **Department of Human Services** (section 104, biennium beginning 2017); **Department of State Lands** (section 119, biennium beginning 2017); **Department of Justice** (section 131, biennium beginning 2017). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
+11 recipients are named in the appropriation sections this page reads: **Emergency Board** (sections 1, 2, 3, biennium beginning 2017); **Oregon Department of Administrative Services** (sections 4, 85, 140, biennium beginning 2017); **Higher Education Coordinating Commission** (sections 9, 31, 32, 50, 51, biennium beginning 2017); **Department of Revenue** (section 40, biennium beginning 2017); **Department of Education** (section 52, biennium beginning 2017); **Judicial Department** (section 54, biennium beginning 2017); **Oregon Business Development Department** (section 55, biennium beginning 2017); **Oregon Military Department** (section 71, biennium beginning 2017); **Department of Human Services** (section 104, biennium beginning 2017); **Department of State Lands** (section 119, biennium beginning 2017); **Department of Justice** (section 131, biennium beginning 2017). Adjustment sections ("is increased by" / "is decreased by") are not read: 104 on this bill. Each section below says which recipient it names. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 This bill appropriates in **68 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 
@@ -368,7 +437,7 @@ Recipient named in this section: **Higher Education Coordinating Commission**.
 
 ## Section 33 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2017, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -386,7 +455,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 35 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2017, as the maximum limit for payment of expenses for the costs of issuance of general obligation bonds sold pursuant to Article XI-Q of the Oregon Constitution”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -394,7 +463,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 36 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2017, as the maximum limit for payment of expenses for the child support enforcement automated system in the child support enforcement automated program”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -412,7 +481,7 @@ Recipient named in this section: **Department of Revenue**.
 
 ## Section 41 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2017, as the maximum limit for payment of expenses for the core system replacement program”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -430,7 +499,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 43 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2017, as the maximum limit for payment of expenses for the costs of issuance of general obligation bonds sold pursuant to Article XI-Q of the Oregon Constitution”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -476,7 +545,7 @@ Recipient named in this section: **Judicial Department**.
 |---:|---|
 | $1,200,000 | 1, 2017, out of the General Fund, the amount of  $1,200,000 for a grant to Eastern Oregon University for the information technology equipment facility project. ⚠ this amount appears more than once in the bill |
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2017, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -501,7 +570,7 @@ Recipient named in this section: **Oregon Business Development Department**.
 | $1,650,000 | the General Fund, the amount of $1,650,000  for the Oregon Arts Commission for legislatively identified grants to cultural institutions. |
 | $2,000,000 | the General Fund, the amount of $2,000,000 for a grant for the Crescent Sanitary District Sewer System. ⚠ this amount appears more than once in the bill |
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2017, as the maximum limit for payment of expenses for the seismic rehabilitation grant program”; “is established for the biennium beginning July 1, 2017, as the maximum limit for payment of expenses for the Oregon Manufacturing Innovation Center”; “is established for the biennium beginning July 1, 2017, as the maximum limit for payment of expenses for regional solutions”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -698,7 +767,7 @@ Line items sum to **$3,006,000** — which matches NO stated appropriation in th
 
 ## Section 86 — subsections-not-itemized
 
-**Amounts in this section are expenditure limitations, not appropriations** — the section sets them as "maximum limits for payment of expenses". They are counted in no recipient's total and must never be summed with an appropriation or with each other.
+**Amounts in this section are expenditure limitations, not appropriations.** The bill's own words: “are established for the biennium beginning July 1, 2017, as the maximum limits for payment of expenses”. They are counted in no recipient's total and must never be summed with an appropriation or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|
@@ -725,7 +794,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 90 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2017, as the maximum limit for payment of expenses for bond issuance costs associated with bonds issued under Article XI-Q of the Oregon Constitution”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -753,7 +822,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 98 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2017, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -781,7 +850,7 @@ Recipient named in this section: **Department of Human Services**.
 
 ## Section 105 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2017, as the maximum limit for payment of expenses for the costs of issuance of general obligation bonds sold pursuant to Article XI-Q of the Oregon Constitution”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -847,7 +916,7 @@ Recipient named in this section: **Department of State Lands**.
 
 ## Section 120 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2017, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -879,7 +948,7 @@ Line items sum to **$1,114,991** — which matches NO stated appropriation in th
 
 ## Section 124 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established, for the biennium beginning July 1, 2017, as the maximum limit for payment”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -887,7 +956,7 @@ Line items sum to **$1,114,991** — which matches NO stated appropriation in th
 
 ## Section 127 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2017, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|

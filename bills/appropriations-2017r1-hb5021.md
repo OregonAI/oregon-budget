@@ -71,6 +71,10 @@ appropriation_recipients:
 amended_sections: []
 non_appropriation_sections:
   '2': limitation
+section_bienniums:
+  '1': beginning 2017
+  '2': beginning 2017
+  '3': beginning 2017
 adjustment_sections: 0
 appropriation_adjustment_sections: 0
 ---
@@ -90,7 +94,7 @@ Parsed context: first of 2 recipients named: **Long Term Care Ombudsman**, out o
 
 Extraction status: **items-without-stated-total**. No itemization to reconcile against.
 
-This bill names **2 recipients** in separate sections: **Long Term Care Ombudsman** (section 1, biennium beginning 2017); **Emergency Board** (section 3, biennium beginning 2017). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
+2 recipients are named in the appropriation sections this page reads: **Long Term Care Ombudsman** (section 1, biennium beginning 2017); **Emergency Board** (section 3, biennium beginning 2017). Adjustment sections ("is increased by" / "is decreased by") are not read: 0 on this bill. Each section below says which recipient it names. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 This bill appropriates in **3 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 
@@ -111,7 +115,7 @@ Line items sum to **$6,360,132** — which matches NO stated appropriation in th
 
 ## Section 2 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2017, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|

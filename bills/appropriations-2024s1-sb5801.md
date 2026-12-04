@@ -63,6 +63,10 @@ amended_sections: []
 non_appropriation_sections:
   '2': adjustment
   '6': limitation
+section_bienniums:
+  '2': ending 2025
+  '3': ending 2025
+  '6': ending 2025
 adjustment_sections: 6
 appropriation_adjustment_sections: 4
 ---
@@ -108,7 +112,7 @@ Recipient named in this section: **State Forestry Department**.
 
 ## Section 6 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2025, as the maximum limit for payment of expenses by the State Forestry Department”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|

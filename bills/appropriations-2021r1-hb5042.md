@@ -113,6 +113,40 @@ non_appropriation_sections:
   '88': limitation
   '93': adjustment
   '94': adjustment
+section_bienniums:
+  '2': ending 2021
+  '3': ending 2021
+  '7': ending 2021
+  '9': ending 2021
+  '19': ending 2021
+  '20': ending 2021
+  '27': ending 2021
+  '34': ending 2021
+  '35': ending 2021
+  '36': ending 2021
+  '37': ending 2021
+  '40': ending 2021
+  '41': ending 2021
+  '42': ending 2021
+  '44': ending 2021
+  '46': ending 2021
+  '47': ending 2021
+  '48': ending 2021
+  '54': ending 2021
+  '59': ending 2021
+  '66': ending 2021
+  '75': ending 2021
+  '76': ending 2021
+  '77': ending 2021
+  '84': ending 2021
+  '86': ending 2021
+  '87': ending 2021
+  '88': ending 2021
+  '89': ending 2021
+  '91': ending 2021
+  '92': ending 2021
+  '93': ending 2021
+  '94': ending 2021
 adjustment_sections: 81
 appropriation_adjustment_sections: 39
 ---
@@ -132,7 +166,7 @@ Parsed context: first of 3 recipients named: **State Forestry Department**, out 
 
 Extraction status: **items-without-stated-total**. No itemization to reconcile against.
 
-This bill names **3 recipients** in separate sections: **State Forestry Department** (section 75, biennium ending 2021); **Oregon Department of Administrative Services** (sections 76, 77, biennium ending 2021); **Department of Education** (sections 87, 89, 91, 92, biennium ending 2021). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
+3 recipients are named in the appropriation sections this page reads: **State Forestry Department** (section 75, biennium ending 2021); **Oregon Department of Administrative Services** (sections 76, 77, biennium ending 2021); **Department of Education** (sections 87, 89, 91, 92, biennium ending 2021). Adjustment sections ("is increased by" / "is decreased by") are not read: 81 on this bill. Each section below says which recipient it names. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 This bill appropriates in **33 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 
@@ -200,7 +234,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 27 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2021, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -338,7 +372,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 66 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2021, as the maximum limit for payment of expenses by the Oregon Business Development Department”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -426,7 +460,7 @@ Recipient named in this section: **Department of Education**.
 
 ## Section 88 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2021, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|

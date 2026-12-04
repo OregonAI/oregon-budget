@@ -288,7 +288,9 @@ def biennium_coverage(biennium_years, mirror=None) -> tuple[list[int], list[int]
 
 
 def erf_agencies(registry: Path) -> dict:
-    """oar_name -> {slug, das_agency_number} for ERF orgs carrying a das_agency_number.
+    """lower-cased join key -> the registry row (the whole organization entry), for ERF orgs
+    carrying a das_agency_number. A row is keyed on its `oar_name`, every alias and, last, its
+    `name`; see the end of this function for why `name` comes last.
 
     The codes are hand-reviewed in the sibling (src/link_budget_codes.py there). This
     corpus consumes them; it does not re-derive them, because a second fuzzy name match

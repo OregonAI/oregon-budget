@@ -128,6 +128,34 @@ non_appropriation_sections:
   '33': adjustment
   '34': adjustment
   '35': adjustment
+section_bienniums:
+  '2': ending 2025
+  '3': ending 2025
+  '4': ending 2025
+  '5': ending 2025
+  '7': ending 2025
+  '10': ending 2025
+  '11': ending 2025
+  '12': ending 2025
+  '13': ending 2025
+  '14': ending 2025
+  '15': ending 2025
+  '16': ending 2025
+  '18': ending 2025
+  '20': ending 2025
+  '23': ending 2025
+  '25': ending 2025
+  '27': ending 2025
+  '29': ending 2025
+  '30': ending 2025
+  '32': ending 2025
+  '33': ending 2025
+  '34': ending 2025
+  '35': ending 2025
+  '36': ending 2025
+  '37': ending 2025
+  '38': ending 2025
+  '40': ending 2025
 adjustment_sections: 26
 appropriation_adjustment_sections: 21
 ---
@@ -147,7 +175,7 @@ Parsed context: first of 5 recipients named: **Higher Education Coordinating Com
 
 Extraction status: **items-without-stated-total**. No itemization to reconcile against.
 
-This bill names **5 recipients** in separate sections: **Higher Education Coordinating Commission** (section 4, biennium ending 2025); **Oregon Health Authority** (sections 11, 12, biennium ending 2025); **Oregon Criminal Justice Commission** (sections 15, 18, 23, 25, biennium ending 2025); **Oregon Department of Administrative Services** (sections 36, 37, 38, biennium ending 2025); **Emergency Board** (section 40, biennium ending 2025). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
+5 recipients are named in the appropriation sections this page reads: **Higher Education Coordinating Commission** (section 4, biennium ending 2025); **Oregon Health Authority** (sections 11, 12, biennium ending 2025); **Oregon Criminal Justice Commission** (sections 15, 18, 23, 25, biennium ending 2025); **Oregon Department of Administrative Services** (sections 36, 37, 38, biennium ending 2025); **Emergency Board** (section 40, biennium ending 2025). Adjustment sections ("is increased by" / "is decreased by") are not read: 26 on this bill. Each section below says which recipient it names. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 This bill appropriates in **27 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 
@@ -275,7 +303,7 @@ Recipient named in this section: **Oregon Criminal Justice Commission**.
 
 ## Section 16 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2025, as the maximum limit for payment of expenses by the Oregon Criminal Justice Commission”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -293,7 +321,7 @@ Recipient named in this section: **Oregon Criminal Justice Commission**.
 
 ## Section 20 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2025, as the maximum limit for payment of expenses by the Oregon Criminal Justice Commission”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|

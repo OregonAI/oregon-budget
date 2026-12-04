@@ -61,6 +61,9 @@ appropriation_recipients:
 amended_sections: []
 non_appropriation_sections:
   '2': limitation
+section_bienniums:
+  '1': ending 2025
+  '2': ending 2025
 adjustment_sections: 0
 appropriation_adjustment_sections: 0
 ---
@@ -100,7 +103,7 @@ Recipient named in this section: **Oregon Watershed Enhancement Board**.
 
 ## Section 2 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2025, as the maximum limit for payment of expenses by the Oregon Watershed Enhancement Board”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|

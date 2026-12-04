@@ -243,6 +243,119 @@ non_appropriation_sections:
   '297': adjustment
   '299': adjustment
   '319': amends
+section_bienniums:
+  '7': ending 2027
+  '21': ending 2027
+  '22': ending 2027
+  '29': ending 2027
+  '31': ending 2027
+  '33': ending 2027
+  '34': ending 2027
+  '35': ending 2027
+  '36': ending 2027
+  '37': ending 2027
+  '38': beginning 2025
+  38a: ending 2027
+  '57': ending 2027
+  '58': ending 2027
+  '60': ending 2027
+  '81': ending 2027
+  '85': ending 2027
+  '86': ending 2027
+  '90': ending 2027
+  '92': ending 2027
+  '94': ending 2027
+  '95': ending 2027
+  '103': ending 2027
+  '106': ending 2027
+  '109': ending 2027
+  '110': ending 2027
+  '111': ending 2027
+  '113': ending 2027
+  '115': ending 2027
+  '117': ending 2027
+  '120': ending 2027
+  '124': ending 2027
+  '127': ending 2027
+  '130': ending 2027
+  '134': ending 2027
+  '137': ending 2027
+  '140': ending 2027
+  '143': ending 2027
+  '144': ending 2027
+  '145': ending 2027
+  '146': ending 2027
+  '147': ending 2027
+  '148': ending 2027
+  '149': ending 2027
+  '165': ending 2027
+  '166': ending 2027
+  '167': ending 2027
+  '168': ending 2027
+  '175': ending 2027
+  '178': ending 2027
+  '182': ending 2027
+  '184': ending 2027
+  '186': ending 2027
+  '189': ending 2027
+  '191': ending 2027
+  '193': ending 2027
+  '194': ending 2027
+  '195': ending 2027
+  '196': ending 2027
+  '197': ending 2027
+  '198': ending 2027
+  '199': ending 2027
+  '200': ending 2027
+  '202': ending 2027
+  '203': ending 2027
+  '205': ending 2027
+  '208': ending 2027
+  '210': ending 2027
+  '219': ending 2027
+  '221': ending 2027
+  '222': ending 2027
+  '224': ending 2027
+  '225': ending 2027
+  '226': ending 2027
+  '227': ending 2027
+  '228': ending 2027
+  '229': ending 2027
+  '230': ending 2027
+  '240': ending 2027
+  '245': ending 2027
+  '248': ending 2027
+  '250': ending 2027
+  '251': ending 2027
+  '254': ending 2027
+  '255': ending 2027
+  '256': ending 2027
+  '257': ending 2027
+  '258': ending 2027
+  '261': ending 2027
+  '262': ending 2027
+  '265': ending 2027
+  '266': ending 2027
+  '268': ending 2027
+  '269': ending 2027
+  '270': ending 2027
+  '274': ending 2027
+  '275': ending 2027
+  '276': ending 2027
+  '282': ending 2027
+  '283': ending 2027
+  '284': ending 2027
+  '286': ending 2027
+  '289': ending 2027
+  '290': ending 2027
+  '291': ending 2027
+  '294': ending 2027
+  '295': ending 2027
+  '296': ending 2027
+  '297': ending 2027
+  '299': ending 2027
+  '319': beginning 2025
+  '320': ending 2027
 adjustment_sections: 290
 appropriation_adjustment_sections: 110
 ---
@@ -262,7 +375,7 @@ Parsed context: first of 8 recipients named: **Oregon Department of Administrati
 
 Extraction status: **items-without-stated-total**. No itemization to reconcile against.
 
-This bill names **8 recipients** in separate sections: **Oregon Department of Administrative Services** (sections 29, 33, 34, 38a, biennium ending 2027); **Housing and Community Services Department** (section 58, biennium ending 2027); **Oregon Business Development Department** (sections 81, 86, 90, biennium ending 2027); **Judicial Department** (section 203, biennium ending 2027); **Department of Land Conservation and Development** (section 225, biennium ending 2027); **Department of Justice** (sections 269, 270, biennium ending 2027); **Oregon Public Defense Commission** (section 294, biennium ending 2027); **Emergency Board** (section 320, biennium ending 2027). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
+8 recipients are named in the appropriation sections this page reads: **Oregon Department of Administrative Services** (sections 29, 33, 34, 38a, biennium ending 2027); **Housing and Community Services Department** (section 58, biennium ending 2027); **Oregon Business Development Department** (sections 81, 86, 90, biennium ending 2027); **Judicial Department** (section 203, biennium ending 2027); **Department of Land Conservation and Development** (section 225, biennium ending 2027); **Department of Justice** (sections 269, 270, biennium ending 2027); **Oregon Public Defense Commission** (section 294, biennium ending 2027); **Emergency Board** (section 320, biennium ending 2027). Adjustment sections ("is increased by" / "is decreased by") are not read: 290 on this bill. Each section below says which recipient it names. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 This bill appropriates in **112 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 
@@ -348,7 +461,7 @@ Line items sum to **$4,113,000** — which matches NO stated appropriation in th
 
 ## Section 35 — subsections-not-itemized
 
-**Amounts in this section are expenditure limitations, not appropriations** — the section sets them as "maximum limits for payment of expenses". They are counted in no recipient's total and must never be summed with an appropriation or with each other.
+**Amounts in this section are expenditure limitations, not appropriations.** The bill's own words: “are established for the biennium ending June 30, 2027, as the maximum limits for payment of expenses”. They are counted in no recipient's total and must never be summed with an appropriation or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|
@@ -365,7 +478,7 @@ Line items sum to **$4,113,000** — which matches NO stated appropriation in th
 
 ## Section 36 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2027, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -373,7 +486,7 @@ Line items sum to **$4,113,000** — which matches NO stated appropriation in th
 
 ## Section 37 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2027, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -426,7 +539,7 @@ Recipient named in this section: **Oregon Department of Administrative Services*
 
 ## Section 57 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2027, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -444,7 +557,7 @@ Recipient named in this section: **Housing and Community Services Department**.
 
 ## Section 60 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2027, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -529,7 +642,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 94 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2027, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -537,7 +650,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 95 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2027, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -865,7 +978,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 191 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2027, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -883,7 +996,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 194 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2027, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -1001,7 +1114,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 219 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2027, as the maximum limit for payment of expenses by the Water Resources Department”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -1009,7 +1122,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 221 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2027, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -1017,7 +1130,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 222 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2027, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -1175,7 +1288,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 257 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2027, as the maximum limit for payment of expenses by the Department of Justice”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -1183,7 +1296,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 258 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2027, as the maximum limit for payment of expenses by the Department of Justice”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|

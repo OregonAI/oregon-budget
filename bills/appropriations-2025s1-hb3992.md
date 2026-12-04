@@ -71,6 +71,9 @@ appropriation_recipients:
   - 2027
 amended_sections: []
 non_appropriation_sections: {}
+section_bienniums:
+  '9': ending 2027
+  '10': ending 2027
 adjustment_sections: 8
 appropriation_adjustment_sections: 1
 ---
@@ -90,7 +93,7 @@ Parsed context: first of 2 recipients named: **Legislative Policy and Research C
 
 Extraction status: **single-appropriation**. No itemization to reconcile against.
 
-This bill names **2 recipients** in separate sections: **Legislative Policy and Research Committee** (section 9, biennium ending 2027); **Oregon Department of Administrative Services** (section 10, biennium ending 2027). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
+2 recipients are named in the appropriation sections this page reads: **Legislative Policy and Research Committee** (section 9, biennium ending 2027); **Oregon Department of Administrative Services** (section 10, biennium ending 2027). Adjustment sections ("is increased by" / "is decreased by") are not read: 8 on this bill. Each section below says which recipient it names. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 This bill appropriates in **2 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 

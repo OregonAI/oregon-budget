@@ -448,6 +448,200 @@ non_appropriation_sections:
   '293': limitation
   '294': adjustment
   '297': adjustment
+section_bienniums:
+  '1': beginning 2021
+  1a: beginning 2021
+  1b: beginning 2021
+  '4': beginning 2021
+  '5': beginning 2021
+  '7': beginning 2021
+  '10': beginning 2021
+  '11': beginning 2021
+  '12': beginning 2021
+  '13': beginning 2021
+  '16': beginning 2021
+  '19': beginning 2021
+  '20': beginning 2021
+  '23': beginning 2021
+  '25': beginning 2021
+  '26': beginning 2021
+  '27': beginning 2021
+  '34': beginning 2021
+  '35': beginning 2021
+  '36': beginning 2021
+  '41': beginning 2021
+  '42': beginning 2021
+  '45': beginning 2021
+  '46': beginning 2021
+  '47': beginning 2021
+  '48': beginning 2021
+  '49': beginning 2021
+  '50': beginning 2021
+  '52': beginning 2021
+  '54': beginning 2021
+  '55': beginning 2021
+  '56': beginning 2021
+  '57': beginning 2021
+  '58': beginning 2021
+  '59': beginning 2021
+  '60': beginning 2021
+  '61': beginning 2021
+  '62': beginning 2021
+  '63': beginning 2021
+  '64': beginning 2021
+  '65': beginning 2021
+  '66': beginning 2021
+  '67': beginning 2021
+  '68': beginning 2021
+  '69': beginning 2021
+  '74': beginning 2021
+  '75': beginning 2021
+  '76': beginning 2021
+  '77': beginning 2021
+  '78': beginning 2021
+  '79': beginning 2021
+  '80': beginning 2021
+  '81': beginning 2021
+  '82': beginning 2021
+  '84': beginning 2021
+  '85': beginning 2021
+  '86': beginning 2021
+  '90': beginning 2021
+  '91': beginning 2021
+  '92': beginning 2021
+  '93': beginning 2021
+  '95': beginning 2021
+  '96': beginning 2021
+  '97': beginning 2021
+  '98': beginning 2021
+  '100': beginning 2021
+  '101': beginning 2021
+  '102': beginning 2021
+  '103': beginning 2021
+  '104': beginning 2021
+  '105': beginning 2021
+  '106': beginning 2021
+  '107': beginning 2021
+  '108': beginning 2021
+  '110': beginning 2021
+  '111': beginning 2021
+  '112': beginning 2021
+  '113': beginning 2021
+  '114': beginning 2021
+  '115': beginning 2021
+  '116': beginning 2021
+  '117': beginning 2021
+  '120': beginning 2021
+  '122': beginning 2021
+  '123': beginning 2021
+  '124': beginning 2021
+  '125': beginning 2021
+  '126': beginning 2021
+  '127': beginning 2021
+  '131': beginning 2021
+  '133': beginning 2021
+  '134': beginning 2021
+  '135': beginning 2021
+  '136': beginning 2021
+  '140': beginning 2021
+  '141': beginning 2021
+  '143': beginning 2021
+  '144': beginning 2021
+  '147': beginning 2021
+  '149': beginning 2021
+  '150': beginning 2021
+  '151': beginning 2021
+  '152': beginning 2021
+  '153': beginning 2021
+  '154': beginning 2021
+  '156': beginning 2021
+  '157': beginning 2021
+  '159': beginning 2021
+  '160': beginning 2021
+  '161': beginning 2021
+  '162': beginning 2021
+  '163': beginning 2021
+  '164': beginning 2021
+  '165': beginning 2021
+  '167': beginning 2021
+  '168': beginning 2021
+  '169': beginning 2021
+  '170': beginning 2021
+  '173': beginning 2021
+  '177': beginning 2021
+  '178': beginning 2021
+  '181': beginning 2021
+  '183': beginning 2021
+  '186': beginning 2021
+  '187': beginning 2021
+  '188': beginning 2021
+  '191': beginning 2021
+  '192': beginning 2021
+  '193': beginning 2021
+  '194': beginning 2021
+  '195': beginning 2021
+  '196': beginning 2021
+  '198': beginning 2021
+  '200': beginning 2021
+  '201': beginning 2021
+  '206': beginning 2021
+  '208': beginning 2021
+  '212': beginning 2021
+  '215': beginning 2021
+  '217': beginning 2021
+  '221': beginning 2021
+  '222': beginning 2021
+  '223': beginning 2021
+  '225': beginning 2021
+  '226': beginning 2021
+  '227': beginning 2021
+  '228': beginning 2021
+  '229': beginning 2021
+  '230': beginning 2021
+  '231': beginning 2021
+  '232': beginning 2021
+  '233': beginning 2021
+  '235': beginning 2021
+  '236': beginning 2021
+  '237': beginning 2021
+  '238': beginning 2021
+  '239': beginning 2021
+  '240': beginning 2021
+  '241': beginning 2021
+  '242': beginning 2021
+  '244': beginning 2021
+  '245': beginning 2021
+  '246': beginning 2021
+  '248': beginning 2021
+  '249': beginning 2021
+  '250': beginning 2021
+  '251': beginning 2021
+  '252': beginning 2021
+  '253': beginning 2021
+  '254': beginning 2021
+  '255': beginning 2021
+  '257': beginning 2021
+  '258': beginning 2021
+  '263': beginning 2021
+  '265': beginning 2021
+  '266': beginning 2021
+  '267': beginning 2021
+  '268': beginning 2021
+  '273': beginning 2021
+  '275': beginning 2021
+  '278': beginning 2021
+  '279': beginning 2021
+  '281': beginning 2021
+  '282': beginning 2021
+  '287': beginning 2021
+  '289': beginning 2021
+  '290': beginning 2021
+  '291': beginning 2021
+  '292': beginning 2021
+  '293': beginning 2021
+  '294': beginning 2021
+  '297': beginning 2021
+  '299': beginning 2021
 adjustment_sections: 173
 appropriation_adjustment_sections: 91
 ---
@@ -467,7 +661,7 @@ Parsed context: first of 20 recipients named: **Emergency Board**, out of the **
 
 Extraction status: **items-without-stated-total**. No itemization to reconcile against.
 
-This bill names **20 recipients** in separate sections: **Emergency Board** (sections 1, 1a, 1b, 34, 35, 167, 168, 169, 265, 267, 281, biennium beginning 2021); **Department of Justice** (sections 13, 55, 56, 106, biennium beginning 2021); **Department of State Police** (section 19, biennium beginning 2021); **Higher Education Coordinating Commission** (section 52, biennium beginning 2021); **Oregon Watershed Enhancement Board** (section 69, biennium beginning 2021); **Oregon Department of Administrative Services** (sections 84, 153, 173, biennium beginning 2021); **Oregon Criminal Justice Commission** (section 92, biennium beginning 2021); **State Department of Energy** (sections 107, 110, 111, biennium beginning 2021); **Department of Environmental Quality** (sections 112, 116, biennium beginning 2021); **State Department of Fish and Wildlife** (section 120, biennium beginning 2021); **Department of Transportation** (section 147, biennium beginning 2021); **Department of Revenue** (section 154, biennium beginning 2021); **Judicial Department** (section 164, biennium beginning 2021); **State Parks and Recreation Department** (sections 177, 178, biennium beginning 2021); **State Forestry Department** (section 183, biennium beginning 2021); **Oregon Business Development Department** (sections 192, 193, 194, 195, 198, 287, biennium beginning 2021); **Housing and Community Services Department** (sections 229, 230, 268, 273, 275, 278, biennium beginning 2021); **Water Resources Department** (section 231, biennium beginning 2021); **Department of Consumer and Business Services** (section 263, biennium beginning 2021); **Mental Health Regulatory Agency** (section 266, biennium beginning 2021). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
+20 recipients are named in the appropriation sections this page reads: **Emergency Board** (sections 1, 1a, 1b, 34, 35, 167, 168, 169, 265, 267, 281, biennium beginning 2021); **Department of Justice** (sections 13, 55, 56, 106, biennium beginning 2021); **Department of State Police** (section 19, biennium beginning 2021); **Higher Education Coordinating Commission** (section 52, biennium beginning 2021); **Oregon Watershed Enhancement Board** (section 69, biennium beginning 2021); **Oregon Department of Administrative Services** (sections 84, 153, 173, biennium beginning 2021); **Oregon Criminal Justice Commission** (section 92, biennium beginning 2021); **State Department of Energy** (sections 107, 110, 111, biennium beginning 2021); **Department of Environmental Quality** (sections 112, 116, biennium beginning 2021); **State Department of Fish and Wildlife** (section 120, biennium beginning 2021); **Department of Transportation** (section 147, biennium beginning 2021); **Department of Revenue** (section 154, biennium beginning 2021); **Judicial Department** (section 164, biennium beginning 2021); **State Parks and Recreation Department** (sections 177, 178, biennium beginning 2021); **State Forestry Department** (section 183, biennium beginning 2021); **Oregon Business Development Department** (sections 192, 193, 194, 195, 198, 287, biennium beginning 2021); **Housing and Community Services Department** (sections 229, 230, 268, 273, 275, 278, biennium beginning 2021); **Water Resources Department** (section 231, biennium beginning 2021); **Department of Consumer and Business Services** (section 263, biennium beginning 2021); **Mental Health Regulatory Agency** (section 266, biennium beginning 2021). Adjustment sections ("is increased by" / "is decreased by") are not read: 173 on this bill. Each section below says which recipient it names. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 This bill appropriates in **193 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 
@@ -515,7 +709,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 5 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2021, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -523,7 +717,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 7 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2021, as the maximum limit for payment of expenses by the Department of Corrections”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -591,7 +785,7 @@ Recipient named in this section: **Department of State Police**.
 
 ## Section 20 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2021, as the maximum limit for payment of expenses by the Department of State Police”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -609,7 +803,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 25 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2021, as the maximum limit for payment of expenses by the Oregon Youth Authority”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -657,7 +851,7 @@ Recipient named in this section: **Emergency Board**.
 
 ## Section 36 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2021, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -665,7 +859,7 @@ Recipient named in this section: **Emergency Board**.
 
 ## Section 41 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2021, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -673,7 +867,7 @@ Recipient named in this section: **Emergency Board**.
 
 ## Section 42 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2021, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -701,7 +895,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 47 — subsections-not-itemized
 
-**Amounts in this section are expenditure limitations, not appropriations** — the section sets them as "maximum limits for payment of expenses". They are counted in no recipient's total and must never be summed with an appropriation or with each other.
+**Amounts in this section are expenditure limitations, not appropriations.** The bill's own words: “are established for the biennium beginning July 1, 2021, as the maximum limit for payment of expenses by the Higher Education Coordinating Commission”. They are counted in no recipient's total and must never be summed with an appropriation or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|
@@ -730,7 +924,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 50 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2021, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -748,7 +942,7 @@ Recipient named in this section: **Higher Education Coordinating Commission**.
 
 ## Section 54 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2021, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -776,7 +970,7 @@ Recipient named in this section: **Department of Justice**.
 
 ## Section 57 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2021, as the maximum limit for payment of expenses by the Judicial Department”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -784,7 +978,7 @@ Recipient named in this section: **Department of Justice**.
 
 ## Section 58 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2021, as the maximum limit for payment of expenses by the Judicial Department”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -792,7 +986,7 @@ Recipient named in this section: **Department of Justice**.
 
 ## Section 59 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2021, as the maximum limit for payment of expenses by the Judicial Department”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -800,7 +994,7 @@ Recipient named in this section: **Department of Justice**.
 
 ## Section 60 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2021, as the maximum limit for payment of expenses by the Judicial Department”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -808,7 +1002,7 @@ Recipient named in this section: **Department of Justice**.
 
 ## Section 61 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2021, as the maximum limit for payment of expenses by the Judicial Department”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -816,7 +1010,7 @@ Recipient named in this section: **Department of Justice**.
 
 ## Section 62 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2021, as the maximum limit for payment of expenses by the Judicial Department”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -824,7 +1018,7 @@ Recipient named in this section: **Department of Justice**.
 
 ## Section 63 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2021, as the maximum limit for payment of expenses by the Judicial Department”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -832,7 +1026,7 @@ Recipient named in this section: **Department of Justice**.
 
 ## Section 64 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2021, as the maximum limit for payment of expenses by the Judicial Department”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -840,7 +1034,7 @@ Recipient named in this section: **Department of Justice**.
 
 ## Section 65 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2021, as the maximum limit for payment of expenses by the Judicial Department”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -848,7 +1042,7 @@ Recipient named in this section: **Department of Justice**.
 
 ## Section 66 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2021, as the maximum limit for payment of expenses by the Judicial Department”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -856,7 +1050,7 @@ Recipient named in this section: **Department of Justice**.
 
 ## Section 67 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2021, as the maximum limit for payment of expenses by the Judicial Department”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -864,7 +1058,7 @@ Recipient named in this section: **Department of Justice**.
 
 ## Section 68 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2021, as the maximum limit for payment of expenses by the Judicial Department”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -886,7 +1080,7 @@ Line items sum to **$16,420,000** — which matches NO stated appropriation in t
 
 ## Section 74 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2021, as the maximum limit for payment of expenses by the Oregon Department of Administrative Services”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -894,7 +1088,7 @@ Line items sum to **$16,420,000** — which matches NO stated appropriation in t
 
 ## Section 75 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2021, as the maximum limit for payment of expenses by the Oregon Department of Administrative Services”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -902,7 +1096,7 @@ Line items sum to **$16,420,000** — which matches NO stated appropriation in t
 
 ## Section 76 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2021, as the maximum limit for payment of expenses by the Oregon Department of Administrative Services”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -910,7 +1104,7 @@ Line items sum to **$16,420,000** — which matches NO stated appropriation in t
 
 ## Section 77 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2021, as the maximum limit for payment of expenses by the Oregon Department of Administrative Services”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -948,7 +1142,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 81 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2021, as the maximum limit for payment of expenses by the Oregon Department of Administrative Services”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -1022,7 +1216,7 @@ Line items sum to **$64,982,439** — which matches NO stated appropriation in t
 
 ## Section 85 — subsections-not-itemized
 
-**Amounts in this section are expenditure limitations, not appropriations** — the section sets them as "maximum limits for payment of expenses". They are counted in no recipient's total and must never be summed with an appropriation or with each other.
+**Amounts in this section are expenditure limitations, not appropriations.** The bill's own words: “are established for the biennium beginning July 1, 2021, as the maximum limits for payment of expenses”. They are counted in no recipient's total and must never be summed with an appropriation or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|
@@ -1099,7 +1293,7 @@ Recipient named in this section: **Oregon Criminal Justice Commission**.
 
 ## Section 93 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2021, as the maximum limit for payment of expenses by the Oregon Criminal Justice Commission”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -1107,7 +1301,7 @@ Recipient named in this section: **Oregon Criminal Justice Commission**.
 
 ## Section 95 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2021, as the maximum limit for payment of expenses by the Department of Corrections”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -1125,7 +1319,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 97 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2021, as the maximum limit for payment of expenses by the Department of Public Safety Standards and Training”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -1193,7 +1387,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 105 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2021, as the maximum limit for payment of expenses by the Department of Human Services”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -1221,7 +1415,7 @@ Recipient named in this section: **State Department of Energy**.
 
 ## Section 108 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2021, as the maximum limit for payment of expenses by the State Department of Energy for the solar rebate program”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -1269,7 +1463,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 114 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2021, as the maximum limit for payment of expenses by the Department of Environmental Quality”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -1337,7 +1531,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 124 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2021, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -1345,7 +1539,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 125 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2021, as the maximum limit for payment of expenses by the State Department of Fish and Wildlife”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -1353,7 +1547,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 126 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2021, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -1421,7 +1615,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 140 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2021, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -1439,7 +1633,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 143 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2021, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -1447,7 +1641,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 144 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2021, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -1478,7 +1672,7 @@ Line items sum to **$6,202,928** — which matches NO stated appropriation in th
 
 ## Section 150 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2021, as the maximum limit for payment of expenses by the Department of Transportation”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -1486,7 +1680,7 @@ Line items sum to **$6,202,928** — which matches NO stated appropriation in th
 
 ## Section 151 — subsections-not-itemized
 
-**Amounts in this section are expenditure limitations, not appropriations** — the section sets them as "maximum limits for payment of expenses". They are counted in no recipient's total and must never be summed with an appropriation or with each other.
+**Amounts in this section are expenditure limitations, not appropriations.** The bill's own words: “are established for the biennium beginning July 1, 2021, as the maximum limits for payment of expenses by the Department of Transportation”. They are counted in no recipient's total and must never be summed with an appropriation or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|
@@ -1496,7 +1690,7 @@ Line items sum to **$6,202,928** — which matches NO stated appropriation in th
 
 ## Section 152 — subsections-not-itemized
 
-**Amounts in this section are expenditure limitations, not appropriations** — the section sets them as "maximum limits for payment of expenses". They are counted in no recipient's total and must never be summed with an appropriation or with each other.
+**Amounts in this section are expenditure limitations, not appropriations.** The bill's own words: “are established for the biennium beginning July 1, 2021, as the maximum limits for payment of expenses by the Department of Transportation”. They are counted in no recipient's total and must never be summed with an appropriation or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|
@@ -1725,7 +1919,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 188 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2021, as the maximum limit for payment of expenses by the Department of State Lands for distribution of grants as directed by section 1”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -1795,7 +1989,7 @@ Line items sum to **$772,000** — which matches NO stated appropriation in this
 
 ## Section 196 — subsections-not-itemized
 
-**Amounts in this section are expenditure limitations, not appropriations** — the section sets them as "maximum limits for payment of expenses". They are counted in no recipient's total and must never be summed with an appropriation or with each other.
+**Amounts in this section are expenditure limitations, not appropriations.** The bill's own words: “are established for the biennium beginning July 1, 2021, as the maximum limits for payment of expenses by the Oregon Business Development Department”. They are counted in no recipient's total and must never be summed with an appropriation or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|
@@ -1859,7 +2053,7 @@ Recipient named in this section: **Oregon Business Development Department**.
 
 ## Section 200 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2021, as the maximum limit for payment of expenses by the Oregon Business Development Department”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -1888,7 +2082,7 @@ Line items sum to **$9,149,378** — which matches NO stated appropriation in th
 
 ## Section 206 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2021, as the maximum limit for payment of expenses by the Oregon Business Development Department”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -1907,7 +2101,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 212 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2021, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -1915,7 +2109,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 215 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2021, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -1923,7 +2117,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 217 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2021, as the maximum limit for payment of expenses by the Department of Corrections”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -1931,7 +2125,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 221 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2021, as the maximum limit for payment of expenses by the Department of State Police”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -1939,7 +2133,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 222 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2021, as the maximum limit for payment of expenses by the Department of State Police”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -1947,7 +2141,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 223 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2021, as the maximum limit for payment of expenses by the Department of State Police”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -1955,7 +2149,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 225 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2021, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -1963,7 +2157,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 226 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2021, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -1971,7 +2165,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 227 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2021, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -1979,7 +2173,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 228 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2021, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -2052,7 +2246,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 236 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2021, as the maximum limit for payment of expenses by the Water Resources Department”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -2130,7 +2324,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 245 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2021, as the maximum limit for payment of expenses by the Water Resources Department”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -2138,7 +2332,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 246 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2021, as the maximum limit for payment of expenses by the Water Resources Department”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -2146,7 +2340,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 248 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2021, as the maximum limit for payment of expenses by the Water Resources Department”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -2154,7 +2348,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 249 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2021, as the maximum limit for payment of expenses by the Water Resources Department”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -2162,7 +2356,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 250 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2021, as the maximum limit for payment of expenses by the Water Resources Department”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -2170,7 +2364,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 251 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2021, as the maximum limit for payment of expenses by the Water Resources Department”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -2178,7 +2372,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 252 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2021, as the maximum limit for payment of expenses by the Water Resources Department”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -2186,7 +2380,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 253 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2021, as the maximum limit for payment of expenses by the Oregon Health Authority”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -2204,7 +2398,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 255 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2021, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -2212,7 +2406,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 257 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2021, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -2220,7 +2414,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 258 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2021, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -2308,7 +2502,7 @@ Recipient named in this section: **Housing and Community Services Department**.
 
 ## Section 279 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2021, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -2346,7 +2540,7 @@ Recipient named in this section: **Oregon Business Development Department**.
 
 ## Section 289 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2021, as the maximum limit for payment of expenses by the Oregon Health Authority”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -2364,7 +2558,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 291 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2021, as the maximum limit for payment of expenses by the Department of Corrections”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -2382,7 +2576,7 @@ This section raises or lowers an earlier appropriation or limitation ("is increa
 
 ## Section 293 — single-appropriation
 
-**Expenditure limitation** — not an appropriation. The bill sets each amount below as "the maximum limit for payment of expenses" from other revenue; it appropriates no money, and the figure is counted in no recipient's total.
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2021, as the maximum limit for payment of expenses by the Oregon Youth Authority”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|

@@ -525,9 +525,21 @@ def _variants(k: str) -> tuple[str, ...]:
     return (k, f"oregon {k}", k.removeprefix("oregon "), k.removeprefix("state "))
 
 
+def _reaches(x: str, y: str) -> bool:
+    """Would a bill's wording of one of these (already normalised) strings resolve to the other:
+    equal, or one is the other's Oregon/State variant."""
+    return x == y or x in _variants(y) or y in _variants(x)
+
+
+def _unsafe_key(k: str) -> bool:
+    """Too short, or made only of words that name a KIND of body, to be a join key."""
+    words = k.split()
+    return len(words) < MIN_NAME_WORDS or not set(words) - GENERIC_NAME_WORDS
+
+
 def registry_key_problems(orgs: list[dict]) -> list[str]:
-    """Problems that make the registry `name` unsafe as a join key (oregon-budget#85 review,
-    finding 8). Empty when it is safe.
+    """Problems that make a registry string unsafe as a join key (oregon-budget#85 review,
+    finding 8; second review, finding 9). Empty when it is safe.
 
     `build_joins.erf_agencies` keys each coded row (one with a das_agency_number) on its
     `oar_name`, its aliases and, last, its `name`. A bill's wording resolves to whichever row
@@ -536,13 +548,19 @@ def registry_key_problems(orgs: list[dict]) -> list[str]:
       * a key (oar_name, alias or name) is held by two coded rows, or a `name` reaches another
         coded row's key through a variant: a bill saying that name would resolve to a body
         other than the one it names;
-      * a `name` has fewer than MIN_NAME_WORDS words, or no word outside
-        GENERIC_NAME_WORDS: it would equal the wording of any body of that kind.
+      * a coded row's alias equals, or reaches through a variant, the name of a row with NO
+        das_agency_number, or an uncoded row's alias reaches a coded row's name: a bill naming
+        the uncoded body would join, silently, to another body's number;
+      * a `name` of a coded row has fewer than MIN_NAME_WORDS words, or no word outside
+        GENERIC_NAME_WORDS; an alias or `oar_name` has no word outside GENERIC_NAME_WORDS (an
+        acronym alias such as "OHA" is one word and legitimate): it would equal the wording of
+        any body of that kind.
 
-    Rows with no das_agency_number are not join keys and are not checked. Each problem names
-    the rows and the string.
+    Rows with no das_agency_number are never join keys, so they are checked only against the
+    coded rows' keys above. Each problem names the rows and the string.
     """
     coded = [o for o in orgs if o.get("das_agency_number")]
+    uncoded = [o for o in orgs if not o.get("das_agency_number") and o.get("slug")]
     holders: dict[str, set[str]] = {}
     for o in coded:
         for k in [o.get("oar_name"), *(o.get("aliases") or []), o.get("name")]:
@@ -556,20 +574,37 @@ def registry_key_problems(orgs: list[dict]) -> list[str]:
                        f"whichever the generator sees last")
     for o in coded:
         name = o.get("name")
-        if not name:
-            continue
-        k = _key(name)
-        words = k.split()
-        if len(words) < MIN_NAME_WORDS or not set(words) - GENERIC_NAME_WORDS:
-            bad.append(f"{o['slug']}: name {name!r} is too short or too generic to be a join "
-                       f"key (needs at least {MIN_NAME_WORDS} words and one that names a "
-                       f"body, not a kind of body)")
-        for v in _variants(k):
-            other = holders.get(v, set()) - {o["slug"]}
-            if v != k and other:
-                bad.append(f"{o['slug']}: name {name!r} reaches the join key {v!r} of "
-                           f"{', '.join(sorted(other))} through the Oregon/State variants "
-                           f"resolve_agency tries")
+        if name:
+            k = _key(name)
+            if _unsafe_key(k):
+                bad.append(f"{o['slug']}: name {name!r} is too short or too generic to be a "
+                           f"join key (needs at least {MIN_NAME_WORDS} words and one that "
+                           f"names a body, not a kind of body)")
+            for v in _variants(k):
+                other = holders.get(v, set()) - {o["slug"]}
+                if v != k and other:
+                    bad.append(f"{o['slug']}: name {name!r} reaches the join key {v!r} of "
+                               f"{', '.join(sorted(other))} through the Oregon/State "
+                               f"variants resolve_agency tries")
+        for field, strings in (("alias", o.get("aliases") or []),
+                               ("oar_name", [o["oar_name"]] if o.get("oar_name") else [])):
+            for s in strings:
+                # No length floor here: an acronym alias ("OHA", "DAS") is one word and is the
+                # point of an alias. Only a string made of kind-of-body words alone is refused.
+                if not set(_key(s).split()) - GENERIC_NAME_WORDS:
+                    bad.append(f"{o['slug']}: {field} {s!r} is too generic to be a join key "
+                               f"(every word names a kind of body, not a body)")
+    for u in uncoded:
+        for c in coded:
+            for a in c.get("aliases") or []:
+                if u.get("name") and _reaches(_key(a), _key(u["name"])):
+                    bad.append(f"{c['slug']}: alias {a!r} reaches the name {u['name']!r} of "
+                               f"{u['slug']}, a row with no das_agency_number: a bill naming "
+                               f"{u['name']!r} would join to {c['slug']}")
+            for a in u.get("aliases") or []:
+                if c.get("name") and _reaches(_key(a), _key(c["name"])):
+                    bad.append(f"{u['slug']}: alias {a!r} (a row with no das_agency_number) "
+                               f"reaches the name {c['name']!r} of {c['slug']}")
     return bad
 
 
@@ -748,7 +783,8 @@ def main() -> int:
             print(f"FAIL  {p}", file=sys.stderr)
         print(f"{len(mapping)} mapped slug(s) and DAS number(s) checked against "
               f"{len(index)} organizations in {reg}; every coded row's join keys (oar_name, "
-              f"aliases, name) are held by one row and no name is too generic.")
+              f"aliases, name) are held by one row, no name or alias is too generic, and no "
+              f"coded alias reaches the name of a row with no DAS number.")
         return 1 if problems else 0
 
     if args.stamp:
