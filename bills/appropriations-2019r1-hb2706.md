@@ -48,6 +48,23 @@ blank_recipient: false
 modifies_prior_appropriations: 0
 amends_prior_law: 0
 recipients_in_itemization: []
+appropriation_recipients:
+- name: Department of Consumer and Business Services
+  sections:
+  - '2'
+  stated_amounts:
+  - 99319
+  shared_sections: []
+  biennium: beginning 2019
+  biennium_fiscal_years:
+  - 2020
+  - 2021
+amended_sections: []
+non_appropriation_sections: {}
+section_bienniums:
+  '2': beginning 2019
+adjustment_sections: 0
+appropriation_adjustment_sections: 0
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -66,6 +83,10 @@ Parsed context: appropriated to **Department of Consumer and Business Services**
 Extraction status: **single-appropriation**. No itemization to reconcile against.
 
 The full text of this bill lives in the `oregon-legislature` corpus as `measure-2019r1-hb2706` and is referenced, not copied.
+
+## Section 2 — single-appropriation
+
+Recipient named in this section: **Department of Consumer and Business Services**.
 
 **Stated appropriation**
 

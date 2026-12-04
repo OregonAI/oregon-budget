@@ -47,6 +47,23 @@ blank_recipient: false
 modifies_prior_appropriations: 0
 amends_prior_law: 0
 recipients_in_itemization: []
+appropriation_recipients:
+- name: Water Resources Department
+  sections:
+  - '1'
+  stated_amounts:
+  - 250000
+  shared_sections: []
+  biennium: beginning 2021
+  biennium_fiscal_years:
+  - 2022
+  - 2023
+amended_sections: []
+non_appropriation_sections: {}
+section_bienniums:
+  '1': beginning 2021
+adjustment_sections: 0
+appropriation_adjustment_sections: 0
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -69,6 +86,10 @@ Parsed context: recipient parsed from the captured text: **Water Resources Depar
 Extraction status: **single-appropriation**. No itemization to reconcile against.
 
 The full text of this bill lives in the `oregon-legislature` corpus as `measure-2021r1-hb2668` and is referenced, not copied.
+
+## Section 1 — single-appropriation
+
+Recipient named in this section: **Water Resources Department**.
 
 **Stated appropriation**
 

@@ -61,6 +61,58 @@ def _fm(path: Path) -> dict:
     return yaml.safe_load(path.read_text(encoding="utf-8").split("---", 2)[1]) or {}
 
 
+SECTION_HEADING = re.compile(r"^## Section (\S+) \u2014 ")
+
+KIND_REASON = {
+    "amends": "the section restates an earlier Act's section (\"... is amended to read\"); "
+              "it appropriates nothing new",
+    "limitation": "the section establishes expenditure limitations, not an appropriation "
+                  "(the bill's own words for them are quoted on the bill's page, under "
+                  "this section)",
+    "adjustment": "the section raises or lowers an earlier appropriation or limitation "
+                  "(\"is increased by\" / \"is decreased by\"); it is not read as an "
+                  "appropriation",
+}
+
+
+def section_recipient(fm: dict, section) -> tuple:
+    """(recipient or None, reason or None, every recipient the section names, the section's
+    kind) for a line item sitting in `section` of the bill whose frontmatter is `fm`.
+
+    The recipient is the one body the section's own "there is appropriated to <body>" names.
+    None, with a reason, when the section is not an appropriation (an amending, limitation or
+    adjustment section), when it names several bodies, or when it names none this corpus
+    reads. A document written before the sections were recorded gets the bill's recipient
+    only if the bill names exactly one."""
+    kind = (fm.get("non_appropriation_sections") or {}).get(section, "appropriation")
+    recs = fm.get("appropriation_recipients") or []
+    names = list(dict.fromkeys(r["name"] for r in recs if section in (r.get("sections") or [])))
+    if kind != "appropriation":
+        return None, KIND_REASON[kind], names, kind
+    if len(names) == 1:
+        return names[0], None, names, kind
+    if names:
+        return None, ("the section names more than one recipient (" + "; ".join(names)
+                      + ") and the parsed text does not divide its amounts between them"), \
+            names, kind
+    return None, ("the section names no recipient this corpus reads (no \"there is "
+                  "appropriated to <body>\" sentence in it)"), names, kind
+
+
+def section_biennium(fm: dict, section) -> tuple:
+    """(biennium, reason) for a line item sitting in `section`: the biennium that section's own
+    text states, which is not the bill's first one (2023R1 SB 5506 section 319 amends an
+    appropriation "for the biennium ending June 30, 2023" in a bill whose own sections say
+    "beginning July 1, 2023"). None, with a reason, where the section states none. A document
+    written before the sections' bienniums were recorded keeps the bill's."""
+    stated = fm.get("section_bienniums")
+    if stated is None:
+        return fm.get("biennium"), None
+    if stated.get(section):
+        return stated[section], None
+    return None, "the section states no biennium (\"for the biennium beginning/ending ...\")"
+
+
 def build_line_items() -> dict:
     items, by_status = [], {}
     bills_with = 0
@@ -69,7 +121,11 @@ def build_line_items() -> dict:
         text = p.read_text(encoding="utf-8")
         rows = []
         in_table = False
+        section = None
         for line in text.splitlines():
+            h = SECTION_HEADING.match(line)
+            if h:
+                section = h.group(1)
             if line.startswith("| # |"):
                 in_table = True
                 continue
@@ -85,6 +141,7 @@ def build_line_items() -> dict:
                 verbatim = m.group(4).strip()
                 am = AMOUNT.match(amount_raw.replace(" ", ""))
                 rows.append({
+                    "section": section,
                     "n": int(m.group(1)),
                     "purpose": purpose,
                     "amount_text": amount_raw,
@@ -99,11 +156,22 @@ def build_line_items() -> dict:
         status = fm.get("extraction_status", "unknown")
         by_status[status] = by_status.get(status, 0) + len(rows)
         for r in rows:
+            recipient, reason, named, kind = section_recipient(fm, r["section"])
+            biennium, biennium_reason = section_biennium(fm, r["section"])
             items.append({
                 "bill_id": fm.get("id", p.stem),
                 "session": session,
-                "biennium": fm.get("biennium"),
-                "appropriated_to": fm.get("appropriated_to"),
+                # The biennium the row's OWN section states (null with `biennium_reason` where
+                # it states none), not the bill's first one (second review, finding 4).
+                "biennium": biennium,
+                "biennium_reason": biennium_reason,
+                # The recipient of THIS item's section, where exactly one is named; else null
+                # with `appropriated_to_reason`. It used to be the bill's first recipient for
+                # every item (oregon-budget#85 review, finding 5). The name is unchanged.
+                "appropriated_to": recipient,
+                "appropriated_to_reason": reason,
+                "section_recipients": named,
+                "section_kind": kind,
                 "extraction_status": status,
                 # #84: true / false / null(unknown). false = the mirror has no Enrolled
                 # document on file for the bill (it keeps only Introduced and Enrolled), so
@@ -119,7 +187,14 @@ def build_line_items() -> dict:
             "every bill's 'Line items' table, with its bill's extraction_status and "
             "bill_enrolled (false = no Enrolled document on file in the mirror, which "
             "keeps only Introduced and Enrolled documents: the rows are read from the "
-            "mirrored text and are not shown to have passed). NEVER "
+            "mirrored text and are not shown to have passed). appropriated_to is the "
+            "recipient of the item's OWN section where that section names exactly one body, "
+            "and the biennium is the one the row's OWN section states (null, with "
+            "biennium_reason, where it states none; an amending section states the earlier "
+            "Act's); "
+            "otherwise null, with appropriated_to_reason. section_kind says whether the "
+            "section appropriates (\"appropriation\") or is an expenditure limitation, a "
+            "restated earlier section or an adjustment -- those are not appropriations. NEVER "
             "SUM ACROSS STATUSES: line items and stated totals overlap differently per "
             "status, and a cross-status sum double-counts — segregate, or use one "
             "status class at a time. All parses are machine work with "

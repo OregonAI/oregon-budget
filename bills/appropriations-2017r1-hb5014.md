@@ -48,6 +48,22 @@ blank_recipient: false
 modifies_prior_appropriations: 0
 amends_prior_law: 0
 recipients_in_itemization: []
+appropriation_recipients:
+- name: Commission on Judicial Fitness and Disability
+  sections:
+  - '1'
+  stated_amounts: []
+  shared_sections: []
+  biennium: beginning 2017
+  biennium_fiscal_years:
+  - 2018
+  - 2019
+amended_sections: []
+non_appropriation_sections: {}
+section_bienniums:
+  '1': beginning 2017
+adjustment_sections: 0
+appropriation_adjustment_sections: 0
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -66,6 +82,10 @@ Parsed context: appropriated to **Commission on Judicial Fitness and Disability*
 Extraction status: **items-without-stated-total**. No itemization to reconcile against.
 
 The full text of this bill lives in the `oregon-legislature` corpus as `measure-2017r1-hb5014` and is referenced, not copied.
+
+## Section 1 — items-without-stated-total
+
+Recipient named in this section: **Commission on Judicial Fitness and Disability**.
 
 **Line items**
 

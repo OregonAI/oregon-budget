@@ -48,6 +48,45 @@ blank_recipient: false
 modifies_prior_appropriations: 2
 amends_prior_law: 0
 recipients_in_itemization: []
+appropriation_recipients:
+- name: Judicial Department
+  sections:
+  - '1'
+  - '4'
+  - '5'
+  - '6'
+  - '7'
+  - '8'
+  stated_amounts:
+  - 334221
+  - 53934
+  - 7492047
+  - 7492047
+  - 12784050
+  shared_sections: []
+  biennium: beginning 2021
+  biennium_fiscal_years:
+  - 2022
+  - 2023
+amended_sections: []
+non_appropriation_sections:
+  '2': limitation
+  '3': limitation
+  '9': adjustment
+  '10': adjustment
+section_bienniums:
+  '1': beginning 2021
+  '2': beginning 2021
+  '3': beginning 2021
+  '4': beginning 2021
+  '5': beginning 2021
+  '6': beginning 2021
+  '7': beginning 2021
+  '8': beginning 2021
+  '9': ending 2021
+  '10': ending 2021
+adjustment_sections: 2
+appropriation_adjustment_sections: 2
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -71,6 +110,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 1 — items-without-stated-total
 
+Recipient named in this section: **Judicial Department**.
+
 **Line items**
 
 | # | Purpose (parsed) | Amount | Verbatim source line |
@@ -86,7 +127,7 @@ Line items sum to **$559,698,320** — which matches NO stated appropriation in 
 
 ## Section 2 — subsections-not-itemized
 
-**Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
+**Amounts in this section are expenditure limitations, not appropriations.** The bill's own words: “are established for the biennium beginning July 1, 2021, as the maximum limits for payment of expenses”. They are counted in no recipient's total and must never be summed with an appropriation or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|
@@ -97,13 +138,15 @@ Line items sum to **$559,698,320** — which matches NO stated appropriation in 
 
 ## Section 3 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2021, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
 | $1,476,446 | $1,476,446 is established for the biennium beginning July 1, 2021, as the maximum limit  for payment of expenses from federal funds other than those described  in section 2 of this 2021 |
 
 ## Section 4 — single-appropriation
+
+Recipient named in this section: **Judicial Department**.
 
 **Stated appropriation**
 
@@ -113,6 +156,8 @@ Line items sum to **$559,698,320** — which matches NO stated appropriation in 
 
 ## Section 5 — single-appropriation
 
+Recipient named in this section: **Judicial Department**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -120,6 +165,8 @@ Line items sum to **$559,698,320** — which matches NO stated appropriation in 
 | $53,934 | Fund, the amount of $53,934 for payment of expenses of the Council on Court Procedures. |
 
 ## Section 6 — single-appropriation
+
+Recipient named in this section: **Judicial Department**.
 
 **Stated appropriation**
 
@@ -129,6 +176,8 @@ Line items sum to **$559,698,320** — which matches NO stated appropriation in 
 
 ## Section 7 — single-appropriation
 
+Recipient named in this section: **Judicial Department**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -136,6 +185,8 @@ Line items sum to **$559,698,320** — which matches NO stated appropriation in 
 | $7,492,047 | eral Fund, the amount of $7,492,047  for the purpose of providing conciliation and mediation services in circuit courts. ⚠ this amount appears more than once in the bill |
 
 ## Section 8 — single-appropriation
+
+Recipient named in this section: **Judicial Department**.
 
 **Stated appropriation**
 
@@ -145,6 +196,8 @@ Line items sum to **$559,698,320** — which matches NO stated appropriation in 
 
 ## Section 9 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -152,6 +205,8 @@ Line items sum to **$559,698,320** — which matches NO stated appropriation in 
 | (2) | chapter 691, Oregon Laws 2019, for the biennium ending June 30, 2021, for operations, is decreased by | $750,000 | biennium ending June 30, 2021, for operations, is decreased by $750,000. |
 
 ## Section 10 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 

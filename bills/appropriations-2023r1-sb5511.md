@@ -48,6 +48,50 @@ blank_recipient: false
 modifies_prior_appropriations: 0
 amends_prior_law: 0
 recipients_in_itemization: []
+appropriation_recipients:
+- name: Housing and Community Services Department
+  sections:
+  - '1'
+  - '5'
+  - '7'
+  - '8'
+  - '9'
+  - '10'
+  - '11'
+  - '12'
+  stated_amounts:
+  - 162221112
+  - 116081170
+  - 105300000
+  - 7500000
+  - 4000000
+  - 9700000
+  - 2500000
+  - 6000000
+  shared_sections: []
+  biennium: beginning 2023
+  biennium_fiscal_years:
+  - 2024
+  - 2025
+amended_sections: []
+non_appropriation_sections:
+  '2': limitation
+  '3': limitation
+  '4': limitation
+section_bienniums:
+  '1': beginning 2023
+  '2': beginning 2023
+  '3': beginning 2023
+  '4': beginning 2023
+  '5': beginning 2023
+  '7': beginning 2023
+  '8': beginning 2023
+  '9': beginning 2023
+  '10': beginning 2023
+  '11': beginning 2023
+  '12': beginning 2023
+adjustment_sections: 0
+appropriation_adjustment_sections: 0
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -71,6 +115,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 1 — single-appropriation
 
+Recipient named in this section: **Housing and Community Services Department**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -79,7 +125,7 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 2 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2023, as the maximum limit for payment of expenses for operations”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -87,7 +133,7 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 3 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2023, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -95,13 +141,15 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 4 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2023, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
 | $402,036,303 | $402,036,303 is established for the biennium beginning July 1, 2023, as the  maximum limit for payment of expenses from federal funds other  than those described in section 2 of this 2023 |
 
 ## Section 5 — single-appropriation
+
+Recipient named in this section: **Housing and Community Services Department**.
 
 **Stated appropriation**
 
@@ -111,6 +159,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 7 — single-appropriation
 
+Recipient named in this section: **Housing and Community Services Department**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -118,6 +168,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $105,300,000 | 1, 2023, out of the General Fund, the amount of $105,300,000 to increase shelter  capacity and connections to shelter and to support rapid rehousing initiatives for communities in  desig- |
 
 ## Section 8 — single-appropriation
+
+Recipient named in this section: **Housing and Community Services Department**.
 
 **Stated appropriation**
 
@@ -127,6 +179,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 9 — single-appropriation
 
+Recipient named in this section: **Housing and Community Services Department**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -134,6 +188,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $4,000,000 | 1, 2023, out of the General Fund,  the amount of $4,000,000 for deposit into the General Housing Account established by ORS 458.620 for stabilization of operating costs for  perma- |
 
 ## Section 10 — single-appropriation
+
+Recipient named in this section: **Housing and Community Services Department**.
 
 **Stated appropriation**
 
@@ -143,6 +199,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 11 — single-appropriation
 
+Recipient named in this section: **Housing and Community Services Department**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -150,6 +208,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $2,500,000 | July 1, 2023, out of the General Fund, the  amount of $2,500,000 for deposit into the Manu- factured Home Preservation Fund established by ORS 458.366 for decommissioning,  repair |
 
 ## Section 12 — single-appropriation
+
+Recipient named in this section: **Housing and Community Services Department**.
 
 **Stated appropriation**
 

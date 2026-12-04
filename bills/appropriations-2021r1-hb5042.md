@@ -48,6 +48,107 @@ blank_recipient: false
 modifies_prior_appropriations: 81
 amends_prior_law: 0
 recipients_in_itemization: []
+appropriation_recipients:
+- name: State Forestry Department
+  sections:
+  - '75'
+  stated_amounts:
+  - 1500000
+  shared_sections: []
+  biennium: ending 2021
+  biennium_fiscal_years:
+  - 2020
+  - 2021
+- name: Oregon Department of Administrative Services
+  sections:
+  - '76'
+  - '77'
+  stated_amounts: []
+  shared_sections: []
+  biennium: ending 2021
+  biennium_fiscal_years:
+  - 2020
+  - 2021
+- name: Department of Education
+  sections:
+  - '87'
+  - '89'
+  - '91'
+  - '92'
+  stated_amounts:
+  - 195624228
+  - 41200000
+  - 500386
+  - 3000000
+  shared_sections: []
+  biennium: ending 2021
+  biennium_fiscal_years:
+  - 2020
+  - 2021
+amended_sections: []
+non_appropriation_sections:
+  '2': adjustment
+  '3': adjustment
+  '7': adjustment
+  '9': adjustment
+  '19': adjustment
+  '20': adjustment
+  '27': limitation
+  '34': adjustment
+  '35': adjustment
+  '36': adjustment
+  '37': adjustment
+  '40': adjustment
+  '41': adjustment
+  '42': adjustment
+  '44': adjustment
+  '46': adjustment
+  '47': adjustment
+  '48': adjustment
+  '54': adjustment
+  '59': adjustment
+  '66': limitation
+  '84': adjustment
+  '86': adjustment
+  '88': limitation
+  '93': adjustment
+  '94': adjustment
+section_bienniums:
+  '2': ending 2021
+  '3': ending 2021
+  '7': ending 2021
+  '9': ending 2021
+  '19': ending 2021
+  '20': ending 2021
+  '27': ending 2021
+  '34': ending 2021
+  '35': ending 2021
+  '36': ending 2021
+  '37': ending 2021
+  '40': ending 2021
+  '41': ending 2021
+  '42': ending 2021
+  '44': ending 2021
+  '46': ending 2021
+  '47': ending 2021
+  '48': ending 2021
+  '54': ending 2021
+  '59': ending 2021
+  '66': ending 2021
+  '75': ending 2021
+  '76': ending 2021
+  '77': ending 2021
+  '84': ending 2021
+  '86': ending 2021
+  '87': ending 2021
+  '88': ending 2021
+  '89': ending 2021
+  '91': ending 2021
+  '92': ending 2021
+  '93': ending 2021
+  '94': ending 2021
+adjustment_sections: 81
+appropriation_adjustment_sections: 39
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -61,15 +162,19 @@ recipients_in_itemization: []
 
 HB 5042 (2021R1): Modifies certain appropriations from General Fund to specified state agencies and Emergency Board for biennium ending June 30, 2021.
 
-Parsed context: appropriated to **State Forestry Department**, out of the **General Fund**, for the biennium **ending 2021** (fiscal years 2020–2021).
+Parsed context: first of 3 recipients named: **State Forestry Department**, out of the **General Fund**, for the biennium **ending 2021** (fiscal years 2020–2021).
 
 Extraction status: **items-without-stated-total**. No itemization to reconcile against.
 
-This bill appropriates in **32 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
+3 recipients are named in the appropriation sections this page reads: **State Forestry Department** (section 75, biennium ending 2021); **Oregon Department of Administrative Services** (sections 76, 77, biennium ending 2021); **Department of Education** (sections 87, 89, 91, 92, biennium ending 2021). Adjustment sections ("is increased by" / "is decreased by") are not read: 81 on this bill. Each section below says which recipient it names. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
+
+This bill appropriates in **33 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 
 The full text of this bill lives in the `oregon-legislature` corpus as `measure-2021r1-hb5042` and is referenced, not copied.
 
 ## Section 2 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -79,6 +184,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 3 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -86,6 +193,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | (1) | chapter 668, Oregon Laws 2019, for the biennium ending June 30, 2021, for central services and state assessments and enterprise-wide costs, is increased by | $70,304,260 | enterprise-wide costs, is increased by $70,304,260  for food and shelter services related to wildfire recovery. |
 
 ## Section 7 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -95,6 +204,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 9 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -102,6 +213,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | (3) | chapter 695, Oregon Laws 2019, for the biennium ending June 30, 2021, for central services, state assessments and enterprisewide costs, is increased by | $1,844,075 | wide costs, is increased by $1,844,075 to rebalance the agency’s budget. |
 
 ## Section 19 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -111,6 +224,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 20 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -119,13 +234,15 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 27 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2021, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
 | $629,574 | $629,574 is established for the biennium ending  June 30, 2021, as the maximum limit for payment of expenses from fees, moneys, or other revenues, including Miscellaneous Receipts, |
 
 ## Section 34 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -135,6 +252,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 35 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -142,6 +261,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | (2) | chapter 688, Oregon Laws 2019, for the biennium ending June 30, 2021, for central administration and administrative services, is increased by | $10,593,586 | is increased by $10,593,586. |
 
 ## Section 36 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -151,6 +272,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 37 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -158,6 +281,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | (6) | chapter 688, Oregon Laws 2019, for the biennium ending June 30, 2021, for capital improvements, is decreased by | $2,626,827 | the biennium ending June 30, 2021, for capital improvements, is decreased by $2,626,827. |
 
 ## Section 40 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -167,6 +292,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 41 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -174,6 +301,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | (4) | chapter 534, Oregon Laws 2019, for the biennium ending June 30, 2021, for community support, is increased by | $229,608 | the biennium ending June 30, 2021, for community support, is increased  by $229,608 for state active duty expenses and to provide matching funds for reimbursable wildfire expenses. |
 
 ## Section 42 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -183,6 +312,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 44 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -190,6 +321,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | (3) | chapter 534, Oregon Laws 2019, for the biennium ending June 30, 2021, for emergency management, is increased by | $584,456 | the biennium ending June 30, 2021, for emergency management, is increased by $584,456  to provide state matching funds for the Federal Emergency Management Agency’s Other Needs |
 
 ## Section 46 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -199,6 +332,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 47 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -206,6 +341,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | (2) | chapter 303, Oregon Laws 2019, for the biennium ending June 30, 2021, for professional services, is increased by | $6,185,368 | $6,185,368 for increases in contracting costs and the Parent Child Representation Program. |
 
 ## Section 48 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -215,6 +352,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 54 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -222,6 +361,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | (5) | chapter 612, Oregon Laws 2019, for the biennium ending June 30, 2021, for the Corporate Division, is decreased by | $108,398 | biennium ending June 30, 2021, for the Corporate Division, is  decreased by $108,398 for a technical adjustment. |
 
 ## Section 59 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -231,13 +372,15 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 66 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2021, as the maximum limit for payment of expenses by the Oregon Business Development Department”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
 | $9,200,000 | $9,200,000 is established for the biennium ending June 30, 2021, as  the maximum limit for payment of expenses by the  Oregon Business Development Department from funding from |
 
 ## Section 75 — single-appropriation
+
+Recipient named in this section: **State Forestry Department**.
 
 **Stated appropriation**
 
@@ -246,6 +389,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $1,500,000 | by $1,500,000. ⚠ this amount appears more than once in the bill |
 
 ## Section 76 — items-without-stated-total
+
+Recipient named in this section: **Oregon Department of Administrative Services**.
 
 **Line items**
 
@@ -267,6 +412,8 @@ Line items sum to **$3,653,781** — which matches NO stated appropriation in th
 
 ## Section 77 — items-without-stated-total
 
+Recipient named in this section: **Oregon Department of Administrative Services**.
+
 **Line items**
 
 | # | Purpose (parsed) | Amount | Verbatim source line |
@@ -283,6 +430,8 @@ Line items sum to **$20,000,000** — which matches NO stated appropriation in t
 
 ## Section 84 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -290,6 +439,8 @@ Line items sum to **$20,000,000** — which matches NO stated appropriation in t
 | (4) | chapter 609, Oregon Laws 2019, for the biennium ending June 30, 2021, for other K-12 grant-in-aid programs, is increased by | $172,246 | $172,246 for the Supporting Accelerated Learning Opportunities program. |
 
 ## Section 86 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -299,6 +450,8 @@ Line items sum to **$20,000,000** — which matches NO stated appropriation in t
 
 ## Section 87 — single-appropriation
 
+Recipient named in this section: **Department of Education**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -307,13 +460,15 @@ Line items sum to **$20,000,000** — which matches NO stated appropriation in t
 
 ## Section 88 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2021, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
 | $66,512,237 | $66,512,237 is established for the biennium ending  June 30, 2021, as the maximum limit for payment of  expenses from fees, moneys or other revenues, including Miscellaneous Receipts, |
 
 ## Section 89 — single-appropriation
+
+Recipient named in this section: **Department of Education**.
 
 **Stated appropriation**
 
@@ -323,6 +478,8 @@ Line items sum to **$20,000,000** — which matches NO stated appropriation in t
 
 ## Section 91 — single-appropriation
 
+Recipient named in this section: **Department of Education**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -330,6 +487,8 @@ Line items sum to **$20,000,000** — which matches NO stated appropriation in t
 | $500,386 | General Fund, the amount of $500,386 for the staffing and other administrative  costs of im- plementing and administering the Summer Learning and Child Care program. |
 
 ## Section 92 — single-appropriation
+
+Recipient named in this section: **Department of Education**.
 
 **Stated appropriation**
 
@@ -339,11 +498,23 @@ Line items sum to **$20,000,000** — which matches NO stated appropriation in t
 
 ## Section 93 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|
 | (2) | chapter 663, Oregon Laws 2019, for the biennium ending June 30, 2021, for water quality, is increased by | $94,335 | 2019, for the biennium ending June 30, 2021, for water quality, is increased  by $94,335 for staffing and equipment related to testing for cyanotoxins caused by harmful algal blooms. |
+
+## Section 94 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
+**Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
+
+| Subsection | Text (parsed) | Amount | Verbatim source line |
+|---|---|---:|---|
+| (2) | chapter 668, Oregon Laws 2019, for the biennium ending June 30, 2021, for self-sufficiency and vocational rehabilitation services, is increased by | $2,900,000 | vices, is increased by $2,900,000 for distribution to the Oregon Food Bank  for emergency food purchases. |
 
 ## Curator notes
 

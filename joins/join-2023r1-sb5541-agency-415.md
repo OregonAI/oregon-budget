@@ -46,6 +46,22 @@ agency_registry_slug: oregon-youth-authority
 agency_registry_basis: das_number
 agency_registry_basis_key: YOUTH AUTHORITY, OR
 agency_registry_corpus: executive-regulatory-frameworks
+agency_registry_name: Oregon Youth Authority
+bill_recipient_count: 1
+bill_recipients:
+- name: Oregon Youth Authority
+  sections:
+  - '1'
+  stated_amounts: []
+  shared_sections: []
+  biennium: beginning 2023
+  biennium_fiscal_years:
+  - 2024
+  - 2025
+  registry_match:
+    matched_on: oar_name
+    registry_string: Oregon Youth Authority
+    exact: true
 biennium: beginning 2023
 fiscal_years:
 - 2024
@@ -63,9 +79,17 @@ biennium_to_fiscal_year_assumption: Oregon's fiscal year runs 1 July to 30 June 
 
 ## At a glance
 
-2023 Regular Session Senate Bill 5541 appropriates to **Oregon Youth Authority** (budget agency code `415`, registry slug `oregon-youth-authority`) for the **biennium beginning 2023**, which on the stated fiscal-year convention covers **FY2024–FY2025**.
+2023 Regular Session Senate Bill 5541 appropriates to **Oregon Youth Authority**, the recipient as the bill words it, for the **biennium beginning 2023**, which on the stated fiscal-year convention covers **FY2024–FY2025**.
+
+The registry body this resolved to is **Oregon Youth Authority** (budget agency code `415`, registry slug `oregon-youth-authority`). The bill's wording is the registry's OAR name for this body.
 
 In those fiscal years that agency recorded **$202,993,569.72** of spending across 2,696 transactions and 1,029 distinct payees.
+
+## What the bill states for this recipient
+
+Read out of the bill's sections by a parser (`appropriations-2023r1-sb5541`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below. Only sections that appropriate are read: a section that opens "... is amended to read" restates an earlier Act's appropriation, and an expenditure limitation ("the maximum limit for payment of expenses") appropriates nothing; neither is counted here.
+
+- Section 1 ("Oregon Youth Authority"): the bill states no total amount for this recipient in the sections that name it (it may itemize; see `appropriations-2023r1-sb5541`).
 
 ## What this join does and does not say
 
@@ -84,6 +108,6 @@ Answering "was this appropriation spent?" needs an expenditure record carrying t
 
 - Appropriation figures: `appropriations-2023r1-sb5541` in this corpus — machine-extracted from bill text and **not human-reviewed**.
 - Bill text: `measure-2023r1-sb5541` in the `oregon-legislature` corpus, referenced not copied.
-- Agency identity: `oregon-youth-authority` in the `executive-regulatory-frameworks` corpus, whose registry carries the hand-reviewed `das_agency_number: 415`. Resolved here by matching this bill's `appropriated_to` string against that registry, exact-only.
+- Agency identity: `oregon-youth-authority` in the `executive-regulatory-frameworks` corpus, whose registry carries the hand-reviewed `das_agency_number: 415`. Resolved here by matching the bill's own wording of the recipient against that registry, exact-only (see the match sentence under At a glance).
 - Agency identity, independently: `_meta/agency-crosswalk.yml` resolves the expenditure feed's own name for this body, `YOUTH AUTHORITY, OR`, to the same slug on basis `das_number`. The `agency_registry_basis` in this document's frontmatter is THAT claim, about THAT string — not a description of how the bill's wording matched.
 - Spending: the committed Parquet mirror, reconciled against live SODA weekly.

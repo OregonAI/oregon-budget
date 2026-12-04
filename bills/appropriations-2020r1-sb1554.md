@@ -47,6 +47,33 @@ blank_recipient: false
 modifies_prior_appropriations: 0
 amends_prior_law: 0
 recipients_in_itemization: []
+appropriation_recipients:
+- name: Higher Education Coordinating Commission
+  sections:
+  - '3'
+  stated_amounts: []
+  shared_sections: []
+  biennium: ending 2021
+  biennium_fiscal_years:
+  - 2020
+  - 2021
+- name: Oregon Department of Administrative Services
+  sections:
+  - '4'
+  stated_amounts: []
+  shared_sections: []
+  biennium: ending 2021
+  biennium_fiscal_years:
+  - 2020
+  - 2021
+amended_sections: []
+non_appropriation_sections: {}
+section_bienniums:
+  '1': ending 2021
+  '2': ending 2021
+  '3': ending 2021
+adjustment_sections: 0
+appropriation_adjustment_sections: 0
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -64,9 +91,11 @@ The legislature mirror has no Enrolled document on file for this measure. Docume
 
 The measure's title as mirrored: “SB 1554 (2020R1): Appropriates moneys from General Fund to Oregon Ocean Science Fund, State Department of Fish and Wildlife, Higher Education Coordinating Commission and Oregon Department of Administrative Services for certain ocean program purposes.”
 
-Parsed context: recipient parsed from the captured text: **Higher Education Coordinating Commission**, out of the **General Fund**, for the biennium **ending 2021** (fiscal years 2020–2021).
+Parsed context: first of 2 recipients named: **Higher Education Coordinating Commission**, out of the **General Fund**, for the biennium **ending 2021** (fiscal years 2020–2021).
 
 Extraction status: **items-without-stated-total**. No itemization to reconcile against.
+
+In the mirrored text, 2 recipients are named in the appropriation sections this page reads: **Higher Education Coordinating Commission** (section 3, biennium ending 2021); **Oregon Department of Administrative Services** (section 4, biennium ending 2021). Adjustment sections ("is increased by" / "is decreased by") are not read: 0 on this bill. Each section below says which recipient it names. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 The mirrored text has dollar amounts in **3 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 
@@ -101,6 +130,8 @@ Line items sum to **$1,060,000** — which matches NO stated appropriation in th
 | (4) | to support the scientific and technical advisory committee of the Ocean Policy Advisory Council to contract with a university to research and prepare the reports required under section 4, chapter 27 | $250,000 | (4) $250,000 to support the scientific  and technical advisory committee of the Ocean Pol- icy Advisory Council to contract with a university to research and prepare the reports  re- |
 
 ## Section 3 — subsections-not-itemized
+
+Recipient named in this section: **Higher Education Coordinating Commission**.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 

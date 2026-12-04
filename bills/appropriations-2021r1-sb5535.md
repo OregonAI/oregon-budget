@@ -48,6 +48,28 @@ blank_recipient: false
 modifies_prior_appropriations: 2
 amends_prior_law: 0
 recipients_in_itemization: []
+appropriation_recipients:
+- name: Oregon Military Department
+  sections:
+  - '1'
+  stated_amounts: []
+  shared_sections: []
+  biennium: beginning 2021
+  biennium_fiscal_years:
+  - 2022
+  - 2023
+amended_sections: []
+non_appropriation_sections:
+  '2': limitation
+  '3': limitation
+  '4': adjustment
+section_bienniums:
+  '1': beginning 2021
+  '2': beginning 2021
+  '3': beginning 2021
+  '4': ending 2021
+adjustment_sections: 2
+appropriation_adjustment_sections: 1
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -71,6 +93,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 1 — items-without-stated-total
 
+Recipient named in this section: **Oregon Military Department**.
+
 **Line items**
 
 | # | Purpose (parsed) | Amount | Verbatim source line |
@@ -85,7 +109,7 @@ Line items sum to **$44,029,738** — which matches NO stated appropriation in t
 
 ## Section 2 — subsections-not-itemized
 
-**Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
+**Amounts in this section are expenditure limitations, not appropriations.** The bill's own words: “are established for the biennium beginning July 1, 2021, as the maximum limits for payment of expenses”. They are counted in no recipient's total and must never be summed with an appropriation or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|
@@ -98,7 +122,7 @@ Line items sum to **$44,029,738** — which matches NO stated appropriation in t
 
 ## Section 3 — subsections-not-itemized
 
-**Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
+**Amounts in this section are expenditure limitations, not appropriations.** The bill's own words: “are established for the biennium beginning July 1, 2021, as the maximum limits for payment of expenses”. They are counted in no recipient's total and must never be summed with an appropriation or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|
@@ -109,6 +133,8 @@ Line items sum to **$44,029,738** — which matches NO stated appropriation in t
 | (5) | Capital improvement | $5,354,100 | (5) Capital improvement .......... $ 5,354,100 Enrolled Senate Bill 5535 (SB 5535-A) Page 1 |
 
 ## Section 4 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 

@@ -48,6 +48,27 @@ blank_recipient: false
 modifies_prior_appropriations: 6
 amends_prior_law: 0
 recipients_in_itemization: []
+appropriation_recipients:
+- name: State Forestry Department
+  sections:
+  - '3'
+  stated_amounts:
+  - 109368186
+  shared_sections: []
+  biennium: ending 2025
+  biennium_fiscal_years:
+  - 2024
+  - 2025
+amended_sections: []
+non_appropriation_sections:
+  '2': adjustment
+  '6': limitation
+section_bienniums:
+  '2': ending 2025
+  '3': ending 2025
+  '6': ending 2025
+adjustment_sections: 6
+appropriation_adjustment_sections: 4
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -71,6 +92,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 2 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -78,6 +101,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | (1) | chapter 453, Oregon Laws 2023, for the biennium ending June 30, 2025, for fire protection, is increased by | $82,131,814 | the biennium ending June 30, 2025, for fire protection, is increased  by $82,131,814, for net large fire costs associated with the 2024 fire season. |
 
 ## Section 3 — single-appropriation
+
+Recipient named in this section: **State Forestry Department**.
 
 **Stated appropriation**
 
@@ -87,7 +112,7 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 6 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2025, as the maximum limit for payment of expenses by the State Forestry Department”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|

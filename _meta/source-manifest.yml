@@ -15,7 +15,7 @@
 #
 # WHY `url` POINTS AT METADATA, NOT ROWS: each entry watches the dataset's Socrata
 # metadata document (/api/views/<id>.json), not its data. Drift detection over
-# 668,906 rows would report a change on every run and tell you nothing. The
+# 758,789 rows would report a change on every run and tell you nothing. The
 # metadata is what actually needs watching — a column added, removed, renamed, or
 # retyped upstream is what silently breaks an ingest. Row-level staleness is caught
 # separately by `src/ingest_expenditures.py --check`, which reconciles the committed
@@ -27,7 +27,7 @@ sources:
     url: "https://data.oregon.gov/api/views/y9g9-xsxs.json"
     format: json
     # WHAT A CHANGE HERE ACTUALLY MEANS (corpus-toolkit#72). `url` points at the dataset's
-    # METADATA document, not its rows — hashing 668,906 rows reports a change every run and
+    # METADATA document, not its rows — hashing 758,789 rows reports a change every run and
     # says nothing — but that metadata carries counters that move on their own:
     #
     #     rowsUpdatedAt   1765475245   the data, unchanged since 2025-12-11
@@ -51,8 +51,9 @@ sources:
     recheck: quarterly
     why_relevant: >
       The spending half of the appropriation-versus-actuals question, and the only
-      dataset mirrored in full: 668,906 vendor-level rows, FY2019-FY2025, totalling
-      $199,601,500,470.97. Generates the 544 agency-year documents.
+      dataset mirrored in full: 758,789 vendor-level rows, FY2019-FY2026, totalling
+      $235,229,450,497.49 (data/expenditures/manifest.json, 2026-12-02). Generates the 624
+      agency-year documents.
     mirrored_to: "data/expenditures/*.parquet"
     references_out: []
 
@@ -61,7 +62,7 @@ sources:
     url: "https://data.oregon.gov/api/views/mwsa-rpk9.json"
     format: json
     # WHAT A CHANGE HERE ACTUALLY MEANS (corpus-toolkit#72). `url` points at the dataset's
-    # METADATA document, not its rows — hashing 668,906 rows reports a change every run and
+    # METADATA document, not its rows — hashing 758,789 rows reports a change every run and
     # says nothing — but that metadata carries counters that move on their own:
     #
     #     rowsUpdatedAt   1765475245   the data, unchanged since 2025-12-11
@@ -94,7 +95,7 @@ sources:
     url: "https://data.oregon.gov/api/views/anxj-teqh.json"
     format: json
     # WHAT A CHANGE HERE ACTUALLY MEANS (corpus-toolkit#72). `url` points at the dataset's
-    # METADATA document, not its rows — hashing 668,906 rows reports a change every run and
+    # METADATA document, not its rows — hashing 758,789 rows reports a change every run and
     # says nothing — but that metadata carries counters that move on their own:
     #
     #     rowsUpdatedAt   1765475245   the data, unchanged since 2025-12-11

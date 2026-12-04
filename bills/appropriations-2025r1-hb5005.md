@@ -48,6 +48,47 @@ blank_recipient: false
 modifies_prior_appropriations: 0
 amends_prior_law: 0
 recipients_in_itemization: []
+appropriation_recipients:
+- name: Oregon Criminal Justice Commission
+  sections:
+  - '1'
+  - '5'
+  - '6'
+  - '7'
+  - '8'
+  - '9'
+  - '10'
+  stated_amounts:
+  - 19514353
+  - 54861333
+  - 15560850
+  - 4715308
+  - 40000000
+  - 10000000
+  - 6000000
+  shared_sections: []
+  biennium: beginning 2025
+  biennium_fiscal_years:
+  - 2026
+  - 2027
+amended_sections: []
+non_appropriation_sections:
+  '2': limitation
+  '3': limitation
+  '4': limitation
+section_bienniums:
+  '1': beginning 2025
+  '2': beginning 2025
+  '3': beginning 2025
+  '4': beginning 2025
+  '5': beginning 2025
+  '6': beginning 2025
+  '7': beginning 2025
+  '8': beginning 2025
+  '9': beginning 2025
+  '10': beginning 2025
+adjustment_sections: 0
+appropriation_adjustment_sections: 0
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -71,6 +112,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 1 — single-appropriation
 
+Recipient named in this section: **Oregon Criminal Justice Commission**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -79,7 +122,7 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 2 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2025, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -87,7 +130,7 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 3 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2025, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -95,13 +138,15 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 4 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2025, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
 | $15,098,131 | $15,098,131 is established for the biennium beginning July 1, 2025, as the maximum limit for payment of expenses from federal funds collected or received by the Oregon  Criminal Justice |
 
 ## Section 5 — single-appropriation
+
+Recipient named in this section: **Oregon Criminal Justice Commission**.
 
 **Stated appropriation**
 
@@ -111,6 +156,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 6 — single-appropriation
 
+Recipient named in this section: **Oregon Criminal Justice Commission**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -118,6 +165,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $15,560,850 | out of the General Fund, the amount of $15,560,850, for deposit  into the Oregon Treatment Court Grant Program  Account established by section 22, chapter ___, Oregon Laws 2025 |
 
 ## Section 7 — single-appropriation
+
+Recipient named in this section: **Oregon Criminal Justice Commission**.
 
 **Stated appropriation**
 
@@ -127,6 +176,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 8 — single-appropriation
 
+Recipient named in this section: **Oregon Criminal Justice Commission**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -135,6 +186,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 9 — single-appropriation
 
+Recipient named in this section: **Oregon Criminal Justice Commission**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -142,6 +195,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $10,000,000 | out of the  General Fund, the amount of $10,000,000, for deposit into the Improving People’s Access to Community-based Treatment, Supports and Services Account  established by ORS |
 
 ## Section 10 — single-appropriation
+
+Recipient named in this section: **Oregon Criminal Justice Commission**.
 
 **Stated appropriation**
 

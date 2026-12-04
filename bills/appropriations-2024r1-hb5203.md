@@ -39,15 +39,31 @@ bill_text_versions_available:
 extraction_status: items-without-stated-total
 appropriated_to: null
 fund: null
-biennium: beginning 2023
-biennium_fiscal_years:
-- 2024
-- 2025
+biennium: null
+biennium_fiscal_years: null
 blank_amounts: 0
 blank_recipient: false
 modifies_prior_appropriations: 0
 amends_prior_law: 13
 recipients_in_itemization: []
+appropriation_recipients: []
+amended_sections: []
+non_appropriation_sections:
+  '1': amends
+  '8': amends
+  '10': amends
+  '11': amends
+  '12': amends
+  '13': amends
+section_bienniums:
+  '1': beginning 2023
+  '8': beginning 2023
+  '10': beginning 2023
+  '11': beginning 2023
+  '12': beginning 2023
+  '13': beginning 2023
+adjustment_sections: 0
+appropriation_adjustment_sections: 0
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -61,8 +77,6 @@ recipients_in_itemization: []
 
 HB 5203 (2024R1): Establishes biennial appropriations and expenditure limitations for ______ for biennium ending June 30, 2025.
 
-Parsed context: for the biennium **beginning 2023** (fiscal years 2024–2025).
-
 Extraction status: **items-without-stated-total**. No itemization to reconcile against.
 
 This bill appropriates in **6 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
@@ -70,6 +84,8 @@ This bill appropriates in **6 separate sections**. Each is reconciled on its own
 The full text of this bill lives in the `oregon-legislature` corpus as `measure-2024r1-hb5203` and is referenced, not copied.
 
 ## Section 1 — items-without-stated-total
+
+This section opens "Section 3, chapter 598, Oregon Laws 2023, is amended to read": it restates an earlier Act's section, so what it says is that Act's appropriation, not an appropriation by this bill. Its recipient, amounts and biennium are counted for no recipient of this bill.
 
 **Line items**
 
@@ -84,6 +100,8 @@ Line items sum to **$110,698,727** — which matches NO stated appropriation in 
 
 ## Section 8 — items-without-stated-total
 
+This section opens "Section 14, chapter 598, Oregon Laws 2023, is amended to read": it restates an earlier Act's section, so what it says is that Act's appropriation, not an appropriation by this bill. Its recipient, amounts and biennium are counted for no recipient of this bill.
+
 **Line items**
 
 | # | Purpose (parsed) | Amount | Verbatim source line |
@@ -96,6 +114,8 @@ Line items sum to **$22,522,654** — which matches NO stated appropriation in t
 
 ## Section 10 — items-without-stated-total
 
+This section opens "Section 21, chapter 598, Oregon Laws 2023, is amended to read": it restates an earlier Act's section, so what it says is that Act's appropriation, not an appropriation by this bill. Its recipient, amounts and biennium are counted for no recipient of this bill.
+
 **Line items**
 
 | # | Purpose (parsed) | Amount | Verbatim source line |
@@ -107,6 +127,8 @@ Line items sum to **$51,947,115** — which matches NO stated appropriation in t
 
 ## Section 11 — items-without-stated-total
 
+This section opens "Section 24, chapter 598, Oregon Laws 2023, is amended to read": it restates an earlier Act's section, so what it says is that Act's appropriation, not an appropriation by this bill. Its recipient, amounts and biennium are counted for no recipient of this bill.
+
 **Line items**
 
 | # | Purpose (parsed) | Amount | Verbatim source line |
@@ -117,6 +139,8 @@ Line items sum to **$51,947,115** — which matches NO stated appropriation in t
 Line items sum to **$7,820,632** — which matches NO stated appropriation in this section.
 
 ## Section 12 — subsections-not-itemized
+
+This section opens "Section 27, chapter 598, Oregon Laws 2023, is amended to read": it restates an earlier Act's section, so what it says is that Act's appropriation, not an appropriation by this bill. Its recipient, amounts and biennium are counted for no recipient of this bill.
 
 **Stated appropriation**
 
@@ -134,6 +158,8 @@ Line items sum to **$7,820,632** — which matches NO stated appropriation in th
 | (4) | There is allocated to the Oregon Health Authority, for the biennium beginning July 1, 2023, from the Oregon Marijuana Account, the amount of [ | $196,609,572 | from the Oregon Marijuana Account, the amount of [ $196,609,572] $190,824,043, for deposit into  the Drug Treatment and Recovery Services Fund. |
 
 ## Section 13 — items-without-stated-total
+
+This section opens "Section 28, chapter 598, Oregon Laws 2023, is amended to read": it restates an earlier Act's section, so what it says is that Act's appropriation, not an appropriation by this bill. Its recipient, amounts and biennium are counted for no recipient of this bill.
 
 **Line items**
 

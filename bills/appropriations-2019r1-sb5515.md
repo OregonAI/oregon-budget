@@ -48,6 +48,26 @@ blank_recipient: false
 modifies_prior_appropriations: 0
 amends_prior_law: 0
 recipients_in_itemization: []
+appropriation_recipients:
+- name: Department of Justice
+  sections:
+  - '1'
+  stated_amounts: []
+  shared_sections: []
+  biennium: beginning 2019
+  biennium_fiscal_years:
+  - 2020
+  - 2021
+amended_sections: []
+non_appropriation_sections:
+  '2': limitation
+  '3': limitation
+section_bienniums:
+  '1': beginning 2019
+  '2': beginning 2019
+  '3': beginning 2019
+adjustment_sections: 0
+appropriation_adjustment_sections: 0
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -71,6 +91,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 1 — items-without-stated-total
 
+Recipient named in this section: **Department of Justice**.
+
 **Line items**
 
 | # | Purpose (parsed) | Amount | Verbatim source line |
@@ -88,7 +110,7 @@ Line items sum to **$110,925,468** — which matches NO stated appropriation in 
 
 ## Section 2 — subsections-not-itemized
 
-**Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
+**Amounts in this section are expenditure limitations, not appropriations.** The bill's own words: “are established for the biennium beginning July 1, 2019, as the maximum limits for payment of expenses”. They are counted in no recipient's total and must never be summed with an appropriation or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|
@@ -104,6 +126,8 @@ Line items sum to **$110,925,468** — which matches NO stated appropriation in 
 
 ## Section 3 — items-without-stated-total
 
+These line items are expenditure limitations, not appropriations. The bill's own words: “are established for the biennium beginning July 1, 2019, as the maximum limits for payment of expenses”.
+
 **Line items**
 
 | # | Purpose (parsed) | Amount | Verbatim source line |
@@ -114,7 +138,7 @@ Line items sum to **$110,925,468** — which matches NO stated appropriation in 
 | 4 | Division of Child Support | $119,535,778 | (4) Division of Child Support .......... $119,535,778 (5) Child Support Enforcement |
 | 5 | Child Support Enforcement Automated System | $11,307,249 | Automated System .................... $ 11,307,249 SECTION 4. This 2019 Act being necessary for the immediate preservation of the public |
 
-Line items sum to **$187,511,050** — which matches NO stated appropriation in this section.
+Line items sum to **$187,511,050** — which matches NO stated expenditure limitation in this section.
 
 ## Curator notes
 

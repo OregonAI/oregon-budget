@@ -47,6 +47,33 @@ blank_recipient: false
 modifies_prior_appropriations: 0
 amends_prior_law: 0
 recipients_in_itemization: []
+appropriation_recipients:
+- name: Higher Education Coordinating Commission
+  sections:
+  - '1'
+  - '2'
+  - '3'
+  stated_amounts: []
+  shared_sections: []
+  biennium: beginning 2017
+  biennium_fiscal_years:
+  - 2018
+  - 2019
+- name: Department of Education
+  sections:
+  - '4'
+  - '5'
+  stated_amounts: []
+  shared_sections: []
+  biennium: beginning 2017
+  biennium_fiscal_years:
+  - 2018
+  - 2019
+amended_sections: []
+non_appropriation_sections: {}
+section_bienniums: {}
+adjustment_sections: 0
+appropriation_adjustment_sections: 0
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -64,9 +91,11 @@ The legislature mirror has no Enrolled document on file for this measure. Docume
 
 The measure's title as mirrored: “HB 2185 (2017R1): Appropriates moneys from General Fund to Higher Education Coordinating Commission for Office of Community Colleges and Workforce Development for Oregon Youth Employment Program, local workforce investment boards and Oregon Youth Conservation Corps.”
 
-Parsed context: recipient parsed from the captured text: **Higher Education Coordinating Commission**, out of the **General Fund**, for the biennium **beginning 2017** (fiscal years 2018–2019).
+Parsed context: first of 2 recipients named: **Higher Education Coordinating Commission**, out of the **General Fund**, for the biennium **beginning 2017** (fiscal years 2018–2019).
 
 Extraction status: **amounts-left-blank**. No itemization to reconcile against.
+
+In the mirrored text, 2 recipients are named in the appropriation sections this page reads: **Higher Education Coordinating Commission** (sections 1, 2, 3, biennium beginning 2017); **Department of Education** (sections 4, 5, biennium beginning 2017). Adjustment sections ("is increased by" / "is decreased by") are not read: 0 on this bill. Each section below says which recipient it names. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 The full text of this bill lives in the `oregon-legislature` corpus as `measure-2017r1-hb2185` and is referenced, not copied.
 

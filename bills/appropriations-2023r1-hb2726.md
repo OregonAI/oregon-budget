@@ -47,6 +47,23 @@ blank_recipient: false
 modifies_prior_appropriations: 0
 amends_prior_law: 0
 recipients_in_itemization: []
+appropriation_recipients:
+- name: Early Learning Division of the Department of Education
+  sections:
+  - '2'
+  stated_amounts:
+  - 25000000
+  shared_sections: []
+  biennium: beginning 2023
+  biennium_fiscal_years:
+  - 2024
+  - 2025
+amended_sections: []
+non_appropriation_sections: {}
+section_bienniums:
+  '2': beginning 2023
+adjustment_sections: 0
+appropriation_adjustment_sections: 0
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -69,6 +86,10 @@ Parsed context: recipient parsed from the captured text: **Early Learning Divisi
 Extraction status: **single-appropriation**. No itemization to reconcile against.
 
 The full text of this bill lives in the `oregon-legislature` corpus as `measure-2023r1-hb2726` and is referenced, not copied.
+
+## Section 2 — single-appropriation
+
+Recipient named in this section: **Early Learning Division of the Department of Education**.
 
 **Stated appropriation**
 

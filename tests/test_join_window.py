@@ -23,7 +23,10 @@ import build_joins                                              # noqa: E402
 
 def write_manifest(tmp_path, years):
     m = tmp_path / "manifest.json"
-    m.write_text(json.dumps({"files": [{"fiscal_year": str(y), "file": f"expenditures-{y}.parquet"}
+    # `mirrored_at` far after every year closed: a year counts only when it is complete
+    # (#87; tests/test_part_year_mirror.py is about the part-year case).
+    m.write_text(json.dumps({"files": [{"fiscal_year": str(y), "file": f"expenditures-{y}.parquet",
+                                        "mirrored_at": "2030-01-01T00:00:00Z"}
                                        for y in years]}))
     return m
 
@@ -260,7 +263,10 @@ def test_every_committed_join_over_part_of_a_biennium_says_so():
         fm = yaml.safe_load(p.read_text().split("---\n", 2)[1])
         b = yaml.safe_load((ROOT / "bills" / f"{fm['appropriation_document']}.md")
                            .read_text().split("---\n", 2)[1])
-        _, missing, kind = build_joins.biennium_coverage(b["biennium_fiscal_years"], mirror)
+        # The biennium of the join is the one its recipient's own sections state, not the
+        # bill's first (oregon-budget#85 review, finding 2).
+        _, missing, kind = build_joins.biennium_coverage(
+            build_joins.join_bill_years(b, fm), mirror)
         assert kind in ("full", "partial"), p.name
         if kind == "partial":
             n_partial += 1
@@ -292,3 +298,17 @@ def test_unresolved_report_derives_its_window_from_the_mirror(tmp_path, monkeypa
     text = (tmp_path / "_meta" / "unresolved-agencies.md").read_text()
     assert "**1 appropriations** across **1 distinct names**" in text
     assert "FY2019–FY2026" in text and "FY2019–FY2025" not in text
+
+
+def test_check_fails_a_join_whose_recipient_entry_is_not_in_its_bill(tree, capsys):
+    """`check()` must run the recipient comparison, not only `check_recipients` alone: the
+    join names a recipient entry its bill does not have."""
+    def foreign(fm):
+        fm["bill_recipients"] = [{"name": "Department of Revenue", "sections": ["9"],
+                                  "stated_amounts": [10], "shared_sections": [],
+                                  "biennium": "beginning 2025",
+                                  "biennium_fiscal_years": [2026, 2027]}]
+    tree([2024, 2025], foreign)
+    assert run_check() == 1
+    assert "is not in appropriations-test-hb0000's appropriation_recipients" \
+        in capsys.readouterr().out

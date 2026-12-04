@@ -46,6 +46,23 @@ agency_registry_slug: oregon-department-of-education
 agency_registry_basis: das_number
 agency_registry_basis_key: EDUCATION, DEPT OF
 agency_registry_corpus: executive-regulatory-frameworks
+agency_registry_name: Department of Education
+bill_recipient_count: 2
+bill_recipients:
+- name: Department of Education
+  sections:
+  - '1'
+  stated_amounts:
+  - 5504403
+  shared_sections: []
+  biennium: beginning 2019
+  biennium_fiscal_years:
+  - 2020
+  - 2021
+  registry_match:
+    matched_on: name
+    registry_string: Department of Education
+    exact: true
 biennium: beginning 2019
 fiscal_years:
 - 2020
@@ -63,9 +80,21 @@ biennium_to_fiscal_year_assumption: Oregon's fiscal year runs 1 July to 30 June 
 
 ## At a glance
 
-2019 Regular Session House Bill 5047 appropriates to **Oregon Department of Education** (budget agency code `581`, registry slug `oregon-department-of-education`) for the **biennium beginning 2019**, which on the stated fiscal-year convention covers **FY2020–FY2021**.
+2019 Regular Session House Bill 5047 appropriates to **Department of Education**, the recipient as the bill words it, for the **biennium beginning 2019**, which on the stated fiscal-year convention covers **FY2020–FY2021**.
+
+The registry body this resolved to is **Department of Education** (budget agency code `581`, registry slug `oregon-department-of-education`). The registry's name for this body is "Department of Education", the bill's wording.
+
+Read as "there is appropriated to <body>" sentences, the bill's sections name 2 recipients: Department of Education (section 1); Department of Revenue (sections 2, 3). Each one that resolves to a registry body has its own join document; those that do not are listed in `_meta/unresolved-agencies.md`.
+
+The bill also has 1 section that raises or lowers an earlier appropriation or limitation ("is increased by", "is decreased by"). Those forms are not read, so this document says nothing about them: a body the bill names only that way has no join here, and one it names both ways has the amounts of the appropriation sections only (`_meta/unresolved-agencies.md`, section 5).
 
 In those fiscal years that agency recorded **$21,182,470,480.47** of spending across 6,888 transactions and 2,884 distinct payees.
+
+## What the bill states for this recipient
+
+Read out of the bill's sections by a parser (`appropriations-2019r1-hb5047`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below. Only sections that appropriate are read: a section that opens "... is amended to read" restates an earlier Act's appropriation, and an expenditure limitation ("the maximum limit for payment of expenses") appropriates nothing; neither is counted here.
+
+- Section 1 ("Department of Education"): the bill states $5,504,403 for this recipient alone.
 
 ## What this join does and does not say
 
@@ -84,6 +113,6 @@ Answering "was this appropriation spent?" needs an expenditure record carrying t
 
 - Appropriation figures: `appropriations-2019r1-hb5047` in this corpus — machine-extracted from bill text and **not human-reviewed**.
 - Bill text: `measure-2019r1-hb5047` in the `oregon-legislature` corpus, referenced not copied.
-- Agency identity: `oregon-department-of-education` in the `executive-regulatory-frameworks` corpus, whose registry carries the hand-reviewed `das_agency_number: 581`. Resolved here by matching this bill's `appropriated_to` string against that registry, exact-only.
+- Agency identity: `oregon-department-of-education` in the `executive-regulatory-frameworks` corpus, whose registry carries the hand-reviewed `das_agency_number: 581`. Resolved here by matching the bill's own wording of the recipient against that registry, exact-only (see the match sentence under At a glance).
 - Agency identity, independently: `_meta/agency-crosswalk.yml` resolves the expenditure feed's own name for this body, `EDUCATION, DEPT OF`, to the same slug on basis `das_number`. The `agency_registry_basis` in this document's frontmatter is THAT claim, about THAT string — not a description of how the bill's wording matched.
 - Spending: the committed Parquet mirror, reconciled against live SODA weekly.

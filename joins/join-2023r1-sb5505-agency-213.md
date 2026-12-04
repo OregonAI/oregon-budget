@@ -46,6 +46,23 @@ agency_registry_slug: oregon-criminal-justice-commission
 agency_registry_basis: das_number
 agency_registry_basis_key: CRIMINAL JUSTICE CMSN
 agency_registry_corpus: executive-regulatory-frameworks
+agency_registry_name: Oregon Criminal Justice Commission
+bill_recipient_count: 1
+bill_recipients:
+- name: Oregon Criminal Justice Commission
+  sections:
+  - '1'
+  stated_amounts:
+  - 77371810
+  shared_sections: []
+  biennium: beginning 2023
+  biennium_fiscal_years:
+  - 2024
+  - 2025
+  registry_match:
+    matched_on: oar_name
+    registry_string: Oregon Criminal Justice Commission
+    exact: true
 biennium: beginning 2023
 fiscal_years:
 - 2024
@@ -63,9 +80,17 @@ biennium_to_fiscal_year_assumption: Oregon's fiscal year runs 1 July to 30 June 
 
 ## At a glance
 
-2023 Regular Session Senate Bill 5505 appropriates to **Oregon Criminal Justice Commission** (budget agency code `213`, registry slug `oregon-criminal-justice-commission`) for the **biennium beginning 2023**, which on the stated fiscal-year convention covers **FY2024–FY2025**.
+2023 Regular Session Senate Bill 5505 appropriates to **Oregon Criminal Justice Commission**, the recipient as the bill words it, for the **biennium beginning 2023**, which on the stated fiscal-year convention covers **FY2024–FY2025**.
+
+The registry body this resolved to is **Oregon Criminal Justice Commission** (budget agency code `213`, registry slug `oregon-criminal-justice-commission`). The bill's wording is the registry's OAR name for this body.
 
 In those fiscal years that agency recorded **$147,343,506.24** of spending across 421 transactions and 165 distinct payees.
+
+## What the bill states for this recipient
+
+Read out of the bill's sections by a parser (`appropriations-2023r1-sb5505`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below. Only sections that appropriate are read: a section that opens "... is amended to read" restates an earlier Act's appropriation, and an expenditure limitation ("the maximum limit for payment of expenses") appropriates nothing; neither is counted here.
+
+- Section 1 ("Oregon Criminal Justice Commission"): the bill states $77,371,810 for this recipient alone.
 
 ## What this join does and does not say
 
@@ -84,6 +109,6 @@ Answering "was this appropriation spent?" needs an expenditure record carrying t
 
 - Appropriation figures: `appropriations-2023r1-sb5505` in this corpus — machine-extracted from bill text and **not human-reviewed**.
 - Bill text: `measure-2023r1-sb5505` in the `oregon-legislature` corpus, referenced not copied.
-- Agency identity: `oregon-criminal-justice-commission` in the `executive-regulatory-frameworks` corpus, whose registry carries the hand-reviewed `das_agency_number: 213`. Resolved here by matching this bill's `appropriated_to` string against that registry, exact-only.
+- Agency identity: `oregon-criminal-justice-commission` in the `executive-regulatory-frameworks` corpus, whose registry carries the hand-reviewed `das_agency_number: 213`. Resolved here by matching the bill's own wording of the recipient against that registry, exact-only (see the match sentence under At a glance).
 - Agency identity, independently: `_meta/agency-crosswalk.yml` resolves the expenditure feed's own name for this body, `CRIMINAL JUSTICE CMSN`, to the same slug on basis `das_number`. The `agency_registry_basis` in this document's frontmatter is THAT claim, about THAT string — not a description of how the bill's wording matched.
 - Spending: the committed Parquet mirror, reconciled against live SODA weekly.

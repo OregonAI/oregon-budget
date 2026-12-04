@@ -47,6 +47,43 @@ blank_recipient: false
 modifies_prior_appropriations: 0
 amends_prior_law: 1
 recipients_in_itemization: []
+appropriation_recipients:
+- name: Oregon Department of Administrative Services
+  sections:
+  - '1'
+  stated_amounts:
+  - 8875000
+  shared_sections: []
+  biennium: beginning 2025
+  biennium_fiscal_years:
+  - 2026
+  - 2027
+- name: Oregon Business Development Department
+  sections:
+  - '3'
+  - '5'
+  stated_amounts:
+  - 400000
+  - 50000
+  shared_sections: []
+  biennium: beginning 2025
+  biennium_fiscal_years:
+  - 2026
+  - 2027
+amended_sections:
+- section: '4'
+  amends: Section 6, chapter 786, Oregon Laws 2013, as amended by section 27, chapter 812, Oregon Laws
+    2015, section 23, chapter 748, Oregon Laws 2017, section 36, chapter 671, Oregon Laws 2019, section
+    45, chapter 682, Oregon Laws 2021, and section 41, chapter 599, Oregon Laws 2023, is amended to read
+  names:
+  - Oregon Business Development Department
+non_appropriation_sections: {}
+section_bienniums:
+  '1': beginning 2025
+  '3': beginning 2025
+  '5': beginning 2025
+adjustment_sections: 0
+appropriation_adjustment_sections: 0
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -64,15 +101,19 @@ The legislature mirror has no Enrolled document on file for this measure. Docume
 
 The measure's title as mirrored: “HB 3191 (2025R1): Appropriates moneys to support arts and cultural organizations in Oregon.”
 
-Parsed context: recipient parsed from the captured text: **Oregon Department of Administrative Services**, out of the **General Fund**, for the biennium **beginning 2025** (fiscal years 2026–2027).
+Parsed context: first of 2 recipients named: **Oregon Department of Administrative Services**, out of the **General Fund**, for the biennium **beginning 2025** (fiscal years 2026–2027).
 
 Extraction status: **single-appropriation**. No itemization to reconcile against.
+
+In the mirrored text, 2 recipients are named in the appropriation sections this page reads: **Oregon Department of Administrative Services** (section 1, biennium beginning 2025); **Oregon Business Development Department** (sections 3, 5, biennium beginning 2025). Adjustment sections ("is increased by" / "is decreased by") are not read: 0 on this bill. Each section below says which recipient it names. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 The mirrored text has dollar amounts in **3 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 
 The full text of this bill lives in the `oregon-legislature` corpus as `measure-2025r1-hb3191` and is referenced, not copied.
 
 ## Section 1 — single-appropriation
+
+Recipient named in this section: **Oregon Department of Administrative Services**.
 
 **Stated appropriation**
 
@@ -82,6 +123,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 3 — single-appropriation
 
+Recipient named in this section: **Oregon Business Development Department**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -89,6 +132,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $400,000 | the biennium beginning July 1, 2025, out of the General Fund, the amount  of $400,000 for deposit in the Cultural Resources Economic Fund established under section 6,  chapter 786, |
 
 ## Section 5 — single-appropriation
+
+Recipient named in this section: **Oregon Business Development Department**.
 
 **Stated appropriation**
 

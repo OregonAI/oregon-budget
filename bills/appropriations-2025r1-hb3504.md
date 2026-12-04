@@ -47,6 +47,23 @@ blank_recipient: false
 modifies_prior_appropriations: 0
 amends_prior_law: 0
 recipients_in_itemization: []
+appropriation_recipients:
+- name: Teacher Standards and Practices Commission
+  sections:
+  - '1'
+  stated_amounts:
+  - 2054491
+  shared_sections: []
+  biennium: beginning 2025
+  biennium_fiscal_years:
+  - 2026
+  - 2027
+amended_sections: []
+non_appropriation_sections: {}
+section_bienniums:
+  '1': beginning 2025
+adjustment_sections: 0
+appropriation_adjustment_sections: 0
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -69,6 +86,10 @@ Parsed context: recipient parsed from the captured text: **Teacher Standards and
 Extraction status: **single-appropriation**. No itemization to reconcile against.
 
 The full text of this bill lives in the `oregon-legislature` corpus as `measure-2025r1-hb3504` and is referenced, not copied.
+
+## Section 1 — single-appropriation
+
+Recipient named in this section: **Teacher Standards and Practices Commission**.
 
 **Stated appropriation**
 

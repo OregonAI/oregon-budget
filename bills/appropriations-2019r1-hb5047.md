@@ -48,6 +48,47 @@ blank_recipient: false
 modifies_prior_appropriations: 1
 amends_prior_law: 0
 recipients_in_itemization: []
+appropriation_recipients:
+- name: Department of Education
+  sections:
+  - '1'
+  stated_amounts:
+  - 5504403
+  shared_sections: []
+  biennium: beginning 2019
+  biennium_fiscal_years:
+  - 2020
+  - 2021
+- name: Department of Revenue
+  sections:
+  - '2'
+  - '3'
+  stated_amounts:
+  - 2789361
+  - 1165000
+  shared_sections: []
+  biennium: beginning 2019
+  biennium_fiscal_years:
+  - 2020
+  - 2021
+amended_sections: []
+non_appropriation_sections:
+  '4': limitation
+  '5': limitation
+  '6': limitation
+  '7': limitation
+  '8': limitation
+section_bienniums:
+  '1': beginning 2019
+  '2': beginning 2019
+  '3': beginning 2019
+  '4': beginning 2019
+  '5': beginning 2019
+  '6': beginning 2019
+  '7': beginning 2019
+  '8': beginning 2019
+adjustment_sections: 1
+appropriation_adjustment_sections: 0
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -61,15 +102,19 @@ recipients_in_itemization: []
 
 HB 5047 (2019R1): Appropriates moneys from General Fund to specified state agencies for biennial expenses.
 
-Parsed context: appropriated to **Department of Education**, out of the **General Fund**, for the biennium **beginning 2019** (fiscal years 2020–2021).
+Parsed context: first of 2 recipients named: **Department of Education**, out of the **General Fund**, for the biennium **beginning 2019** (fiscal years 2020–2021).
 
 Extraction status: **items-without-stated-total**. No itemization to reconcile against.
+
+2 recipients are named in the appropriation sections this page reads: **Department of Education** (section 1, biennium beginning 2019); **Department of Revenue** (sections 2, 3, biennium beginning 2019). Adjustment sections ("is increased by" / "is decreased by") are not read: 1 on this bill. Each section below says which recipient it names. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 This bill appropriates in **8 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 
 The full text of this bill lives in the `oregon-legislature` corpus as `measure-2019r1-hb5047` and is referenced, not copied.
 
 ## Section 1 — single-appropriation
+
+Recipient named in this section: **Department of Education**.
 
 **Stated appropriation**
 
@@ -79,6 +124,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 2 — single-appropriation
 
+Recipient named in this section: **Department of Revenue**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -86,6 +133,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $2,789,361 | General Fund, the amount of $2,789,361,  for the Corporate Division, for the implementation of the corporate activity tax established under chapter 122, Oregon Laws  2019 (Enrolled |
 
 ## Section 3 — single-appropriation
+
+Recipient named in this section: **Department of Revenue**.
 
 **Stated appropriation**
 
@@ -95,7 +144,7 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 4 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2019, as the maximum limit for payments of grant-in-aid”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -103,19 +152,21 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 5 — subsections-not-itemized
 
-**Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
+**Amounts in this section are expenditure limitations, not appropriations.** The bill's own words: “are established for the biennium beginning July 1, 2019, as the maximum limits for payments of grant-in-aid”. They are counted in no recipient's total and must never be summed with an appropriation or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|
 | (1) | Early Intervention Services and Early Childhood Special Education programs as defined in ORS 343.035 | $37,500,000 | defined in ORS 343.035 .............. $ 37,500,000 (2) Relief Nurseries ........................ $ 2,800,000 |
 | (2) | Relief Nurseries | $2,800,000 | (2) Relief Nurseries ........................ $ 2,800,000 (3) Early Childhood Equity Fund.... $ 10,000,000 |
 | (3) | Early Childhood Equity Fund | $10,000,000 | (3) Early Childhood Equity Fund.... $ 10,000,000 (4) Oregon Prekindergarten |
-| (4) | Oregon Prekindergarten Enrolled House Bill 5047 (HB 5047-A) Page 1 program | $44,399,232 | program .................................... $ 44,399,232 (5) Early Head Start program ........ $ 22,343,688 |
+| (4) | Oregon Prekindergarten program | $44,399,232 | program .................................... $ 44,399,232 (5) Early Head Start program ........ $ 22,343,688 |
 | (5) | Early Head Start program | $22,343,688 | (5) Early Head Start program ........ $ 22,343,688 (6) Preschool Promise program ...... $ 30,795,390 |
 | (6) | Preschool Promise program | $30,795,390 | (6) Preschool Promise program ...... $ 30,795,390 (7) Capacity development and |
 | (7) | Capacity development and other learning programs | $8,753,040 | other learning programs ........... $ 8,753,040 SECTION 6. Notwithstanding any other law limiting  expenditures, the following amounts |
 
 ## Section 6 — items-without-stated-total
+
+These line items are expenditure limitations, not appropriations. The bill's own words: “are established for the biennium beginning July 1, 2019, as the maximum limits for payment of expenses by the Department of Education”.
 
 **Line items**
 
@@ -124,11 +175,11 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | 1 | Professional development for early learning professionals | $12,500,000 | early learning professionals ...... $ 12,500,000 (2) Operations................................. $ 2,033,387 |
 | 2 | Operations | $2,033,387 | (2) Operations................................. $ 2,033,387 SECTION 7. Notwithstanding any other law limiting  expenditures, the following amounts |
 
-Line items sum to **$14,533,387** — which matches NO stated appropriation in this section.
+Line items sum to **$14,533,387** — which matches NO stated expenditure limitation in this section.
 
 ## Section 7 — subsections-not-itemized
 
-**Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
+**Amounts in this section are expenditure limitations, not appropriations.** The bill's own words: “are established for the biennium beginning July 1, 2019, as the maximum limits for payments of grant-in-aid”. They are counted in no recipient's total and must never be summed with an appropriation or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|
@@ -144,7 +195,7 @@ Line items sum to **$14,533,387** — which matches NO stated appropriation in t
 
 ## Section 8 — subsections-not-itemized
 
-**Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
+**Amounts in this section are expenditure limitations, not appropriations.** The bill's own words: “are established for the biennium beginning July 1, 2019, as the maximum limits for payment of expenses by the Department of Education”. They are counted in no recipient's total and must never be summed with an appropriation or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|

@@ -48,6 +48,26 @@ blank_recipient: false
 modifies_prior_appropriations: 0
 amends_prior_law: 0
 recipients_in_itemization: []
+appropriation_recipients:
+- name: Department of Human Services
+  sections:
+  - '1'
+  stated_amounts: []
+  shared_sections: []
+  biennium: beginning 2025
+  biennium_fiscal_years:
+  - 2026
+  - 2027
+amended_sections: []
+non_appropriation_sections:
+  '2': limitation
+  '3': limitation
+section_bienniums:
+  '1': beginning 2025
+  '2': beginning 2025
+  '3': beginning 2025
+adjustment_sections: 0
+appropriation_adjustment_sections: 0
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -71,6 +91,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 1 — items-without-stated-total
 
+Recipient named in this section: **Department of Human Services**.
+
 **Line items**
 
 | # | Purpose (parsed) | Amount | Verbatim source line |
@@ -89,14 +111,14 @@ Line items sum to **$7,438,581,210** — which matches NO stated appropriation i
 
 ## Section 2 — subsections-not-itemized
 
-**Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
+**Amounts in this section are expenditure limitations, not appropriations.** The bill's own words: “are established for the biennium beginning July 1, 2025, as the maximum limits for payment of expenses”. They are counted in no recipient's total and must never be summed with an appropriation or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|
 | (1) | Central services | $16,551,178 | (1) Central services .................... $ 16,551,178 (2) State assessments and |
 | (2) | State assessments and enterprise-wide costs | $62,692,588 | enterprise-wide costs ............ $ 62,692,588 (3) Self-sufficiency programs ...... $ 487,414,104 |
 | (3) | Self-sufficiency programs | $487,414,104 | (3) Self-sufficiency programs ...... $ 487,414,104 (4) Vocational rehabilitation |
-| (4) | Vocational rehabilitation Enrolled Senate Bill 5526 (SB 5526-A) Page 1 services | $3,207,470 | services ................................. $ 3,207,470 (5) Child welfare programs......... $ 44,914,816 |
+| (4) | Vocational rehabilitation services | $3,207,470 | services ................................. $ 3,207,470 (5) Child welfare programs......... $ 44,914,816 |
 | (5) | Child welfare programs | $44,914,816 | (5) Child welfare programs......... $ 44,914,816 (6) Aging and people with |
 | (6) | Aging and people with disabilities programs | $407,671,744 | disabilities programs............. $ 407,671,744 (7) Intellectual/developmental |
 | (7) | Intellectual/developmental disabilities programs | $34,277,316 | disabilities programs............. $ 34,277,316 (8) Shared services ..................... $ 234,099,669 |
@@ -105,7 +127,7 @@ Line items sum to **$7,438,581,210** — which matches NO stated appropriation i
 
 ## Section 3 — subsections-not-itemized
 
-**Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
+**Amounts in this section are expenditure limitations, not appropriations.** The bill's own words: “are established for the biennium beginning July 1, 2025, as the maximum limits for payment of expenses”. They are counted in no recipient's total and must never be summed with an appropriation or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|

@@ -46,6 +46,23 @@ agency_registry_slug: department-of-justice
 agency_registry_basis: das_number
 agency_registry_basis_key: JUSTICE, DEPT OF
 agency_registry_corpus: executive-regulatory-frameworks
+agency_registry_name: Department of Justice
+bill_recipient_count: 1
+bill_recipients:
+- name: Department of Justice
+  sections:
+  - '1'
+  stated_amounts:
+  - 15006603
+  shared_sections: []
+  biennium: beginning 2021
+  biennium_fiscal_years:
+  - 2022
+  - 2023
+  registry_match:
+    matched_on: oar_name
+    registry_string: Department of Justice
+    exact: true
 biennium: beginning 2021
 fiscal_years:
 - 2022
@@ -63,9 +80,17 @@ biennium_to_fiscal_year_assumption: Oregon's fiscal year runs 1 July to 30 June 
 
 ## At a glance
 
-2021 Regular Session Senate Bill 5512 appropriates to **Department of Justice** (budget agency code `137`, registry slug `department-of-justice`) for the **biennium beginning 2021**, which on the stated fiscal-year convention covers **FY2022–FY2023**.
+2021 Regular Session Senate Bill 5512 appropriates to **Department of Justice**, the recipient as the bill words it, for the **biennium beginning 2021**, which on the stated fiscal-year convention covers **FY2022–FY2023**.
+
+The registry body this resolved to is **Department of Justice** (budget agency code `137`, registry slug `department-of-justice`). The bill's wording is the registry's OAR name for this body.
 
 In those fiscal years that agency recorded **$532,025,594.72** of spending across 4,312 transactions and 1,944 distinct payees.
+
+## What the bill states for this recipient
+
+Read out of the bill's sections by a parser (`appropriations-2021r1-sb5512`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below. Only sections that appropriate are read: a section that opens "... is amended to read" restates an earlier Act's appropriation, and an expenditure limitation ("the maximum limit for payment of expenses") appropriates nothing; neither is counted here.
+
+- Section 1 ("Department of Justice"): the bill states $15,006,603 for this recipient alone.
 
 ## What this join does and does not say
 
@@ -84,6 +109,6 @@ Answering "was this appropriation spent?" needs an expenditure record carrying t
 
 - Appropriation figures: `appropriations-2021r1-sb5512` in this corpus — machine-extracted from bill text and **not human-reviewed**.
 - Bill text: `measure-2021r1-sb5512` in the `oregon-legislature` corpus, referenced not copied.
-- Agency identity: `department-of-justice` in the `executive-regulatory-frameworks` corpus, whose registry carries the hand-reviewed `das_agency_number: 137`. Resolved here by matching this bill's `appropriated_to` string against that registry, exact-only.
+- Agency identity: `department-of-justice` in the `executive-regulatory-frameworks` corpus, whose registry carries the hand-reviewed `das_agency_number: 137`. Resolved here by matching the bill's own wording of the recipient against that registry, exact-only (see the match sentence under At a glance).
 - Agency identity, independently: `_meta/agency-crosswalk.yml` resolves the expenditure feed's own name for this body, `JUSTICE, DEPT OF`, to the same slug on basis `das_number`. The `agency_registry_basis` in this document's frontmatter is THAT claim, about THAT string — not a description of how the bill's wording matched.
 - Spending: the committed Parquet mirror, reconciled against live SODA weekly.

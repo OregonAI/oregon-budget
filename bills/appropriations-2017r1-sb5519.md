@@ -48,6 +48,39 @@ blank_recipient: false
 modifies_prior_appropriations: 0
 amends_prior_law: 0
 recipients_in_itemization: []
+appropriation_recipients:
+- name: State Forestry Department
+  sections:
+  - '1'
+  stated_amounts: []
+  shared_sections: []
+  biennium: beginning 2017
+  biennium_fiscal_years:
+  - 2018
+  - 2019
+- name: Emergency Board
+  sections:
+  - '5'
+  stated_amounts:
+  - 6000000
+  shared_sections: []
+  biennium: beginning 2017
+  biennium_fiscal_years:
+  - 2018
+  - 2019
+amended_sections: []
+non_appropriation_sections:
+  '2': limitation
+  '3': limitation
+  '4': limitation
+section_bienniums:
+  '1': beginning 2017
+  '2': beginning 2017
+  '3': beginning 2017
+  '4': beginning 2017
+  '5': beginning 2017
+adjustment_sections: 0
+appropriation_adjustment_sections: 0
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -61,15 +94,19 @@ recipients_in_itemization: []
 
 SB 5519 (2017R1): Appropriates moneys from General Fund to State Forestry Department for certain biennial expenses.
 
-Parsed context: appropriated to **State Forestry Department**, out of the **General Fund**, for the biennium **beginning 2017** (fiscal years 2018–2019).
+Parsed context: first of 2 recipients named: **State Forestry Department**, out of the **General Fund**, for the biennium **beginning 2017** (fiscal years 2018–2019).
 
 Extraction status: **items-without-stated-total**. No itemization to reconcile against.
+
+2 recipients are named in the appropriation sections this page reads: **State Forestry Department** (section 1, biennium beginning 2017); **Emergency Board** (section 5, biennium beginning 2017). Adjustment sections ("is increased by" / "is decreased by") are not read: 0 on this bill. Each section below says which recipient it names. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 This bill appropriates in **5 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 
 The full text of this bill lives in the `oregon-legislature` corpus as `measure-2017r1-sb5519` and is referenced, not copied.
 
 ## Section 1 — items-without-stated-total
+
+Recipient named in this section: **State Forestry Department**.
 
 **Line items**
 
@@ -84,7 +121,7 @@ Line items sum to **$69,854,749** — which matches NO stated appropriation in t
 
 ## Section 2 — subsections-not-itemized
 
-**Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
+**Amounts in this section are expenditure limitations, not appropriations.** The bill's own words: “are established for the biennium beginning July 1, 2017, as the maximum limits for payment of expenses”. They are counted in no recipient's total and must never be summed with an appropriation or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|
@@ -99,7 +136,7 @@ Line items sum to **$69,854,749** — which matches NO stated appropriation in t
 
 ## Section 3 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2017, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -107,7 +144,7 @@ Line items sum to **$69,854,749** — which matches NO stated appropriation in t
 
 ## Section 4 — subsections-not-itemized
 
-**Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
+**Amounts in this section are expenditure limitations, not appropriations.** The bill's own words: “are established for the biennium beginning July 1, 2017, as the maximum limits for payment of expenses”. They are counted in no recipient's total and must never be summed with an appropriation or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|
@@ -117,6 +154,8 @@ Line items sum to **$69,854,749** — which matches NO stated appropriation in t
 | (4) | Private forests | $13,667,673 | (4) Private forests .......................... $ 13,667,673 SECTION 5. (1) In  addition to and not in lieu of any other appropriation, there is appro- |
 
 ## Section 5 — single-appropriation
+
+Recipient named in this section: **Emergency Board**.
 
 **Stated appropriation**
 

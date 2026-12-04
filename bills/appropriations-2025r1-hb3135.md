@@ -47,6 +47,24 @@ blank_recipient: false
 modifies_prior_appropriations: 0
 amends_prior_law: 0
 recipients_in_itemization: []
+appropriation_recipients:
+- name: Oregon Department of Administrative Services
+  sections:
+  - '3'
+  stated_amounts:
+  - 15000000
+  shared_sections: []
+  biennium: beginning 2025
+  biennium_fiscal_years:
+  - 2026
+  - 2027
+amended_sections: []
+non_appropriation_sections: {}
+section_bienniums:
+  '1': null
+  '3': beginning 2025
+adjustment_sections: 0
+appropriation_adjustment_sections: 0
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -81,6 +99,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | (1) | of this section, unless the grant is for | $750,000 | $750,000 or more. |
 
 ## Section 3 — single-appropriation
+
+Recipient named in this section: **Oregon Department of Administrative Services**.
 
 **Stated appropriation**
 

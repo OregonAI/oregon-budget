@@ -48,6 +48,50 @@ blank_recipient: false
 modifies_prior_appropriations: 0
 amends_prior_law: 0
 recipients_in_itemization: []
+appropriation_recipients:
+- name: Oregon Health Authority
+  sections:
+  - '1'
+  stated_amounts: []
+  shared_sections: []
+  biennium: beginning 2021
+  biennium_fiscal_years:
+  - 2022
+  - 2023
+- name: Emergency Board
+  sections:
+  - '10'
+  - '11'
+  stated_amounts:
+  - 49000000
+  - 20000000
+  shared_sections: []
+  biennium: beginning 2021
+  biennium_fiscal_years:
+  - 2022
+  - 2023
+amended_sections: []
+non_appropriation_sections:
+  '2': limitation
+  '3': limitation
+  '4': limitation
+  '5': limitation
+  '7': limitation
+  '8': limitation
+  '9': limitation
+section_bienniums:
+  '1': beginning 2021
+  '2': beginning 2021
+  '3': beginning 2021
+  '4': beginning 2021
+  '5': beginning 2021
+  '7': beginning 2021
+  '8': beginning 2021
+  '9': beginning 2021
+  '10': beginning 2021
+  '11': beginning 2021
+adjustment_sections: 0
+appropriation_adjustment_sections: 0
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -61,15 +105,19 @@ recipients_in_itemization: []
 
 HB 5024 (2021R1): Appropriates moneys from General Fund to Oregon Health Authority for certain biennial expenses.
 
-Parsed context: appropriated to **Oregon Health Authority**, out of the **General Fund**, for the biennium **beginning 2021** (fiscal years 2022–2023).
+Parsed context: first of 2 recipients named: **Oregon Health Authority**, out of the **General Fund**, for the biennium **beginning 2021** (fiscal years 2022–2023).
 
 Extraction status: **items-without-stated-total**. No itemization to reconcile against.
+
+2 recipients are named in the appropriation sections this page reads: **Oregon Health Authority** (section 1, biennium beginning 2021); **Emergency Board** (sections 10, 11, biennium beginning 2021). Adjustment sections ("is increased by" / "is decreased by") are not read: 0 on this bill. Each section below says which recipient it names. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 This bill appropriates in **10 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 
 The full text of this bill lives in the `oregon-legislature` corpus as `measure-2021r1-hb5024` and is referenced, not copied.
 
 ## Section 1 — items-without-stated-total
+
+Recipient named in this section: **Oregon Health Authority**.
 
 **Line items**
 
@@ -85,7 +133,7 @@ Line items sum to **$3,628,672,665** — which matches NO stated appropriation i
 
 ## Section 2 — subsections-not-itemized
 
-**Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
+**Amounts in this section are expenditure limitations, not appropriations.** The bill's own words: “are established for the biennium beginning July 1, 2021, as the maximum limits for payment of expenses”. They are counted in no recipient's total and must never be summed with an appropriation or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|
@@ -98,7 +146,7 @@ Line items sum to **$3,628,672,665** — which matches NO stated appropriation i
 
 ## Section 3 — subsections-not-itemized
 
-**Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
+**Amounts in this section are expenditure limitations, not appropriations.** The bill's own words: “are established for the biennium beginning July 1, 2021, as the maximum limits for payment of expenses”. They are counted in no recipient's total and must never be summed with an appropriation or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|
@@ -107,7 +155,7 @@ Line items sum to **$3,628,672,665** — which matches NO stated appropriation i
 
 ## Section 4 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2021, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -115,7 +163,7 @@ Line items sum to **$3,628,672,665** — which matches NO stated appropriation i
 
 ## Section 5 — subsections-not-itemized
 
-**Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
+**Amounts in this section are expenditure limitations, not appropriations.** The bill's own words: “are established for the biennium beginning July 1, 2021, as the maximum limits for payment of expenses”. They are counted in no recipient's total and must never be summed with an appropriation or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|
@@ -125,7 +173,7 @@ Line items sum to **$3,628,672,665** — which matches NO stated appropriation i
 
 ## Section 7 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2021, as the maximum limit for payment of expenses by the Public Employees’ Benefit Board”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -133,7 +181,7 @@ Line items sum to **$3,628,672,665** — which matches NO stated appropriation i
 
 ## Section 8 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2021, as the maximum limit for payment of expenses by the Oregon Educators Benefit Board”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -141,13 +189,15 @@ Line items sum to **$3,628,672,665** — which matches NO stated appropriation i
 
 ## Section 9 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2021, as the maximum limit for payment of expenses by the Oregon Health Authority”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
 | $65,000,000 | $65,000,000 is established for the biennium beginning July 1, 2021, as the maximum limit  for payment of expenses by  the Oregon Health Authority from American Rescue Plan Act |
 
 ## Section 10 — single-appropriation
+
+Recipient named in this section: **Emergency Board**.
 
 **Stated appropriation**
 
@@ -156,6 +206,8 @@ Line items sum to **$3,628,672,665** — which matches NO stated appropriation i
 | $49,000,000 | General Fund, the amount of $49,000,000, to be allocated to the Oregon Health Authority for behavioral health system transformation and realignment activities. |
 
 ## Section 11 — single-appropriation
+
+Recipient named in this section: **Emergency Board**.
 
 **Stated appropriation**
 

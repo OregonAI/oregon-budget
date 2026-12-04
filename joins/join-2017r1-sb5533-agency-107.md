@@ -42,6 +42,23 @@ agency_registry_slug: department-of-administrative-services
 agency_registry_basis: das_number
 agency_registry_basis_key: ADMINISTRATIVE SRVCS, DEPT OF
 agency_registry_corpus: executive-regulatory-frameworks
+agency_registry_name: Oregon Department of Administrative Services
+bill_recipient_count: 1
+bill_recipients:
+- name: Oregon Department of Administrative Services
+  sections:
+  - '1'
+  stated_amounts:
+  - 26061385
+  shared_sections: []
+  biennium: beginning 2017
+  biennium_fiscal_years:
+  - 2018
+  - 2019
+  registry_match:
+    matched_on: name
+    registry_string: Oregon Department of Administrative Services
+    exact: true
 biennium: beginning 2017
 fiscal_years:
 - 2019
@@ -66,11 +83,19 @@ biennium_to_fiscal_year_assumption: Oregon's fiscal year runs 1 July to 30 June 
 
 ## At a glance
 
-2017 Regular Session Senate Bill 5533 appropriates to **Department of Administrative Services** (budget agency code `107`, registry slug `department-of-administrative-services`) for the **biennium beginning 2017**, which on the stated fiscal-year convention covers **FY2018–FY2019**.
+2017 Regular Session Senate Bill 5533 appropriates to **Oregon Department of Administrative Services**, the recipient as the bill words it, for the **biennium beginning 2017**, which on the stated fiscal-year convention covers **FY2018–FY2019**.
+
+The registry body this resolved to is **Oregon Department of Administrative Services** (budget agency code `107`, registry slug `department-of-administrative-services`). The registry's name for this body is "Oregon Department of Administrative Services", the bill's wording.
 
 **The spending mirror holds FY2019 only** — 1 of the biennium's 2 fiscal years. FY2018 is not in the mirror.
 
 In FY2019 that agency recorded **$398,924,957.98** of spending across 2,728 transactions and 1,628 distinct payees. This is FY2019 alone, not the biennium.
+
+## What the bill states for this recipient
+
+Read out of the bill's sections by a parser (`appropriations-2017r1-sb5533`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below. Only sections that appropriate are read: a section that opens "... is amended to read" restates an earlier Act's appropriation, and an expenditure limitation ("the maximum limit for payment of expenses") appropriates nothing; neither is counted here.
+
+- Section 1 ("Oregon Department of Administrative Services"): the bill states $26,061,385 for this recipient alone.
 
 ## What this join does and does not say
 
@@ -90,6 +115,6 @@ Answering "was this appropriation spent?" needs an expenditure record carrying t
 
 - Appropriation figures: `appropriations-2017r1-sb5533` in this corpus — machine-extracted from bill text and **not human-reviewed**.
 - Bill text: `measure-2017r1-sb5533` in the `oregon-legislature` corpus, referenced not copied.
-- Agency identity: `department-of-administrative-services` in the `executive-regulatory-frameworks` corpus, whose registry carries the hand-reviewed `das_agency_number: 107`. Resolved here by matching this bill's `appropriated_to` string against that registry, exact-only.
+- Agency identity: `department-of-administrative-services` in the `executive-regulatory-frameworks` corpus, whose registry carries the hand-reviewed `das_agency_number: 107`. Resolved here by matching the bill's own wording of the recipient against that registry, exact-only (see the match sentence under At a glance).
 - Agency identity, independently: `_meta/agency-crosswalk.yml` resolves the expenditure feed's own name for this body, `ADMINISTRATIVE SRVCS, DEPT OF`, to the same slug on basis `das_number`. The `agency_registry_basis` in this document's frontmatter is THAT claim, about THAT string — not a description of how the bill's wording matched.
 - Spending: the committed Parquet mirror, reconciled against live SODA weekly.

@@ -48,6 +48,35 @@ blank_recipient: false
 modifies_prior_appropriations: 0
 amends_prior_law: 0
 recipients_in_itemization: []
+appropriation_recipients:
+- name: Office of the Governor
+  sections:
+  - '1'
+  - '2'
+  - '5'
+  stated_amounts:
+  - 13223027
+  - 50000
+  - 200000
+  shared_sections: []
+  biennium: beginning 2017
+  biennium_fiscal_years:
+  - 2018
+  - 2019
+amended_sections: []
+non_appropriation_sections:
+  '3': limitation
+  '4': limitation
+  '6': limitation
+section_bienniums:
+  '1': beginning 2017
+  '2': beginning 2017
+  '3': beginning 2017
+  '4': beginning 2017
+  '5': beginning 2017
+  '6': beginning 2017
+adjustment_sections: 0
+appropriation_adjustment_sections: 0
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -71,6 +100,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 1 — single-appropriation
 
+Recipient named in this section: **Office of the Governor**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -78,6 +109,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $13,223,027 | ginning July 1, 2017, out of the General Fund, the amount of $13,223,027. |
 
 ## Section 2 — single-appropriation
+
+Recipient named in this section: **Office of the Governor**.
 
 **Stated appropriation**
 
@@ -87,7 +120,7 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 3 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2017, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -95,13 +128,15 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 4 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2017, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
 | $3,432,918 | $3,432,918 is established for the biennium beginning July 1, 2017, as the maximum limit  for payment of  expenses from fees, moneys or other revenues, including Miscellaneous Receipts, |
 
 ## Section 5 — single-appropriation
+
+Recipient named in this section: **Office of the Governor**.
 
 **Stated appropriation**
 
@@ -111,7 +146,7 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 6 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2017, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|

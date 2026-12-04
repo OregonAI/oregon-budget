@@ -21,10 +21,16 @@
 # was checked against; regenerating without bumping leaves the next PR's currency check
 # comparing against a ref the committed joins/ no longer reflects.
 #
-# Verified against this exact ref on 2026-09-10: `python3 src/build_joins.py --registry
+# Verified against this exact ref on 2026-12-03: `python3 src/build_joins.py --registry
 # <this ref's agencies.yml>` over the current bills/ and data/expenditures/ produced an
-# empty `git diff` across all 474 committed joins/ files.
+# empty `git diff` across all 433 committed joins/ files.
+#
+# Bumped 2026-12-03 from 34930fcd (2026-09-10) to ERF 6f139e5d (#466/#468: the current names
+# of DAS 588, 260, 258, 404 resolve as aliases) by an automated agent run, in the PR that
+# regenerates joins/ (oregon-budget#86). `pinned_by` below is UNCHANGED: it still names the
+# person who set up the pin, this file documents no convention for an automated bump, and an
+# identity was not invented for one. The owner confirms the bump at review.
 repo: "OregonAI/executive-regulatory-frameworks"
-ref: "34930fcd55b30927d3b150dbe62f081f299600fd"
-pinned_on: "2026-09-10"
+ref: "6f139e5d5686366575aa629624a73e1eccf2ddc2"
+pinned_on: "2026-12-03"
 pinned_by: "@dzinck"

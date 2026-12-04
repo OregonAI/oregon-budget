@@ -48,6 +48,101 @@ blank_recipient: false
 modifies_prior_appropriations: 3
 amends_prior_law: 0
 recipients_in_itemization: []
+appropriation_recipients:
+- name: Housing and Community Services Department
+  sections:
+  - '1'
+  stated_amounts: []
+  shared_sections: []
+  biennium: ending 2025
+  biennium_fiscal_years:
+  - 2024
+  - 2025
+- name: Oregon Department of Administrative Services
+  sections:
+  - '2'
+  stated_amounts: []
+  shared_sections: []
+  biennium: ending 2025
+  biennium_fiscal_years:
+  - 2024
+  - 2025
+- name: Oregon Health Authority
+  sections:
+  - '3'
+  - '8'
+  stated_amounts: []
+  shared_sections: []
+  biennium: ending 2025
+  biennium_fiscal_years:
+  - 2024
+  - 2025
+- name: State Department of Energy
+  sections:
+  - '4'
+  stated_amounts:
+  - 4000000
+  shared_sections: []
+  biennium: ending 2025
+  biennium_fiscal_years:
+  - 2024
+  - 2025
+- name: Department of Human Services
+  sections:
+  - '5'
+  stated_amounts:
+  - 2000000
+  shared_sections: []
+  biennium: ending 2025
+  biennium_fiscal_years:
+  - 2024
+  - 2025
+- name: Oregon Business Development Department
+  sections:
+  - '9'
+  - '10'
+  stated_amounts:
+  - 575496
+  shared_sections: []
+  biennium: ending 2025
+  biennium_fiscal_years:
+  - 2024
+  - 2025
+- name: Department of Transportation
+  sections:
+  - '11'
+  stated_amounts:
+  - 4000000
+  shared_sections: []
+  biennium: ending 2025
+  biennium_fiscal_years:
+  - 2024
+  - 2025
+- name: Water Resources Department
+  sections:
+  - '12'
+  stated_amounts:
+  - 1500000
+  shared_sections: []
+  biennium: ending 2025
+  biennium_fiscal_years:
+  - 2024
+  - 2025
+amended_sections: []
+non_appropriation_sections: {}
+section_bienniums:
+  '1': ending 2025
+  '2': ending 2025
+  '3': ending 2025
+  '4': ending 2025
+  '5': ending 2025
+  '8': ending 2025
+  '9': ending 2025
+  '10': ending 2025
+  '11': ending 2025
+  '12': ending 2025
+adjustment_sections: 3
+appropriation_adjustment_sections: 0
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -61,15 +156,19 @@ recipients_in_itemization: []
 
 SB 1530 (2024R1): Appropriates moneys to and modifies expenditure limitations for the Housing and Community Services Department, Oregon Health Authority, Department of Human Services, State Department of Energy, Oregon Business Development Department, Department of Transportation, Water Resources Department and Oregon Department of Administrative Services for various programs.
 
-Parsed context: appropriated to **Housing and Community Services Department**, out of the **General Fund**, for the biennium **ending 2025** (fiscal years 2024–2025).
+Parsed context: first of 8 recipients named: **Housing and Community Services Department**, out of the **General Fund**, for the biennium **ending 2025** (fiscal years 2024–2025).
 
 Extraction status: **items-without-stated-total**. No itemization to reconcile against.
+
+8 recipients are named in the appropriation sections this page reads: **Housing and Community Services Department** (section 1, biennium ending 2025); **Oregon Department of Administrative Services** (section 2, biennium ending 2025); **Oregon Health Authority** (sections 3, 8, biennium ending 2025); **State Department of Energy** (section 4, biennium ending 2025); **Department of Human Services** (section 5, biennium ending 2025); **Oregon Business Development Department** (sections 9, 10, biennium ending 2025); **Department of Transportation** (section 11, biennium ending 2025); **Water Resources Department** (section 12, biennium ending 2025). Adjustment sections ("is increased by" / "is decreased by") are not read: 3 on this bill. Each section below says which recipient it names. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 This bill appropriates in **10 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 
 The full text of this bill lives in the `oregon-legislature` corpus as `measure-2024r1-sb1530` and is referenced, not copied.
 
 ## Section 1 — items-without-stated-total
+
+Recipient named in this section: **Housing and Community Services Department**.
 
 **Line items**
 
@@ -85,6 +184,8 @@ Line items sum to **$112,000,000** — which matches NO stated appropriation in 
 
 ## Section 2 — items-without-stated-total
 
+Recipient named in this section: **Oregon Department of Administrative Services**.
+
 **Line items**
 
 | # | Purpose (parsed) | Amount | Verbatim source line |
@@ -98,6 +199,8 @@ Line items sum to **$30,250,000** — which matches NO stated appropriation in t
 
 ## Section 3 — items-without-stated-total
 
+Recipient named in this section: **Oregon Health Authority**.
+
 **Line items**
 
 | # | Purpose (parsed) | Amount | Verbatim source line |
@@ -109,6 +212,8 @@ Line items sum to **$18,500,000** — which matches NO stated appropriation in t
 
 ## Section 4 — single-appropriation
 
+Recipient named in this section: **State Department of Energy**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -117,6 +222,8 @@ Line items sum to **$18,500,000** — which matches NO stated appropriation in t
 
 ## Section 5 — single-appropriation
 
+Recipient named in this section: **Department of Human Services**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -124,6 +231,8 @@ Line items sum to **$18,500,000** — which matches NO stated appropriation in t
 | $2,000,000 | General Fund, the amount of $2,000,000, to provide support for warming or cooling  emer- gency shelters or facilities as described in ORS 431A.410. |
 
 ## Section 8 — items-without-stated-total
+
+Recipient named in this section: **Oregon Health Authority**.
 
 **Line items**
 
@@ -160,6 +269,8 @@ Line items sum to **$18,500,000** — which matches NO stated appropriation in t
 Line items sum to **$18,000,000** — which matches NO stated appropriation in this section.
 
 ## Section 9 — items-without-stated-total
+
+Recipient named in this section: **Oregon Business Development Department**.
 
 **Line items**
 
@@ -214,6 +325,8 @@ Line items sum to **$88,796,931** — which matches NO stated appropriation in t
 
 ## Section 10 — single-appropriation
 
+Recipient named in this section: **Oregon Business Development Department**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -222,6 +335,8 @@ Line items sum to **$88,796,931** — which matches NO stated appropriation in t
 
 ## Section 11 — single-appropriation
 
+Recipient named in this section: **Department of Transportation**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -229,6 +344,8 @@ Line items sum to **$88,796,931** — which matches NO stated appropriation in t
 | $4,000,000 | collected or received by the State Department of  Energy, is increased by $4,000,000, for res- idential heat pump program expenditures. ⚠ this amount appears more than once in the bill |
 
 ## Section 12 — single-appropriation
+
+Recipient named in this section: **Water Resources Department**.
 
 **Stated appropriation**
 

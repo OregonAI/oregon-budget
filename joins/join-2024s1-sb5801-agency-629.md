@@ -46,6 +46,23 @@ agency_registry_slug: department-of-forestry
 agency_registry_basis: das_number
 agency_registry_basis_key: FORESTRY, DEPT OF
 agency_registry_corpus: executive-regulatory-frameworks
+agency_registry_name: State Forestry Department
+bill_recipient_count: 1
+bill_recipients:
+- name: State Forestry Department
+  sections:
+  - '3'
+  stated_amounts:
+  - 109368186
+  shared_sections: []
+  biennium: ending 2025
+  biennium_fiscal_years:
+  - 2024
+  - 2025
+  registry_match:
+    matched_on: name
+    registry_string: State Forestry Department
+    exact: true
 biennium: ending 2025
 fiscal_years:
 - 2024
@@ -63,9 +80,19 @@ biennium_to_fiscal_year_assumption: Oregon's fiscal year runs 1 July to 30 June 
 
 ## At a glance
 
-2024 1st Special Session Senate Bill 5801 appropriates to **Department of Forestry** (budget agency code `629`, registry slug `department-of-forestry`) for the **biennium ending 2025**, which on the stated fiscal-year convention covers **FY2024–FY2025**.
+2024 1st Special Session Senate Bill 5801 appropriates to **State Forestry Department**, the recipient as the bill words it, for the **biennium ending 2025**, which on the stated fiscal-year convention covers **FY2024–FY2025**.
+
+The registry body this resolved to is **State Forestry Department** (budget agency code `629`, registry slug `department-of-forestry`). The registry's name for this body is "State Forestry Department", the bill's wording.
+
+The bill also has 6 sections that raise or lower an earlier appropriation or limitation ("is increased by", "is decreased by"). Those forms are not read, so this document says nothing about them: a body the bill names only that way has no join here, and one it names both ways has the amounts of the appropriation sections only (`_meta/unresolved-agencies.md`, section 5).
 
 In those fiscal years that agency recorded **$590,866,608.54** of spending across 8,644 transactions and 3,420 distinct payees.
+
+## What the bill states for this recipient
+
+Read out of the bill's sections by a parser (`appropriations-2024s1-sb5801`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below. Only sections that appropriate are read: a section that opens "... is amended to read" restates an earlier Act's appropriation, and an expenditure limitation ("the maximum limit for payment of expenses") appropriates nothing; neither is counted here.
+
+- Section 3 ("State Forestry Department"): the bill states $109,368,186 for this recipient alone.
 
 ## What this join does and does not say
 
@@ -84,6 +111,6 @@ Answering "was this appropriation spent?" needs an expenditure record carrying t
 
 - Appropriation figures: `appropriations-2024s1-sb5801` in this corpus — machine-extracted from bill text and **not human-reviewed**.
 - Bill text: `measure-2024s1-sb5801` in the `oregon-legislature` corpus, referenced not copied.
-- Agency identity: `department-of-forestry` in the `executive-regulatory-frameworks` corpus, whose registry carries the hand-reviewed `das_agency_number: 629`. Resolved here by matching this bill's `appropriated_to` string against that registry, exact-only.
+- Agency identity: `department-of-forestry` in the `executive-regulatory-frameworks` corpus, whose registry carries the hand-reviewed `das_agency_number: 629`. Resolved here by matching the bill's own wording of the recipient against that registry, exact-only (see the match sentence under At a glance).
 - Agency identity, independently: `_meta/agency-crosswalk.yml` resolves the expenditure feed's own name for this body, `FORESTRY, DEPT OF`, to the same slug on basis `das_number`. The `agency_registry_basis` in this document's frontmatter is THAT claim, about THAT string — not a description of how the bill's wording matched.
 - Spending: the committed Parquet mirror, reconciled against live SODA weekly.

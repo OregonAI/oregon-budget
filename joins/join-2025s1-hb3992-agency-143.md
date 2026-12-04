@@ -42,6 +42,23 @@ agency_registry_slug: legislative-policy-and-research-committee
 agency_registry_basis: das_number
 agency_registry_basis_key: LEGISLATIVE POL & RESEARCH CMTE
 agency_registry_corpus: executive-regulatory-frameworks
+agency_registry_name: Legislative Policy and Research Committee
+bill_recipient_count: 2
+bill_recipients:
+- name: Legislative Policy and Research Committee
+  sections:
+  - '9'
+  stated_amounts:
+  - 300000
+  shared_sections: []
+  biennium: ending 2027
+  biennium_fiscal_years:
+  - 2026
+  - 2027
+  registry_match:
+    matched_on: oar_name
+    registry_string: Legislative Policy and Research Committee
+    exact: true
 biennium: ending 2027
 fiscal_years:
 - 2026
@@ -66,11 +83,23 @@ biennium_to_fiscal_year_assumption: Oregon's fiscal year runs 1 July to 30 June 
 
 ## At a glance
 
-2025 1st Special Session House Bill 3992 appropriates to **Legislative Policy and Research Committee** (budget agency code `143`, registry slug `legislative-policy-and-research-committee`) for the **biennium ending 2027**, which on the stated fiscal-year convention covers **FY2026–FY2027**.
+2025 1st Special Session House Bill 3992 appropriates to **Legislative Policy and Research Committee**, the recipient as the bill words it, for the **biennium ending 2027**, which on the stated fiscal-year convention covers **FY2026–FY2027**.
+
+The registry body this resolved to is **Legislative Policy and Research Committee** (budget agency code `143`, registry slug `legislative-policy-and-research-committee`). The bill's wording is the registry's OAR name for this body.
+
+Read as "there is appropriated to <body>" sentences, the bill's sections name 2 recipients: Legislative Policy and Research Committee (section 9); Oregon Department of Administrative Services (section 10). Each one that resolves to a registry body has its own join document; those that do not are listed in `_meta/unresolved-agencies.md`.
+
+The bill also has 8 sections that raise or lower an earlier appropriation or limitation ("is increased by", "is decreased by"). Those forms are not read, so this document says nothing about them: a body the bill names only that way has no join here, and one it names both ways has the amounts of the appropriation sections only (`_meta/unresolved-agencies.md`, section 5).
 
 **The spending mirror holds FY2026 only** — 1 of the biennium's 2 fiscal years. FY2027 is not in the mirror.
 
 In FY2026 that agency recorded **$1,209,528.72** of spending across 158 transactions and 62 distinct payees. This is FY2026 alone, not the biennium.
+
+## What the bill states for this recipient
+
+Read out of the bill's sections by a parser (`appropriations-2025s1-hb3992`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below. Only sections that appropriate are read: a section that opens "... is amended to read" restates an earlier Act's appropriation, and an expenditure limitation ("the maximum limit for payment of expenses") appropriates nothing; neither is counted here.
+
+- Section 9 ("Legislative Policy and Research Committee"): the bill states $300,000 for this recipient alone.
 
 ## What this join does and does not say
 
@@ -90,6 +119,6 @@ Answering "was this appropriation spent?" needs an expenditure record carrying t
 
 - Appropriation figures: `appropriations-2025s1-hb3992` in this corpus — machine-extracted from bill text and **not human-reviewed**.
 - Bill text: `measure-2025s1-hb3992` in the `oregon-legislature` corpus, referenced not copied.
-- Agency identity: `legislative-policy-and-research-committee` in the `executive-regulatory-frameworks` corpus, whose registry carries the hand-reviewed `das_agency_number: 143`. Resolved here by matching this bill's `appropriated_to` string against that registry, exact-only.
+- Agency identity: `legislative-policy-and-research-committee` in the `executive-regulatory-frameworks` corpus, whose registry carries the hand-reviewed `das_agency_number: 143`. Resolved here by matching the bill's own wording of the recipient against that registry, exact-only (see the match sentence under At a glance).
 - Agency identity, independently: `_meta/agency-crosswalk.yml` resolves the expenditure feed's own name for this body, `LEGISLATIVE POL & RESEARCH CMTE`, to the same slug on basis `das_number`. The `agency_registry_basis` in this document's frontmatter is THAT claim, about THAT string — not a description of how the bill's wording matched.
 - Spending: the committed Parquet mirror, reconciled against live SODA weekly.

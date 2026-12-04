@@ -48,6 +48,28 @@ blank_recipient: false
 modifies_prior_appropriations: 0
 amends_prior_law: 0
 recipients_in_itemization: []
+appropriation_recipients:
+- name: Department of Justice
+  sections:
+  - '1'
+  stated_amounts: []
+  shared_sections: []
+  biennium: beginning 2023
+  biennium_fiscal_years:
+  - 2024
+  - 2025
+amended_sections: []
+non_appropriation_sections:
+  '2': limitation
+  '3': limitation
+  '4': limitation
+section_bienniums:
+  '1': beginning 2023
+  '2': beginning 2023
+  '3': beginning 2023
+  '4': beginning 2023
+adjustment_sections: 0
+appropriation_adjustment_sections: 0
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -71,6 +93,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 1 — items-without-stated-total
 
+Recipient named in this section: **Department of Justice**.
+
 **Line items**
 
 | # | Purpose (parsed) | Amount | Verbatim source line |
@@ -87,7 +111,7 @@ Line items sum to **$150,103,338** — which matches NO stated appropriation in 
 
 ## Section 2 — subsections-not-itemized
 
-**Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
+**Amounts in this section are expenditure limitations, not appropriations.** The bill's own words: “are established for the biennium beginning July 1, 2023, as the maximum limits for payment of expenses”. They are counted in no recipient's total and must never be summed with an appropriation or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|
@@ -103,6 +127,8 @@ Line items sum to **$150,103,338** — which matches NO stated appropriation in 
 
 ## Section 3 — items-without-stated-total
 
+These line items are expenditure limitations, not appropriations. The bill's own words: “are established for the biennium beginning July 1, 2023, as the maximum limits for payment of expenses”.
+
 **Line items**
 
 | # | Purpose (parsed) | Amount | Verbatim source line |
@@ -112,11 +138,11 @@ Line items sum to **$150,103,338** — which matches NO stated appropriation in 
 | 3 | Crime Victim and Survivor Services Division | $60,921,371 | Services Division....................... $ 60,921,371 (4) Division of Child Support.......... $147,583,965 |
 | 4 | Division of Child Support | $147,583,965 | (4) Division of Child Support.......... $147,583,965 SECTION 4. Notwithstanding any  other law limiting expenditures, the amount of |
 
-Line items sum to **$215,936,948** — which matches NO stated appropriation in this section.
+Line items sum to **$215,936,948** — which matches NO stated expenditure limitation in this section.
 
 ## Section 4 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2023, as the maximum limit for payment of expenses by the Department of Justice”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|

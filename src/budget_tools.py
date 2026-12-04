@@ -105,6 +105,12 @@ def _load_joins():
                "agency_code": fm.get("agency_code"),
                "agency_registry_slug": fm.get("agency_registry_slug"),
                "agency_registry_corpus": fm.get("agency_registry_corpus"),
+               # The registry's name for the body, kept apart from what the BILL calls its
+               # recipient (`bill_recipients[].name`, with the sections and the amounts the
+               # bill states for it alone). Absent on a document from before #85/#86.
+               "agency_registry_name": fm.get("agency_registry_name"),
+               "bill_recipient_count": fm.get("bill_recipient_count"),
+               "bill_recipients": fm.get("bill_recipients"),
                "biennium": fm.get("biennium"), "fiscal_years": fm.get("fiscal_years"),
                # "full" is what a join document that carries no marker means (see
                # build_joins.build); spelled out here so a tool consumer never has to know
@@ -196,7 +202,7 @@ def register(mcp, framework):
             # "No mapping recorded" is NOT "no relationship exists". Of 740
             # appropriations, 469 have no Enrolled document on file and are never joined (that case
             # is answered above, with its reason), 2 enrolled ones fall outside the mirrored
-            # fiscal years, and 9 more name no agency that resolves (2026-12-03;
+            # fiscal years, and 2 more name no recipient that resolves (2026-12-03;
             # `build_joins.py --unresolved-report` has the live list). A caller must be able to tell that
             # from a missing document.
             return framework.with_envelope(

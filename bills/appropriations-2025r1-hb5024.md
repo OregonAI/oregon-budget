@@ -48,6 +48,47 @@ blank_recipient: false
 modifies_prior_appropriations: 0
 amends_prior_law: 0
 recipients_in_itemization: []
+appropriation_recipients:
+- name: Oregon Business Development Department
+  sections:
+  - '1'
+  - '2'
+  - '3'
+  - '4'
+  - '5'
+  - '6'
+  - '7'
+  stated_amounts:
+  - 1685000
+  - 77160206
+  - 100000
+  shared_sections: []
+  biennium: beginning 2025
+  biennium_fiscal_years:
+  - 2026
+  - 2027
+amended_sections: []
+non_appropriation_sections:
+  '8': limitation
+  '9': limitation
+  '10': limitation
+  '11': limitation
+  '12': limitation
+section_bienniums:
+  '1': beginning 2025
+  '2': beginning 2025
+  '3': beginning 2025
+  '4': beginning 2025
+  '5': beginning 2025
+  '6': beginning 2025
+  '7': beginning 2025
+  '8': beginning 2025
+  '9': beginning 2025
+  '10': beginning 2025
+  '11': beginning 2025
+  '12': beginning 2025
+adjustment_sections: 0
+appropriation_adjustment_sections: 0
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -71,6 +112,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 1 — items-without-stated-total
 
+Recipient named in this section: **Oregon Business Development Department**.
+
 **Line items**
 
 | # | Purpose (parsed) | Amount | Verbatim source line |
@@ -84,6 +127,8 @@ Line items sum to **$117,162,210** — which matches NO stated appropriation in 
 
 ## Section 2 — single-appropriation
 
+Recipient named in this section: **Oregon Business Development Department**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -92,6 +137,8 @@ Line items sum to **$117,162,210** — which matches NO stated appropriation in 
 
 ## Section 3 — single-appropriation
 
+Recipient named in this section: **Oregon Business Development Department**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -99,6 +146,8 @@ Line items sum to **$117,162,210** — which matches NO stated appropriation in 
 | $77,160,206 | 2025, out of the General  Fund, the amount of $77,160,206, for infrastructure, for grants ap- proved in section 9, chapter 109, Oregon Laws 2024. |
 
 ## Section 4 — items-without-stated-total
+
+Recipient named in this section: **Oregon Business Development Department**.
 
 **Line items**
 
@@ -111,17 +160,21 @@ Line items sum to **$2,640,000** — which matches NO stated appropriation in th
 
 ## Section 5 — items-without-stated-total
 
+Recipient named in this section: **Oregon Business Development Department**.
+
 **Line items**
 
 | # | Purpose (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|
 | 1 | Warm Springs water and wastewater systems | $2,707,565 | wastewater systems .................. $ 2,707,565 (2) St. Helens waterfront |
 | 2 | St. Helens waterfront redevelopment | $977,122 | redevelopment........................... $ 977,122 (3) Port of Coos Bay navigation |
-| 3 | Port of Coos Bay navigation Enrolled House Bill 5024 (HB 5024-A) Page 1 channel | $5,000,000 | channel...................................... $ 5,000,000 SECTION 6. In addition to and not in lieu of any other appropriation,  there is appropri- |
+| 3 | Port of Coos Bay navigation channel | $5,000,000 | channel...................................... $ 5,000,000 SECTION 6. In addition to and not in lieu of any other appropriation,  there is appropri- |
 
 Line items sum to **$8,684,687** — which matches NO stated appropriation in this section.
 
 ## Section 6 — single-appropriation
+
+Recipient named in this section: **Oregon Business Development Department**.
 
 **Stated appropriation**
 
@@ -130,6 +183,8 @@ Line items sum to **$8,684,687** — which matches NO stated appropriation in th
 | $100,000 | 2025, out of the General Fund, the amount of $100,000, for infrastructure, for grants approved in section 28, chapter 606, Oregon Laws 2023. |
 
 ## Section 7 — items-without-stated-total
+
+Recipient named in this section: **Oregon Business Development Department**.
 
 **Line items**
 
@@ -147,7 +202,7 @@ Line items sum to **$3,157,888** — which matches NO stated appropriation in th
 
 ## Section 8 — subsections-not-itemized
 
-**Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
+**Amounts in this section are expenditure limitations, not appropriations.** The bill's own words: “are established for the biennium beginning July 1, 2025, as the maximum limits for payment of expenses”. They are counted in no recipient's total and must never be summed with an appropriation or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|
@@ -158,7 +213,7 @@ Line items sum to **$3,157,888** — which matches NO stated appropriation in th
 
 ## Section 9 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2025, as the maximum limit for payment of expenses by the Oregon Business Development Department”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -166,7 +221,7 @@ Line items sum to **$3,157,888** — which matches NO stated appropriation in th
 
 ## Section 10 — subsections-not-itemized
 
-**Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
+**Amounts in this section are expenditure limitations, not appropriations.** The bill's own words: “are established for the biennium beginning July 1, 2025, as the maximum limits for payment of expenses by the Oregon Business Development Department”. They are counted in no recipient's total and must never be summed with an appropriation or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|
@@ -175,7 +230,7 @@ Line items sum to **$3,157,888** — which matches NO stated appropriation in th
 
 ## Section 11 — subsections-not-itemized
 
-**Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
+**Amounts in this section are expenditure limitations, not appropriations.** The bill's own words: “are established for the biennium beginning July 1, 2025, as the maximum limits for payment of expenses”. They are counted in no recipient's total and must never be summed with an appropriation or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|
@@ -187,7 +242,7 @@ Line items sum to **$3,157,888** — which matches NO stated appropriation in th
 
 ## Section 12 — subsections-not-itemized
 
-**Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
+**Amounts in this section are expenditure limitations, not appropriations.** The bill's own words: “are established for the biennium beginning July 1, 2025, as the maximum limits for payment of expenses”. They are counted in no recipient's total and must never be summed with an appropriation or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|

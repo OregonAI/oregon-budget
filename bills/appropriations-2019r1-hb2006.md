@@ -48,6 +48,34 @@ blank_recipient: false
 modifies_prior_appropriations: 0
 amends_prior_law: 0
 recipients_in_itemization: []
+appropriation_recipients:
+- name: Housing and Community Services Department
+  sections:
+  - '6'
+  stated_amounts:
+  - 3000000
+  shared_sections: []
+  biennium: beginning 2019
+  biennium_fiscal_years:
+  - 2020
+  - 2021
+- name: Department of Justice
+  sections:
+  - '7'
+  stated_amounts:
+  - 3000000
+  shared_sections: []
+  biennium: beginning 2019
+  biennium_fiscal_years:
+  - 2020
+  - 2021
+amended_sections: []
+non_appropriation_sections: {}
+section_bienniums:
+  '6': beginning 2019
+  '7': beginning 2019
+adjustment_sections: 0
+appropriation_adjustment_sections: 0
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -61,15 +89,19 @@ recipients_in_itemization: []
 
 HB 2006 (2019R1): Appropriates moneys to Housing and Community Services Department for grants to support services and programs for families seeking or needing housing that have low or very low incomes.
 
-Parsed context: appropriated to **Housing and Community Services Department**, out of the **General Fund**, for the biennium **beginning 2019** (fiscal years 2020–2021).
+Parsed context: first of 2 recipients named: **Housing and Community Services Department**, out of the **General Fund**, for the biennium **beginning 2019** (fiscal years 2020–2021).
 
 Extraction status: **single-appropriation**. No itemization to reconcile against.
+
+2 recipients are named in the appropriation sections this page reads: **Housing and Community Services Department** (section 6, biennium beginning 2019); **Department of Justice** (section 7, biennium beginning 2019). Adjustment sections ("is increased by" / "is decreased by") are not read: 0 on this bill. Each section below says which recipient it names. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 This bill appropriates in **2 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 
 The full text of this bill lives in the `oregon-legislature` corpus as `measure-2019r1-hb2006` and is referenced, not copied.
 
 ## Section 6 — single-appropriation
+
+Recipient named in this section: **Housing and Community Services Department**.
 
 **Stated appropriation**
 
@@ -78,6 +110,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $3,000,000 | 1, 2019, out of the General Fund, the amount of $3,000,000,  to administer and award grants under ORS 456.625 (17). ⚠ this amount appears more than once in the bill |
 
 ## Section 7 — single-appropriation
+
+Recipient named in this section: **Department of Justice**.
 
 **Stated appropriation**
 

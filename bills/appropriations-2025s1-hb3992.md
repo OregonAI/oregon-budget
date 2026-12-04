@@ -48,6 +48,34 @@ blank_recipient: false
 modifies_prior_appropriations: 8
 amends_prior_law: 0
 recipients_in_itemization: []
+appropriation_recipients:
+- name: Legislative Policy and Research Committee
+  sections:
+  - '9'
+  stated_amounts:
+  - 300000
+  shared_sections: []
+  biennium: ending 2027
+  biennium_fiscal_years:
+  - 2026
+  - 2027
+- name: Oregon Department of Administrative Services
+  sections:
+  - '10'
+  stated_amounts:
+  - 500000
+  shared_sections: []
+  biennium: ending 2027
+  biennium_fiscal_years:
+  - 2026
+  - 2027
+amended_sections: []
+non_appropriation_sections: {}
+section_bienniums:
+  '9': ending 2027
+  '10': ending 2027
+adjustment_sections: 8
+appropriation_adjustment_sections: 1
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -61,15 +89,19 @@ recipients_in_itemization: []
 
 HB 3992 (2025S1): Modifies an appropriation from the General Fund to the Emergency Board.
 
-Parsed context: appropriated to **Legislative Policy and Research Committee**, out of the **General Fund**, for the biennium **ending 2027** (fiscal years 2026–2027).
+Parsed context: first of 2 recipients named: **Legislative Policy and Research Committee**, out of the **General Fund**, for the biennium **ending 2027** (fiscal years 2026–2027).
 
 Extraction status: **single-appropriation**. No itemization to reconcile against.
+
+2 recipients are named in the appropriation sections this page reads: **Legislative Policy and Research Committee** (section 9, biennium ending 2027); **Oregon Department of Administrative Services** (section 10, biennium ending 2027). Adjustment sections ("is increased by" / "is decreased by") are not read: 8 on this bill. Each section below says which recipient it names. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 This bill appropriates in **2 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 
 The full text of this bill lives in the `oregon-legislature` corpus as `measure-2025s1-hb3992` and is referenced, not copied.
 
 ## Section 9 — single-appropriation
+
+Recipient named in this section: **Legislative Policy and Research Committee**.
 
 **Stated appropriation**
 
@@ -78,6 +110,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $300,000 | 2027, out of  the General Fund, the amount of $300,000, for implementation of chapter ___, Oregon Laws 2025 (special session) (Enrolled House Bill 3991). |
 
 ## Section 10 — single-appropriation
+
+Recipient named in this section: **Oregon Department of Administrative Services**.
 
 **Stated appropriation**
 

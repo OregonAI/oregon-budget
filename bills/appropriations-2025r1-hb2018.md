@@ -36,17 +36,27 @@ enrolled: false
 bill_text_versions_available:
 - Introduced
 extraction_status: items-without-stated-total
-appropriated_to: Oregon Business Development Department
+appropriated_to: null
 fund: General Fund
-biennium: ending 2025
-biennium_fiscal_years:
-- 2024
-- 2025
+biennium: null
+biennium_fiscal_years: null
 blank_amounts: 0
 blank_recipient: false
 modifies_prior_appropriations: 0
 amends_prior_law: 1
 recipients_in_itemization: []
+appropriation_recipients: []
+amended_sections:
+- section: '1'
+  amends: Section 9, chapter 109, Oregon Laws 2024, is amended to read
+  names:
+  - Oregon Business Development Department
+non_appropriation_sections:
+  '1': amends
+section_bienniums:
+  '1': ending 2025
+adjustment_sections: 0
+appropriation_adjustment_sections: 0
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -64,11 +74,15 @@ The legislature mirror has no Enrolled document on file for this measure. Docume
 
 The measure's title as mirrored: “HB 2018 (2025R1): Amends the allowable uses of moneys appropriated to the Oregon Business Development Department for distribution to the City of Madras.”
 
-Parsed context: recipient parsed from the captured text: **Oregon Business Development Department**, out of the **General Fund**, for the biennium **ending 2025** (fiscal years 2024–2025).
+Parsed context: out of the **General Fund**.
 
 Extraction status: **items-without-stated-total**. No itemization to reconcile against.
 
 The full text of this bill lives in the `oregon-legislature` corpus as `measure-2025r1-hb2018` and is referenced, not copied.
+
+## Section 1 — items-without-stated-total
+
+This section opens "Section 9, chapter 109, Oregon Laws 2024, is amended to read": it restates an earlier Act's section, so what it says is that Act's appropriation, not an appropriation by this bill. Its recipient, amounts and biennium are counted for no recipient of this bill.
 
 **Line items**
 
@@ -122,6 +136,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 Line items sum to **$88,796,931** — which matches NO stated appropriation in this section.
 
 ## Curator notes
+
+**The mirrored text would MODIFY prior session laws** — 1 section(s) amending a prior chapter. The recipient of each amount lives in the amended chapter, not in this bill's own text, so `appropriated_to` is accurately null: no agency name could be extracted because this bill's appropriation sentences name none.
 
 Summing every dollar figure in an appropriation bill **double-counts**: a bill states an appropriation and then itemizes the same money. The stated appropriation and the line items are separate tables above for exactly that reason, and must never be added together.
 

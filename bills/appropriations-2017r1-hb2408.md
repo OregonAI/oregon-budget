@@ -47,6 +47,43 @@ blank_recipient: false
 modifies_prior_appropriations: 0
 amends_prior_law: 0
 recipients_in_itemization: []
+appropriation_recipients:
+- name: Oregon Health Authority
+  sections:
+  - '1'
+  stated_amounts:
+  - 995000
+  shared_sections: []
+  biennium: beginning 2017
+  biennium_fiscal_years:
+  - 2018
+  - 2019
+- name: Department of Education
+  sections:
+  - '2'
+  stated_amounts:
+  - 3000000
+  shared_sections: []
+  biennium: beginning 2017
+  biennium_fiscal_years:
+  - 2018
+  - 2019
+- name: Chief Education Office
+  sections:
+  - '3'
+  stated_amounts: []
+  shared_sections: []
+  biennium: beginning 2017
+  biennium_fiscal_years:
+  - 2018
+  - 2019
+amended_sections: []
+non_appropriation_sections: {}
+section_bienniums:
+  '1': beginning 2017
+  '2': beginning 2017
+adjustment_sections: 0
+appropriation_adjustment_sections: 0
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -64,15 +101,19 @@ The legislature mirror has no Enrolled document on file for this measure. Docume
 
 The measure's title as mirrored: “HB 2408 (2017R1): Appropriates moneys to plan, establish and operate new school-based health centers, to increase student access to school-based mental health providers and to fund pilot program that uses trauma-informed approaches.”
 
-Parsed context: recipient parsed from the captured text: **Oregon Health Authority**, out of the **General Fund**, for the biennium **beginning 2017** (fiscal years 2018–2019).
+Parsed context: first of 3 recipients named: **Oregon Health Authority**, out of the **General Fund**, for the biennium **beginning 2017** (fiscal years 2018–2019).
 
 Extraction status: **single-appropriation**. No itemization to reconcile against.
+
+In the mirrored text, 3 recipients are named in the appropriation sections this page reads: **Oregon Health Authority** (section 1, biennium beginning 2017); **Department of Education** (section 2, biennium beginning 2017); **Chief Education Office** (section 3, biennium beginning 2017). Adjustment sections ("is increased by" / "is decreased by") are not read: 0 on this bill. Each section below says which recipient it names. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 The mirrored text has dollar amounts in **2 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 
 The full text of this bill lives in the `oregon-legislature` corpus as `measure-2017r1-hb2408` and is referenced, not copied.
 
 ## Section 1 — single-appropriation
+
+Recipient named in this section: **Oregon Health Authority**.
 
 **Stated appropriation**
 
@@ -81,6 +122,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $995,000 | General Fund, the amount of $995,000, which shall be used for: |
 
 ## Section 2 — single-appropriation
+
+Recipient named in this section: **Department of Education**.
 
 **Stated appropriation**
 

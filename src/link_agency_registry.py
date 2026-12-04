@@ -78,8 +78,14 @@ def bill_names(root: Path = BILLS) -> dict[str, int]:
     """{bill appropriated_to: document count}. The PERMITTED domain."""
     out: dict[str, int] = {}
     for p in sorted(root.glob("*.md")):
-        name = (frontmatter(p).get("appropriated_to") or "").strip()
-        if name:
+        fm = frontmatter(p)
+        # Every recipient the bill names, not just the first (oregon-budget#85): section 4
+        # of the unresolved report can now name any of them, and the crosswalk's decision
+        # about that body must count as inside the domain, not as naming "no document".
+        names = {(fm.get("appropriated_to") or "").strip()}
+        names |= {(r.get("name") or "").strip()
+                  for r in fm.get("appropriation_recipients") or []}
+        for name in sorted(n for n in names if n):
             out[name] = out.get(name, 0) + 1
     return out
 
@@ -106,6 +112,30 @@ def report_bodies(text: str) -> list[str]:
             continue
         cells = [c.strip() for c in line.strip("|").split("|")]
         first = cells[0]
+        if not first or set(first) <= set("-: ") or first.lower() == "bill says":
+            continue
+        out.append(first)
+    return out
+
+
+SECTION_3_RE = re.compile(r"^## 3\..*$", re.M)
+
+
+def nocode_bodies(text: str) -> list[str]:
+    """The bodies named in section 3 of _meta/unresolved-agencies.md: in the registry, with no
+    das_agency_number. A crosswalk `unmapped` entry about one of them records what the
+    registry holds, so it is not an orphan (a body the registry has by name used to be filed
+    under section 4, "no counterpart", and the entry was found there)."""
+    m = SECTION_3_RE.search(text)
+    if not m:
+        return []
+    body = text[m.end():].split("\n## ", 1)[0].split("\n---", 1)[0]
+    out = []
+    for line in body.splitlines():
+        line = line.strip()
+        if not line.startswith("|"):
+            continue
+        first = [c.strip() for c in line.strip("|").split("|")][0]
         if not first or set(first) <= set("-: ") or first.lower() == "bill says":
             continue
         out.append(first)
@@ -173,7 +203,8 @@ def check_report_readable(text: str | None) -> list[str]:
 def check(cw: dict, names: dict[str, int], bills: dict[str, int],
           stamped: list[dict], section_4_bodies: Sequence[str] = (),
           unslugged: list[dict] = (),
-          unjoined_bodies: Sequence[str] = ()) -> list[str]:
+          unjoined_bodies: Sequence[str] = (),
+          nocode_bodies: Sequence[str] = ()) -> list[str]:
     """Committed-data-only validation. Never touches the sibling.
 
     Returns a list of problems, each NAMING the offending string — a count alone sends
@@ -263,10 +294,11 @@ def check(cw: dict, names: dict[str, int], bills: dict[str, int],
     if section_4_bodies:
         orphaned = sorted(k for k in unmapped
                           if k in bills and k not in names
-                          and k not in set(section_4_bodies) | set(unjoined_bodies))
+                          and k not in set(section_4_bodies) | set(unjoined_bodies)
+                          | set(nocode_bodies))
         if orphaned:
             bad.append(f"{len(orphaned)} unmapped entry/entries carry a reason for a bill "
-                       f"string that sections 0 and 4 of _meta/unresolved-agencies.md no longer "
+                       f"string that sections 0, 3 and 4 of _meta/unresolved-agencies.md no longer "
                        f"name — regenerate the report, or say in the entry why it is "
                        f"recorded here: {orphaned[:5]}")
 
@@ -471,6 +503,111 @@ def verify_registry(cw: dict, index: dict[str, dict]) -> list[str]:
     return bad
 
 
+# Words that name a KIND of body, not a body. A registry `name` made only of these ("Board of
+# the State", "Commission") would equal the bill's wording of any body of that kind. Chosen
+# from the pinned registry (ERF 6f139e5, 2026-12-03): its 80 coded names run from two words
+# ("Judicial Department", "Employment Department", "Legislative Assembly") to nine, and every
+# one has at least one word outside this set -- so the gate refuses what no real name is,
+# rather than a length that would have refused three real bodies.
+GENERIC_NAME_WORDS = frozenset({
+    "of", "the", "and", "for", "state", "oregon", "department", "office", "commission", "board",
+    "division", "authority", "agency", "committee", "council"})
+MIN_NAME_WORDS = 2
+
+
+def _key(s: str) -> str:
+    return s.replace("\u2019", "'").replace("\u2018", "'").strip().lower()
+
+
+def _variants(k: str) -> tuple[str, ...]:
+    """The spellings `build_joins.resolve_agency` tries for a bill's wording `k` (already
+    normalised): itself, with "oregon " added, without "oregon ", without "state "."""
+    return (k, f"oregon {k}", k.removeprefix("oregon "), k.removeprefix("state "))
+
+
+def _reaches(x: str, y: str) -> bool:
+    """Would a bill's wording of one of these (already normalised) strings resolve to the other:
+    equal, or one is the other's Oregon/State variant."""
+    return x == y or x in _variants(y) or y in _variants(x)
+
+
+def _unsafe_key(k: str) -> bool:
+    """Too short, or made only of words that name a KIND of body, to be a join key."""
+    words = k.split()
+    return len(words) < MIN_NAME_WORDS or not set(words) - GENERIC_NAME_WORDS
+
+
+def registry_key_problems(orgs: list[dict]) -> list[str]:
+    """Problems that make a registry string unsafe as a join key (oregon-budget#85 review,
+    finding 8; second review, finding 9). Empty when it is safe.
+
+    `build_joins.erf_agencies` keys each coded row (one with a das_agency_number) on its
+    `oar_name`, its aliases and, last, its `name`. A bill's wording resolves to whichever row
+    holds the string or one of its Oregon/State variants. So this fails when
+
+      * a key (oar_name, alias or name) is held by two coded rows, or a `name` reaches another
+        coded row's key through a variant: a bill saying that name would resolve to a body
+        other than the one it names;
+      * a coded row's alias equals, or reaches through a variant, the name of a row with NO
+        das_agency_number, or an uncoded row's alias reaches a coded row's name: a bill naming
+        the uncoded body would join, silently, to another body's number;
+      * a `name` of a coded row has fewer than MIN_NAME_WORDS words, or no word outside
+        GENERIC_NAME_WORDS; an alias or `oar_name` has no word outside GENERIC_NAME_WORDS (an
+        acronym alias such as "OHA" is one word and legitimate): it would equal the wording of
+        any body of that kind.
+
+    Rows with no das_agency_number are never join keys, so they are checked only against the
+    coded rows' keys above. Each problem names the rows and the string.
+    """
+    coded = [o for o in orgs if o.get("das_agency_number")]
+    uncoded = [o for o in orgs if not o.get("das_agency_number") and o.get("slug")]
+    holders: dict[str, set[str]] = {}
+    for o in coded:
+        for k in [o.get("oar_name"), *(o.get("aliases") or []), o.get("name")]:
+            if k:
+                holders.setdefault(_key(k), set()).add(o["slug"])
+    bad: list[str] = []
+    for k, slugs in sorted(holders.items()):
+        if len(slugs) > 1:
+            bad.append(f"the join key {k!r} is held by {len(slugs)} registry rows "
+                       f"({', '.join(sorted(slugs))}): a bill's wording of it resolves to "
+                       f"whichever the generator sees last")
+    for o in coded:
+        name = o.get("name")
+        if name:
+            k = _key(name)
+            if _unsafe_key(k):
+                bad.append(f"{o['slug']}: name {name!r} is too short or too generic to be a "
+                           f"join key (needs at least {MIN_NAME_WORDS} words and one that "
+                           f"names a body, not a kind of body)")
+            for v in _variants(k):
+                other = holders.get(v, set()) - {o["slug"]}
+                if v != k and other:
+                    bad.append(f"{o['slug']}: name {name!r} reaches the join key {v!r} of "
+                               f"{', '.join(sorted(other))} through the Oregon/State "
+                               f"variants resolve_agency tries")
+        for field, strings in (("alias", o.get("aliases") or []),
+                               ("oar_name", [o["oar_name"]] if o.get("oar_name") else [])):
+            for s in strings:
+                # No length floor here: an acronym alias ("OHA", "DAS") is one word and is the
+                # point of an alias. Only a string made of kind-of-body words alone is refused.
+                if not set(_key(s).split()) - GENERIC_NAME_WORDS:
+                    bad.append(f"{o['slug']}: {field} {s!r} is too generic to be a join key "
+                               f"(every word names a kind of body, not a body)")
+    for u in uncoded:
+        for c in coded:
+            for a in c.get("aliases") or []:
+                if u.get("name") and _reaches(_key(a), _key(u["name"])):
+                    bad.append(f"{c['slug']}: alias {a!r} reaches the name {u['name']!r} of "
+                               f"{u['slug']}, a row with no das_agency_number: a bill naming "
+                               f"{u['name']!r} would join to {c['slug']}")
+            for a in u.get("aliases") or []:
+                if c.get("name") and _reaches(_key(a), _key(c["name"])):
+                    bad.append(f"{u['slug']}: alias {a!r} (a row with no das_agency_number) "
+                               f"reaches the name {c['name']!r} of {c['slug']}")
+    return bad
+
+
 def splice_fields(text: str, anchor: re.Pattern, insert: str,
                   strip: re.Pattern | None = None) -> str | None:
     """Splice `insert` into `text`'s frontmatter, immediately after the line `anchor`
@@ -616,7 +753,8 @@ def main() -> int:
         text = report.read_text(encoding="utf-8") if report.is_file() else None
         problems = check_report_readable(text)
         problems += check(cw, names, bills, docs, report_bodies(text or ""), unslugged,
-                          unjoined_bodies=unjoined_bodies(text or ""))
+                          unjoined_bodies=unjoined_bodies(text or ""),
+                          nocode_bodies=nocode_bodies(text or ""))
         for p in problems:
             print(f"FAIL  {p}", file=sys.stderr)
         reviewed = sum(1 for v in unmapped.values()
@@ -639,10 +777,14 @@ def main() -> int:
             return 2
         index = registry_index(reg)
         problems = verify_registry(cw, index)
+        problems += registry_key_problems(
+            (yaml.safe_load(reg.read_text(encoding="utf-8")) or {}).get("organizations") or [])
         for p in problems:
             print(f"FAIL  {p}", file=sys.stderr)
         print(f"{len(mapping)} mapped slug(s) and DAS number(s) checked against "
-              f"{len(index)} organizations in {reg}.")
+              f"{len(index)} organizations in {reg}; every coded row's join keys (oar_name, "
+              f"aliases, name) are held by one row, no name or alias is too generic, and no "
+              f"coded alias reaches the name of a row with no DAS number.")
         return 1 if problems else 0
 
     if args.stamp:

@@ -48,6 +48,734 @@ blank_recipient: false
 modifies_prior_appropriations: 331
 amends_prior_law: 2
 recipients_in_itemization: []
+appropriation_recipients:
+- name: Public Defense Services Commission
+  sections:
+  - '28'
+  - '122'
+  - '188'
+  stated_amounts:
+  - 380436
+  - 12806640
+  - 743588
+  shared_sections: []
+  biennium: ending 2023
+  biennium_fiscal_years:
+  - 2022
+  - 2023
+- name: Judicial Department
+  sections:
+  - '79'
+  - '293'
+  - '294'
+  - '336'
+  stated_amounts:
+  - 2000000
+  - 1500000
+  - 2000000
+  - 2334200
+  shared_sections: []
+  biennium: ending 2023
+  biennium_fiscal_years:
+  - 2022
+  - 2023
+- name: Oregon Business Development Department
+  sections:
+  - '82'
+  - '296'
+  - '297'
+  - '298'
+  - '299'
+  - '321'
+  - '415'
+  - '418'
+  stated_amounts:
+  - 89479
+  - 600000
+  - 984000
+  - 2000000
+  - 15000000
+  - 835000
+  - 6000000
+  - 1500000
+  shared_sections: []
+  biennium: ending 2023
+  biennium_fiscal_years:
+  - 2022
+  - 2023
+- name: Oregon Board of Licensed Professional Counselors and Therapists
+  sections:
+  - '92'
+  stated_amounts:
+  - 150000
+  shared_sections: []
+  biennium: ending 2023
+  biennium_fiscal_years:
+  - 2022
+  - 2023
+- name: Oregon Board of Psychology
+  sections:
+  - '93'
+  stated_amounts:
+  - 150000
+  shared_sections: []
+  biennium: ending 2023
+  biennium_fiscal_years:
+  - 2022
+  - 2023
+- name: Department of Justice
+  sections:
+  - '105'
+  - '216'
+  - '225'
+  - '226'
+  - '320'
+  stated_amounts:
+  - 4604932
+  - 314528
+  - 11250000
+  - 10000000
+  - 2750000
+  shared_sections: []
+  biennium: ending 2023
+  biennium_fiscal_years:
+  - 2022
+  - 2023
+- name: State Department of Energy
+  sections:
+  - '135'
+  - '393'
+  stated_amounts:
+  - 3500000
+  - 5000000
+  shared_sections: []
+  biennium: ending 2023
+  biennium_fiscal_years:
+  - 2022
+  - 2023
+- name: Water Resources Department
+  sections:
+  - '140'
+  stated_amounts:
+  - 435994
+  shared_sections: []
+  biennium: ending 2023
+  biennium_fiscal_years:
+  - 2022
+  - 2023
+- name: Department of Transportation
+  sections:
+  - '144'
+  - '342'
+  - '404'
+  stated_amounts:
+  - 3349960
+  - 7000000
+  - 1500000
+  shared_sections: []
+  biennium: ending 2023
+  biennium_fiscal_years:
+  - 2022
+  - 2023
+- name: Emergency Board
+  sections:
+  - '148'
+  - '312'
+  - '385'
+  - '447'
+  - '455'
+  stated_amounts:
+  - 5125000
+  - 50000000
+  - 42500000
+  - 10000000
+  - 19000000
+  shared_sections: []
+  biennium: ending 2023
+  biennium_fiscal_years:
+  - 2022
+  - 2023
+- name: Public Employees Retirement System
+  sections:
+  - '193'
+  stated_amounts:
+  - 17250000
+  shared_sections: []
+  biennium: ending 2023
+  biennium_fiscal_years:
+  - 2022
+  - 2023
+- name: Oregon Department of Administrative Services
+  sections:
+  - '221'
+  - '223'
+  - '323'
+  - '324'
+  - '325'
+  - '334'
+  - '343'
+  - '344'
+  - '345'
+  - '346'
+  - '379'
+  - '380'
+  - '381'
+  - '382'
+  - '383'
+  - '384'
+  - '423'
+  - '425'
+  - '445'
+  - '446'
+  - '451'
+  stated_amounts:
+  - 4000000
+  - 3345000
+  - 120000000
+  - 65000000
+  - 500000
+  - 1000000
+  - 22000000
+  - 7897000
+  - 1200000
+  - 8228100
+  - 100000
+  - 85661
+  - 69722
+  - 2534000
+  - 375000
+  - 10000000
+  - 10000000
+  shared_sections: []
+  biennium: ending 2023
+  biennium_fiscal_years:
+  - 2022
+  - 2023
+- name: Oregon Department of Emergency Management
+  sections:
+  - '233'
+  - '236'
+  - '241'
+  - '390'
+  stated_amounts:
+  - 7896756
+  - 757611
+  - 1576705
+  - 20000000
+  shared_sections: []
+  biennium: ending 2023
+  biennium_fiscal_years:
+  - 2022
+  - 2023
+- name: Housing and Community Services Department
+  sections:
+  - '246'
+  - '248'
+  - '250'
+  - '352'
+  - '353'
+  - '354'
+  - '355'
+  - '356'
+  - '357'
+  - '392'
+  stated_amounts:
+  - 10000000
+  - 165000000
+  - 40000000
+  - 35000000
+  - 20000000
+  - 20000000
+  - 15000000
+  - 500000
+  - 80000000
+  - 966262
+  shared_sections: []
+  biennium: ending 2023
+  biennium_fiscal_years:
+  - 2022
+  - 2023
+- name: State Department of Agriculture
+  sections:
+  - '253'
+  stated_amounts:
+  - 180000
+  shared_sections: []
+  biennium: ending 2023
+  biennium_fiscal_years:
+  - 2022
+  - 2023
+- name: Department of State Lands
+  sections:
+  - '286'
+  stated_amounts:
+  - 121000000
+  shared_sections: []
+  biennium: ending 2023
+  biennium_fiscal_years:
+  - 2022
+  - 2023
+- name: Department of State Police
+  sections:
+  - '291'
+  stated_amounts:
+  - 2600000
+  shared_sections: []
+  biennium: ending 2023
+  biennium_fiscal_years:
+  - 2022
+  - 2023
+- name: Oregon Watershed Enhancement Board
+  sections:
+  - '302'
+  - '303'
+  - '304'
+  - '306'
+  stated_amounts:
+  - 239000
+  - 5203786
+  - 10000000
+  - 5000000
+  shared_sections: []
+  biennium: ending 2023
+  biennium_fiscal_years:
+  - 2022
+  - 2023
+- name: Department of Education
+  sections:
+  - '358'
+  - '359'
+  - '360'
+  stated_amounts:
+  - 99714661
+  - 285339
+  - 50000000
+  shared_sections: []
+  biennium: null
+  biennium_fiscal_years: null
+- name: Oregon Health Authority
+  sections:
+  - '364'
+  - '368'
+  stated_amounts:
+  - 100000000
+  - 15000000
+  shared_sections: []
+  biennium: ending 2023
+  biennium_fiscal_years:
+  - 2022
+  - 2023
+- name: Department of Environmental Quality
+  sections:
+  - '395'
+  - '397'
+  stated_amounts:
+  - 15000000
+  - 15000000
+  shared_sections: []
+  biennium: ending 2023
+  biennium_fiscal_years:
+  - 2022
+  - 2023
+- name: State Department of Fish and Wildlife
+  sections:
+  - '401'
+  stated_amounts:
+  - 5000000
+  shared_sections: []
+  biennium: ending 2023
+  biennium_fiscal_years:
+  - 2022
+  - 2023
+- name: Higher Education Coordinating Commission
+  sections:
+  - '412'
+  stated_amounts: []
+  shared_sections: []
+  biennium: ending 2023
+  biennium_fiscal_years:
+  - 2022
+  - 2023
+- name: Department of Revenue
+  sections:
+  - '449'
+  stated_amounts:
+  - 400000
+  shared_sections: []
+  biennium: ending 2023
+  biennium_fiscal_years:
+  - 2022
+  - 2023
+- name: Oregon Department of Aviation
+  sections:
+  - '456'
+  - '457'
+  - '458'
+  stated_amounts:
+  - 2598406
+  - 540388
+  - 750000
+  shared_sections: []
+  biennium: ending 2023
+  biennium_fiscal_years:
+  - 2022
+  - 2023
+amended_sections: []
+non_appropriation_sections:
+  '6': adjustment
+  '7': adjustment
+  '9': adjustment
+  '12': adjustment
+  '14': adjustment
+  '19': adjustment
+  '22': adjustment
+  '23': adjustment
+  '24': adjustment
+  '27': adjustment
+  '29': adjustment
+  '37': adjustment
+  '58': limitation
+  '61': adjustment
+  '62': adjustment
+  '63': adjustment
+  '64': adjustment
+  '67': limitation
+  '71': limitation
+  '72': adjustment
+  '73': adjustment
+  '74': limitation
+  '75': limitation
+  '78': limitation
+  '80': adjustment
+  '83': limitation
+  '84': limitation
+  '95': limitation
+  '96': limitation
+  '101': limitation
+  '106': limitation
+  '107': limitation
+  '108': adjustment
+  '118': adjustment
+  '119': adjustment
+  '120': adjustment
+  '136': limitation
+  '137': adjustment
+  '146': adjustment
+  '149': adjustment
+  '152': adjustment
+  '157': adjustment
+  '160': adjustment
+  '163': adjustment
+  '166': adjustment
+  '169': adjustment
+  '172': adjustment
+  '176': adjustment
+  '179': limitation
+  '180': limitation
+  '181': adjustment
+  '185': adjustment
+  '190': limitation
+  '191': limitation
+  '192': adjustment
+  '197': adjustment
+  '198': adjustment
+  '204': adjustment
+  '206': limitation
+  '207': adjustment
+  '208': adjustment
+  '214': adjustment
+  '218': adjustment
+  '219': adjustment
+  '220': limitation
+  '224': limitation
+  '228': limitation
+  '229': adjustment
+  '230': adjustment
+  '234': limitation
+  '235': limitation
+  '237': limitation
+  '238': limitation
+  '240': limitation
+  '244': limitation
+  '254': adjustment
+  '255': adjustment
+  '256': adjustment
+  '258': adjustment
+  '259': adjustment
+  '260': adjustment
+  '271': adjustment
+  '275': adjustment
+  '277': adjustment
+  '280': adjustment
+  '282': adjustment
+  '288': adjustment
+  '290': adjustment
+  '305': limitation
+  '307': limitation
+  '314': adjustment
+  '315': adjustment
+  '316': adjustment
+  '317': adjustment
+  '318': adjustment
+  '322': amends
+  '329': adjustment
+  '330': adjustment
+  '335': adjustment
+  '349': adjustment
+  '350': adjustment
+  '365': adjustment
+  '367': adjustment
+  '369': adjustment
+  '371': adjustment
+  '373': adjustment
+  '375': adjustment
+  '377': adjustment
+  '378': adjustment
+  '387': adjustment
+  '389': adjustment
+  '391': limitation
+  '399': adjustment
+  '403': adjustment
+  '405': limitation
+  '409': adjustment
+  '411': adjustment
+  '416': limitation
+  '417': limitation
+  '422': limitation
+  '427': adjustment
+  '429': adjustment
+  '432': adjustment
+  '433': adjustment
+  '435': adjustment
+  '436': adjustment
+  '439': adjustment
+  '443': limitation
+  '444': adjustment
+  '464': limitation
+  '468': amends
+section_bienniums:
+  '6': ending 2023
+  '7': ending 2023
+  '9': ending 2023
+  '12': ending 2023
+  '14': ending 2023
+  '19': ending 2023
+  '22': ending 2023
+  '23': ending 2023
+  '24': ending 2023
+  '27': ending 2023
+  '28': ending 2023
+  '29': ending 2023
+  '37': ending 2023
+  '58': ending 2023
+  '61': ending 2023
+  '62': ending 2023
+  '63': ending 2023
+  '64': ending 2023
+  '67': ending 2023
+  '71': ending 2023
+  '72': ending 2023
+  '73': ending 2023
+  '74': ending 2023
+  '75': ending 2023
+  '78': ending 2023
+  '79': ending 2023
+  '80': ending 2023
+  '82': ending 2023
+  '83': ending 2023
+  '84': ending 2023
+  '92': ending 2023
+  '93': ending 2023
+  '95': ending 2023
+  '96': ending 2023
+  '101': ending 2023
+  '105': ending 2023
+  '106': ending 2023
+  '107': ending 2023
+  '108': ending 2023
+  '118': ending 2023
+  '119': ending 2023
+  '120': ending 2023
+  '122': ending 2023
+  '135': ending 2023
+  '136': ending 2023
+  '137': ending 2023
+  '140': ending 2023
+  '144': ending 2023
+  '146': ending 2023
+  '148': ending 2023
+  '149': ending 2023
+  '152': ending 2023
+  '157': ending 2023
+  '160': ending 2023
+  '163': ending 2023
+  '166': ending 2023
+  '169': ending 2023
+  '172': ending 2023
+  '176': ending 2023
+  '179': ending 2023
+  '180': ending 2023
+  '181': ending 2023
+  '185': ending 2023
+  '188': ending 2023
+  '190': ending 2023
+  '191': ending 2023
+  '192': ending 2023
+  '193': ending 2023
+  '197': ending 2023
+  '198': ending 2023
+  '204': ending 2023
+  '206': ending 2023
+  '207': ending 2023
+  '208': ending 2023
+  '214': ending 2023
+  '216': ending 2023
+  '218': ending 2023
+  '219': ending 2023
+  '220': ending 2023
+  '221': ending 2023
+  '223': ending 2023
+  '224': ending 2023
+  '225': ending 2023
+  '226': ending 2023
+  '228': ending 2023
+  '229': ending 2023
+  '230': ending 2023
+  '233': ending 2023
+  '234': ending 2023
+  '235': ending 2023
+  '236': ending 2023
+  '237': ending 2023
+  '238': ending 2023
+  '240': ending 2023
+  '241': ending 2023
+  '244': ending 2023
+  '246': ending 2023
+  '248': ending 2023
+  '250': ending 2023
+  '253': ending 2023
+  '254': ending 2023
+  '255': ending 2023
+  '256': ending 2023
+  '258': ending 2023
+  '259': ending 2023
+  '260': ending 2023
+  '271': ending 2023
+  '275': ending 2023
+  '277': ending 2023
+  '280': ending 2023
+  '282': ending 2023
+  '286': ending 2023
+  '288': ending 2023
+  '290': ending 2023
+  '291': ending 2023
+  '293': ending 2023
+  '294': ending 2023
+  '296': ending 2023
+  '297': ending 2023
+  '298': ending 2023
+  '299': ending 2023
+  '302': ending 2023
+  '303': ending 2023
+  '304': ending 2023
+  '305': ending 2023
+  '306': ending 2023
+  '307': ending 2023
+  '312': ending 2023
+  '314': ending 2023
+  '315': ending 2023
+  '316': ending 2023
+  '317': ending 2023
+  '318': ending 2023
+  '320': ending 2023
+  '321': ending 2023
+  '322': beginning 2021
+  '323': ending 2023
+  '324': ending 2023
+  '325': ending 2023
+  '329': ending 2023
+  '330': ending 2023
+  '334': ending 2023
+  '335': ending 2023
+  '336': ending 2023
+  '342': ending 2023
+  '343': ending 2023
+  '344': ending 2023
+  '345': ending 2023
+  '346': ending 2023
+  '349': ending 2023
+  '350': ending 2023
+  '352': ending 2023
+  '353': ending 2023
+  '354': ending 2023
+  '355': ending 2023
+  '356': ending 2023
+  '357': ending 2023
+  '358': null
+  '359': null
+  '360': null
+  '364': ending 2023
+  '365': ending 2023
+  '367': ending 2023
+  '368': ending 2023
+  '369': ending 2023
+  '371': ending 2023
+  '373': ending 2023
+  '375': ending 2023
+  '377': ending 2023
+  '378': ending 2023
+  '379': ending 2023
+  '380': ending 2023
+  '381': ending 2023
+  '382': ending 2023
+  '383': ending 2023
+  '384': ending 2023
+  '385': ending 2023
+  '387': ending 2023
+  '389': ending 2023
+  '390': ending 2023
+  '391': ending 2023
+  '392': ending 2023
+  '393': ending 2023
+  '395': ending 2023
+  '397': ending 2023
+  '399': ending 2023
+  '401': ending 2023
+  '403': ending 2023
+  '404': ending 2023
+  '405': ending 2023
+  '409': ending 2023
+  '411': ending 2023
+  '412': ending 2023
+  '415': ending 2023
+  '416': ending 2023
+  '417': ending 2023
+  '418': ending 2023
+  '422': ending 2023
+  '423': ending 2023
+  '425': ending 2023
+  '427': ending 2023
+  '429': ending 2023
+  '432': ending 2023
+  '433': ending 2023
+  '435': ending 2023
+  '436': ending 2023
+  '439': ending 2023
+  '443': ending 2023
+  '444': ending 2023
+  '445': ending 2023
+  '446': ending 2023
+  '447': ending 2023
+  '449': ending 2023
+  '451': ending 2023
+  '455': ending 2023
+  '456': ending 2023
+  '457': ending 2023
+  '458': ending 2023
+  '464': ending 2023
+  '468': beginning 2021
+adjustment_sections: 331
+appropriation_adjustment_sections: 148
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -61,15 +789,19 @@ recipients_in_itemization: []
 
 HB 5202 (2022R1): Appropriates moneys from General Fund to specified state agencies and Emergency Board for biennial expenses.
 
-Parsed context: appropriated to **Public Defense Services Commission**, out of the **General Fund**, for the biennium **ending 2023** (fiscal years 2022–2023).
+Parsed context: first of 25 recipients named: **Public Defense Services Commission**, out of the **General Fund**, for the biennium **ending 2023** (fiscal years 2022–2023).
 
 Extraction status: **items-without-stated-total**. No itemization to reconcile against.
 
-This bill appropriates in **218 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
+25 recipients are named in the appropriation sections this page reads: **Public Defense Services Commission** (sections 28, 122, 188, biennium ending 2023); **Judicial Department** (sections 79, 293, 294, 336, biennium ending 2023); **Oregon Business Development Department** (sections 82, 296, 297, 298, 299, 321, 415, 418, biennium ending 2023); **Oregon Board of Licensed Professional Counselors and Therapists** (section 92, biennium ending 2023); **Oregon Board of Psychology** (section 93, biennium ending 2023); **Department of Justice** (sections 105, 216, 225, 226, 320, biennium ending 2023); **State Department of Energy** (sections 135, 393, biennium ending 2023); **Water Resources Department** (section 140, biennium ending 2023); **Department of Transportation** (sections 144, 342, 404, biennium ending 2023); **Emergency Board** (sections 148, 312, 385, 447, 455, biennium ending 2023); **Public Employees Retirement System** (section 193, biennium ending 2023); **Oregon Department of Administrative Services** (sections 221, 223, 323, 324, 325, 334, 343, 344, 345, 346, 379, 380, 381, 382, 383, 384, 423, 425, 445, 446, 451, biennium ending 2023); **Oregon Department of Emergency Management** (sections 233, 236, 241, 390, biennium ending 2023); **Housing and Community Services Department** (sections 246, 248, 250, 352, 353, 354, 355, 356, 357, 392, biennium ending 2023); **State Department of Agriculture** (section 253, biennium ending 2023); **Department of State Lands** (section 286, biennium ending 2023); **Department of State Police** (section 291, biennium ending 2023); **Oregon Watershed Enhancement Board** (sections 302, 303, 304, 306, biennium ending 2023); **Department of Education** (sections 358, 359, 360, no biennium stated); **Oregon Health Authority** (sections 364, 368, biennium ending 2023); **Department of Environmental Quality** (sections 395, 397, biennium ending 2023); **State Department of Fish and Wildlife** (section 401, biennium ending 2023); **Higher Education Coordinating Commission** (section 412, biennium ending 2023); **Department of Revenue** (section 449, biennium ending 2023); **Oregon Department of Aviation** (sections 456, 457, 458, biennium ending 2023). Adjustment sections ("is increased by" / "is decreased by") are not read: 331 on this bill. Each section below says which recipient it names. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
+
+This bill appropriates in **220 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 
 The full text of this bill lives in the `oregon-legislature` corpus as `measure-2022r1-hb5202` and is referenced, not copied.
 
 ## Section 6 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -79,6 +811,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 7 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -86,6 +820,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | (1) | chapter 668, Oregon Laws 2021, for the biennium ending June 30, 2023, for health systems, health policy and analytics, and public health, is increased by | $3,000,000 | health, is  increased by $3,000,000 to temporarily increase behavioral health residential treat- ment provider rates. |
 
 ## Section 9 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -95,6 +831,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 12 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -102,6 +840,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | (6) | chapter 606, Oregon Laws 2021, for the biennium ending June 30, 2023, for aging and people with disabilities programs, is increased by | $9,093,426 | creased by $9,093,426 for compensation changes driven by collective bargaining for workers who are not state employees. |
 
 ## Section 14 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -111,6 +851,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 19 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -118,6 +860,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | (3) | chapter 427, Oregon Laws 2021, for the biennium ending June 30, 2023, for the Criminal Justice Division, is increased by | $1,157,838 | biennium ending June 30, 2023,  for the Criminal Justice Division, is increased by $1,157,838 to increase statewide criminal analytical support. |
 
 ## Section 22 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -127,6 +871,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 23 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -134,6 +880,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | (2) | chapter 430, Oregon Laws 2021, for the biennium ending June 30, 2023, for community programs, is decreased by | $191,677 | biennium ending June 30, 2023,  for community programs, is decreased by $191,677, for the Enrolled House Bill 5202 (HB 5202-A) Page 3 |
 
 ## Section 24 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -143,6 +891,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 27 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -150,6 +900,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | (2) | chapter 557, Oregon Laws 2021, for the biennium ending June 30, 2023, for operations, is increased by | $2,432,008 | biennium ending June 30, 2023, for operations, is increased by $2,432,008 for  the reorganiza- tion of the office of the State Court Administrator. |
 
 ## Section 28 — single-appropriation
+
+Recipient named in this section: **Public Defense Services Commission**.
 
 **Stated appropriation**
 
@@ -159,6 +911,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 29 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -166,6 +920,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | (3) | chapter 444, Oregon Laws 2021, for the biennium ending June 30, 2023, for the Appellate Division, is increased by | $259,969 | $259,969 for the Juvenile Appellate Section. |
 
 ## Section 37 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -175,13 +931,15 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 58 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2023, as the maximum limit for payment of expenses by the Department of Human Services”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
 | $750,000 | $750,000 is established for the biennium ending  June 30, 2023, as the maximum limit for payment of expenses by  the Department of Human Services from American Rescue Plan Act ⚠ this amount appears more than once in the bill |
 
 ## Section 61 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -191,6 +949,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 62 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -198,6 +958,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | (1) | chapter 468, Oregon Laws 2021, for the biennium ending June 30, 2023, for operations and health services, is decreased by | $131,200 | $131,200 to shift costs for the library services unit. |
 
 ## Section 63 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -207,6 +969,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 64 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -215,7 +979,7 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 67 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2023, as the maximum limit for payment of expenses by the Department of Justice”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -223,13 +987,15 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 71 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2023, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
 | $52,430 | SECTION 71. Notwithstanding any other law limiting expenditures, the amount of  $52,430 is established for the biennium ending June 30,  2023, as the maximum limit for payment of |
 
 ## Section 72 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -239,6 +1005,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 73 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -247,7 +1015,7 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 74 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2023, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -255,7 +1023,7 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 75 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2023, as the maximum limit for payment of expenses by the Judicial Department”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -263,13 +1031,15 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 78 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2023, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
 | $274,570 | $274,570 is established for the biennium ending  June 30, 2023, as the maximum limit for payment of  expenses from fees, moneys or other revenues, including Miscellaneous Receipts, |
 
 ## Section 79 — single-appropriation
+
+Recipient named in this section: **Judicial Department**.
 
 **Stated appropriation**
 
@@ -279,6 +1049,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 80 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -286,6 +1058,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | (1) | chapter 167, Oregon Laws 2021, for the biennium ending June 30, 2023, for administration, is increased by | $15,000 | by $15,000. |
 
 ## Section 82 — single-appropriation
+
+Recipient named in this section: **Oregon Business Development Department**.
 
 **Stated appropriation**
 
@@ -295,7 +1069,7 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 83 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2023, as the maximum limit for payment of expenses by the Oregon Business Development Department”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -303,13 +1077,15 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 84 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2023, as the maximum limit for payment of expenses by the Oregon Business Development Department”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
 | $2,940,041 | $2,940,041 is established for the biennium ending June 30, 2023, as  the maximum limit for payment of expenses by the Oregon Business  Development Department from the Tide Gate |
 
 ## Section 92 — single-appropriation
+
+Recipient named in this section: **Oregon Board of Licensed Professional Counselors and Therapists**.
 
 **Stated appropriation**
 
@@ -319,6 +1095,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 93 — single-appropriation
 
+Recipient named in this section: **Oregon Board of Psychology**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -327,7 +1105,7 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 95 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2023, as the maximum limit for payment of expenses by the State Department of Fish and Wildlife”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -335,7 +1113,7 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 96 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2023, as the maximum limit for payment of expenses by the State Marine Board”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -343,13 +1121,15 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 101 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2023, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
 | $6,394,311 | special governmental payments, is decreased by $6,394,311. ⚠ this amount appears more than once in the bill |
 
 ## Section 105 — single-appropriation
+
+Recipient named in this section: **Department of Justice**.
 
 **Stated appropriation**
 
@@ -359,7 +1139,7 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 106 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2023, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -367,13 +1147,15 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 107 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2023, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
 | $105,000 | $105,000 is established for the biennium ending  June 30, 2023, as the maximum limit for payment of  expenses from fees, moneys or other revenues, including Miscellaneous Receipts, |
 
 ## Section 108 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -383,6 +1165,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 118 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -390,6 +1174,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | (2) | chapter 557, Oregon Laws 2021, for the biennium ending June 30, 2023, for operations, is increased by | $337,000 | the biennium ending June  30, 2023, for operations, is increased by $337,000 for grand jury recordation. |
 
 ## Section 119 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -399,6 +1185,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 120 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -406,6 +1194,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | (2) | chapter 557, Oregon Laws 2021, for the biennium ending June 30, 2023, for operations, is increased by | $3,912,320 | the biennium ending June 30, 2023, for operations, is increased by $3,912,320 for the pretrial release program under chapter 643, Oregon Laws 2021. |
 
 ## Section 122 — single-appropriation
+
+Recipient named in this section: **Public Defense Services Commission**.
 
 **Stated appropriation**
 
@@ -415,6 +1205,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 135 — single-appropriation
 
+Recipient named in this section: **State Department of Energy**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -423,13 +1215,15 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 136 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2023, as the maximum limit for payment of expenses by the State Department of Energy”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
 | $3,500,000 | Project Loan Program, is decreased by $3,500,000. ⚠ this amount appears more than once in the bill |
 
 ## Section 137 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -439,6 +1233,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 140 — single-appropriation
 
+Recipient named in this section: **Water Resources Department**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -446,6 +1242,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $435,994 | the General Fund, the amount of $435,994, for positions and other  associated costs of ad- ministration of  the Water Well Abandonment, Repair and Replacement Fund established by |
 
 ## Section 144 — single-appropriation
+
+Recipient named in this section: **Department of Transportation**.
 
 **Stated appropriation**
 
@@ -455,6 +1253,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 146 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -462,6 +1262,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | (2) | chapter 505, Oregon Laws 2021, for the biennium ending June 30, 2023, for the Elections Division, is increased by | $327,122 | biennium ending June 30, 2023, for the Elections Division, is increased by $327,122 for position costs. |
 
 ## Section 148 — single-appropriation
+
+Recipient named in this section: **Emergency Board**.
 
 **Stated appropriation**
 
@@ -471,6 +1273,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 149 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -478,6 +1282,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | (1) | chapter 606, Oregon Laws 2021, for the biennium ending June 30, 2023, for central services, is decreased by | $368,453 | 2021, for the biennium ending June 30, 2023, for central services, is decreased by $368,453. |
 
 ## Section 152 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -487,6 +1293,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 157 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -494,6 +1302,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | (3) | chapter 606, Oregon Laws 2021, for the biennium ending June 30, 2023, for self-sufficiency programs, is decreased by | $5,125,710 | $5,125,710. |
 
 ## Section 160 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -503,6 +1313,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 163 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -510,6 +1322,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | (6) | chapter 606, Oregon Laws 2021, for the biennium ending June 30, 2023, for aging and people with disabilities programs, is decreased by | $54,943,191 | is decreased by $54,943,191. |
 
 ## Section 166 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -519,6 +1333,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 169 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -526,6 +1342,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | (5) | chapter 606, Oregon Laws 2021, for the biennium ending June 30, 2023, for child welfare programs, is increased by | $10,961,922 | $10,961,922 for position costs. |
 
 ## Section 172 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -535,6 +1353,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 176 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -543,7 +1363,7 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 179 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2023, as the maximum limit for payment of expenses by the Department of Human Services”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -551,13 +1371,25 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 180 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2023, as the maximum limit for payment of expenses by the Department of Human Services”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
 | $3,347,000 | $3,347,000 is established for the  biennium ending June 30, 2023, as the maximum limit for payment of expenses by  the Department of Human Services from American Rescue Plan Act |
 
+## Section 181 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
+**Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
+
+| Subsection | Text (parsed) | Amount | Verbatim source line |
+|---|---|---:|---|
+| (7) | chapter 606, Oregon Laws 2021, for the biennium ending June 30, 2023, for intellectual/developmental disabilities programs, is increased by | $1,525,311 | grams, is increased by $1,525,311 for a negotiated temporary COVID-19 incentive  payment to eligible Stabilization and Crisis Unit staff. |
+
 ## Section 185 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -567,6 +1399,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 188 — single-appropriation
 
+Recipient named in this section: **Public Defense Services Commission**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -575,7 +1409,7 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 190 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2023, as the maximum limit for payment of expenses by the Land Conservation and Development Commission”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -583,13 +1417,15 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 191 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2023, as the maximum limit for payment of expenses by the State Parks and Recreation Department”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
 | $250,000 | $250,000. ⚠ this amount appears more than once in the bill |
 
 ## Section 192 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -599,6 +1435,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 193 — single-appropriation
 
+Recipient named in this section: **Public Employees Retirement System**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -606,6 +1444,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $17,250,000 | out of the General Fund, the amount of $17,250,000, to be deposited in the Employer Incentive Fund established under section 1, chapter 105, Oregon Laws 2018. |
 
 ## Section 197 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -615,6 +1455,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 198 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -622,6 +1464,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | (3) | chapter 668, Oregon Laws 2021, for the biennium ending June 30, 2023, for central services, state assessments and enterprise-wide costs, is increased by | $354,921 | enterprise-wide costs,  is increased by $354,921 for administration of a statewide coordinated crisis system. |
 
 ## Section 204 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -631,7 +1475,7 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 206 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2023, as the maximum limit for payment of expenses by the Oregon Health Authority”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -639,13 +1483,27 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 207 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|
 | (1) | chapter 668, Oregon Laws 2021, for the biennium ending June 30, 2023, for health systems, health policy and analytics, and public health, is increased by | $397,478 | public health, is increased by $397,478 for health equity program and data support. |
 
+## Section 208 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
+**Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
+
+| Subsection | Text (parsed) | Amount | Verbatim source line |
+|---|---|---:|---|
+| (3) | chapter 668, Oregon Laws 2021, for the biennium ending June 30, 2023, for central services, state assessments and enterprise-wide costs, is increased by | $3,417,283 | enterprise-wide costs, is increased by $3,417,283 for  human resources program capacity and the transfer of funds between programs for health equity data support. |
+
 ## Section 214 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -655,6 +1513,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 216 — single-appropriation
 
+Recipient named in this section: **Department of Justice**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -662,6 +1522,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $314,528 | General Fund, the amount of $314,528, for the Criminal Justice Division, to  implement chapter 541, Oregon Laws 2021. |
 
 ## Section 218 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -671,6 +1533,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 219 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -679,13 +1543,15 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 220 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2023, as the maximum limit for payment of expenses by the Oregon Department of Administrative Services”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
 | $398,139 | $398,139 is established for the biennium ending June 30,  2023, as the maximum limit for payment of expenses by the Oregon Department  of Administrative Services from American |
 
 ## Section 221 — single-appropriation
+
+Recipient named in this section: **Oregon Department of Administrative Services**.
 
 **Stated appropriation**
 
@@ -695,6 +1561,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 223 — single-appropriation
 
+Recipient named in this section: **Oregon Department of Administrative Services**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -703,13 +1571,15 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 224 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2023, as the maximum limit for payment of expenses by the Oregon Department of Administrative Services”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
 | $26,323,860 | $26,323,860 is established for the biennium ending  June 30, 2023, as the maximum limit for payment of expenses by the Oregon  Department of Administrative Services from American |
 
 ## Section 225 — single-appropriation
+
+Recipient named in this section: **Department of Justice**.
 
 **Stated appropriation**
 
@@ -719,6 +1589,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 226 — single-appropriation
 
+Recipient named in this section: **Department of Justice**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -727,13 +1599,15 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 228 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2023, as the maximum limit for payment of expenses by the Department of Justice”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
 | $15,000,000 | $15,000,000 is established for the biennium ending June 30,  2023, as the maximum limit for Enrolled House Bill 5202 (HB 5202-A) Page 26 ⚠ this amount appears more than once in the bill |
 
 ## Section 229 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -743,6 +1617,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 230 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -750,6 +1626,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | (5) | chapter 662, Oregon Laws 2021, for the biennium ending June 30, 2023, for debt service, is decreased by | $1,576,705 | 2021, for the biennium ending June 30, 2023, for debt service,  is decreased by $1,576,705, for the establishment of the Oregon Department of Emergency Management. |
 
 ## Section 233 — single-appropriation
+
+Recipient named in this section: **Oregon Department of Emergency Management**.
 
 **Stated appropriation**
 
@@ -759,7 +1637,7 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 234 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2023, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -767,13 +1645,15 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 235 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2023, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
 | $68,337,111 | $68,337,111 is established for the biennium ending  June 30, 2023, as the maximum limit for payment of  expenses from fees, moneys or other revenues, including Miscellaneous Receipts, |
 
 ## Section 236 — single-appropriation
+
+Recipient named in this section: **Oregon Department of Emergency Management**.
 
 **Stated appropriation**
 
@@ -783,7 +1663,7 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 237 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2023, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -791,7 +1671,7 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 238 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2023, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -799,13 +1679,15 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 240 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2023, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
 | $665,143,048 | $665,143,048 is established for the biennium ending June 30,  2023, as the maximum limit for payment of expenses  from federal funds, other than those described in section 237 of this |
 
 ## Section 241 — single-appropriation
+
+Recipient named in this section: **Oregon Department of Emergency Management**.
 
 **Stated appropriation**
 
@@ -815,13 +1697,15 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 244 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2023, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
 | $7,368,864 | $7,368,864 is established for the biennium ending June 30, 2023, as  the maximum limit for payment of expenses from federal funds collected or received  by the Housing and Community |
 
 ## Section 246 — single-appropriation
+
+Recipient named in this section: **Housing and Community Services Department**.
 
 **Stated appropriation**
 
@@ -831,6 +1715,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 248 — single-appropriation
 
+Recipient named in this section: **Housing and Community Services Department**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -838,6 +1724,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $165,000,000 | 30, 2023, out of the General Fund, the amount  of $165,000,000, for deposit into the General Housing Account created by ORS 458.620, to provide financial assistance to aid  in the acqui- |
 
 ## Section 250 — single-appropriation
+
+Recipient named in this section: **Housing and Community Services Department**.
 
 **Stated appropriation**
 
@@ -847,6 +1735,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 253 — single-appropriation
 
+Recipient named in this section: **State Department of Agriculture**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -854,6 +1744,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $180,000 | of the General Fund,  the amount of $180,000, for the purposes of regulation and enforcement relating to animal rescue entities, as defined in ORS 609.415. |
 
 ## Section 254 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -863,6 +1755,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 255 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -870,6 +1764,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | (2) | chapter 673, Oregon Laws 2021, for the biennium ending June 30, 2023, for water quality, is increased by | $411,538 | Laws 2021, for the biennium ending June 30, 2023, for  water quality, is increased by $411,538 for laboratory operations. |
 
 ## Section 256 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -879,6 +1775,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 258 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -886,6 +1784,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | (1) | chapter 668, Oregon Laws 2021, for the biennium ending June 30, 2023, for health systems, health policy and analytics, and public health, is decreased by | $159,461,249 | public health, is decreased by $159,461,249 for rebalancing the agency’s budget. |
 
 ## Section 259 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -895,6 +1795,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 260 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -902,6 +1804,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | (3) | chapter 668, Oregon Laws 2021, for the biennium ending June 30, 2023, for central services, state assessments and enterprise-wide costs, is increased by | $18,230,180 | enterprise-wide costs, is increased by $18,230,180 for rebalancing the agency’s budget. |
 
 ## Section 271 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -911,6 +1815,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 275 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -918,6 +1824,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | (2) | chapter 668, Oregon Laws 2021, for the biennium ending June 30, 2023, for the Oregon State Hospital, is increased by | $10,810,943 | $10,810,943 for maintaining appropriate staffing levels. |
 
 ## Section 277 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -927,6 +1835,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 280 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -934,6 +1844,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | (3) | chapter 606, Oregon Laws 2021, for the biennium ending June 30, 2023, for self-sufficiency programs, is increased by | $1,005,329 | $1,005,329 for families experiencing low or no income. |
 
 ## Section 282 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -943,6 +1855,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 286 — single-appropriation
 
+Recipient named in this section: **Department of State Lands**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -950,6 +1864,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $121,000,000 | General Fund, the amount of $121,000,000 to ensure that financial obligations to the  Common School Fund related to the Elliott State Forest are satisfied. |
 
 ## Section 288 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -959,6 +1875,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 290 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -966,6 +1884,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | (1) | chapter 468, Oregon Laws 2021, for the biennium ending June 30, 2023, for operations and health services, is increased by | $51,421 | $51,421 for assessing gender-responsive practices in correctional settings. |
 
 ## Section 291 — single-appropriation
+
+Recipient named in this section: **Department of State Police**.
 
 **Stated appropriation**
 
@@ -975,6 +1895,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 293 — single-appropriation
 
+Recipient named in this section: **Judicial Department**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -982,6 +1904,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $1,500,000 | infrastructure, is increased by $1,500,000,  for the expenditure of moneys transferred by the Public Utilities Commission to the Broadband Fund established by section  4, chapter 17, ⚠ this amount appears more than once in the bill |
 
 ## Section 294 — single-appropriation
+
+Recipient named in this section: **Judicial Department**.
 
 **Stated appropriation**
 
@@ -991,6 +1915,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 296 — single-appropriation
 
+Recipient named in this section: **Oregon Business Development Department**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -998,6 +1924,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $600,000 | 2023, out of  the General Fund, the amount of $600,000, for the purpose of completing com- prehensive emerging sector market  analyses on organic agriculture and organic products, |
 
 ## Section 297 — single-appropriation
+
+Recipient named in this section: **Oregon Business Development Department**.
 
 **Stated appropriation**
 
@@ -1007,6 +1935,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 298 — single-appropriation
 
+Recipient named in this section: **Oregon Business Development Department**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -1014,6 +1944,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $2,000,000 | services, is increased by $2,000,000 for distribution to  nonprofit entities to assist survivors of domestic and sexual violence and human trafficking in maintaining or acquiring housing. ⚠ this amount appears more than once in the bill |
 
 ## Section 299 — single-appropriation
+
+Recipient named in this section: **Oregon Business Development Department**.
 
 **Stated appropriation**
 
@@ -1023,6 +1955,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 302 — single-appropriation
 
+Recipient named in this section: **Oregon Watershed Enhancement Board**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -1030,6 +1964,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $239,000 | out of the General Fund, the amount of $239,000,  for administrative costs associated with the distribution of funding and management of programs addressing drought conditions. |
 
 ## Section 303 — single-appropriation
+
+Recipient named in this section: **Oregon Watershed Enhancement Board**.
 
 **Stated appropriation**
 
@@ -1039,6 +1975,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 304 — single-appropriation
 
+Recipient named in this section: **Oregon Watershed Enhancement Board**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -1047,13 +1985,15 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 305 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2023, as the maximum limit for payment of expenses by the Oregon Watershed Enhancement Board”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
 | $10,000,000 | General Fund, the amount of $10,000,000,  for crime victim and survivor services, for deposit into the Oregon Domestic and Sexual Violence Services  Fund established under ORS 147.453. ⚠ this amount appears more than once in the bill |
 
 ## Section 306 — single-appropriation
+
+Recipient named in this section: **Oregon Watershed Enhancement Board**.
 
 **Stated appropriation**
 
@@ -1063,13 +2003,15 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 307 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2023, as the maximum limit for payment of expenses by the Oregon Watershed Enhancement Board”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
 | $5,000,000 | $5,000,000 is established for the  biennium ending June 30, 2023, as the maximum limit for payment of  expenses from fees, moneys or other revenues, including Miscellaneous Receipts, ⚠ this amount appears more than once in the bill |
 
 ## Section 312 — single-appropriation
+
+Recipient named in this section: **Emergency Board**.
 
 **Stated appropriation**
 
@@ -1079,6 +2021,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 314 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -1086,6 +2030,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | (8) | chapter 660, Oregon Laws 2021, for the biennium ending June 30, 2023, for public university statewide programs, is increased by | $7,500,000 | programs, is increased by $7,500,000 for the Strong Start Program. |
 
 ## Section 315 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -1095,6 +2041,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 316 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -1102,6 +2050,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | (8) | chapter 660, Oregon Laws 2021, for the biennium ending June 30, 2023, for public university statewide programs, is increased by | $700,000 | programs, is increased by $700,000 to  support the expansion of the University of Oregon College of Education’s Oregon Child Abuse Prevalence Study. |
 
 ## Section 317 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -1111,6 +2061,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 318 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -1118,6 +2070,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | (1) | chapter 468, Oregon Laws 2021, for the biennium ending June 30, 2023, for operations and health services is decreased by | $74,716,564 | $74,716,564. |
 
 ## Section 320 — single-appropriation
+
+Recipient named in this section: **Department of Justice**.
 
 **Stated appropriation**
 
@@ -1127,6 +2081,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 321 — single-appropriation
 
+Recipient named in this section: **Oregon Business Development Department**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -1134,6 +2090,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $835,000 | 2023, out of the General Fund, the  amount of $835,000, for distribution to the Crescent San- itary District for the retirement of debt related to its sewer collection  and treatment system |
 
 ## Section 322 — subsections-not-itemized
+
+This section opens "Section 196, chapter 669, Oregon Laws 2021, is amended to read": it restates an earlier Act's section, so what it says is that Act's appropriation, not an appropriation by this bill. Its recipient, amounts and biennium are counted for no recipient of this bill.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -1191,6 +2149,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 323 — single-appropriation
 
+Recipient named in this section: **Oregon Department of Administrative Services**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -1198,6 +2158,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $120,000,000 | 30, 2023, out of the General Fund, the amount of $120,000,000, for distribution  to the Portland Public Schools District for the relocation of the Harriet Tubman Middle School. |
 
 ## Section 324 — single-appropriation
+
+Recipient named in this section: **Oregon Department of Administrative Services**.
 
 **Stated appropriation**
 
@@ -1207,6 +2169,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 325 — single-appropriation
 
+Recipient named in this section: **Oregon Department of Administrative Services**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -1214,6 +2178,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $500,000 | 30, 2023, out of the General Fund, the amount of $500,000, for assessing  gender-responsive practices in correctional settings. |
 
 ## Section 329 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -1223,6 +2189,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 330 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -1230,6 +2198,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | (1) | chapter 603, Oregon Laws 2021, for the biennium ending June 30, 2023, for operations, is increased by | $3,609,588 | for the biennium  ending June 30, 2023, for operations, is increased by $3,609,588 for estab- lishing the Department of Early Learning and Care. |
 
 ## Section 334 — single-appropriation
+
+Recipient named in this section: **Oregon Department of Administrative Services**.
 
 **Stated appropriation**
 
@@ -1239,6 +2209,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 335 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -1246,6 +2218,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | (8) | chapter 660, Oregon Laws 2021, for the biennium ending June 30, 2023, for public university statewide programs, is increased by | $21,000,000 | programs, is increased by $21,000,000, for distribution to  Portland State University to fund $500 recruitment and retention payments to child care providers  working in Oregon through |
 
 ## Section 336 — single-appropriation
+
+Recipient named in this section: **Judicial Department**.
 
 **Stated appropriation**
 
@@ -1255,6 +2229,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 342 — single-appropriation
 
+Recipient named in this section: **Department of Transportation**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -1262,6 +2238,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $7,000,000 | the General Fund, the amount of $7,000,000,  for deposit into a subaccount of the Oregon Transportation Infrastructure Fund established under ORS 367.015,  for the purpose of fund- |
 
 ## Section 343 — single-appropriation
+
+Recipient named in this section: **Oregon Department of Administrative Services**.
 
 **Stated appropriation**
 
@@ -1271,6 +2249,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 344 — single-appropriation
 
+Recipient named in this section: **Oregon Department of Administrative Services**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -1278,6 +2258,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $7,897,000 | 30, 2023, out of the General Fund, the amount of $7,897,000, for distribution to United  We Heal Training for programs to support the expansion of child care services statewide. |
 
 ## Section 345 — single-appropriation
+
+Recipient named in this section: **Oregon Department of Administrative Services**.
 
 **Stated appropriation**
 
@@ -1287,6 +2269,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 346 — single-appropriation
 
+Recipient named in this section: **Oregon Department of Administrative Services**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -1294,6 +2278,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $8,228,100 | 30, 2023, out of the General Fund,  the amount of $8,228,100, for distribution to Enrolled House Bill 5202 (HB 5202-A) Page 40 |
 
 ## Section 349 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -1303,6 +2289,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 350 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -1310,6 +2298,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | (5) | chapter 606, Oregon Laws 2021, for the biennium ending June 30, 2023, for child welfare programs, is increased by | $250,000 | $250,000. |
 
 ## Section 352 — single-appropriation
+
+Recipient named in this section: **Housing and Community Services Department**.
 
 **Stated appropriation**
 
@@ -1319,6 +2309,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 353 — single-appropriation
 
+Recipient named in this section: **Housing and Community Services Department**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -1326,6 +2318,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $20,000,000 | $20,000,000. ⚠ this amount appears more than once in the bill |
 
 ## Section 354 — single-appropriation
+
+Recipient named in this section: **Housing and Community Services Department**.
 
 **Stated appropriation**
 
@@ -1335,6 +2329,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 355 — single-appropriation
 
+Recipient named in this section: **Housing and Community Services Department**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -1342,6 +2338,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $15,000,000 | $15,000,000 is established for the biennium ending June 30,  2023, as the maximum limit for Enrolled House Bill 5202 (HB 5202-A) Page 26 ⚠ this amount appears more than once in the bill |
 
 ## Section 356 — single-appropriation
+
+Recipient named in this section: **Housing and Community Services Department**.
 
 **Stated appropriation**
 
@@ -1351,6 +2349,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 357 — single-appropriation
 
+Recipient named in this section: **Housing and Community Services Department**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -1358,6 +2358,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $80,000,000 | 30, 2023, out of  the General Fund, the amount of $80,000,000 for homelessness response and prevention services delivered through agency programs and community partners. |
 
 ## Section 358 — single-appropriation
+
+Recipient named in this section: **Department of Education**.
 
 **Stated appropriation**
 
@@ -1367,6 +2369,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 359 — single-appropriation
 
+Recipient named in this section: **Department of Education**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -1374,6 +2378,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $285,339 | 2022 Act and  ending January 1, 2023, out of the General Fund, the amount of $285,339 for the staffing and other administrative costs of administering the Summer Learning Program. |
 
 ## Section 360 — single-appropriation
+
+Recipient named in this section: **Department of Education**.
 
 **Stated appropriation**
 
@@ -1383,6 +2389,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 364 — single-appropriation
 
+Recipient named in this section: **Oregon Health Authority**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -1390,6 +2398,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $100,000,000 | Oregon Laws 2021, for the biennium ending June 30, 2023, is decreased by $100,000,000. ⚠ this amount appears more than once in the bill |
 
 ## Section 365 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -1399,6 +2409,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 367 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -1406,6 +2418,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | (1) | chapter 668, Oregon Laws 2021, for the biennium ending June 30, 2023, for health systems, health policy and analytics, and public health, is increased by | $5,000,000 | $5,000,000 is established for the  biennium ending June 30, 2023, as the maximum limit for payment of  expenses from fees, moneys or other revenues, including Miscellaneous Receipts, |
 
 ## Section 368 — single-appropriation
+
+Recipient named in this section: **Oregon Health Authority**.
 
 **Stated appropriation**
 
@@ -1415,6 +2429,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 369 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -1422,6 +2438,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | (1) | chapter 668, Oregon Laws 2021, for the biennium ending June 30, 2023, for health systems, health policy and analytics, and public health, is increased by | $246,476 | public health, is increased by $246,476 for costs associated with implementing  chapter ___, Oregon Laws 2022 (Enrolled House Bill 4045). |
 
 ## Section 371 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -1431,6 +2449,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 373 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -1438,6 +2458,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | (7) | chapter 606, Oregon Laws 2021, for the biennium ending June 30, 2023, for intellectual/developmental disabilities programs, is increased by | $46,000 | grams, is increased by $46,000 to  increase the private duty nursing rate for in-home intensive care for children. |
 
 ## Section 375 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -1447,6 +2469,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 377 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -1455,13 +2479,17 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 378 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|
-| (7) | chapter 444, Oregon Enrolled House Bill 5202 (HB 5202-A) Page 43 Laws 2021, for the biennium ending June 30, 2023, for the Juvenile Division, is increased by | $195,833 | $195,833, for the Parent Child Representation Program and family treatment courts. |
+| (7) | chapter 444, Oregon Laws 2021, for the biennium ending June 30, 2023, for the Juvenile Division, is increased by | $195,833 | $195,833, for the Parent Child Representation Program and family treatment courts. |
 
 ## Section 379 — items-without-stated-total
+
+Recipient named in this section: **Oregon Department of Administrative Services**.
 
 **Line items**
 
@@ -1478,6 +2506,7 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | 9 | City of Eugene for shelter services and infrastructure, hygiene services and homeless outreach | $5,000,000 | $5,000,000 is established for the  biennium ending June 30, 2023, as the maximum limit for payment of  expenses from fees, moneys or other revenues, including Miscellaneous Receipts, ⚠ |
 | 10 | City of Salem for shelter services and infrastructure, hygiene services and homeless outreach | $2,500,000 | chapter 643, Oregon Laws 2021, is decreased by $2,500,000. ⚠ |
 | 11 | City of Bend for shelter services and infrastructure, hygiene services and homeless outreach | $1,500,000 | infrastructure, is increased by $1,500,000,  for the expenditure of moneys transferred by the Public Utilities Commission to the Broadband Fund established by section  4, chapter 17, ⚠ |
+| 12 | City of Medford for shelter services and infrastructure, hygiene services and homeless outreach | $1,500,000 | infrastructure, is increased by $1,500,000,  for the expenditure of moneys transferred by the Public Utilities Commission to the Broadband Fund established by section  4, chapter 17, ⚠ |
 | 13 | City of Eugene for trash and sanitation services | $750,000 | $750,000 is established for the biennium ending  June 30, 2023, as the maximum limit for payment of expenses by  the Department of Human Services from American Rescue Plan Act ⚠ |
 | 14 | City of Salem for trash and sanitation services | $750,000 | $750,000 is established for the biennium ending  June 30, 2023, as the maximum limit for payment of expenses by  the Department of Human Services from American Rescue Plan Act ⚠ |
 | 15 | City of Bend for trash and sanitation services | $400,000 | and sanitation services ............. $ 400,000 (16) City of Medford for trash ⚠ |
@@ -1486,9 +2515,11 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | 18 | City of Corvallis for trash and sanitation services | $250,000 | $250,000. ⚠ |
 | 19 | City of Albany for trash and sanitation services | $250,000 | $250,000. ⚠ |
 
-Line items sum to **$96,500,000** — which matches NO stated appropriation in this section.
+Line items sum to **$98,000,000** — which matches NO stated appropriation in this section.
 
 ## Section 380 — single-appropriation
+
+Recipient named in this section: **Oregon Department of Administrative Services**.
 
 **Stated appropriation**
 
@@ -1498,6 +2529,8 @@ Line items sum to **$96,500,000** — which matches NO stated appropriation in t
 
 ## Section 381 — single-appropriation
 
+Recipient named in this section: **Oregon Department of Administrative Services**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -1505,6 +2538,8 @@ Line items sum to **$96,500,000** — which matches NO stated appropriation in t
 | $85,661 | 30, 2023, out of the General Fund, the amount of $85,661, for distribution to the City of  Gates to offset revenue loss from the 2020 wildfires. |
 
 ## Section 382 — single-appropriation
+
+Recipient named in this section: **Oregon Department of Administrative Services**.
 
 **Stated appropriation**
 
@@ -1514,6 +2549,8 @@ Line items sum to **$96,500,000** — which matches NO stated appropriation in t
 
 ## Section 383 — single-appropriation
 
+Recipient named in this section: **Oregon Department of Administrative Services**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -1521,6 +2558,8 @@ Line items sum to **$96,500,000** — which matches NO stated appropriation in t
 | $2,534,000 | 30, 2023, out of the General Fund, the amount of $2,534,000, for  distribution to the City of Phoenix to support the construction of the Public Safety Center. |
 
 ## Section 384 — single-appropriation
+
+Recipient named in this section: **Oregon Department of Administrative Services**.
 
 **Stated appropriation**
 
@@ -1530,6 +2569,8 @@ Line items sum to **$96,500,000** — which matches NO stated appropriation in t
 
 ## Section 385 — single-appropriation
 
+Recipient named in this section: **Emergency Board**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -1537,6 +2578,8 @@ Line items sum to **$96,500,000** — which matches NO stated appropriation in t
 | $42,500,000 | the amount of $42,500,000, to be allocated to the Oregon Health  Authority for increasing be- havioral health provider rates. |
 
 ## Section 387 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -1546,6 +2589,8 @@ Line items sum to **$96,500,000** — which matches NO stated appropriation in t
 
 ## Section 389 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -1553,6 +2598,8 @@ Line items sum to **$96,500,000** — which matches NO stated appropriation in t
 | (3) | chapter 662, Oregon Laws 2021, for the biennium ending June 30, 2023, is decreased by | $20,000,000 | 2021, for the biennium ending June 30, 2023, is decreased by  $20,000,000, for matching funds for the Federal Emergency Management Agency’s Hazard Mitigation Grant Program. |
 
 ## Section 390 — single-appropriation
+
+Recipient named in this section: **Oregon Department of Emergency Management**.
 
 **Stated appropriation**
 
@@ -1562,13 +2609,15 @@ Line items sum to **$96,500,000** — which matches NO stated appropriation in t
 
 ## Section 391 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2023, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
 | $20,000,000 | $20,000,000. ⚠ this amount appears more than once in the bill |
 
 ## Section 392 — single-appropriation
+
+Recipient named in this section: **Housing and Community Services Department**.
 
 **Stated appropriation**
 
@@ -1578,6 +2627,8 @@ Line items sum to **$96,500,000** — which matches NO stated appropriation in t
 
 ## Section 393 — single-appropriation
 
+Recipient named in this section: **State Department of Energy**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -1585,6 +2636,8 @@ Line items sum to **$96,500,000** — which matches NO stated appropriation in t
 | $5,000,000 | out of the General Fund,  the amount of $5,000,000, for deposit in the Oregon Agricultural Heritage Fund established under ORS 541.978, for the uses described in ORS 541.979. ⚠ this amount appears more than once in the bill |
 
 ## Section 395 — single-appropriation
+
+Recipient named in this section: **Department of Environmental Quality**.
 
 **Stated appropriation**
 
@@ -1594,6 +2647,8 @@ Line items sum to **$96,500,000** — which matches NO stated appropriation in t
 
 ## Section 397 — single-appropriation
 
+Recipient named in this section: **Department of Environmental Quality**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -1601,6 +2656,8 @@ Line items sum to **$96,500,000** — which matches NO stated appropriation in t
 | $15,000,000 | 2023, out of the General Fund,  the amount of $15,000,000, for distribution to the Oregon International Port of Coos Bay for the Coos Bay Channel Modification Project. ⚠ this amount appears more than once in the bill |
 
 ## Section 399 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -1610,6 +2667,8 @@ Line items sum to **$96,500,000** — which matches NO stated appropriation in t
 
 ## Section 401 — single-appropriation
 
+Recipient named in this section: **State Department of Fish and Wildlife**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -1617,6 +2676,8 @@ Line items sum to **$96,500,000** — which matches NO stated appropriation in t
 | $5,000,000 | out of the General Fund,  the amount of $5,000,000, for deposit in the Oregon Agricultural Heritage Fund established under ORS 541.978, for the uses described in ORS 541.979. ⚠ this amount appears more than once in the bill |
 
 ## Section 403 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -1626,6 +2687,8 @@ Line items sum to **$96,500,000** — which matches NO stated appropriation in t
 
 ## Section 404 — single-appropriation
 
+Recipient named in this section: **Department of Transportation**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -1634,7 +2697,7 @@ Line items sum to **$96,500,000** — which matches NO stated appropriation in t
 
 ## Section 405 — subsections-not-itemized
 
-**Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
+**Amounts in this section are expenditure limitations, not appropriations.** The bill's own words: “are established for the biennium ending June 30, 2023, as the maximum limits for payment of expenses by the Department of Transportation”. They are counted in no recipient's total and must never be summed with an appropriation or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|
@@ -1645,6 +2708,8 @@ Line items sum to **$96,500,000** — which matches NO stated appropriation in t
 
 ## Section 409 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -1652,6 +2717,8 @@ Line items sum to **$96,500,000** — which matches NO stated appropriation in t
 | (7) | chapter 660, Oregon Laws 2021, for the biennium ending June 30, 2023, for Oregon Health and Science University education and other programs, is increased by | $1,500,000 | infrastructure, is increased by $1,500,000,  for the expenditure of moneys transferred by the Public Utilities Commission to the Broadband Fund established by section  4, chapter 17, |
 
 ## Section 411 — items-without-stated-total
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Line items**
 
@@ -1667,13 +2734,15 @@ Line items sum to **$37,992,845** — which matches NO stated appropriation in t
 
 ## Section 412 — items-without-stated-total
 
+Recipient named in this section: **Higher Education Coordinating Commission**.
+
 **Line items**
 
 | # | Purpose (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|
 | 1 | Southwestern Oregon Community College for a new fire training tower | $755,000 | fire training tower .................... $ 755,000 (2) Linn-Benton Community College |
 | 2 | Linn-Benton Community College for the Takena Hall elevator | $577,500 | for the Takena Hall elevator .... $ 577,500 (3) Treasure Valley Community |
-| 3 | Treasure Valley Community College for the Renewable Energy Apprenticeship and Enrolled House Bill 5202 (HB 5202-A) Page 48 Pre-Apprenticeship Programs | $2,500,000 | chapter 643, Oregon Laws 2021, is decreased by $2,500,000. ⚠ |
+| 3 | Treasure Valley Community College for the Renewable Energy Apprenticeship and Pre-Apprenticeship Programs | $2,500,000 | chapter 643, Oregon Laws 2021, is decreased by $2,500,000. ⚠ |
 | 4 | Oregon State University for the Innovation District Landfill Project | $10,000,000 | General Fund, the amount of $10,000,000,  for crime victim and survivor services, for deposit into the Oregon Domestic and Sexual Violence Services  Fund established under ORS 147.453. ⚠ |
 | 5 | Eastern Oregon University for Visual and Performing Arts Scholarship | $1,000,000 | is increased by $1,000,000 for Educator Equity Plan Grants. ⚠ |
 | 6 | Oregon State University for the modernization of the Oregon Agricultural Research Center | $250,000 | $250,000. ⚠ |
@@ -1681,6 +2750,8 @@ Line items sum to **$37,992,845** — which matches NO stated appropriation in t
 Line items sum to **$15,082,500** — which matches NO stated appropriation in this section.
 
 ## Section 415 — single-appropriation
+
+Recipient named in this section: **Oregon Business Development Department**.
 
 **Stated appropriation**
 
@@ -1690,7 +2761,7 @@ Line items sum to **$15,082,500** — which matches NO stated appropriation in t
 
 ## Section 416 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2023, as the maximum limit for payment of expenses by the Oregon Business Development Department”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -1698,7 +2769,7 @@ Line items sum to **$15,082,500** — which matches NO stated appropriation in t
 
 ## Section 417 — subsections-not-itemized
 
-**Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
+**Amounts in this section are expenditure limitations, not appropriations.** The bill's own words: “are established for the biennium ending June 30, 2023, as the maximum limits for payment of expenses by the Oregon Business Development Department”. They are counted in no recipient's total and must never be summed with an appropriation or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|
@@ -1707,13 +2778,15 @@ Line items sum to **$15,082,500** — which matches NO stated appropriation in t
 | (3) | Hyak Tongue Point, LLC - 1500 Metric Ton Mobile Lift Project | $7,000,000 | the General Fund, the amount of $7,000,000,  for deposit into a subaccount of the Oregon Transportation Infrastructure Fund established under ORS 367.015,  for the purpose of fund- |
 | (4) | City of Reedsport - Flood reduction resiliency project | $1,150,260 | reduction resiliency project ...... $ 1,150,260 (5) City of Waldport - |
 | (5) | City of Waldport - Wastewater Treatment Plant Disinfection System Improvements | $1,400,000 | Improvements ........................... $ 1,400,000 (6) City of Mill City |
-| (6) | City of Mill City Enrolled House Bill 5202 (HB 5202-A) Page 49 Sewer Improvements | $2,500,000 | chapter 643, Oregon Laws 2021, is decreased by $2,500,000. |
+| (6) | City of Mill City Sewer Improvements | $2,500,000 | chapter 643, Oregon Laws 2021, is decreased by $2,500,000. |
 | (7) | City of Aumsville - Drinking Water System Improvements | $757,000 | Water System Improvements ... $ 757,000 (8) City of Lafayette |
 | (8) | City of Lafayette Reservoir Project | $2,250,000 | Reservoir Project ...................... $ 2,250,000 (9) City of Falls City |
 | (9) | City of Falls City Wastewater Treatment Facility | $2,500,000 | chapter 643, Oregon Laws 2021, is decreased by $2,500,000. |
 | (10) | City of Merrill - Water Line Improvements | $275,000 | Line Improvements ................... $ 275,000 SECTION 418. In addition to and not in lieu of  any other appropriation, there is appro- |
 
 ## Section 418 — single-appropriation
+
+Recipient named in this section: **Oregon Business Development Department**.
 
 **Stated appropriation**
 
@@ -1723,7 +2796,7 @@ Line items sum to **$15,082,500** — which matches NO stated appropriation in t
 
 ## Section 422 — subsections-not-itemized
 
-**Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
+**Amounts in this section are expenditure limitations, not appropriations.** The bill's own words: “are established for the biennium ending June 30, 2023, as the maximum limit for payment of expenses”. They are counted in no recipient's total and must never be summed with an appropriation or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|
@@ -1733,10 +2806,13 @@ Line items sum to **$15,082,500** — which matches NO stated appropriation in t
 
 ## Section 423 — items-without-stated-total
 
+Recipient named in this section: **Oregon Department of Administrative Services**.
+
 **Line items**
 
 | # | Purpose (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|
+| 1 | Grande Ronde Hospital Foundation for the expansion of the Surgical Center and facilities | $5,000,000 | $5,000,000 is established for the  biennium ending June 30, 2023, as the maximum limit for payment of  expenses from fees, moneys or other revenues, including Miscellaneous Receipts, ⚠ |
 | 2 | City of Ashland for the Briscoe School Rehabilitation | $1,300,000 | Briscoe School Rehabilitation ... $ 1,300,000 (3) Marion-Polk Food Share for |
 | 3 | Marion-Polk Food Share for the AWARE Food Bank | $2,407,500 | the AWARE Food Bank ............ $ 2,407,500 (4) Farmworker Housing Development |
 | 4 | Farmworker Housing Development Corporation for the Cipriano Ferrell Education Center Renovation | $1,000,000 | is increased by $1,000,000 for Educator Equity Plan Grants. ⚠ |
@@ -1755,7 +2831,7 @@ Line items sum to **$15,082,500** — which matches NO stated appropriation in t
 | 17 | City of Independence to support the 9th Street Lift Station upgrade | $2,000,000 | services, is increased by $2,000,000 for distribution to  nonprofit entities to assist survivors of domestic and sexual violence and human trafficking in maintaining or acquiring housing. ⚠ |
 | 18 | Benton County Crisis Center | $5,450,002 | (18) Benton County Crisis Center .... $ 5,450,002 (19) Peace Village to support |
 | 19 | Peace Village to support SquareOne Villages | $3,300,000 | SquareOne Villages ................... $ 3,300,000 (20) MountainStar Family Relief |
-| 20 | MountainStar Family Relief Enrolled House Bill 5202 (HB 5202-A) Page 51 Nursery to support the La Pine Satellite Location | $165,000 | 30, 2023, out of the General Fund, the amount  of $165,000,000, for deposit into the General Housing Account created by ORS 458.620, to provide financial assistance to aid  in the acqui- ⚠ |
+| 20 | MountainStar Family Relief Nursery to support the La Pine Satellite Location | $165,000 | 30, 2023, out of the General Fund, the amount  of $165,000,000, for deposit into the General Housing Account created by ORS 458.620, to provide financial assistance to aid  in the acqui- ⚠ |
 | 21 | Lane County for Emergency Response Functionality | $5,000,000 | $5,000,000 is established for the  biennium ending June 30, 2023, as the maximum limit for payment of  expenses from fees, moneys or other revenues, including Miscellaneous Receipts, ⚠ |
 | 22 | Health Care Hub of South Deschutes County for the La Pine Community Health Center | $3,000,000 | health, is  increased by $3,000,000 to temporarily increase behavioral health residential treat- ment provider rates. ⚠ |
 | 23 | Cultivate Initiatives for the Resource Hub and Navigation Center | $2,950,000 | Center ....................................... $ 2,950,000 (24) City of Salem to support |
@@ -1772,9 +2848,11 @@ Line items sum to **$15,082,500** — which matches NO stated appropriation in t
 | 34 | Salem Housing Authority to support Yaquina Hall | $1,500,000 | infrastructure, is increased by $1,500,000,  for the expenditure of moneys transferred by the Public Utilities Commission to the Broadband Fund established by section  4, chapter 17, ⚠ |
 | 35 | Wallowa History Center to support the restoration of the Bear-Sleds Ranger District Compound | $500,000 | Well Repair .........................................$ 500,000 (38) City of Gates - Water Meter ⚠ |
 
-Line items sum to **$85,473,714** — which matches NO stated appropriation in this section.
+Line items sum to **$90,473,714** — which matches NO stated appropriation in this section.
 
 ## Section 425 — items-without-stated-total
+
+Recipient named in this section: **Oregon Department of Administrative Services**.
 
 **Line items**
 
@@ -1830,6 +2908,8 @@ Line items sum to **$45,900,992** — which matches NO stated appropriation in t
 
 ## Section 427 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -1837,6 +2917,8 @@ Line items sum to **$45,900,992** — which matches NO stated appropriation in t
 | (4) | chapter 660, Oregon Laws 2021, for the biennium ending June 30, 2023, for Oregon Opportunity Grants, is decreased by | $17,546,266 | $17,546,266 to account for additional Lottery Funds revenues for the program. |
 
 ## Section 429 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -1846,6 +2928,8 @@ Line items sum to **$45,900,992** — which matches NO stated appropriation in t
 
 ## Section 432 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -1853,6 +2937,8 @@ Line items sum to **$45,900,992** — which matches NO stated appropriation in t
 | (1) | chapter 559, Oregon Laws 2021, for the biennium ending June 30, 2023, for general program, is decreased by | $9,500,000 | Resilient) program .................... $ 9,500,000 (9) Columbia Gorge Children’s |
 
 ## Section 433 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -1862,6 +2948,8 @@ Line items sum to **$45,900,992** — which matches NO stated appropriation in t
 
 ## Section 435 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -1869,6 +2957,8 @@ Line items sum to **$45,900,992** — which matches NO stated appropriation in t
 | (1) | chapter 559, Oregon Laws 2021, for the biennium ending June 30, 2023, for the Eighty-first Legislative Assembly, is decreased by | $236,004 | by $236,004. |
 
 ## Section 436 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -1878,6 +2968,8 @@ Line items sum to **$45,900,992** — which matches NO stated appropriation in t
 
 ## Section 439 — subsections-not-itemized
 
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
+
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
@@ -1886,13 +2978,15 @@ Line items sum to **$45,900,992** — which matches NO stated appropriation in t
 
 ## Section 443 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2023, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
 | $235,000 | $235,000 is established for the biennium ending  June 30, 2023, as the maximum limit for payment of  expenses from fees, moneys or other revenues, including Miscellaneous Receipts, |
 
 ## Section 444 — subsections-not-itemized
+
+This section raises or lowers an earlier appropriation or limitation ("is increased by" / "is decreased by"). The amounts below are adjustments to an amount another Act set, not an appropriation by this bill, and are counted for no recipient.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -1902,6 +2996,8 @@ Line items sum to **$45,900,992** — which matches NO stated appropriation in t
 
 ## Section 445 — single-appropriation
 
+Recipient named in this section: **Oregon Department of Administrative Services**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -1910,12 +3006,14 @@ Line items sum to **$45,900,992** — which matches NO stated appropriation in t
 
 ## Section 446 — items-without-stated-total
 
+Recipient named in this section: **Oregon Department of Administrative Services**.
+
 **Line items**
 
 | # | Purpose (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|
 | 1 | Lane County for the East Gateway construction | $150,000 | biennium ending June 30, 2023, out of the General Fund, the  amount of $150,000, for a de- mographic study of licensees and a diversity plan. ⚠ |
-| 2 | Lane County for Phase 1 construction of the South Enrolled House Bill 5202 (HB 5202-A) Page 56 Lane Health Clinic | $250,000 | $250,000. ⚠ |
+| 2 | Lane County for Phase 1 construction of the South Lane Health Clinic | $250,000 | $250,000. ⚠ |
 | 3 | City of Oakridge for renovation of the Willamette Activity Center | $1,500,000 | infrastructure, is increased by $1,500,000,  for the expenditure of moneys transferred by the Public Utilities Commission to the Broadband Fund established by section  4, chapter 17, ⚠ |
 | 4 | City of Florence for the Emergency Fuel Station project | $250,000 | $250,000. ⚠ |
 | 5 | Lane County for the Goodpasture Covered Bridge Rehabilitation project | $3,600,000 | ment of Human Services, for vocational rehabilitation services, is increased by  $3,600,000 to increase provider rates for employment services. ⚠ |
@@ -1923,6 +3021,8 @@ Line items sum to **$45,900,992** — which matches NO stated appropriation in t
 Line items sum to **$5,750,000** — which matches NO stated appropriation in this section.
 
 ## Section 447 — single-appropriation
+
+Recipient named in this section: **Emergency Board**.
 
 **Stated appropriation**
 
@@ -1932,6 +3032,8 @@ Line items sum to **$5,750,000** — which matches NO stated appropriation in th
 
 ## Section 449 — single-appropriation
 
+Recipient named in this section: **Department of Revenue**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -1939,6 +3041,8 @@ Line items sum to **$5,750,000** — which matches NO stated appropriation in th
 | $400,000 | General Fund, the amount of $400,000, for core systems replacement, for the Electronic Valuation Information System (ELVIS) technology project. |
 
 ## Section 451 — single-appropriation
+
+Recipient named in this section: **Oregon Department of Administrative Services**.
 
 **Stated appropriation**
 
@@ -1948,6 +3052,8 @@ Line items sum to **$5,750,000** — which matches NO stated appropriation in th
 
 ## Section 455 — single-appropriation
 
+Recipient named in this section: **Emergency Board**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -1955,6 +3061,8 @@ Line items sum to **$5,750,000** — which matches NO stated appropriation in th
 | $19,000,000 | eral Fund,  the amount of $19,000,000, to be allocated to the Higher Education Coordinating Commission for an Oregon Tribal Student Grant program. |
 
 ## Section 456 — single-appropriation
+
+Recipient named in this section: **Oregon Department of Aviation**.
 
 **Stated appropriation**
 
@@ -1964,6 +3072,8 @@ Line items sum to **$5,750,000** — which matches NO stated appropriation in th
 
 ## Section 457 — single-appropriation
 
+Recipient named in this section: **Oregon Department of Aviation**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -1971,6 +3081,8 @@ Line items sum to **$5,750,000** — which matches NO stated appropriation in th
 | $540,388 | of the General Fund, the amount of $540,388, for distribution to the City of  Salem, for the Salem Municipal Airport upgrade. |
 
 ## Section 458 — single-appropriation
+
+Recipient named in this section: **Oregon Department of Aviation**.
 
 **Stated appropriation**
 
@@ -1980,13 +3092,15 @@ Line items sum to **$5,750,000** — which matches NO stated appropriation in th
 
 ## Section 464 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium ending June 30, 2023, as the maximum limit for payment of expenses by the Department of Transportation”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
 | $7,000,000 | the General Fund, the amount of $7,000,000,  for deposit into a subaccount of the Oregon Transportation Infrastructure Fund established under ORS 367.015,  for the purpose of fund- ⚠ this amount appears more than once in the bill |
 
 ## Section 468 — subsections-not-itemized
+
+This section opens "Section 299, chapter 669, Oregon Laws 2021, is amended to read": it restates an earlier Act's section, so what it says is that Act's appropriation, not an appropriation by this bill. Its recipient, amounts and biennium are counted for no recipient of this bill.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 

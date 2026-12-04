@@ -48,6 +48,37 @@ blank_recipient: false
 modifies_prior_appropriations: 0
 amends_prior_law: 0
 recipients_in_itemization: []
+appropriation_recipients:
+- name: Housing and Community Services Department
+  sections:
+  - '1'
+  - '6'
+  - '7'
+  - '8'
+  stated_amounts:
+  - 10000000
+  - 3900000
+  - 2000000
+  shared_sections: []
+  biennium: beginning 2025
+  biennium_fiscal_years:
+  - 2026
+  - 2027
+amended_sections: []
+non_appropriation_sections:
+  '2': limitation
+  '3': limitation
+  '4': limitation
+section_bienniums:
+  '1': beginning 2025
+  '2': beginning 2025
+  '3': beginning 2025
+  '4': beginning 2025
+  '6': beginning 2025
+  '7': beginning 2025
+  '8': beginning 2025
+adjustment_sections: 0
+appropriation_adjustment_sections: 0
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -71,6 +102,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 1 — items-without-stated-total
 
+Recipient named in this section: **Housing and Community Services Department**.
+
 **Line items**
 
 | # | Purpose (parsed) | Amount | Verbatim source line |
@@ -87,21 +120,21 @@ Line items sum to **$723,564,628** — which matches NO stated appropriation in 
 
 ## Section 2 — subsections-not-itemized
 
-**Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
+**Amounts in this section are expenditure limitations, not appropriations.** The bill's own words: “are established for the biennium beginning July 1, 2025, as the maximum limits for payment of expenses”. They are counted in no recipient's total and must never be summed with an appropriation or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|
 | (1) | Housing Stabilization Programs | $226,785,240 | Programs .................................. $226,785,240 (2) Project-Based Rental |
 | (2) | Project-Based Rental Housing Assistance | $8,642,988 | Housing Assistance ................... $ 8,642,988 (3) Multifamily Rental |
 | (3) | Multifamily Rental Housing Programs | $331,256,659 | Housing Programs .................... $331,256,659 (4) Single Family Housing |
-| (4) | Single Family Housing Enrolled House Bill 5011 (HB 5011-A) Page 1 Programs | $26,934,194 | Programs .................................. $ 26,934,194 (5) Disaster Recovery and |
+| (4) | Single Family Housing Programs | $26,934,194 | Programs .................................. $ 26,934,194 (5) Disaster Recovery and |
 | (5) | Disaster Recovery and Resilience | $8,000,000 | Resilience.................................. $ 8,000,000 (6) Central Services ........................ $ 46,176,352 |
 | (6) | Central Services | $46,176,352 | (6) Central Services ........................ $ 46,176,352 (7) Bond Activities ......................... $ 6,721,380 |
 | (7) | Bond Activities | $6,721,380 | (7) Bond Activities ......................... $ 6,721,380 SECTION 3. Notwithstanding any  other law limiting expenditures, the amount of |
 
 ## Section 3 — single-appropriation
 
-**Stated appropriation**
+**Expenditure limitation — not an appropriation.** The bill's own words: “is established for the biennium beginning July 1, 2025, as the maximum limit for payment of expenses”. It appropriates no money, and the figure is counted in no recipient's total.
 
 | Amount | Verbatim source line |
 |---:|---|
@@ -109,7 +142,7 @@ Line items sum to **$723,564,628** — which matches NO stated appropriation in 
 
 ## Section 4 — subsections-not-itemized
 
-**Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
+**Amounts in this section are expenditure limitations, not appropriations.** The bill's own words: “are established for the biennium beginning July 1, 2025, as the maximum limits for payment of expenses”. They are counted in no recipient's total and must never be summed with an appropriation or with each other.
 
 | Subsection | Text (parsed) | Amount | Verbatim source line |
 |---|---|---:|---|
@@ -122,6 +155,8 @@ Line items sum to **$723,564,628** — which matches NO stated appropriation in 
 
 ## Section 6 — single-appropriation
 
+Recipient named in this section: **Housing and Community Services Department**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -130,6 +165,8 @@ Line items sum to **$723,564,628** — which matches NO stated appropriation in 
 
 ## Section 7 — single-appropriation
 
+Recipient named in this section: **Housing and Community Services Department**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -137,6 +174,8 @@ Line items sum to **$723,564,628** — which matches NO stated appropriation in 
 | $3,900,000 | 1, 2025, out of the General  Fund, the amount of $3,900,000, for Single Family Housing Pro- grams, for deposit into the  Housing Finance Fund established under ORS 456.720, to be ex- |
 
 ## Section 8 — single-appropriation
+
+Recipient named in this section: **Housing and Community Services Department**.
 
 **Stated appropriation**
 

@@ -38,13 +38,30 @@ bill_text_versions_available:
 extraction_status: amounts-left-blank
 appropriated_to: State Parks and Recreation Department
 fund: General Fund
-biennium: null
-biennium_fiscal_years: null
+biennium: beginning 2021
+biennium_fiscal_years:
+- 2022
+- 2023
 blank_amounts: 1
 blank_recipient: false
 modifies_prior_appropriations: 0
 amends_prior_law: 0
 recipients_in_itemization: []
+appropriation_recipients:
+- name: State Parks and Recreation Department
+  sections:
+  - '1'
+  stated_amounts: []
+  shared_sections: []
+  biennium: beginning 2021
+  biennium_fiscal_years:
+  - 2022
+  - 2023
+amended_sections: []
+non_appropriation_sections: {}
+section_bienniums: {}
+adjustment_sections: 0
+appropriation_adjustment_sections: 0
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -62,7 +79,7 @@ The legislature mirror has no Enrolled document on file for this measure. Docume
 
 The measure's title as mirrored: “HB 3281 (2021R1): Appropriates moneys from General Fund to State Parks and Recreation Department for continued development of Oregon Coast Trail.”
 
-Parsed context: recipient parsed from the captured text: **State Parks and Recreation Department**, out of the **General Fund**.
+Parsed context: recipient parsed from the captured text: **State Parks and Recreation Department**, out of the **General Fund**, for the biennium **beginning 2021** (fiscal years 2022–2023).
 
 Extraction status: **amounts-left-blank**. No itemization to reconcile against.
 
