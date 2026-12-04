@@ -47,6 +47,17 @@ blank_recipient: false
 modifies_prior_appropriations: 0
 amends_prior_law: 0
 recipients_in_itemization: []
+appropriation_recipients:
+- name: Higher Education Coordinating Commission
+  sections:
+  - '1'
+  - '2'
+  - '3'
+  stated_amounts:
+  - 3000000
+  - 4750000
+  - 1250000
+  shared_sections: []
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -74,6 +85,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 1 — single-appropriation
 
+Recipient named in this section: **Higher Education Coordinating Commission**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -82,6 +95,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 2 — single-appropriation
 
+Recipient named in this section: **Higher Education Coordinating Commission**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -89,6 +104,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $4,750,000 | Fund, the amount of $4,750,000  for local workforce investment boards for youth work expe- rience programs. |
 
 ## Section 3 — single-appropriation
+
+Recipient named in this section: **Higher Education Coordinating Commission**.
 
 **Stated appropriation**
 

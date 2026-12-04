@@ -48,6 +48,17 @@ blank_recipient: false
 modifies_prior_appropriations: 1
 amends_prior_law: 0
 recipients_in_itemization: []
+appropriation_recipients:
+- name: Department of Education
+  sections:
+  - '1'
+  - '2'
+  - '3'
+  - '4'
+  stated_amounts:
+  - 147234632
+  - 64206661
+  shared_sections: []
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -71,6 +82,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 1 — items-without-stated-total
 
+Recipient named in this section: **Department of Education**.
+
 **Line items**
 
 | # | Purpose (parsed) | Amount | Verbatim source line |
@@ -81,6 +94,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 Line items sum to **$124,831,316** — which matches NO stated appropriation in this section.
 
 ## Section 2 — items-without-stated-total
+
+Recipient named in this section: **Department of Education**.
 
 **Line items**
 
@@ -94,6 +109,8 @@ Line items sum to **$352,164,520** — which matches NO stated appropriation in 
 
 ## Section 3 — single-appropriation
 
+Recipient named in this section: **Department of Education**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -101,6 +118,8 @@ Line items sum to **$352,164,520** — which matches NO stated appropriation in 
 | $147,234,632 | $147,234,632 for deposit into the High School Graduation and College and  Career Readiness Fund. |
 
 ## Section 4 — single-appropriation
+
+Recipient named in this section: **Department of Education**.
 
 **Stated appropriation**
 

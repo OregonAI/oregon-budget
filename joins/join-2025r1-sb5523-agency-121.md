@@ -42,6 +42,21 @@ agency_registry_slug: office-of-the-governor
 agency_registry_basis: exact
 agency_registry_basis_key: GOVERNOR, OFFICE OF THE
 agency_registry_corpus: executive-regulatory-frameworks
+agency_registry_name: Office of the Governor
+bill_recipient_count: 1
+bill_recipients:
+- name: Office of the Governor
+  sections:
+  - '1'
+  - '2'
+  stated_amounts:
+  - 32349279
+  - 50000
+  shared_sections: []
+  registry_match:
+    matched_on: oar_name
+    registry_string: Office of the Governor
+    exact: true
 biennium: beginning 2025
 fiscal_years:
 - 2026
@@ -66,11 +81,19 @@ biennium_to_fiscal_year_assumption: Oregon's fiscal year runs 1 July to 30 June 
 
 ## At a glance
 
-2025 Regular Session Senate Bill 5523 appropriates to **Office of the Governor** (budget agency code `121`, registry slug `office-of-the-governor`) for the **biennium beginning 2025**, which on the stated fiscal-year convention covers **FY2026–FY2027**.
+2025 Regular Session Senate Bill 5523 appropriates to **Office of the Governor**, the recipient as the bill words it, for the **biennium beginning 2025**, which on the stated fiscal-year convention covers **FY2026–FY2027**.
+
+The registry body this resolved to is **Office of the Governor** (budget agency code `121`, registry slug `office-of-the-governor`). The bill's wording is the registry's OAR name for this body.
 
 **The spending mirror holds FY2026 only** — 1 of the biennium's 2 fiscal years. FY2027 is not in the mirror.
 
 In FY2026 that agency recorded **$6,146,324.98** of spending across 332 transactions and 125 distinct payees. This is FY2026 alone, not the biennium.
+
+## What the bill states for this recipient
+
+Read out of the bill's sections by a parser (`appropriations-2025r1-sb5523`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below.
+
+- Sections 1, 2 ("Office of the Governor"): the bill states $32,349,279 and $50,000 for this recipient alone.
 
 ## What this join does and does not say
 
@@ -90,6 +113,6 @@ Answering "was this appropriation spent?" needs an expenditure record carrying t
 
 - Appropriation figures: `appropriations-2025r1-sb5523` in this corpus — machine-extracted from bill text and **not human-reviewed**.
 - Bill text: `measure-2025r1-sb5523` in the `oregon-legislature` corpus, referenced not copied.
-- Agency identity: `office-of-the-governor` in the `executive-regulatory-frameworks` corpus, whose registry carries the hand-reviewed `das_agency_number: 121`. Resolved here by matching this bill's `appropriated_to` string against that registry, exact-only.
+- Agency identity: `office-of-the-governor` in the `executive-regulatory-frameworks` corpus, whose registry carries the hand-reviewed `das_agency_number: 121`. Resolved here by matching the bill's own wording of the recipient against that registry, exact-only (see the match sentence under At a glance).
 - Agency identity, independently: `_meta/agency-crosswalk.yml` resolves the expenditure feed's own name for this body, `GOVERNOR, OFFICE OF THE`, to the same slug on basis `exact`. The `agency_registry_basis` in this document's frontmatter is THAT claim, about THAT string — not a description of how the bill's wording matched.
 - Spending: the committed Parquet mirror, reconciled against live SODA weekly.

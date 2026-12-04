@@ -48,6 +48,50 @@ blank_recipient: false
 modifies_prior_appropriations: 194
 amends_prior_law: 5
 recipients_in_itemization: []
+appropriation_recipients:
+- name: Oregon Business Development Department
+  sections:
+  - '109'
+  - '110'
+  - '207'
+  stated_amounts:
+  - 2500000
+  - 2500000
+  shared_sections: []
+- name: State Forestry Department
+  sections:
+  - '116'
+  stated_amounts:
+  - 5700000
+  shared_sections: []
+- name: Higher Education Coordinating Commission
+  sections:
+  - '136'
+  - '137'
+  stated_amounts:
+  - 126000
+  - 180000
+  shared_sections: []
+- name: Housing and Community Services Department
+  sections:
+  - '197'
+  - '198'
+  stated_amounts:
+  - 3200000
+  - 14757
+  shared_sections: []
+- name: Legislative Policy and Research Office
+  sections:
+  - '203'
+  stated_amounts:
+  - 50000
+  shared_sections: []
+- name: Oregon Department of Administrative Services
+  sections:
+  - '208'
+  - '209'
+  stated_amounts: []
+  shared_sections: []
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -61,9 +105,11 @@ recipients_in_itemization: []
 
 SB 5550 (2025R1): Modifies certain appropriations from the General Fund to specified state agencies and the Emergency Board for the biennium ending June 30, 2025.
 
-Parsed context: appropriated to **Oregon Business Development Department**, out of the **General Fund**, for the biennium **ending 2025** (fiscal years 2024–2025).
+Parsed context: first of 6 recipients named: **Oregon Business Development Department**, out of the **General Fund**, for the biennium **ending 2025** (fiscal years 2024–2025).
 
 Extraction status: **items-without-stated-total**. No itemization to reconcile against.
+
+This bill names **6 recipients** in separate sections: **Oregon Business Development Department** (sections 109, 110, 207); **State Forestry Department** (section 116); **Higher Education Coordinating Commission** (sections 136, 137); **Housing and Community Services Department** (sections 197, 198); **Legislative Policy and Research Office** (section 203); **Oregon Department of Administrative Services** (sections 208, 209). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 This bill appropriates in **84 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 
@@ -439,6 +485,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 109 — single-appropriation
 
+Recipient named in this section: **Oregon Business Development Department**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -446,6 +494,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $2,500,000 | biennium ending June 30, 2025, for third-party debt collection, is decreased by $2,500,000, for a budget realignment. ⚠ this amount appears more than once in the bill |
 
 ## Section 110 — single-appropriation
+
+Recipient named in this section: **Oregon Business Development Department**.
 
 **Stated appropriation**
 
@@ -462,6 +512,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | (2) | chapter 453, Oregon Laws 2023, for the biennium ending June 30, 2025, for forest resources, is decreased by | $5,700,000 | 2023, for the biennium  ending June 30, 2025, for forest resources, is decreased by $5,700,000, for the Small Forestland Investment in Stream Habitat Program Fund. |
 
 ## Section 116 — single-appropriation
+
+Recipient named in this section: **State Forestry Department**.
 
 **Stated appropriation**
 
@@ -567,6 +619,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 136 — single-appropriation
 
+Recipient named in this section: **Higher Education Coordinating Commission**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -574,6 +628,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $126,000 | General Fund, the amount of $126,000, for state support for  public universities, [ for a budget rea- lignment] for the delivery of college-in-prison courses for  the 2023-2024 and 2024-2025 academic |
 
 ## Section 137 — single-appropriation
+
+Recipient named in this section: **Higher Education Coordinating Commission**.
 
 **Stated appropriation**
 
@@ -687,6 +743,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 197 — single-appropriation
 
+Recipient named in this section: **Housing and Community Services Department**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -695,6 +753,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 198 — single-appropriation
 
+Recipient named in this section: **Housing and Community Services Department**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -702,6 +762,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $14,757 | 30, 2025, out of the General Fund, the amount of $14,757, to  reimburse the Oregon Facilities Authority for administrative costs incurred for the  moderate income housing predevelop- |
 
 ## Section 203 — single-appropriation
+
+Recipient named in this section: **Legislative Policy and Research Office**.
 
 **Stated appropriation**
 
@@ -718,6 +780,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $5,477,729 | $5,477,729 is established, for the biennium ending June 30, 2025, as the maximum limit for payment of expenses by the Department of Education from the School Stabilization  Subac- |
 
 ## Section 207 — items-without-stated-total
+
+Recipient named in this section: **Oregon Business Development Department**.
 
 **Line items**
 
@@ -772,6 +836,8 @@ Line items sum to **$88,796,931** — which matches NO stated appropriation in t
 
 ## Section 208 — items-without-stated-total
 
+Recipient named in this section: **Oregon Department of Administrative Services**.
+
 **Line items**
 
 | # | Purpose (parsed) | Amount | Verbatim source line |
@@ -803,6 +869,8 @@ Line items sum to **$88,796,931** — which matches NO stated appropriation in t
 Line items sum to **$85,408,000** — which matches NO stated appropriation in this section.
 
 ## Section 209 — items-without-stated-total
+
+Recipient named in this section: **Oregon Department of Administrative Services**.
 
 **Line items**
 

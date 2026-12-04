@@ -48,6 +48,15 @@ blank_recipient: false
 modifies_prior_appropriations: 0
 amends_prior_law: 0
 recipients_in_itemization: []
+appropriation_recipients:
+- name: Department of Education
+  sections:
+  - '1'
+  - '3'
+  stated_amounts:
+  - 35000000
+  - 47000000
+  shared_sections: []
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -71,6 +80,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 1 — single-appropriation
 
+Recipient named in this section: **Department of Education**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -86,6 +97,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $12,000,000 | $12,000,000 is established for the biennium ending June 30,  2025, as the maximum limit for payment of expenses by the Department of Education from the Summer Learning Grant |
 
 ## Section 3 — single-appropriation
+
+Recipient named in this section: **Department of Education**.
 
 **Stated appropriation**
 

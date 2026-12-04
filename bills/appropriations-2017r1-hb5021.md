@@ -48,6 +48,18 @@ blank_recipient: false
 modifies_prior_appropriations: 0
 amends_prior_law: 0
 recipients_in_itemization: []
+appropriation_recipients:
+- name: Long Term Care Ombudsman
+  sections:
+  - '1'
+  stated_amounts: []
+  shared_sections: []
+- name: Emergency Board
+  sections:
+  - '3'
+  stated_amounts:
+  - 200000
+  shared_sections: []
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -61,15 +73,19 @@ recipients_in_itemization: []
 
 HB 5021 (2017R1): Appropriates moneys from General Fund to Long Term Care Ombudsman for biennial expenses.
 
-Parsed context: appropriated to **Long Term Care Ombudsman**, out of the **General Fund**, for the biennium **beginning 2017** (fiscal years 2018–2019).
+Parsed context: first of 2 recipients named: **Long Term Care Ombudsman**, out of the **General Fund**, for the biennium **beginning 2017** (fiscal years 2018–2019).
 
 Extraction status: **items-without-stated-total**. No itemization to reconcile against.
+
+This bill names **2 recipients** in separate sections: **Long Term Care Ombudsman** (section 1); **Emergency Board** (section 3). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 This bill appropriates in **3 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 
 The full text of this bill lives in the `oregon-legislature` corpus as `measure-2017r1-hb5021` and is referenced, not copied.
 
 ## Section 1 — items-without-stated-total
+
+Recipient named in this section: **Long Term Care Ombudsman**.
 
 **Line items**
 
@@ -89,6 +105,8 @@ Line items sum to **$6,360,132** — which matches NO stated appropriation in th
 | $896,835 | Notwithstanding any other law limiting expenditures, the amount of  $896,835 is established for the biennium beginning July 1, 2017, as the maximum limit for payment |
 
 ## Section 3 — single-appropriation
+
+Recipient named in this section: **Emergency Board**.
 
 **Stated appropriation**
 

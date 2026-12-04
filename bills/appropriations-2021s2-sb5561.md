@@ -48,6 +48,83 @@ blank_recipient: false
 modifies_prior_appropriations: 13
 amends_prior_law: 0
 recipients_in_itemization: []
+appropriation_recipients:
+- name: Housing and Community Services Department
+  sections:
+  - '4'
+  stated_amounts:
+  - 100000000
+  shared_sections: []
+- name: State Department of Agriculture
+  sections:
+  - '5'
+  - '7'
+  stated_amounts:
+  - 40000000
+  - 4000000
+  shared_sections: []
+- name: Oregon Department of Administrative Services
+  sections:
+  - '9'
+  - '10'
+  - '11'
+  - '12'
+  - '13'
+  - '14'
+  - '15'
+  - '32'
+  - '35'
+  stated_amounts:
+  - 4000000
+  - 4000000
+  - 10000000
+  - 1500000
+  - 14000000
+  - 5000000
+  shared_sections: []
+- name: Water Resources Department
+  sections:
+  - '18'
+  - '23'
+  - '26'
+  stated_amounts:
+  - 300000
+  - 5000000
+  shared_sections:
+  - '23'
+- name: Oregon Watershed Enhancement Board
+  sections:
+  - '19'
+  - '20'
+  - '21'
+  - '22'
+  - '23'
+  stated_amounts:
+  - 1627000
+  - 2000000
+  - 1000000
+  - 3000000
+  - 1000000
+  shared_sections:
+  - '23'
+- name: Oregon Criminal Justice Commission
+  sections:
+  - '24'
+  stated_amounts:
+  - 20000000
+  shared_sections: []
+- name: Oregon Business Development Department
+  sections:
+  - '30'
+  stated_amounts:
+  - 10000000
+  shared_sections: []
+- name: Department of Education
+  sections:
+  - '31'
+  stated_amounts:
+  - 2000000
+  shared_sections: []
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -61,15 +138,19 @@ recipients_in_itemization: []
 
 SB 5561 (2021S2): Appropriates moneys from General Fund to specified state agencies for specified expenses.
 
-Parsed context: appropriated to **Housing and Community Services Department**, out of the **General Fund**, for the biennium **ending 2023** (fiscal years 2022–2023).
+Parsed context: first of 8 recipients named: **Housing and Community Services Department**, out of the **General Fund**, for the biennium **ending 2023** (fiscal years 2022–2023).
 
 Extraction status: **items-without-stated-total**. No itemization to reconcile against.
+
+This bill names **8 recipients** in separate sections: **Housing and Community Services Department** (section 4); **State Department of Agriculture** (sections 5, 7); **Oregon Department of Administrative Services** (sections 9, 10, 11, 12, 13, 14, 15, 32, 35); **Water Resources Department** (sections 18, 23, 26); **Oregon Watershed Enhancement Board** (sections 19, 20, 21, 22, 23); **Oregon Criminal Justice Commission** (section 24); **Oregon Business Development Department** (section 30); **Department of Education** (section 31). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 This bill appropriates in **30 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 
 The full text of this bill lives in the `oregon-legislature` corpus as `measure-2021s2-sb5561` and is referenced, not copied.
 
 ## Section 4 — subsections-not-itemized
+
+Recipient named in this section: **Housing and Community Services Department**.
 
 **Stated appropriation**
 
@@ -85,6 +166,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | (3) | Grant to Home Forward for distributions to compensate landlords pursuant to section 9, chapter 420, Oregon Laws 2021 | $10,000,000 | Oregon Laws 2021 ..................... $ 10,000,000 SECTION 4a. |
 
 ## Section 5 — single-appropriation
+
+Recipient named in this section: **State Department of Agriculture**.
 
 **Stated appropriation**
 
@@ -102,6 +185,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 7 — single-appropriation
 
+Recipient named in this section: **State Department of Agriculture**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -109,6 +194,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $4,000,000 | the General Fund, the amount of $4,000,000, for grasshopper  and cricket suppression efforts. ⚠ this amount appears more than once in the bill |
 
 ## Section 9 — items-without-stated-total
+
+Recipient named in this section: **Oregon Department of Administrative Services**.
 
 **Line items**
 
@@ -125,6 +212,8 @@ Line items sum to **$6,123,000** — which matches NO stated appropriation in th
 
 ## Section 10 — items-without-stated-total
 
+Recipient named in this section: **Oregon Department of Administrative Services**.
+
 **Line items**
 
 | # | Purpose (parsed) | Amount | Verbatim source line |
@@ -138,6 +227,8 @@ Line items sum to **$2,000,000** — which matches NO stated appropriation in th
 
 ## Section 11 — single-appropriation
 
+Recipient named in this section: **Oregon Department of Administrative Services**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -146,6 +237,8 @@ Line items sum to **$2,000,000** — which matches NO stated appropriation in th
 
 ## Section 12 — single-appropriation
 
+Recipient named in this section: **Oregon Department of Administrative Services**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -153,6 +246,8 @@ Line items sum to **$2,000,000** — which matches NO stated appropriation in th
 | $4,000,000 | the General Fund, the amount of $4,000,000, for grasshopper  and cricket suppression efforts. ⚠ this amount appears more than once in the bill |
 
 ## Section 13 — items-without-stated-total
+
+Recipient named in this section: **Oregon Department of Administrative Services**.
 
 **Line items**
 
@@ -165,6 +260,8 @@ Line items sum to **$2,600,000** — which matches NO stated appropriation in th
 
 ## Section 14 — single-appropriation
 
+Recipient named in this section: **Oregon Department of Administrative Services**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -172,6 +269,8 @@ Line items sum to **$2,600,000** — which matches NO stated appropriation in th
 | $10,000,000 | 30, 2023, out of the General Fund, the amount of $10,000,000,  for distribution to the Oregon Worker Relief Coalition for direct payments to agricultural workers who  miss work due to ⚠ this amount appears more than once in the bill |
 
 ## Section 15 — single-appropriation
+
+Recipient named in this section: **Oregon Department of Administrative Services**.
 
 **Stated appropriation**
 
@@ -202,6 +301,8 @@ Line items sum to **$1,500,000** — which matches NO stated appropriation in th
 
 ## Section 18 — single-appropriation
 
+Recipient named in this section: **Water Resources Department**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -209,6 +310,8 @@ Line items sum to **$1,500,000** — which matches NO stated appropriation in th
 | $300,000 | the General Fund, the amount of $300,000, to contract for a statewide  drought vulnerability assessment. |
 
 ## Section 19 — multiple-totals-no-itemization
+
+Recipient named in this section: **Oregon Watershed Enhancement Board**.
 
 **Stated appropriation**
 
@@ -219,6 +322,8 @@ Line items sum to **$1,500,000** — which matches NO stated appropriation in th
 
 ## Section 20 — single-appropriation
 
+Recipient named in this section: **Oregon Watershed Enhancement Board**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -226,6 +331,8 @@ Line items sum to **$1,500,000** — which matches NO stated appropriation in th
 | $1,000,000 | the Oregon Constitution, is increased  by $1,000,000, for grasshopper and cricket suppression efforts. ⚠ this amount appears more than once in the bill |
 
 ## Section 21 — single-appropriation
+
+Recipient named in this section: **Oregon Watershed Enhancement Board**.
 
 **Stated appropriation**
 
@@ -235,6 +342,8 @@ Line items sum to **$1,500,000** — which matches NO stated appropriation in th
 
 ## Section 22 — single-appropriation
 
+Recipient named in this section: **Oregon Watershed Enhancement Board**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -242,6 +351,8 @@ Line items sum to **$1,500,000** — which matches NO stated appropriation in th
 | $1,000,000 | the Oregon Constitution, is increased  by $1,000,000, for grasshopper and cricket suppression efforts. ⚠ this amount appears more than once in the bill |
 
 ## Section 23 — multiple-totals-no-itemization
+
+Recipients named in this section: **Water Resources Department**; **Oregon Watershed Enhancement Board**. The parsed text does not divide the amounts below between them.
 
 **Stated appropriation**
 
@@ -252,6 +363,8 @@ Line items sum to **$1,500,000** — which matches NO stated appropriation in th
 
 ## Section 24 — single-appropriation
 
+Recipient named in this section: **Oregon Criminal Justice Commission**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -259,6 +372,8 @@ Line items sum to **$1,500,000** — which matches NO stated appropriation in th
 | $20,000,000 | out of the General Fund, the amount of  $20,000,000, for deposit into the Illegal Marijuana Market Enforcement Grant Program Fund established  under section 15, chapter 103, Oregon ⚠ this amount appears more than once in the bill |
 
 ## Section 26 — single-appropriation
+
+Recipient named in this section: **Water Resources Department**.
 
 **Stated appropriation**
 
@@ -292,6 +407,8 @@ Line items sum to **$1,500,000** — which matches NO stated appropriation in th
 
 ## Section 30 — single-appropriation
 
+Recipient named in this section: **Oregon Business Development Department**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -300,6 +417,8 @@ Line items sum to **$1,500,000** — which matches NO stated appropriation in th
 
 ## Section 31 — single-appropriation
 
+Recipient named in this section: **Department of Education**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -307,6 +426,8 @@ Line items sum to **$1,500,000** — which matches NO stated appropriation in th
 | $2,000,000 | out of the General Fund,  the amount of $2,000,000, to provide matching grants to North Unit Irrigation District to support investments in irrigation modernization projects. ⚠ this amount appears more than once in the bill |
 
 ## Section 32 — single-appropriation
+
+Recipient named in this section: **Oregon Department of Administrative Services**.
 
 **Stated appropriation**
 
@@ -331,6 +452,8 @@ Line items sum to **$1,500,000** — which matches NO stated appropriation in th
 | (2) | chapter 521, Oregon Laws 2019, for the biennium ending June 30, 2021, for public guardian and conservator program, is increased by | $75,148 | facility residents, is decreased by $75,148. |
 
 ## Section 35 — single-appropriation
+
+Recipient named in this section: **Oregon Department of Administrative Services**.
 
 **Stated appropriation**
 

@@ -46,6 +46,18 @@ agency_registry_slug: oregon-health-authority
 agency_registry_basis: exact
 agency_registry_basis_key: OREGON HEALTH AUTHORITY
 agency_registry_corpus: executive-regulatory-frameworks
+agency_registry_name: Oregon Health Authority
+bill_recipient_count: 1
+bill_recipients:
+- name: Oregon Health Authority
+  sections:
+  - '1'
+  stated_amounts: []
+  shared_sections: []
+  registry_match:
+    matched_on: oar_name
+    registry_string: Oregon Health Authority
+    exact: true
 biennium: beginning 2019
 fiscal_years:
 - 2020
@@ -63,9 +75,17 @@ biennium_to_fiscal_year_assumption: Oregon's fiscal year runs 1 July to 30 June 
 
 ## At a glance
 
-2019 Regular Session Senate Bill 5525 appropriates to **Oregon Health Authority** (budget agency code `443`, registry slug `oregon-health-authority`) for the **biennium beginning 2019**, which on the stated fiscal-year convention covers **FY2020–FY2021**.
+2019 Regular Session Senate Bill 5525 appropriates to **Oregon Health Authority**, the recipient as the bill words it, for the **biennium beginning 2019**, which on the stated fiscal-year convention covers **FY2020–FY2021**.
+
+The registry body this resolved to is **Oregon Health Authority** (budget agency code `443`, registry slug `oregon-health-authority`). The bill's wording is the registry's OAR name for this body.
 
 In those fiscal years that agency recorded **$6,555,701,157.63** of spending across 12,312 transactions and 4,388 distinct payees.
+
+## What the bill states for this recipient
+
+Read out of the bill's sections by a parser (`appropriations-2019r1-sb5525`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below.
+
+- Section 1 ("Oregon Health Authority"): the bill states no total amount for this recipient in the sections that name it (it may itemize; see `appropriations-2019r1-sb5525`).
 
 ## What this join does and does not say
 
@@ -84,6 +104,6 @@ Answering "was this appropriation spent?" needs an expenditure record carrying t
 
 - Appropriation figures: `appropriations-2019r1-sb5525` in this corpus — machine-extracted from bill text and **not human-reviewed**.
 - Bill text: `measure-2019r1-sb5525` in the `oregon-legislature` corpus, referenced not copied.
-- Agency identity: `oregon-health-authority` in the `executive-regulatory-frameworks` corpus, whose registry carries the hand-reviewed `das_agency_number: 443`. Resolved here by matching this bill's `appropriated_to` string against that registry, exact-only.
+- Agency identity: `oregon-health-authority` in the `executive-regulatory-frameworks` corpus, whose registry carries the hand-reviewed `das_agency_number: 443`. Resolved here by matching the bill's own wording of the recipient against that registry, exact-only (see the match sentence under At a glance).
 - Agency identity, independently: `_meta/agency-crosswalk.yml` resolves the expenditure feed's own name for this body, `OREGON HEALTH AUTHORITY`, to the same slug on basis `exact`. The `agency_registry_basis` in this document's frontmatter is THAT claim, about THAT string — not a description of how the bill's wording matched.
 - Spending: the committed Parquet mirror, reconciled against live SODA weekly.

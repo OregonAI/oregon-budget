@@ -48,6 +48,13 @@ blank_recipient: false
 modifies_prior_appropriations: 0
 amends_prior_law: 0
 recipients_in_itemization: []
+appropriation_recipients:
+- name: Bureau of Labor and Industries
+  sections:
+  - '1'
+  stated_amounts:
+  - 15080204
+  shared_sections: []
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -70,6 +77,8 @@ This bill appropriates in **4 separate sections**. Each is reconciled on its own
 The full text of this bill lives in the `oregon-legislature` corpus as `measure-2019r1-sb5516` and is referenced, not copied.
 
 ## Section 1 — single-appropriation
+
+Recipient named in this section: **Bureau of Labor and Industries**.
 
 **Stated appropriation**
 

@@ -47,6 +47,19 @@ blank_recipient: false
 modifies_prior_appropriations: 0
 amends_prior_law: 0
 recipients_in_itemization: []
+appropriation_recipients:
+- name: State Marine Board
+  sections:
+  - '1'
+  stated_amounts:
+  - 2000000
+  shared_sections: []
+- name: Department of State Lands
+  sections:
+  - '2'
+  stated_amounts:
+  - 5000000
+  shared_sections: []
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -64,15 +77,19 @@ The legislature mirror has no Enrolled document on file for this measure. Docume
 
 The measure's title as mirrored: “HB 2916 (2023R1): Appropriates moneys from General Fund to State Marine Board and Department of State Lands for salvage, towing, storage and disposal of abandoned vessels and derelict vessels.”
 
-Parsed context: recipient parsed from the captured text: **State Marine Board**, out of the **General Fund**, for the biennium **beginning 2023** (fiscal years 2024–2025).
+Parsed context: first of 2 recipients named: **State Marine Board**, out of the **General Fund**, for the biennium **beginning 2023** (fiscal years 2024–2025).
 
 Extraction status: **single-appropriation**. No itemization to reconcile against.
+
+The mirrored text names **2 recipients** in separate sections: **State Marine Board** (section 1); **Department of State Lands** (section 2). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 The mirrored text has dollar amounts in **2 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 
 The full text of this bill lives in the `oregon-legislature` corpus as `measure-2023r1-hb2916` and is referenced, not copied.
 
 ## Section 1 — single-appropriation
+
+Recipient named in this section: **State Marine Board**.
 
 **Stated appropriation**
 
@@ -81,6 +98,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $2,000,000 | Fund, the amount of $2,000,000, which may be expended for the salvage,  towing, storage and disposal of abandoned vessels and derelict vessels. |
 
 ## Section 2 — single-appropriation
+
+Recipient named in this section: **Department of State Lands**.
 
 **Stated appropriation**
 

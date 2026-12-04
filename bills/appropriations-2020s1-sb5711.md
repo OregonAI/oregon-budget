@@ -48,6 +48,19 @@ blank_recipient: false
 modifies_prior_appropriations: 5
 amends_prior_law: 0
 recipients_in_itemization: []
+appropriation_recipients:
+- name: Office of the Governor
+  sections:
+  - '2'
+  stated_amounts:
+  - 175000
+  shared_sections: []
+- name: State Forestry Department
+  sections:
+  - '3'
+  stated_amounts:
+  - 844545
+  shared_sections: []
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -61,15 +74,19 @@ recipients_in_itemization: []
 
 SB 5711 (2020S1): Appropriates moneys from General Fund to specified state agencies for certain biennial expenses.
 
-Parsed context: appropriated to **Office of the Governor**, out of the **General Fund**, for the biennium **ending 2021** (fiscal years 2020–2021).
+Parsed context: first of 2 recipients named: **Office of the Governor**, out of the **General Fund**, for the biennium **ending 2021** (fiscal years 2020–2021).
 
 Extraction status: **single-appropriation**. No itemization to reconcile against.
+
+This bill names **2 recipients** in separate sections: **Office of the Governor** (section 2); **State Forestry Department** (section 3). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 This bill appropriates in **6 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 
 The full text of this bill lives in the `oregon-legislature` corpus as `measure-2020s1-sb5711` and is referenced, not copied.
 
 ## Section 2 — single-appropriation
+
+Recipient named in this section: **Office of the Governor**.
 
 **Stated appropriation**
 
@@ -78,6 +95,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $175,000 | Fund, the amount of $175,000 for expenses related to forest mediation sessions. |
 
 ## Section 3 — single-appropriation
+
+Recipient named in this section: **State Forestry Department**.
 
 **Stated appropriation**
 

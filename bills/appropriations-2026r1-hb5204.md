@@ -48,6 +48,67 @@ blank_recipient: false
 modifies_prior_appropriations: 290
 amends_prior_law: 3
 recipients_in_itemization: []
+appropriation_recipients:
+- name: Oregon Department of Administrative Services
+  sections:
+  - '29'
+  - '33'
+  - '34'
+  - '38'
+  stated_amounts:
+  - 5600000
+  - 576134
+  - 5000000
+  shared_sections: []
+- name: Housing and Community Services Department
+  sections:
+  - '58'
+  stated_amounts:
+  - 280201
+  shared_sections: []
+- name: Oregon Business Development Department
+  sections:
+  - '81'
+  - '86'
+  - '90'
+  stated_amounts:
+  - 5000000
+  - 10000000
+  shared_sections: []
+- name: Judicial Department
+  sections:
+  - '203'
+  stated_amounts:
+  - 2400000
+  shared_sections: []
+- name: Department of Land Conservation and Development
+  sections:
+  - '225'
+  stated_amounts:
+  - 3500000
+  shared_sections: []
+- name: Department of Justice
+  sections:
+  - '269'
+  - '270'
+  stated_amounts:
+  - 6050000
+  - 3300000
+  shared_sections: []
+- name: Oregon Public Defense Commission
+  sections:
+  - '294'
+  stated_amounts:
+  - 3152704
+  shared_sections: []
+- name: Emergency Board
+  sections:
+  - '319'
+  - '320'
+  stated_amounts:
+  - 100000000
+  - 15000000
+  shared_sections: []
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -61,9 +122,11 @@ recipients_in_itemization: []
 
 HB 5204 (2026R1): Establishes and modifies certain biennial appropriations made from the General Fund to specified state agencies and the Emergency Board.
 
-Parsed context: appropriated to **Oregon Department of Administrative Services**, out of the **General Fund**, for the biennium **ending 2027** (fiscal years 2026–2027).
+Parsed context: first of 8 recipients named: **Oregon Department of Administrative Services**, out of the **General Fund**, for the biennium **ending 2027** (fiscal years 2026–2027).
 
 Extraction status: **MISMATCH**. 1 of 110 section(s) do not reconcile: their sub-items sum to a figure matching no stated total in the same section. The itemization is incomplete or mis-parsed — NOT publishable.
+
+This bill names **8 recipients** in separate sections: **Oregon Department of Administrative Services** (sections 29, 33, 34, 38); **Housing and Community Services Department** (section 58); **Oregon Business Development Department** (sections 81, 86, 90); **Judicial Department** (section 203); **Department of Land Conservation and Development** (section 225); **Department of Justice** (sections 269, 270); **Oregon Public Defense Commission** (section 294); **Emergency Board** (sections 319, 320). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 This bill appropriates in **110 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 
@@ -95,6 +158,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 29 — single-appropriation
 
+Recipient named in this section: **Oregon Department of Administrative Services**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -111,6 +176,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 33 — single-appropriation
 
+Recipient named in this section: **Oregon Department of Administrative Services**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -118,6 +185,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $576,134 | 30, 2027, out of the General Fund, the amount of $576,134, for  the Office of the State Chief Information Officer, for budgetary adjustments related to  the 2025 Budget Reconciliation Act |
 
 ## Section 34 — items-without-stated-total
+
+Recipient named in this section: **Oregon Department of Administrative Services**.
 
 **Line items**
 
@@ -168,6 +237,8 @@ Line items sum to **$4,113,000** — which matches NO stated appropriation in th
 
 ## Section 38 — MISMATCH
 
+Recipient named in this section: **Oregon Department of Administrative Services**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -215,6 +286,8 @@ Line items sum to **$143,596,154** — which matches NO stated appropriation in 
 
 ## Section 58 — single-appropriation
 
+Recipient named in this section: **Housing and Community Services Department**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -230,6 +303,8 @@ Line items sum to **$143,596,154** — which matches NO stated appropriation in 
 | $72,343,000 | $72,343,000 is established for the biennium ending  June 30, 2027, as the maximum limit for payment of  expenses from fees, moneys, or other revenues, including Miscellaneous Receipts |
 
 ## Section 81 — single-appropriation
+
+Recipient named in this section: **Oregon Business Development Department**.
 
 **Stated appropriation**
 
@@ -266,6 +341,8 @@ Line items sum to **$34,638,699** — which matches NO stated appropriation in t
 
 ## Section 86 — items-without-stated-total
 
+Recipient named in this section: **Oregon Business Development Department**.
+
 **Line items**
 
 | # | Purpose (parsed) | Amount | Verbatim source line |
@@ -281,6 +358,8 @@ Line items sum to **$700,000** — which matches NO stated appropriation in this
 | (1) | Crescent Sanitary District, Gilchrist/Crescent Wastewater Infrastructure Stabilization Rehabilitation Study: | $100,000 | (4) $100,000 to the City  of Detroit for recovery efforts from the December 16-17, 2025, windstorm. |
 
 ## Section 90 — single-appropriation
+
+Recipient named in this section: **Oregon Business Development Department**.
 
 **Stated appropriation**
 
@@ -642,6 +721,8 @@ Line items sum to **$700,000** — which matches NO stated appropriation in this
 
 ## Section 203 — single-appropriation
 
+Recipient named in this section: **Judicial Department**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -705,6 +786,8 @@ Line items sum to **$700,000** — which matches NO stated appropriation in this
 | (2) | chapter 551, Oregon Laws 2025, for the biennium ending June 30, 2027, for grant programs, is decreased by | $3,500,000 | is decreased by $3,500,000, for a budget rebalance. |
 
 ## Section 225 — single-appropriation
+
+Recipient named in this section: **Department of Land Conservation and Development**.
 
 **Stated appropriation**
 
@@ -874,6 +957,8 @@ Line items sum to **$700,000** — which matches NO stated appropriation in this
 
 ## Section 269 — single-appropriation
 
+Recipient named in this section: **Department of Justice**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -881,6 +966,8 @@ Line items sum to **$700,000** — which matches NO stated appropriation in this
 | $6,050,000 | General Fund, the amount of  $6,050,000, for deposit into the Oregon Domestic and Sexual Violence Services Fund established by ORS 147.453. |
 
 ## Section 270 — single-appropriation
+
+Recipient named in this section: **Department of Justice**.
 
 **Stated appropriation**
 
@@ -970,6 +1057,8 @@ Line items sum to **$700,000** — which matches NO stated appropriation in this
 
 ## Section 294 — single-appropriation
 
+Recipient named in this section: **Oregon Public Defense Commission**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -1010,6 +1099,8 @@ Line items sum to **$700,000** — which matches NO stated appropriation in this
 
 ## Section 319 — single-appropriation
 
+Recipient named in this section: **Emergency Board**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -1017,6 +1108,8 @@ Line items sum to **$700,000** — which matches NO stated appropriation in this
 | $100,000,000 | $100,000,000, to be allocated to the Oregon  Health Authority and the Department of Human Services for [ caseload costs ] costs associated with caseload  changes and implementation of federal pol- |
 
 ## Section 320 — single-appropriation
+
+Recipient named in this section: **Emergency Board**.
 
 **Stated appropriation**
 

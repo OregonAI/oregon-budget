@@ -520,3 +520,24 @@ unmapped:
       this one exists and is funded, and simply does not hold a chapter.'
     source: OLIS measure record for HB 5048 (2023R1), checked against the Oregon Legislature OData service
       2026-09-11; ERF statute and rule mirrors, searched 2026-09-10.
+  'Oregon Board of Licensed Professional Counselors and Therapists':
+    basis: not-reviewed
+    checked: Exact match (case and apostrophe style ignored, plus a leading "Oregon" or "State") of
+      this bill wording against the oar_name, every alias and the name of each ERF registry organization
+      that carries a das_agency_number, at ERF 6f139e5 on 2026-12-03 -- no match. The closest registry
+      row by content words, `mental-health-regulatory-agency-oregon-board-of-licensed-professional-counselors-and-therapists`,
+      carries no das_agency_number.
+    reason: The mechanical check found no registry body with a das_agency_number for this name, and
+      nobody has established why. Named by a bill that also names other bodies (2022R1 HB 5202,
+      Enrolled document on file); recorded here when oregon-budget#85 began reading every recipient
+      a bill names.
+  'Oregon Board of Psychology':
+    basis: not-reviewed
+    checked: Exact match (case and apostrophe style ignored, plus a leading "Oregon" or "State") of
+      this bill wording against the oar_name, every alias and the name of each ERF registry organization
+      that carries a das_agency_number, at ERF 6f139e5 on 2026-12-03 -- no match, and the content-word
+      suggester proposed nothing.
+    reason: The mechanical check found no registry body with a das_agency_number for this name, and
+      nobody has established why. Named by a bill that also names other bodies (2022R1 HB 5202,
+      Enrolled document on file); recorded here when oregon-budget#85 began reading every recipient
+      a bill names.

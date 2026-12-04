@@ -47,6 +47,29 @@ blank_recipient: false
 modifies_prior_appropriations: 0
 amends_prior_law: 0
 recipients_in_itemization: []
+appropriation_recipients:
+- name: Emergency Board
+  sections:
+  - '1'
+  - '2'
+  - '3'
+  - '4'
+  - '5'
+  - '6'
+  - '7'
+  - '8'
+  - '9'
+  stated_amounts:
+  - 40000000
+  - 200000000
+  - 12000000
+  - 10000000
+  - 2000000
+  - 25000000
+  - 12800000
+  - 2700000
+  - 15000000
+  shared_sections: []
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -74,6 +97,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 1 — single-appropriation
 
+Recipient named in this section: **Emergency Board**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -81,6 +106,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $40,000,000 | Fund, the amount  of $40,000,000 for the purposes for which the Emergency Board lawfully may allocate funds. |
 
 ## Section 2 — single-appropriation
+
+Recipient named in this section: **Emergency Board**.
 
 **Stated appropriation**
 
@@ -90,6 +117,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 3 — single-appropriation
 
+Recipient named in this section: **Emergency Board**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -97,6 +126,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $12,000,000 | Fund, the amount of $12,000,000, to be  allocated to state agencies for compensation changes driven by collective bargaining for workers who are not state employees. |
 
 ## Section 4 — single-appropriation
+
+Recipient named in this section: **Emergency Board**.
 
 **Stated appropriation**
 
@@ -106,6 +137,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 5 — single-appropriation
 
+Recipient named in this section: **Emergency Board**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -113,6 +146,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $2,000,000 | Fund, the amount of $2,000,000,  to be allocated to the Judicial Department for immigration defense services. |
 
 ## Section 6 — single-appropriation
+
+Recipient named in this section: **Emergency Board**.
 
 **Stated appropriation**
 
@@ -122,6 +157,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 7 — single-appropriation
 
+Recipient named in this section: **Emergency Board**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -130,6 +167,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 8 — single-appropriation
 
+Recipient named in this section: **Emergency Board**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -137,6 +176,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $2,700,000 | Fund, the amount of $2,700,000, to be allocated to  the Secretary of State for paid return postage on ballots. |
 
 ## Section 9 — single-appropriation
+
+Recipient named in this section: **Emergency Board**.
 
 **Stated appropriation**
 

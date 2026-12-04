@@ -47,6 +47,15 @@ blank_recipient: false
 modifies_prior_appropriations: 0
 amends_prior_law: 0
 recipients_in_itemization: []
+appropriation_recipients:
+- name: Oregon Department of Administrative Services
+  sections:
+  - '1'
+  - '2'
+  stated_amounts:
+  - 1500000
+  - 500000
+  shared_sections: []
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -74,6 +83,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 1 — single-appropriation
 
+Recipient named in this section: **Oregon Department of Administrative Services**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -81,6 +92,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $1,500,000 | 1, 2025, out  of the General Fund, the amount of $1,500,000 for distribution to Pueblo Unido PDX, a domestic nonprofit corporation, for: |
 
 ## Section 2 — single-appropriation
+
+Recipient named in this section: **Oregon Department of Administrative Services**.
 
 **Stated appropriation**
 

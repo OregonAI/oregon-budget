@@ -47,6 +47,17 @@ blank_recipient: false
 modifies_prior_appropriations: 0
 amends_prior_law: 0
 recipients_in_itemization: []
+appropriation_recipients:
+- name: Oregon Department of Administrative Services
+  sections:
+  - '1'
+  stated_amounts: []
+  shared_sections: []
+- name: Secretary of State
+  sections:
+  - '2'
+  stated_amounts: []
+  shared_sections: []
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -64,9 +75,11 @@ The legislature mirror has no Enrolled document on file for this measure. Docume
 
 The measure's title as mirrored: “HB 3714 (2025R1): Appropriates moneys from the General Fund to the Oregon Department of Administrative Services for distribution to counties for elections infrastructure.”
 
-Parsed context: recipient parsed from the captured text: **Oregon Department of Administrative Services**, out of the **General Fund**, for the biennium **beginning 2025** (fiscal years 2026–2027).
+Parsed context: first of 2 recipients named: **Oregon Department of Administrative Services**, out of the **General Fund**, for the biennium **beginning 2025** (fiscal years 2026–2027).
 
 Extraction status: **amounts-left-blank**. No itemization to reconcile against.
+
+The mirrored text names **2 recipients** in separate sections: **Oregon Department of Administrative Services** (section 1); **Secretary of State** (section 2). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 The full text of this bill lives in the `oregon-legislature` corpus as `measure-2025r1-hb3714` and is referenced, not copied.
 

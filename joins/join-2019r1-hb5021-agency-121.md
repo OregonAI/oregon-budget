@@ -46,6 +46,21 @@ agency_registry_slug: office-of-the-governor
 agency_registry_basis: exact
 agency_registry_basis_key: GOVERNOR, OFFICE OF THE
 agency_registry_corpus: executive-regulatory-frameworks
+agency_registry_name: Office of the Governor
+bill_recipient_count: 1
+bill_recipients:
+- name: Office of the Governor
+  sections:
+  - '1'
+  - '2'
+  stated_amounts:
+  - 16403726
+  - 50000
+  shared_sections: []
+  registry_match:
+    matched_on: oar_name
+    registry_string: Office of the Governor
+    exact: true
 biennium: beginning 2019
 fiscal_years:
 - 2020
@@ -63,9 +78,17 @@ biennium_to_fiscal_year_assumption: Oregon's fiscal year runs 1 July to 30 June 
 
 ## At a glance
 
-2019 Regular Session House Bill 5021 appropriates to **Office of the Governor** (budget agency code `121`, registry slug `office-of-the-governor`) for the **biennium beginning 2019**, which on the stated fiscal-year convention covers **FY2020–FY2021**.
+2019 Regular Session House Bill 5021 appropriates to **Office of the Governor**, the recipient as the bill words it, for the **biennium beginning 2019**, which on the stated fiscal-year convention covers **FY2020–FY2021**.
+
+The registry body this resolved to is **Office of the Governor** (budget agency code `121`, registry slug `office-of-the-governor`). The bill's wording is the registry's OAR name for this body.
 
 In those fiscal years that agency recorded **$4,891,767.96** of spending across 627 transactions and 169 distinct payees.
+
+## What the bill states for this recipient
+
+Read out of the bill's sections by a parser (`appropriations-2019r1-hb5021`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below.
+
+- Sections 1, 2 ("Office of the Governor"): the bill states $16,403,726 and $50,000 for this recipient alone.
 
 ## What this join does and does not say
 
@@ -84,6 +107,6 @@ Answering "was this appropriation spent?" needs an expenditure record carrying t
 
 - Appropriation figures: `appropriations-2019r1-hb5021` in this corpus — machine-extracted from bill text and **not human-reviewed**.
 - Bill text: `measure-2019r1-hb5021` in the `oregon-legislature` corpus, referenced not copied.
-- Agency identity: `office-of-the-governor` in the `executive-regulatory-frameworks` corpus, whose registry carries the hand-reviewed `das_agency_number: 121`. Resolved here by matching this bill's `appropriated_to` string against that registry, exact-only.
+- Agency identity: `office-of-the-governor` in the `executive-regulatory-frameworks` corpus, whose registry carries the hand-reviewed `das_agency_number: 121`. Resolved here by matching the bill's own wording of the recipient against that registry, exact-only (see the match sentence under At a glance).
 - Agency identity, independently: `_meta/agency-crosswalk.yml` resolves the expenditure feed's own name for this body, `GOVERNOR, OFFICE OF THE`, to the same slug on basis `exact`. The `agency_registry_basis` in this document's frontmatter is THAT claim, about THAT string — not a description of how the bill's wording matched.
 - Spending: the committed Parquet mirror, reconciled against live SODA weekly.

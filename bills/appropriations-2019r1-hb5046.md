@@ -48,6 +48,13 @@ blank_recipient: false
 modifies_prior_appropriations: 43
 amends_prior_law: 1
 recipients_in_itemization: []
+appropriation_recipients:
+- name: Department of Justice
+  sections:
+  - '24'
+  stated_amounts:
+  - 1343260
+  shared_sections: []
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -131,6 +138,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | (6) | chapter 576, Oregon Laws 2017, for the biennium ending June 30, 2019, for the Division of Child Support, is decreased by | $1,343,260 | biennium ending June 30, 2019, for the Division of Child Support, is decreased by $1,343,260 for the child support enforcement automated system project. |
 
 ## Section 24 — single-appropriation
+
+Recipient named in this section: **Department of Justice**.
 
 **Stated appropriation**
 

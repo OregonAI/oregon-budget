@@ -78,8 +78,14 @@ def bill_names(root: Path = BILLS) -> dict[str, int]:
     """{bill appropriated_to: document count}. The PERMITTED domain."""
     out: dict[str, int] = {}
     for p in sorted(root.glob("*.md")):
-        name = (frontmatter(p).get("appropriated_to") or "").strip()
-        if name:
+        fm = frontmatter(p)
+        # Every recipient the bill names, not just the first (oregon-budget#85): section 4
+        # of the unresolved report can now name any of them, and the crosswalk's decision
+        # about that body must count as inside the domain, not as naming "no document".
+        names = {(fm.get("appropriated_to") or "").strip()}
+        names |= {(r.get("name") or "").strip()
+                  for r in fm.get("appropriation_recipients") or []}
+        for name in sorted(n for n in names if n):
             out[name] = out.get(name, 0) + 1
     return out
 

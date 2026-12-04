@@ -48,6 +48,13 @@ blank_recipient: false
 modifies_prior_appropriations: 6
 amends_prior_law: 0
 recipients_in_itemization: []
+appropriation_recipients:
+- name: State Forestry Department
+  sections:
+  - '3'
+  stated_amounts:
+  - 109368186
+  shared_sections: []
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -78,6 +85,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | (1) | chapter 453, Oregon Laws 2023, for the biennium ending June 30, 2025, for fire protection, is increased by | $82,131,814 | the biennium ending June 30, 2025, for fire protection, is increased  by $82,131,814, for net large fire costs associated with the 2024 fire season. |
 
 ## Section 3 — single-appropriation
+
+Recipient named in this section: **State Forestry Department**.
 
 **Stated appropriation**
 

@@ -47,6 +47,45 @@ blank_recipient: false
 modifies_prior_appropriations: 0
 amends_prior_law: 0
 recipients_in_itemization: []
+appropriation_recipients:
+- name: Oregon Business Development Department
+  sections:
+  - '1'
+  - '2'
+  - '3'
+  - '4'
+  - '5'
+  - '6'
+  - '7'
+  - '8'
+  - '9'
+  - '10'
+  - '11'
+  - '12'
+  - '13'
+  - '14'
+  - '16'
+  - '17'
+  - '18'
+  stated_amounts:
+  - 3000000
+  - 3000000
+  - 2500000
+  - 2000000
+  - 133000
+  - 633000
+  - 253000
+  - 305000
+  - 2800000
+  - 2975000
+  - 1700000
+  - 3000000
+  - 3000000
+  - 600000
+  - 5300000
+  - 5000000
+  - 10000000
+  shared_sections: []
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -74,6 +113,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 1 — single-appropriation
 
+Recipient named in this section: **Oregon Business Development Department**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -81,6 +122,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $3,000,000 | 2025, out of the General  Fund, the amount of $3,000,000 for distribution to McMinnville Fire District for land acquisition, planning and construction of a new fire station. ⚠ this amount appears more than once in the bill |
 
 ## Section 2 — single-appropriation
+
+Recipient named in this section: **Oregon Business Development Department**.
 
 **Stated appropriation**
 
@@ -90,6 +133,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 3 — single-appropriation
 
+Recipient named in this section: **Oregon Business Development Department**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -97,6 +142,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $2,500,000 | 2025, out of the General Fund,  the amount of $2,500,000 for distribution to the City of Mosier for design and construction of the Mosier Center. |
 
 ## Section 4 — single-appropriation
+
+Recipient named in this section: **Oregon Business Development Department**.
 
 **Stated appropriation**
 
@@ -106,6 +153,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 5 — single-appropriation
 
+Recipient named in this section: **Oregon Business Development Department**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -113,6 +162,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $133,000 | 2025, out of the General Fund, the amount of $133,000  for distribution to the Emergency Communications of Southern Oregon (ECSO) for base station radios for  the dispatch center. |
 
 ## Section 6 — single-appropriation
+
+Recipient named in this section: **Oregon Business Development Department**.
 
 **Stated appropriation**
 
@@ -122,6 +173,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 7 — single-appropriation
 
+Recipient named in this section: **Oregon Business Development Department**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -129,6 +182,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $253,000 | 2025, out of the General Fund, the amount of $253,000  for distribution to the Emergency Communications of Southern Oregon (ECSO) for emergency dispatch systems. |
 
 ## Section 8 — single-appropriation
+
+Recipient named in this section: **Oregon Business Development Department**.
 
 **Stated appropriation**
 
@@ -138,6 +193,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 9 — single-appropriation
 
+Recipient named in this section: **Oregon Business Development Department**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -145,6 +202,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $2,800,000 | 2025, out of the General Fund, the amount of $2,800,000 for distribution to Jackson County for design and construction of a sobering center. |
 
 ## Section 10 — single-appropriation
+
+Recipient named in this section: **Oregon Business Development Department**.
 
 **Stated appropriation**
 
@@ -154,6 +213,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 11 — single-appropriation
 
+Recipient named in this section: **Oregon Business Development Department**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -161,6 +222,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $1,700,000 | 1, 2025, out of the General Fund, the amount  of $1,700,000 for distribution to Grant County for procurement of vehicles  for the Grant County Sheriff’s Office, operations and personnel |
 
 ## Section 12 — single-appropriation
+
+Recipient named in this section: **Oregon Business Development Department**.
 
 **Stated appropriation**
 
@@ -170,6 +233,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 13 — single-appropriation
 
+Recipient named in this section: **Oregon Business Development Department**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -177,6 +242,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $3,000,000 | 2025, out of the General  Fund, the amount of $3,000,000 for distribution to McMinnville Fire District for land acquisition, planning and construction of a new fire station. ⚠ this amount appears more than once in the bill |
 
 ## Section 14 — single-appropriation
+
+Recipient named in this section: **Oregon Business Development Department**.
 
 **Stated appropriation**
 
@@ -194,6 +261,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 16 — single-appropriation
 
+Recipient named in this section: **Oregon Business Development Department**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -202,6 +271,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 17 — single-appropriation
 
+Recipient named in this section: **Oregon Business Development Department**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -209,6 +280,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $5,000,000 | 1, 2025, out of the General Fund, the amount of $5,000,000  for distribution to the City of Hillsboro for the design, planning and construction of South Hillsboro Fire Station 9. |
 
 ## Section 18 — single-appropriation
+
+Recipient named in this section: **Oregon Business Development Department**.
 
 **Stated appropriation**
 

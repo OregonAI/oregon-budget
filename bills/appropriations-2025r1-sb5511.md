@@ -48,6 +48,13 @@ blank_recipient: false
 modifies_prior_appropriations: 0
 amends_prior_law: 0
 recipients_in_itemization: []
+appropriation_recipients:
+- name: Department of Consumer and Business Services
+  sections:
+  - '3'
+  stated_amounts:
+  - 1808965
+  shared_sections: []
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -94,6 +101,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | (4) | Division of Financial Regulation | $120,075,414 | Regulation................................. $120,075,414 SECTION 3. There is appropriated to the Department of Consumer and Business Ser- |
 
 ## Section 3 — single-appropriation
+
+Recipient named in this section: **Department of Consumer and Business Services**.
 
 **Stated appropriation**
 

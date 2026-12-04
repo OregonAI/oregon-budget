@@ -2,7 +2,7 @@
 
 _Generated 2026-12-04 by `python3 src/build_joins.py --unresolved-report`. Do not edit by hand._
 
-**8 appropriations** across **3 distinct names** overlap the FY2019–FY2026 expenditure mirror (wholly or in part — a biennium the mirror holds only one fiscal year of counts) and have an Enrolled document on file, but name an agency that does not resolve against the sibling registry's `das_agency_number`, so no join was built. Sections 1-4 below list ONLY such bills; a bill with no Enrolled document on file is listed in section 0 and never here, because no agency mapping would give it a join.
+**49 appropriations** across **9 distinct names** come from bills that overlap the FY2019–FY2026 expenditure mirror (wholly or in part — a biennium the mirror holds only one fiscal year of counts) and have an Enrolled document on file, but name a recipient that does not resolve against the sibling registry's `das_agency_number`, so no join was built for that recipient. A bill that names several recipients (oregon-budget#85) is counted once for each one that does not resolve, and still has a join for each one that does: 47 of these are on a bill that was joined to other recipients. Sections 1-4 below list ONLY such bills and recipients; a bill with no Enrolled document on file is listed in section 0 and never here, because no agency mapping would give it a join.
 
 Resolution is deliberately exact-only. A near-match attaches an appropriation to the wrong agency and the result reads as a finding — which is how the *Legislative* Revenue Office once got matched to the Department of Revenue. Everything below stays unjoined until a human confirms it.
 
@@ -507,16 +507,20 @@ _None._
 
 ## 1d. Multi-recipient itemization — no single recipient exists
 
-**0 appropriations.** The bill appropriates to several bodies in one itemized list ("(1) To the Housing and Community Services Department: ..."). A single `appropriated_to` cannot carry that without attributing the whole bill to one recipient; the names are recorded per document under `recipients_in_itemization`. Per-recipient joins need the join model to carry them — an honest none beats a wrong one.
+**0 appropriations.** The bill appropriates to several bodies in one itemized list ("(1) To the Housing and Community Services Department: ..."). A single `appropriated_to` cannot carry that without attributing the whole bill to one recipient; the names are recorded per document under `recipients_in_itemization`. Recipients named in separate "there is appropriated to the X" sentences each get their own join (oregon-budget#85); the itemized shape here does not say which amount belongs to which recipient, so it is not split — an honest none beats a wrong one.
 
 _None._
 
 ## 2. Probable name variant — needs a human to confirm
 
-**0 appropriations.** A registry entry with a `das_agency_number` looks like the same body, usually differing only in word order ("State Forestry Department" vs "Department of Forestry"). **Suggestions are unverified** and were produced by exactly the fuzzy matching `resolve_agency` refuses to apply. Confirm one by recording it in the sibling's registry, not by loosening the matcher.
+**16 appropriations.** A registry entry with a `das_agency_number` looks like the same body, usually differing only in word order ("State Forestry Department" vs "Department of Forestry"). **Suggestions are unverified** and were produced by exactly the fuzzy matching `resolve_agency` refuses to apply. Confirm one by recording it in the sibling's registry, not by loosening the matcher.
 
 | bill says | appropriations | suggested registry entry | code | overlap |
 |---|---:|---|---:|---:|
+| Legislative Counsel Committee | 5 | `legislative-counsel-office` | 142 | 0.67 |
+| Legislative Revenue Officer | 5 | `legislative-revenue-office` | 144 | 0.67 |
+| Commission on Indian Services | 5 | `legislative-commission-on-indian-services` | 425 | 0.75 |
+| Legislative Policy and Research Office | 1 | `legislative-policy-and-research-committee` | 143 | 0.75 |
 
 ## 3. In the registry, but no `das_agency_number` — cannot join
 
@@ -527,11 +531,13 @@ _None._
 
 ## 4. No registry counterpart
 
-**7 appropriations.** The exact-only matcher resolved none of these names against the registry, and the content-word suggester below found nothing close enough to propose. THAT IS ALL THIS SECTION MEASURES. Whether a body is absent because it issues no administrative rules and so holds no OAR chapter — the registry is keyed on chapter assignment — or because nobody has looked, is a decision, and decisions live in `_meta/agency-crosswalk.yml`. The last column is that file's, rendered here rather than restated: `reviewed` means somebody established why there is no counterpart, `not-reviewed` means the mechanical check found none and nobody has established why.
+**32 appropriations.** The exact-only matcher resolved none of these names against the registry, and the content-word suggester below found nothing close enough to propose. THAT IS ALL THIS SECTION MEASURES. Whether a body is absent because it issues no administrative rules and so holds no OAR chapter — the registry is keyed on chapter assignment — or because nobody has looked, is a decision, and decisions live in `_meta/agency-crosswalk.yml`. The last column is that file's, rendered here rather than restated: `reviewed` means somebody established why there is no counterpart, `not-reviewed` means the mechanical check found none and nobody has established why.
 
 | bill says | appropriations | closest registry entry (no code / low overlap) | recorded decision (`_meta/agency-crosswalk.yml`) |
 |---|---:|---|---|
-| Emergency Board | 6 | — | `reviewed` — The Emergency Board is a contingency fund that disburses through other agencies, so it issues no administrative rules, holds no OAR chapter, and does not appear in a registry keyed on chapter assignment. Absence here is a fact about the registry's scope, not a gap to fill. |
+| Emergency Board | 29 | — | `reviewed` — The Emergency Board is a contingency fund that disburses through other agencies, so it issues no administrative rules, holds no OAR chapter, and does not appear in a registry keyed on chapter assignment. Absence here is a fact about the registry's scope, not a gap to fill. |
+| Oregon Board of Licensed Professional Counselors and Therapists | 1 | `mental-health-regulatory-agency-oregon-board-of-licensed-professional-counselors-and-therapists` (0.50) | `not-reviewed` — The mechanical check found no registry body with a das_agency_number for this name, and nobody has established why. Named by a bill that also names other bodies (2022R1 HB 5202, Enrolled document on file); recorded here when oregon-budget#85 began reading every recipient a bill names. |
+| Oregon Board of Psychology | 1 | — | `not-reviewed` — The mechanical check found no registry body with a das_agency_number for this name, and nobody has established why. Named by a bill that also names other bodies (2022R1 HB 5202, Enrolled document on file); recorded here when oregon-budget#85 began reading every recipient a bill names. |
 | Elliott State Research Forest Authority | 1 | — | `reviewed` — A real, funded body -- its appropriation, HB 5048 (2023 regular session), was enacted as Oregon Laws 2023 chapter 463, effective 2024-01-01. It holds no OAR chapter of its own: the statutes ERF mirrors (ORS 273.830 to 273.840) govern the Elliott State Research Forest and assign management to the State Land Board, and the only rule naming it is in OAR chapter 141, the Department of State Lands. A body that issues no rules under its own chapter correctly has no entry in a registry keyed on chapter assignment. This is NOT the Oregon Climate Authority case: that body was never created; this one exists and is funded, and simply does not hold a chapter. |
 
 ---

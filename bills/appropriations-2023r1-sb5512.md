@@ -48,6 +48,28 @@ blank_recipient: false
 modifies_prior_appropriations: 2
 amends_prior_law: 0
 recipients_in_itemization: []
+appropriation_recipients:
+- name: Judicial Department
+  sections:
+  - '1'
+  - '4'
+  - '5'
+  - '6'
+  - '7'
+  - '8'
+  stated_amounts:
+  - 364969
+  - 57343
+  - 8179037
+  - 8179037
+  - 13957733
+  shared_sections: []
+- name: Emergency Board
+  sections:
+  - '12'
+  stated_amounts:
+  - 3000000
+  shared_sections: []
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -61,15 +83,19 @@ recipients_in_itemization: []
 
 SB 5512 (2023R1): Appropriates moneys from General Fund to Judicial Department for certain biennial expenses.
 
-Parsed context: appropriated to **Judicial Department**, out of the **General Fund**, for the biennium **beginning 2023** (fiscal years 2024–2025).
+Parsed context: first of 2 recipients named: **Judicial Department**, out of the **General Fund**, for the biennium **beginning 2023** (fiscal years 2024–2025).
 
 Extraction status: **items-without-stated-total**. No itemization to reconcile against.
+
+This bill names **2 recipients** in separate sections: **Judicial Department** (sections 1, 4, 5, 6, 7, 8); **Emergency Board** (section 12). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 This bill appropriates in **12 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 
 The full text of this bill lives in the `oregon-legislature` corpus as `measure-2023r1-sb5512` and is referenced, not copied.
 
 ## Section 1 — items-without-stated-total
+
+Recipient named in this section: **Judicial Department**.
 
 **Line items**
 
@@ -105,6 +131,8 @@ Line items sum to **$663,427,528** — which matches NO stated appropriation in 
 
 ## Section 4 — single-appropriation
 
+Recipient named in this section: **Judicial Department**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -112,6 +140,8 @@ Line items sum to **$663,427,528** — which matches NO stated appropriation in 
 | $364,969 | Fund, the amount of $364,969 for payment of expenses of the Oregon Law Commission. |
 
 ## Section 5 — single-appropriation
+
+Recipient named in this section: **Judicial Department**.
 
 **Stated appropriation**
 
@@ -121,6 +151,8 @@ Line items sum to **$663,427,528** — which matches NO stated appropriation in 
 
 ## Section 6 — single-appropriation
 
+Recipient named in this section: **Judicial Department**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -129,6 +161,8 @@ Line items sum to **$663,427,528** — which matches NO stated appropriation in 
 
 ## Section 7 — single-appropriation
 
+Recipient named in this section: **Judicial Department**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -136,6 +170,8 @@ Line items sum to **$663,427,528** — which matches NO stated appropriation in 
 | $8,179,037 | eral Fund, the amount of $8,179,037 for the purpose  of providing conciliation and mediation services in circuit courts. ⚠ this amount appears more than once in the bill |
 
 ## Section 8 — single-appropriation
+
+Recipient named in this section: **Judicial Department**.
 
 **Stated appropriation**
 
@@ -169,6 +205,8 @@ Line items sum to **$663,427,528** — which matches NO stated appropriation in 
 | (3) | chapter 557, Oregon Laws 2021, for the biennium ending June 30, 2023, for mandated payments, is increased by | $700,000 | biennium ending June 30, 2023, for mandated payments, is increased by $700,000 for jury  and interpreter expenses. |
 
 ## Section 12 — single-appropriation
+
+Recipient named in this section: **Emergency Board**.
 
 **Stated appropriation**
 

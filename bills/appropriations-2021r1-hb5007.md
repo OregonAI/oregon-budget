@@ -48,6 +48,16 @@ blank_recipient: false
 modifies_prior_appropriations: 0
 amends_prior_law: 0
 recipients_in_itemization: []
+appropriation_recipients:
+- name: Employment Department
+  sections:
+  - '1'
+  - '3'
+  - '4'
+  stated_amounts:
+  - 46599530
+  - 45000000
+  shared_sections: []
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -70,6 +80,8 @@ This bill appropriates in **5 separate sections**. Each is reconciled on its own
 The full text of this bill lives in the `oregon-legislature` corpus as `measure-2021r1-hb5007` and is referenced, not copied.
 
 ## Section 1 — items-without-stated-total
+
+Recipient named in this section: **Employment Department**.
 
 **Line items**
 
@@ -94,6 +106,8 @@ Line items sum to **$47,107,449** — which matches NO stated appropriation in t
 
 ## Section 3 — single-appropriation
 
+Recipient named in this section: **Employment Department**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -101,6 +115,8 @@ Line items sum to **$47,107,449** — which matches NO stated appropriation in t
 | $46,599,530 | as amended, the amount of $46,599,530 to be used for the purposes of  administering unem- ployment compensation  law and public employment offices and for debt service and capital |
 
 ## Section 4 — single-appropriation
+
+Recipient named in this section: **Employment Department**.
 
 **Stated appropriation**
 

@@ -48,6 +48,18 @@ blank_recipient: false
 modifies_prior_appropriations: 0
 amends_prior_law: 0
 recipients_in_itemization: []
+appropriation_recipients:
+- name: Public Defense Services Commission
+  sections:
+  - '1'
+  stated_amounts: []
+  shared_sections: []
+- name: Emergency Board
+  sections:
+  - '3'
+  stated_amounts:
+  - 2000000
+  shared_sections: []
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -61,15 +73,19 @@ recipients_in_itemization: []
 
 SB 5532 (2019R1): Appropriates moneys from General Fund to Public Defense Services Commission for certain biennial expenses.
 
-Parsed context: appropriated to **Public Defense Services Commission**, out of the **General Fund**, for the biennium **beginning 2019** (fiscal years 2020–2021).
+Parsed context: first of 2 recipients named: **Public Defense Services Commission**, out of the **General Fund**, for the biennium **beginning 2019** (fiscal years 2020–2021).
 
 Extraction status: **items-without-stated-total**. No itemization to reconcile against.
+
+This bill names **2 recipients** in separate sections: **Public Defense Services Commission** (section 1); **Emergency Board** (section 3). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 This bill appropriates in **3 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 
 The full text of this bill lives in the `oregon-legislature` corpus as `measure-2019r1-sb5532` and is referenced, not copied.
 
 ## Section 1 — items-without-stated-total
+
+Recipient named in this section: **Public Defense Services Commission**.
 
 **Line items**
 
@@ -91,6 +107,8 @@ Line items sum to **$338,924,266** — which matches NO stated appropriation in 
 | (2) | Contract and Business Services Division | $536,398 | Services Division....................... $ 536,398 SECTION 3. (1) In  addition to and not in lieu of any other appropriation, there is appro- |
 
 ## Section 3 — single-appropriation
+
+Recipient named in this section: **Emergency Board**.
 
 **Stated appropriation**
 

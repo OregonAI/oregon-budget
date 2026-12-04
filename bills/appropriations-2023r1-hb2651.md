@@ -47,6 +47,19 @@ blank_recipient: false
 modifies_prior_appropriations: 0
 amends_prior_law: 0
 recipients_in_itemization: []
+appropriation_recipients:
+- name: Oregon Health Authority
+  sections:
+  - '1'
+  - '2'
+  - '3'
+  - '4'
+  stated_amounts:
+  - 30000000
+  - 30000000
+  - 1000000
+  - 20000000
+  shared_sections: []
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -74,6 +87,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 1 — single-appropriation
 
+Recipient named in this section: **Oregon Health Authority**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -81,6 +96,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $30,000,000 | General Fund, the amount of $30,000,000, to be  deposited to the Behavioral Health Incentive Subaccount created in ORS 675.653. ⚠ this amount appears more than once in the bill |
 
 ## Section 2 — single-appropriation
+
+Recipient named in this section: **Oregon Health Authority**.
 
 **Stated appropriation**
 
@@ -90,6 +107,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 3 — single-appropriation
 
+Recipient named in this section: **Oregon Health Authority**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -97,6 +116,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $1,000,000 | General Fund, the amount of $1,000,000, which shall be expended by June 30, 2025, to conduct outreach to counties, behavioral health practitioners, educational institutions and  the public |
 
 ## Section 4 — subsections-not-itemized
+
+Recipient named in this section: **Oregon Health Authority**.
 
 **Stated appropriation**
 

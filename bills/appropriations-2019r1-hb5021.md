@@ -48,6 +48,15 @@ blank_recipient: false
 modifies_prior_appropriations: 0
 amends_prior_law: 0
 recipients_in_itemization: []
+appropriation_recipients:
+- name: Office of the Governor
+  sections:
+  - '1'
+  - '2'
+  stated_amounts:
+  - 16403726
+  - 50000
+  shared_sections: []
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -71,6 +80,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 1 — single-appropriation
 
+Recipient named in this section: **Office of the Governor**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -78,6 +89,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $16,403,726 | ginning July 1, 2019, out of the General Fund, the amount of $16,403,726. |
 
 ## Section 2 — single-appropriation
+
+Recipient named in this section: **Office of the Governor**.
 
 **Stated appropriation**
 

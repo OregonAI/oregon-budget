@@ -48,6 +48,25 @@ blank_recipient: false
 modifies_prior_appropriations: 0
 amends_prior_law: 0
 recipients_in_itemization: []
+appropriation_recipients:
+- name: Oregon Criminal Justice Commission
+  sections:
+  - '1'
+  - '5'
+  - '6'
+  - '7'
+  - '8'
+  - '9'
+  - '10'
+  stated_amounts:
+  - 19514353
+  - 54861333
+  - 15560850
+  - 4715308
+  - 40000000
+  - 10000000
+  - 6000000
+  shared_sections: []
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -70,6 +89,8 @@ This bill appropriates in **10 separate sections**. Each is reconciled on its ow
 The full text of this bill lives in the `oregon-legislature` corpus as `measure-2025r1-hb5005` and is referenced, not copied.
 
 ## Section 1 — single-appropriation
+
+Recipient named in this section: **Oregon Criminal Justice Commission**.
 
 **Stated appropriation**
 
@@ -103,6 +124,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 5 — single-appropriation
 
+Recipient named in this section: **Oregon Criminal Justice Commission**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -110,6 +133,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $54,861,333 | out of the General Fund, the amount of $54,861,333, for deposit into the Oregon  Public Safety Fund established by section 4, chapter ___, Oregon Laws 2025 (Enrolled House Bill 3069). |
 
 ## Section 6 — single-appropriation
+
+Recipient named in this section: **Oregon Criminal Justice Commission**.
 
 **Stated appropriation**
 
@@ -119,6 +144,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 7 — single-appropriation
 
+Recipient named in this section: **Oregon Criminal Justice Commission**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -126,6 +153,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $4,715,308 | out of the General  Fund, the amount of $4,715,308, for deposit into the Organized Retail Theft Grant Program Account established  by section 25, chapter ___, Oregon Laws 2025 (Enrolled |
 
 ## Section 8 — single-appropriation
+
+Recipient named in this section: **Oregon Criminal Justice Commission**.
 
 **Stated appropriation**
 
@@ -135,6 +164,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 9 — single-appropriation
 
+Recipient named in this section: **Oregon Criminal Justice Commission**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -142,6 +173,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $10,000,000 | out of the  General Fund, the amount of $10,000,000, for deposit into the Improving People’s Access to Community-based Treatment, Supports and Services Account  established by ORS |
 
 ## Section 10 — single-appropriation
+
+Recipient named in this section: **Oregon Criminal Justice Commission**.
 
 **Stated appropriation**
 

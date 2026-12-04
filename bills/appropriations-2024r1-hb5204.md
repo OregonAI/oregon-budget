@@ -48,6 +48,48 @@ blank_recipient: false
 modifies_prior_appropriations: 26
 amends_prior_law: 0
 recipients_in_itemization: []
+appropriation_recipients:
+- name: Higher Education Coordinating Commission
+  sections:
+  - '4'
+  stated_amounts:
+  - 4000000
+  shared_sections: []
+- name: Oregon Health Authority
+  sections:
+  - '11'
+  - '12'
+  stated_amounts:
+  - 9825000
+  - 3155147
+  shared_sections: []
+- name: Oregon Criminal Justice Commission
+  sections:
+  - '15'
+  - '18'
+  - '23'
+  - '25'
+  stated_amounts:
+  - 20708200
+  - 10000000
+  - 4000000
+  - 500000
+  shared_sections: []
+- name: Oregon Department of Administrative Services
+  sections:
+  - '36'
+  - '37'
+  - '38'
+  stated_amounts:
+  - 1000000
+  - 150000
+  shared_sections: []
+- name: Emergency Board
+  sections:
+  - '40'
+  stated_amounts:
+  - 4700000
+  shared_sections: []
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -61,9 +103,11 @@ recipients_in_itemization: []
 
 HB 5204 (2024R1): Establishes biennial appropriations and expenditure limitations for ______ for the biennium ending June 30, 2025.
 
-Parsed context: appropriated to **Higher Education Coordinating Commission**, out of the **General Fund**, for the biennium **ending 2025** (fiscal years 2024–2025).
+Parsed context: first of 5 recipients named: **Higher Education Coordinating Commission**, out of the **General Fund**, for the biennium **ending 2025** (fiscal years 2024–2025).
 
 Extraction status: **items-without-stated-total**. No itemization to reconcile against.
+
+This bill names **5 recipients** in separate sections: **Higher Education Coordinating Commission** (section 4); **Oregon Health Authority** (sections 11, 12); **Oregon Criminal Justice Commission** (sections 15, 18, 23, 25); **Oregon Department of Administrative Services** (sections 36, 37, 38); **Emergency Board** (section 40). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 This bill appropriates in **27 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 
@@ -86,6 +130,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | (2) | chapter 448, Oregon Laws 2023, for the biennium ending June 30, 2025, for Early Learning Programs, is increased by | $2,700,000 | by $2,700,000, for relief nurseries. |
 
 ## Section 4 — subsections-not-itemized
+
+Recipient named in this section: **Higher Education Coordinating Commission**.
 
 **Stated appropriation**
 
@@ -129,6 +175,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 11 — single-appropriation
 
+Recipient named in this section: **Oregon Health Authority**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -136,6 +184,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $9,825,000 | General Fund, the amount of $9,825,000, for Health Systems Division - Programs, for dis- tribution to Community Mental Health Programs to provide  deflection program coordination |
 
 ## Section 12 — single-appropriation
+
+Recipient named in this section: **Oregon Health Authority**.
 
 **Stated appropriation**
 
@@ -161,6 +211,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 15 — single-appropriation
 
+Recipient named in this section: **Oregon Criminal Justice Commission**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -176,6 +228,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $20,708,200 | out of the General Fund, the  amount of $20,708,200, for deposit into the Oregon Behavioral Health Deflection Program Account established by section 78, chapter ___, Oregon Laws 2024 ⚠ this amount appears more than once in the bill |
 
 ## Section 18 — single-appropriation
+
+Recipient named in this section: **Oregon Criminal Justice Commission**.
 
 **Stated appropriation**
 
@@ -193,6 +247,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 23 — single-appropriation
 
+Recipient named in this section: **Oregon Criminal Justice Commission**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -200,6 +256,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $4,000,000 | 2025, out of the General Fund, the amount of $4,000,000,  for distribution to the following in- stitutions in the following amounts to be used for education and training to expand  the be- ⚠ this amount appears more than once in the bill |
 
 ## Section 25 — single-appropriation
+
+Recipient named in this section: **Oregon Criminal Justice Commission**.
 
 **Stated appropriation**
 
@@ -265,6 +323,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 36 — items-without-stated-total
 
+Recipient named in this section: **Oregon Department of Administrative Services**.
+
 **Line items**
 
 | # | Purpose (parsed) | Amount | Verbatim source line |
@@ -297,6 +357,8 @@ Line items sum to **$85,408,000** — which matches NO stated appropriation in t
 
 ## Section 37 — single-appropriation
 
+Recipient named in this section: **Oregon Department of Administrative Services**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -305,6 +367,8 @@ Line items sum to **$85,408,000** — which matches NO stated appropriation in t
 
 ## Section 38 — single-appropriation
 
+Recipient named in this section: **Oregon Department of Administrative Services**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -312,6 +376,8 @@ Line items sum to **$85,408,000** — which matches NO stated appropriation in t
 | $150,000 | 30, 2025,  out of the General Fund, the amount of $150,000, for distribution to WomenFirst Transition and Referral Center for the purpose of providing detox services. |
 
 ## Section 40 — single-appropriation
+
+Recipient named in this section: **Emergency Board**.
 
 **Stated appropriation**
 

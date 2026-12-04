@@ -42,6 +42,24 @@ agency_registry_slug: department-of-administrative-services
 agency_registry_basis: das_number
 agency_registry_basis_key: ADMINISTRATIVE SRVCS, DEPT OF
 agency_registry_corpus: executive-regulatory-frameworks
+agency_registry_name: Oregon Department of Administrative Services
+bill_recipient_count: 8
+bill_recipients:
+- name: Oregon Department of Administrative Services
+  sections:
+  - '29'
+  - '33'
+  - '34'
+  - '38'
+  stated_amounts:
+  - 5600000
+  - 576134
+  - 5000000
+  shared_sections: []
+  registry_match:
+    matched_on: name
+    registry_string: Oregon Department of Administrative Services
+    exact: true
 biennium: ending 2027
 fiscal_years:
 - 2026
@@ -66,11 +84,21 @@ biennium_to_fiscal_year_assumption: Oregon's fiscal year runs 1 July to 30 June 
 
 ## At a glance
 
-2026 Regular Session House Bill 5204 appropriates to **Oregon Department of Administrative Services** (budget agency code `107`, registry slug `department-of-administrative-services`) for the **biennium ending 2027**, which on the stated fiscal-year convention covers **FY2026–FY2027**.
+2026 Regular Session House Bill 5204 appropriates to **Oregon Department of Administrative Services**, the recipient as the bill words it, for the **biennium ending 2027**, which on the stated fiscal-year convention covers **FY2026–FY2027**.
+
+The registry body this resolved to is **Oregon Department of Administrative Services** (budget agency code `107`, registry slug `department-of-administrative-services`). The registry's name for this body is "Oregon Department of Administrative Services", the bill's wording.
+
+The bill names 8 recipients in all: Oregon Department of Administrative Services (sections 29, 33, 34, 38); Housing and Community Services Department (section 58); Oregon Business Development Department (sections 81, 86, 90); Judicial Department (section 203); Department of Land Conservation and Development (section 225); Department of Justice (sections 269, 270); Oregon Public Defense Commission (section 294); Emergency Board (sections 319, 320). Each one that resolves to a registry body has its own join document; those that do not are listed in `_meta/unresolved-agencies.md`.
 
 **The spending mirror holds FY2026 only** — 1 of the biennium's 2 fiscal years. FY2027 is not in the mirror.
 
 In FY2026 that agency recorded **$805,071,904.97** of spending across 1,993 transactions and 1,372 distinct payees. This is FY2026 alone, not the biennium.
+
+## What the bill states for this recipient
+
+Read out of the bill's sections by a parser (`appropriations-2026r1-hb5204`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below.
+
+- Sections 29, 33, 34, 38 ("Oregon Department of Administrative Services"): the bill states $5,600,000 and $576,134 and $5,000,000 for this recipient alone.
 
 ## What this join does and does not say
 
@@ -90,6 +118,6 @@ Answering "was this appropriation spent?" needs an expenditure record carrying t
 
 - Appropriation figures: `appropriations-2026r1-hb5204` in this corpus — machine-extracted from bill text and **not human-reviewed**.
 - Bill text: `measure-2026r1-hb5204` in the `oregon-legislature` corpus, referenced not copied.
-- Agency identity: `department-of-administrative-services` in the `executive-regulatory-frameworks` corpus, whose registry carries the hand-reviewed `das_agency_number: 107`. Resolved here by matching this bill's `appropriated_to` string against that registry, exact-only.
+- Agency identity: `department-of-administrative-services` in the `executive-regulatory-frameworks` corpus, whose registry carries the hand-reviewed `das_agency_number: 107`. Resolved here by matching the bill's own wording of the recipient against that registry, exact-only (see the match sentence under At a glance).
 - Agency identity, independently: `_meta/agency-crosswalk.yml` resolves the expenditure feed's own name for this body, `ADMINISTRATIVE SRVCS, DEPT OF`, to the same slug on basis `das_number`. The `agency_registry_basis` in this document's frontmatter is THAT claim, about THAT string — not a description of how the bill's wording matched.
 - Spending: the committed Parquet mirror, reconciled against live SODA weekly.

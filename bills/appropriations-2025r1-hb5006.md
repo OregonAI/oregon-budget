@@ -48,6 +48,161 @@ blank_recipient: false
 modifies_prior_appropriations: 136
 amends_prior_law: 2
 recipients_in_itemization: []
+appropriation_recipients:
+- name: Emergency Board
+  sections:
+  - '1'
+  - '2'
+  - '3'
+  - '4'
+  - '5'
+  - '6'
+  - '7'
+  - '211'
+  stated_amounts:
+  - 100000000
+  - 300000000
+  - 75000000
+  - 100000000
+  - 150000000
+  - 24000000
+  - 35000000
+  - 12182349
+  shared_sections: []
+- name: Higher Education Coordinating Commission
+  sections:
+  - '10'
+  - '102'
+  stated_amounts:
+  - 200000
+  - 247500
+  shared_sections: []
+- name: Department of the State Fire Marshal
+  sections:
+  - '11'
+  stated_amounts:
+  - 13000000
+  shared_sections: []
+- name: Department of State Lands
+  sections:
+  - '15'
+  stated_amounts:
+  - 442576
+  shared_sections: []
+- name: Oregon Department of Administrative Services
+  sections:
+  - '16'
+  - '18'
+  - '19'
+  - '20'
+  - '21'
+  - '22'
+  - '23'
+  - '24'
+  - '106'
+  - '111'
+  stated_amounts:
+  - 10500000
+  - 1468500
+  - 229000
+  - 750000
+  - 150000
+  - 500000
+  - 2000000
+  - 3000000
+  shared_sections: []
+- name: Judicial Department
+  sections:
+  - '32'
+  - '53'
+  stated_amounts:
+  - 4500000
+  - 1250000
+  shared_sections: []
+- name: State Forestry Department
+  sections:
+  - '47'
+  - '206'
+  - '223'
+  stated_amounts:
+  - 7000000
+  - 1500000
+  - 7500000
+  shared_sections: []
+- name: State Department of Agriculture
+  sections:
+  - '56'
+  stated_amounts:
+  - 1563352
+  shared_sections: []
+- name: Department of Justice
+  sections:
+  - '74'
+  stated_amounts:
+  - 2558869
+  shared_sections: []
+- name: Oregon Health Authority
+  sections:
+  - '128'
+  stated_amounts:
+  - 17000000
+  shared_sections: []
+- name: Oregon Criminal Justice Commission
+  sections:
+  - '130'
+  stated_amounts:
+  - 5000000
+  shared_sections: []
+- name: Water Resources Department
+  sections:
+  - '137'
+  - '138'
+  - '140'
+  stated_amounts:
+  - 2500000
+  - 1000000
+  shared_sections: []
+- name: Department of Public Safety Standards and Training
+  sections:
+  - '145'
+  stated_amounts:
+  - 422609
+  shared_sections: []
+- name: Oregon Business Development Department
+  sections:
+  - '149'
+  - '159'
+  - '160'
+  - '185'
+  stated_amounts:
+  - 3220001
+  shared_sections: []
+- name: Housing and Community Services Department
+  sections:
+  - '165'
+  stated_amounts:
+  - 3000000
+  shared_sections: []
+- name: Department of Transportation
+  sections:
+  - '200'
+  - '201'
+  stated_amounts:
+  - 1000000
+  - 1000000
+  shared_sections: []
+- name: Department of Consumer and Business Services
+  sections:
+  - '205'
+  stated_amounts:
+  - 260118
+  shared_sections: []
+- name: Department of State Police
+  sections:
+  - '210'
+  stated_amounts:
+  - 1841434
+  shared_sections: []
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -61,15 +216,19 @@ recipients_in_itemization: []
 
 HB 5006 (2025R1): Appropriates moneys from the General Fund to the Emergency Board for allocations during the biennium.
 
-Parsed context: appropriated to **Emergency Board**, out of the **General Fund**, for the biennium **beginning 2025** (fiscal years 2026–2027).
+Parsed context: first of 18 recipients named: **Emergency Board**, out of the **General Fund**, for the biennium **beginning 2025** (fiscal years 2026–2027).
 
 Extraction status: **items-without-stated-total**. No itemization to reconcile against.
+
+This bill names **18 recipients** in separate sections: **Emergency Board** (sections 1, 2, 3, 4, 5, 6, 7, 211); **Higher Education Coordinating Commission** (sections 10, 102); **Department of the State Fire Marshal** (section 11); **Department of State Lands** (section 15); **Oregon Department of Administrative Services** (sections 16, 18, 19, 20, 21, 22, 23, 24, 106, 111); **Judicial Department** (sections 32, 53); **State Forestry Department** (sections 47, 206, 223); **State Department of Agriculture** (section 56); **Department of Justice** (section 74); **Oregon Health Authority** (section 128); **Oregon Criminal Justice Commission** (section 130); **Water Resources Department** (sections 137, 138, 140); **Department of Public Safety Standards and Training** (section 145); **Oregon Business Development Department** (sections 149, 159, 160, 185); **Housing and Community Services Department** (section 165); **Department of Transportation** (sections 200, 201); **Department of Consumer and Business Services** (section 205); **Department of State Police** (section 210). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 This bill appropriates in **115 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 
 The full text of this bill lives in the `oregon-legislature` corpus as `measure-2025r1-hb5006` and is referenced, not copied.
 
 ## Section 1 — single-appropriation
+
+Recipient named in this section: **Emergency Board**.
 
 **Stated appropriation**
 
@@ -79,6 +238,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 2 — single-appropriation
 
+Recipient named in this section: **Emergency Board**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -86,6 +247,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $300,000,000 | Fund, the amount of $300,000,000, to be allocated to state agencies  for state employee com- pensation changes. |
 
 ## Section 3 — single-appropriation
+
+Recipient named in this section: **Emergency Board**.
 
 **Stated appropriation**
 
@@ -95,6 +258,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 4 — single-appropriation
 
+Recipient named in this section: **Emergency Board**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -102,6 +267,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $100,000,000 | Fund, the amount of  $100,000,000, for the purposes for which the Emergency Board lawfully may allocate funds. ⚠ this amount appears more than once in the bill |
 
 ## Section 5 — single-appropriation
+
+Recipient named in this section: **Emergency Board**.
 
 **Stated appropriation**
 
@@ -111,6 +278,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 6 — single-appropriation
 
+Recipient named in this section: **Emergency Board**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -118,6 +287,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $24,000,000 | Fund, the amount of $24,000,000, to be allocated to the State  Forestry Department for fire protection expenses. |
 
 ## Section 7 — single-appropriation
+
+Recipient named in this section: **Emergency Board**.
 
 **Stated appropriation**
 
@@ -127,6 +298,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 10 — single-appropriation
 
+Recipient named in this section: **Higher Education Coordinating Commission**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -134,6 +307,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $200,000 | 1, 2025, out of the General Fund, the amount of $200,000, for distribution to the  Oregon State University Foundation, for the Rural Mental Health Fund, for the expenses of the Oregon ⚠ this amount appears more than once in the bill |
 
 ## Section 11 — single-appropriation
+
+Recipient named in this section: **Department of the State Fire Marshal**.
 
 **Stated appropriation**
 
@@ -159,6 +334,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 15 — single-appropriation
 
+Recipient named in this section: **Department of State Lands**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -166,6 +343,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $442,576 | General Fund, the amount of $442,576, for the Common School Fund program, to  assist with wetland mitigation and housing specific permits and support for local  government land use |
 
 ## Section 16 — single-appropriation
+
+Recipient named in this section: **Oregon Department of Administrative Services**.
 
 **Stated appropriation**
 
@@ -175,6 +354,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 18 — single-appropriation
 
+Recipient named in this section: **Oregon Department of Administrative Services**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -182,6 +363,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $1,468,500 | July 1, 2025, out of the  General Fund, the amount of $1,468,500, for distribution to the Oregon Historical Society to be used for operational costs. |
 
 ## Section 19 — single-appropriation
+
+Recipient named in this section: **Oregon Department of Administrative Services**.
 
 **Stated appropriation**
 
@@ -191,6 +374,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 20 — single-appropriation
 
+Recipient named in this section: **Oregon Department of Administrative Services**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -198,6 +383,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $750,000 | July 1, 2025, out of the General Fund, the amount of $750,000, for distribution to Pueblo Unido PDX for facilitating the creation of additional language evaluations for  interpreters of |
 
 ## Section 21 — single-appropriation
+
+Recipient named in this section: **Oregon Department of Administrative Services**.
 
 **Stated appropriation**
 
@@ -207,6 +394,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 22 — single-appropriation
 
+Recipient named in this section: **Oregon Department of Administrative Services**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -215,6 +404,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 23 — single-appropriation
 
+Recipient named in this section: **Oregon Department of Administrative Services**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -222,6 +413,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $2,000,000 | July 1, 2025, out of the General Fund, the  amount of $2,000,000, for distribution to Oregon Worker Relief to provide farmworker disaster relief. ⚠ this amount appears more than once in the bill |
 
 ## Section 24 — subsections-not-itemized
+
+Recipient named in this section: **Oregon Department of Administrative Services**.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 
@@ -293,6 +486,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 32 — single-appropriation
 
+Recipient named in this section: **Judicial Department**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -349,6 +544,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 47 — single-appropriation
 
+Recipient named in this section: **State Forestry Department**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -365,6 +562,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 53 — single-appropriation
 
+Recipient named in this section: **Judicial Department**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -380,6 +579,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $414,260 | $414,260 is  established for the biennium beginning July 1, 2025, as the maximum limit for payment of  expenses from fees, moneys or other revenues, including Miscellaneous Receipts, |
 
 ## Section 56 — single-appropriation
+
+Recipient named in this section: **State Department of Agriculture**.
 
 **Stated appropriation**
 
@@ -452,6 +653,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $5,331,000 | $5,331,000 is established for the biennium beginning July 1, 2025, as the maximum limit  for payment of  expenses from fees, moneys or other revenues, including Miscellaneous Receipts, |
 
 ## Section 74 — single-appropriation
+
+Recipient named in this section: **Department of Justice**.
 
 **Stated appropriation**
 
@@ -565,6 +768,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 102 — single-appropriation
 
+Recipient named in this section: **Higher Education Coordinating Commission**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -595,6 +800,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 Line items sum to **$47,325,000** — which matches NO stated appropriation in this section.
 
 ## Section 106 — single-appropriation
+
+Recipient named in this section: **Oregon Department of Administrative Services**.
 
 **Stated appropriation**
 
@@ -636,6 +843,8 @@ Line items sum to **$143,596,154** — which matches NO stated appropriation in 
 | (1) | City of Beaverton for the Meadowlark Senior Housing Project: | $3,041,482 | (1) City of Beaverton for the Meadowlark Senior Housing Project: $3,041,482. |
 
 ## Section 111 — items-without-stated-total
+
+Recipient named in this section: **Oregon Department of Administrative Services**.
 
 **Line items**
 
@@ -734,6 +943,8 @@ Line items sum to **$31,887,789** — which matches NO stated appropriation in t
 
 ## Section 128 — single-appropriation
 
+Recipient named in this section: **Oregon Health Authority**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -749,6 +960,8 @@ Line items sum to **$31,887,789** — which matches NO stated appropriation in t
 | $25,500,000 | $25,500,000 is established for the biennium beginning July 1, 2025, as the maximum limit  for payment of expenses  from federal funds, excluding federal funds described in section 2, |
 
 ## Section 130 — single-appropriation
+
+Recipient named in this section: **Oregon Criminal Justice Commission**.
 
 **Stated appropriation**
 
@@ -774,6 +987,8 @@ Line items sum to **$31,887,789** — which matches NO stated appropriation in t
 
 ## Section 137 — items-without-stated-total
 
+Recipient named in this section: **Water Resources Department**.
+
 **Line items**
 
 | # | Purpose (parsed) | Amount | Verbatim source line |
@@ -793,6 +1008,8 @@ Line items sum to **$3,788,100** — which matches NO stated appropriation in th
 
 ## Section 138 — single-appropriation
 
+Recipient named in this section: **Water Resources Department**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -809,6 +1026,8 @@ Line items sum to **$3,788,100** — which matches NO stated appropriation in th
 
 ## Section 140 — single-appropriation
 
+Recipient named in this section: **Water Resources Department**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -817,6 +1036,8 @@ Line items sum to **$3,788,100** — which matches NO stated appropriation in th
 
 ## Section 145 — single-appropriation
 
+Recipient named in this section: **Department of Public Safety Standards and Training**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -824,6 +1045,8 @@ Line items sum to **$3,788,100** — which matches NO stated appropriation in th
 | $422,609 | ning July 1, 2025, out of the General Fund,  the amount of $422,609, for operations, for the learning management system. |
 
 ## Section 149 — single-appropriation
+
+Recipient named in this section: **Oregon Business Development Department**.
 
 **Stated appropriation**
 
@@ -893,6 +1116,8 @@ Line items sum to **$49,886,910** — which matches NO stated appropriation in t
 
 ## Section 159 — items-without-stated-total
 
+Recipient named in this section: **Oregon Business Development Department**.
+
 **Line items**
 
 | # | Purpose (parsed) | Amount | Verbatim source line |
@@ -912,6 +1137,8 @@ Line items sum to **$4,919,405** — which matches NO stated appropriation in th
 | (1) | City of Dundee, 5th Street Water Line Upgrade: | $325,000 | (1) City of Dundee, 5th Street Water Line Upgrade: $325,000. |
 
 ## Section 160 — items-without-stated-total
+
+Recipient named in this section: **Oregon Business Development Department**.
 
 **Line items**
 
@@ -939,6 +1166,8 @@ Line items sum to **$7,575,000** — which matches NO stated appropriation in th
 | (1) | Columbia River Maritime Museum, Mariners Hall Exhibition and Education building: | $700,000 | $700,000. |
 
 ## Section 165 — single-appropriation
+
+Recipient named in this section: **Housing and Community Services Department**.
 
 **Stated appropriation**
 
@@ -971,6 +1200,8 @@ Line items sum to **$7,575,000** — which matches NO stated appropriation in th
 | $385,000 | $385,000 is established for the biennium beginning July 1, 2025, as the maximum limit  for payment of  expenses from fees, moneys or other revenues, including Miscellaneous Receipts, |
 
 ## Section 185 — items-without-stated-total
+
+Recipient named in this section: **Oregon Business Development Department**.
 
 **Line items**
 
@@ -1044,6 +1275,8 @@ Line items sum to **$2,500,000** — which matches NO stated appropriation in th
 
 ## Section 200 — single-appropriation
 
+Recipient named in this section: **Department of Transportation**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -1051,6 +1284,8 @@ Line items sum to **$2,500,000** — which matches NO stated appropriation in th
 | $1,000,000 | increased by $1,000,000, for  the wolf depredation compensation and financial assistance grant program. ⚠ this amount appears more than once in the bill |
 
 ## Section 201 — single-appropriation
+
+Recipient named in this section: **Department of Transportation**.
 
 **Stated appropriation**
 
@@ -1068,6 +1303,8 @@ Line items sum to **$2,500,000** — which matches NO stated appropriation in th
 
 ## Section 205 — single-appropriation
 
+Recipient named in this section: **Department of Consumer and Business Services**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -1075,6 +1312,8 @@ Line items sum to **$2,500,000** — which matches NO stated appropriation in th
 | $260,118 | July 1, 2025, out  of the General Fund, the amount of $260,118, for the Building Codes Division, for implementation of chapter ___, Oregon Laws 2025 (Enrolled House Bill 2658). |
 
 ## Section 206 — single-appropriation
+
+Recipient named in this section: **State Forestry Department**.
 
 **Stated appropriation**
 
@@ -1084,6 +1323,8 @@ Line items sum to **$2,500,000** — which matches NO stated appropriation in th
 
 ## Section 210 — single-appropriation
 
+Recipient named in this section: **Department of State Police**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -1091,6 +1332,8 @@ Line items sum to **$2,500,000** — which matches NO stated appropriation in th
 | $1,841,434 | General Fund, the amount of $1,841,434, for Criminal Justice  Information Services, for im- plementation of chapter 1, Oregon  Laws 2023, and to carry out the provisions of chapter ___, |
 
 ## Section 211 — single-appropriation
+
+Recipient named in this section: **Emergency Board**.
 
 **Stated appropriation**
 
@@ -1131,6 +1374,8 @@ Line items sum to **$2,500,000** — which matches NO stated appropriation in th
 | (2) | chapter ___, Oregon Laws 2025 (Enrolled Senate Bill 5521), for the biennium beginning July 1, 2025, for fire protection, is increased by | $4,000,000 | increased by $4,000,000, for wildfire cameras. |
 
 ## Section 223 — single-appropriation
+
+Recipient named in this section: **State Forestry Department**.
 
 **Stated appropriation**
 

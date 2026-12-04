@@ -48,6 +48,14 @@ blank_recipient: false
 modifies_prior_appropriations: 0
 amends_prior_law: 0
 recipients_in_itemization: []
+appropriation_recipients:
+- name: State Forestry Department
+  sections:
+  - '1'
+  - '5'
+  stated_amounts:
+  - 2000000
+  shared_sections: []
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -70,6 +78,8 @@ This bill appropriates in **5 separate sections**. Each is reconciled on its own
 The full text of this bill lives in the `oregon-legislature` corpus as `measure-2025r1-sb5521` and is referenced, not copied.
 
 ## Section 1 — items-without-stated-total
+
+Recipient named in this section: **State Forestry Department**.
 
 **Line items**
 
@@ -117,6 +127,8 @@ Line items sum to **$160,654,771** — which matches NO stated appropriation in 
 | (4) | Forest resources | $59,880,561 | (4) Forest resources ....................... $ 59,880,561 SECTION 5. In addition to and not in lieu of any other appropriation,  there is appropri- |
 
 ## Section 5 — single-appropriation
+
+Recipient named in this section: **State Forestry Department**.
 
 **Stated appropriation**
 

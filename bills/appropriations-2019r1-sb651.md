@@ -47,6 +47,15 @@ blank_recipient: false
 modifies_prior_appropriations: 0
 amends_prior_law: 0
 recipients_in_itemization: []
+appropriation_recipients:
+- name: Oregon Military Department
+  sections:
+  - '1'
+  - '2'
+  stated_amounts:
+  - 800000
+  - 300000
+  shared_sections: []
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -74,6 +83,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 1 — single-appropriation
 
+Recipient named in this section: **Oregon Military Department**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -81,6 +92,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $800,000 | General Fund, the amount of $800,000 for distribution  to counties in this state for the pur- pose of acquiring analog  encoders that are suitable for transmitting information to |
 
 ## Section 2 — single-appropriation
+
+Recipient named in this section: **Oregon Military Department**.
 
 **Stated appropriation**
 

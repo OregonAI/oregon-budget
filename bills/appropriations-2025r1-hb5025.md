@@ -48,6 +48,18 @@ blank_recipient: false
 modifies_prior_appropriations: 0
 amends_prior_law: 0
 recipients_in_itemization: []
+appropriation_recipients:
+- name: Oregon Health Authority
+  sections:
+  - '1'
+  stated_amounts: []
+  shared_sections: []
+- name: Emergency Board
+  sections:
+  - '9'
+  stated_amounts:
+  - 5000000
+  shared_sections: []
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -61,15 +73,19 @@ recipients_in_itemization: []
 
 HB 5025 (2025R1): Appropriates moneys from the General Fund to the Oregon Health Authority and the Emergency Board for certain biennial expenses.
 
-Parsed context: appropriated to **Oregon Health Authority**, out of the **General Fund**, for the biennium **beginning 2025** (fiscal years 2026–2027).
+Parsed context: first of 2 recipients named: **Oregon Health Authority**, out of the **General Fund**, for the biennium **beginning 2025** (fiscal years 2026–2027).
 
 Extraction status: **items-without-stated-total**. No itemization to reconcile against.
+
+This bill names **2 recipients** in separate sections: **Oregon Health Authority** (section 1); **Emergency Board** (section 9). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 This bill appropriates in **8 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 
 The full text of this bill lives in the `oregon-legislature` corpus as `measure-2025r1-hb5025` and is referenced, not copied.
 
 ## Section 1 — items-without-stated-total
+
+Recipient named in this section: **Oregon Health Authority**.
 
 **Line items**
 
@@ -158,6 +174,8 @@ Line items sum to **$6,196,787,826** — which matches NO stated appropriation i
 | $2,244,863,726 | $2,244,863,726 is established for the  biennium beginning July 1, 2025, as the maximum limit for payment of expenses by the Oregon Educators Benefit Board from the Oregon Educators |
 
 ## Section 9 — single-appropriation
+
+Recipient named in this section: **Emergency Board**.
 
 **Stated appropriation**
 

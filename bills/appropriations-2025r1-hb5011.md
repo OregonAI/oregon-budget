@@ -48,6 +48,18 @@ blank_recipient: false
 modifies_prior_appropriations: 0
 amends_prior_law: 0
 recipients_in_itemization: []
+appropriation_recipients:
+- name: Housing and Community Services Department
+  sections:
+  - '1'
+  - '6'
+  - '7'
+  - '8'
+  stated_amounts:
+  - 10000000
+  - 3900000
+  - 2000000
+  shared_sections: []
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -70,6 +82,8 @@ This bill appropriates in **7 separate sections**. Each is reconciled on its own
 The full text of this bill lives in the `oregon-legislature` corpus as `measure-2025r1-hb5011` and is referenced, not copied.
 
 ## Section 1 — items-without-stated-total
+
+Recipient named in this section: **Housing and Community Services Department**.
 
 **Line items**
 
@@ -122,6 +136,8 @@ Line items sum to **$723,564,628** — which matches NO stated appropriation in 
 
 ## Section 6 — single-appropriation
 
+Recipient named in this section: **Housing and Community Services Department**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -130,6 +146,8 @@ Line items sum to **$723,564,628** — which matches NO stated appropriation in 
 
 ## Section 7 — single-appropriation
 
+Recipient named in this section: **Housing and Community Services Department**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -137,6 +155,8 @@ Line items sum to **$723,564,628** — which matches NO stated appropriation in 
 | $3,900,000 | 1, 2025, out of the General  Fund, the amount of $3,900,000, for Single Family Housing Pro- grams, for deposit into the  Housing Finance Fund established under ORS 456.720, to be ex- |
 
 ## Section 8 — single-appropriation
+
+Recipient named in this section: **Housing and Community Services Department**.
 
 **Stated appropriation**
 

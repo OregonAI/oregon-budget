@@ -46,6 +46,18 @@ agency_registry_slug: higher-education-coordinating-commission
 agency_registry_basis: das_number
 agency_registry_basis_key: HI-ED COORD CMSN
 agency_registry_corpus: executive-regulatory-frameworks
+agency_registry_name: Higher Education Coordinating Commission
+bill_recipient_count: 2
+bill_recipients:
+- name: Higher Education Coordinating Commission
+  sections:
+  - '1'
+  stated_amounts: []
+  shared_sections: []
+  registry_match:
+    matched_on: oar_name
+    registry_string: Higher Education Coordinating Commission
+    exact: true
 biennium: beginning 2023
 fiscal_years:
 - 2024
@@ -63,9 +75,19 @@ biennium_to_fiscal_year_assumption: Oregon's fiscal year runs 1 July to 30 June 
 
 ## At a glance
 
-2023 Regular Session House Bill 5025 appropriates to **Higher Education Coordinating Commission** (budget agency code `525`, registry slug `higher-education-coordinating-commission`) for the **biennium beginning 2023**, which on the stated fiscal-year convention covers **FY2024–FY2025**.
+2023 Regular Session House Bill 5025 appropriates to **Higher Education Coordinating Commission**, the recipient as the bill words it, for the **biennium beginning 2023**, which on the stated fiscal-year convention covers **FY2024–FY2025**.
+
+The registry body this resolved to is **Higher Education Coordinating Commission** (budget agency code `525`, registry slug `higher-education-coordinating-commission`). The bill's wording is the registry's OAR name for this body.
+
+The bill names 2 recipients in all: Higher Education Coordinating Commission (section 1); Emergency Board (section 7). Each one that resolves to a registry body has its own join document; those that do not are listed in `_meta/unresolved-agencies.md`.
 
 In those fiscal years that agency recorded **$4,030,586,234.15** of spending across 1,924 transactions and 735 distinct payees.
+
+## What the bill states for this recipient
+
+Read out of the bill's sections by a parser (`appropriations-2023r1-hb5025`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below.
+
+- Section 1 ("Higher Education Coordinating Commission"): the bill states no total amount for this recipient in the sections that name it (it may itemize; see `appropriations-2023r1-hb5025`).
 
 ## What this join does and does not say
 
@@ -84,6 +106,6 @@ Answering "was this appropriation spent?" needs an expenditure record carrying t
 
 - Appropriation figures: `appropriations-2023r1-hb5025` in this corpus — machine-extracted from bill text and **not human-reviewed**.
 - Bill text: `measure-2023r1-hb5025` in the `oregon-legislature` corpus, referenced not copied.
-- Agency identity: `higher-education-coordinating-commission` in the `executive-regulatory-frameworks` corpus, whose registry carries the hand-reviewed `das_agency_number: 525`. Resolved here by matching this bill's `appropriated_to` string against that registry, exact-only.
+- Agency identity: `higher-education-coordinating-commission` in the `executive-regulatory-frameworks` corpus, whose registry carries the hand-reviewed `das_agency_number: 525`. Resolved here by matching the bill's own wording of the recipient against that registry, exact-only (see the match sentence under At a glance).
 - Agency identity, independently: `_meta/agency-crosswalk.yml` resolves the expenditure feed's own name for this body, `HI-ED COORD CMSN`, to the same slug on basis `das_number`. The `agency_registry_basis` in this document's frontmatter is THAT claim, about THAT string — not a description of how the bill's wording matched.
 - Spending: the committed Parquet mirror, reconciled against live SODA weekly.

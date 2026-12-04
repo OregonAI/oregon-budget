@@ -42,6 +42,19 @@ agency_registry_slug: chief-education-office
 agency_registry_basis: das_number
 agency_registry_basis_key: CHIEF EDU OFFICE
 agency_registry_corpus: executive-regulatory-frameworks
+agency_registry_name: Chief Education Office
+bill_recipient_count: 2
+bill_recipients:
+- name: Chief Education Office
+  sections:
+  - '1'
+  stated_amounts:
+  - 4022118
+  shared_sections: []
+  registry_match:
+    matched_on: oar_name
+    registry_string: Chief Education Office
+    exact: true
 biennium: beginning 2017
 fiscal_years:
 - 2019
@@ -66,11 +79,21 @@ biennium_to_fiscal_year_assumption: Oregon's fiscal year runs 1 July to 30 June 
 
 ## At a glance
 
-2017 Regular Session Senate Bill 5522 appropriates to **Chief Education Office** (budget agency code `524`, registry slug `chief-education-office`) for the **biennium beginning 2017**, which on the stated fiscal-year convention covers **FY2018–FY2019**.
+2017 Regular Session Senate Bill 5522 appropriates to **Chief Education Office**, the recipient as the bill words it, for the **biennium beginning 2017**, which on the stated fiscal-year convention covers **FY2018–FY2019**.
+
+The registry body this resolved to is **Chief Education Office** (budget agency code `524`, registry slug `chief-education-office`). The bill's wording is the registry's OAR name for this body.
+
+The bill names 2 recipients in all: Chief Education Office (section 1); Emergency Board (section 2). Each one that resolves to a registry body has its own join document; those that do not are listed in `_meta/unresolved-agencies.md`.
 
 **The spending mirror holds FY2019 only** — 1 of the biennium's 2 fiscal years. FY2018 is not in the mirror.
 
 In FY2019 that agency recorded **$1,902,400.10** of spending across 116 transactions and 36 distinct payees. This is FY2019 alone, not the biennium.
+
+## What the bill states for this recipient
+
+Read out of the bill's sections by a parser (`appropriations-2017r1-sb5522`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below.
+
+- Section 1 ("Chief Education Office"): the bill states $4,022,118 for this recipient alone.
 
 ## What this join does and does not say
 
@@ -90,6 +113,6 @@ Answering "was this appropriation spent?" needs an expenditure record carrying t
 
 - Appropriation figures: `appropriations-2017r1-sb5522` in this corpus — machine-extracted from bill text and **not human-reviewed**.
 - Bill text: `measure-2017r1-sb5522` in the `oregon-legislature` corpus, referenced not copied.
-- Agency identity: `chief-education-office` in the `executive-regulatory-frameworks` corpus, whose registry carries the hand-reviewed `das_agency_number: 524`. Resolved here by matching this bill's `appropriated_to` string against that registry, exact-only.
+- Agency identity: `chief-education-office` in the `executive-regulatory-frameworks` corpus, whose registry carries the hand-reviewed `das_agency_number: 524`. Resolved here by matching the bill's own wording of the recipient against that registry, exact-only (see the match sentence under At a glance).
 - Agency identity, independently: `_meta/agency-crosswalk.yml` resolves the expenditure feed's own name for this body, `CHIEF EDU OFFICE`, to the same slug on basis `das_number`. The `agency_registry_basis` in this document's frontmatter is THAT claim, about THAT string — not a description of how the bill's wording matched.
 - Spending: the committed Parquet mirror, reconciled against live SODA weekly.

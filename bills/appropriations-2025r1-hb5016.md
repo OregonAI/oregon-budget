@@ -48,6 +48,54 @@ blank_recipient: false
 modifies_prior_appropriations: 0
 amends_prior_law: 0
 recipients_in_itemization: []
+appropriation_recipients:
+- name: Legislative Administration Committee
+  sections:
+  - '1'
+  stated_amounts: []
+  shared_sections: []
+- name: Legislative Assembly
+  sections:
+  - '6'
+  - '7'
+  - '8'
+  stated_amounts:
+  - 25090531
+  - 36066804
+  - 19075237
+  - 2151556
+  shared_sections: []
+- name: Legislative Counsel Committee
+  sections:
+  - '11'
+  stated_amounts:
+  - 22464145
+  shared_sections: []
+- name: Legislative Fiscal Officer
+  sections:
+  - '14'
+  stated_amounts:
+  - 10418582
+  - 5783501
+  shared_sections: []
+- name: Legislative Policy and Research Committee
+  sections:
+  - '15'
+  stated_amounts:
+  - 24022394
+  shared_sections: []
+- name: Legislative Revenue Officer
+  sections:
+  - '16'
+  stated_amounts:
+  - 4740226
+  shared_sections: []
+- name: Commission on Indian Services
+  sections:
+  - '17'
+  stated_amounts:
+  - 1417653
+  shared_sections: []
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -61,15 +109,19 @@ recipients_in_itemization: []
 
 HB 5016 (2025R1): Appropriates moneys from the General Fund to the Legislative Administration Committee, Legislative Assembly, Legislative Counsel Committee, Legislative Fiscal Officer, Legislative Revenue Officer, Commission on Indian Services and Legislative Policy and Research Committee for biennial expenses.
 
-Parsed context: appropriated to **Legislative Administration Committee**, out of the **General Fund**, for the biennium **beginning 2025** (fiscal years 2026–2027).
+Parsed context: first of 7 recipients named: **Legislative Administration Committee**, out of the **General Fund**, for the biennium **beginning 2025** (fiscal years 2026–2027).
 
 Extraction status: **items-without-stated-total**. No itemization to reconcile against.
+
+This bill names **7 recipients** in separate sections: **Legislative Administration Committee** (section 1); **Legislative Assembly** (sections 6, 7, 8); **Legislative Counsel Committee** (section 11); **Legislative Fiscal Officer** (section 14); **Legislative Policy and Research Committee** (section 15); **Legislative Revenue Officer** (section 16); **Commission on Indian Services** (section 17). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 This bill appropriates in **15 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 
 The full text of this bill lives in the `oregon-legislature` corpus as `measure-2025r1-hb5016` and is referenced, not copied.
 
 ## Section 1 — items-without-stated-total
+
+Recipient named in this section: **Legislative Administration Committee**.
 
 **Line items**
 
@@ -106,6 +158,8 @@ Line items sum to **$118,258,605** — which matches NO stated appropriation in 
 
 ## Section 6 — single-appropriation
 
+Recipient named in this section: **Legislative Assembly**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -113,6 +167,8 @@ Line items sum to **$118,258,605** — which matches NO stated appropriation in 
 | $25,090,531 | ning July 1, 2025, out  of the General Fund, the amount of $25,090,531 for payment of the ex- penses of the following offices: |
 
 ## Section 7 — subsections-not-itemized
+
+Recipient named in this section: **Legislative Assembly**.
 
 **Stated appropriation**
 
@@ -130,6 +186,8 @@ Line items sum to **$118,258,605** — which matches NO stated appropriation in 
 
 ## Section 8 — single-appropriation
 
+Recipient named in this section: **Legislative Assembly**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -145,6 +203,8 @@ Line items sum to **$118,258,605** — which matches NO stated appropriation in 
 | $157,741 | SECTION 9. Notwithstanding any other law limiting expenditures, the amount of  $157,741 is established for the biennium beginning July 1, 2025, as the maximum limit for payment |
 
 ## Section 11 — single-appropriation
+
+Recipient named in this section: **Legislative Counsel Committee**.
 
 **Stated appropriation**
 
@@ -162,6 +222,8 @@ Line items sum to **$118,258,605** — which matches NO stated appropriation in 
 
 ## Section 14 — subsections-not-itemized
 
+Recipient named in this section: **Legislative Fiscal Officer**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -178,6 +240,8 @@ Line items sum to **$118,258,605** — which matches NO stated appropriation in 
 
 ## Section 15 — single-appropriation
 
+Recipient named in this section: **Legislative Policy and Research Committee**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -186,6 +250,8 @@ Line items sum to **$118,258,605** — which matches NO stated appropriation in 
 
 ## Section 16 — single-appropriation
 
+Recipient named in this section: **Legislative Revenue Officer**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -193,6 +259,8 @@ Line items sum to **$118,258,605** — which matches NO stated appropriation in 
 | $4,740,226 | beginning July 1, 2025, out of the General Fund, the amount of $4,740,226. |
 
 ## Section 17 — single-appropriation
+
+Recipient named in this section: **Commission on Indian Services**.
 
 **Stated appropriation**
 

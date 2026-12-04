@@ -47,6 +47,20 @@ blank_recipient: false
 modifies_prior_appropriations: 0
 amends_prior_law: 0
 recipients_in_itemization: []
+appropriation_recipients:
+- name: Higher Education Coordinating Commission
+  sections:
+  - '1'
+  - '2'
+  - '3'
+  stated_amounts: []
+  shared_sections: []
+- name: Department of Education
+  sections:
+  - '4'
+  - '5'
+  stated_amounts: []
+  shared_sections: []
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -64,9 +78,11 @@ The legislature mirror has no Enrolled document on file for this measure. Docume
 
 The measure's title as mirrored: “HB 2185 (2017R1): Appropriates moneys from General Fund to Higher Education Coordinating Commission for Office of Community Colleges and Workforce Development for Oregon Youth Employment Program, local workforce investment boards and Oregon Youth Conservation Corps.”
 
-Parsed context: recipient parsed from the captured text: **Higher Education Coordinating Commission**, out of the **General Fund**, for the biennium **beginning 2017** (fiscal years 2018–2019).
+Parsed context: first of 2 recipients named: **Higher Education Coordinating Commission**, out of the **General Fund**, for the biennium **beginning 2017** (fiscal years 2018–2019).
 
 Extraction status: **amounts-left-blank**. No itemization to reconcile against.
+
+The mirrored text names **2 recipients** in separate sections: **Higher Education Coordinating Commission** (sections 1, 2, 3); **Department of Education** (sections 4, 5). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 The full text of this bill lives in the `oregon-legislature` corpus as `measure-2017r1-hb2185` and is referenced, not copied.
 

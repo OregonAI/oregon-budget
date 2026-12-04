@@ -48,6 +48,13 @@ blank_recipient: false
 modifies_prior_appropriations: 0
 amends_prior_law: 0
 recipients_in_itemization: []
+appropriation_recipients:
+- name: Oregon Advocacy Commissions Office
+  sections:
+  - '1'
+  stated_amounts:
+  - 1387078
+  shared_sections: []
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -70,6 +77,8 @@ This bill appropriates in **2 separate sections**. Each is reconciled on its own
 The full text of this bill lives in the `oregon-legislature` corpus as `measure-2023r1-hb5001` and is referenced, not copied.
 
 ## Section 1 — single-appropriation
+
+Recipient named in this section: **Oregon Advocacy Commissions Office**.
 
 **Stated appropriation**
 

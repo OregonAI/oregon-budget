@@ -46,6 +46,19 @@ agency_registry_slug: department-of-justice
 agency_registry_basis: das_number
 agency_registry_basis_key: JUSTICE, DEPT OF
 agency_registry_corpus: executive-regulatory-frameworks
+agency_registry_name: Department of Justice
+bill_recipient_count: 15
+bill_recipients:
+- name: Department of Justice
+  sections:
+  - '22'
+  stated_amounts:
+  - 1000000
+  shared_sections: []
+  registry_match:
+    matched_on: oar_name
+    registry_string: Department of Justice
+    exact: true
 biennium: ending 2025
 fiscal_years:
 - 2024
@@ -63,9 +76,19 @@ biennium_to_fiscal_year_assumption: Oregon's fiscal year runs 1 July to 30 June 
 
 ## At a glance
 
-2024 Regular Session Senate Bill 5701 appropriates to **Department of Justice** (budget agency code `137`, registry slug `department-of-justice`) for the **biennium ending 2025**, which on the stated fiscal-year convention covers **FY2024–FY2025**.
+2024 Regular Session Senate Bill 5701 appropriates to **Department of Justice**, the recipient as the bill words it, for the **biennium ending 2025**, which on the stated fiscal-year convention covers **FY2024–FY2025**.
+
+The registry body this resolved to is **Department of Justice** (budget agency code `137`, registry slug `department-of-justice`). The bill's wording is the registry's OAR name for this body.
+
+The bill names 15 recipients in all: Department of Justice (section 22); Public Defense Services Commission (sections 27, 28, 343); Housing and Community Services Department (section 36); Oregon Business Development Department (sections 121, 492, 495, 496, 497); State Forestry Department (section 154); Water Resources Department (sections 168, 409, 502); Higher Education Coordinating Commission (sections 311, 312, 487, 507); Oregon Department of Administrative Services (sections 316, 423, 424, 425, 426, 427, 479, 483, 498, 499); Emergency Board (sections 325, 413, 500, 501); Department of the State Fire Marshal (section 331); Department of State Lands (section 358); Department of Transportation (sections 361, 362, 503, 509); State Department of Agriculture (section 408); Oregon Health Authority (section 422); Oregon Watershed Enhancement Board (section 457). Each one that resolves to a registry body has its own join document; those that do not are listed in `_meta/unresolved-agencies.md`.
 
 In those fiscal years that agency recorded **$429,392,619.65** of spending across 5,559 transactions and 2,189 distinct payees.
+
+## What the bill states for this recipient
+
+Read out of the bill's sections by a parser (`appropriations-2024r1-sb5701`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below.
+
+- Section 22 ("Department of Justice"): the bill states $1,000,000 for this recipient alone.
 
 ## What this join does and does not say
 
@@ -84,6 +107,6 @@ Answering "was this appropriation spent?" needs an expenditure record carrying t
 
 - Appropriation figures: `appropriations-2024r1-sb5701` in this corpus — machine-extracted from bill text and **not human-reviewed**.
 - Bill text: `measure-2024r1-sb5701` in the `oregon-legislature` corpus, referenced not copied.
-- Agency identity: `department-of-justice` in the `executive-regulatory-frameworks` corpus, whose registry carries the hand-reviewed `das_agency_number: 137`. Resolved here by matching this bill's `appropriated_to` string against that registry, exact-only.
+- Agency identity: `department-of-justice` in the `executive-regulatory-frameworks` corpus, whose registry carries the hand-reviewed `das_agency_number: 137`. Resolved here by matching the bill's own wording of the recipient against that registry, exact-only (see the match sentence under At a glance).
 - Agency identity, independently: `_meta/agency-crosswalk.yml` resolves the expenditure feed's own name for this body, `JUSTICE, DEPT OF`, to the same slug on basis `das_number`. The `agency_registry_basis` in this document's frontmatter is THAT claim, about THAT string — not a description of how the bill's wording matched.
 - Spending: the committed Parquet mirror, reconciled against live SODA weekly.

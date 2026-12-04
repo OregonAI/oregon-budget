@@ -48,6 +48,29 @@ blank_recipient: false
 modifies_prior_appropriations: 0
 amends_prior_law: 1
 recipients_in_itemization: []
+appropriation_recipients:
+- name: Higher Education Coordinating Commission
+  sections:
+  - '1'
+  - '18'
+  stated_amounts:
+  - 3500000
+  - 2000000
+  shared_sections: []
+- name: Oregon Department of Administrative Services
+  sections:
+  - '8'
+  - '12'
+  stated_amounts:
+  - 10000000
+  - 1190000
+  shared_sections: []
+- name: State Department of Agriculture
+  sections:
+  - '14'
+  stated_amounts:
+  - 9000000
+  shared_sections: []
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -61,15 +84,19 @@ recipients_in_itemization: []
 
 HB 3410 (2023R1): Appropriates moneys to Higher Education Coordinating Commission for distribution for purposes related to outdoor recreation economy.
 
-Parsed context: appropriated to **Higher Education Coordinating Commission**, out of the **General Fund**, for the biennium **beginning 2023** (fiscal years 2024–2025).
+Parsed context: first of 3 recipients named: **Higher Education Coordinating Commission**, out of the **General Fund**, for the biennium **beginning 2023** (fiscal years 2024–2025).
 
 Extraction status: **items-without-stated-total**. No itemization to reconcile against.
+
+This bill names **3 recipients** in separate sections: **Higher Education Coordinating Commission** (sections 1, 18); **Oregon Department of Administrative Services** (sections 8, 12); **State Department of Agriculture** (section 14). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 This bill appropriates in **11 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 
 The full text of this bill lives in the `oregon-legislature` corpus as `measure-2023r1-hb3410` and is referenced, not copied.
 
 ## Section 1 — single-appropriation
+
+Recipient named in this section: **Higher Education Coordinating Commission**.
 
 **Stated appropriation**
 
@@ -98,6 +125,8 @@ Line items sum to **$500,003** — which matches NO stated appropriation in this
 | $500,000 | (3)(a) $500,000 to Oregon State University-Cascades to outfit  a fabrication and maker space at the university in order to support prototyping of new  products by outdoor recre- ⚠ this amount appears more than once in the bill |
 
 ## Section 8 — single-appropriation
+
+Recipient named in this section: **Oregon Department of Administrative Services**.
 
 **Stated appropriation**
 
@@ -135,6 +164,8 @@ Line items sum to **$9** — which matches NO stated appropriation in this secti
 
 ## Section 12 — single-appropriation
 
+Recipient named in this section: **Oregon Department of Administrative Services**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -155,6 +186,8 @@ Line items sum to **$1,190,000** — which matches NO stated appropriation in th
 
 ## Section 14 — single-appropriation
 
+Recipient named in this section: **State Department of Agriculture**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -162,6 +195,8 @@ Line items sum to **$1,190,000** — which matches NO stated appropriation in th
 | $9,000,000 | of the General Fund, the amount of $9,000,000,  for the purpose of funding the grant program related to establishments that process and sell meat products, as described in section  1, |
 
 ## Section 18 — single-appropriation
+
+Recipient named in this section: **Higher Education Coordinating Commission**.
 
 **Stated appropriation**
 

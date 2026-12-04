@@ -47,6 +47,19 @@ blank_recipient: false
 modifies_prior_appropriations: 0
 amends_prior_law: 0
 recipients_in_itemization: []
+appropriation_recipients:
+- name: Department of Education
+  sections:
+  - '1'
+  stated_amounts:
+  - 600000
+  shared_sections: []
+- name: State Department of Agriculture
+  sections:
+  - '3'
+  stated_amounts:
+  - 200000
+  shared_sections: []
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -64,15 +77,19 @@ The legislature mirror has no Enrolled document on file for this measure. Docume
 
 The measure's title as mirrored: “HB 3568 (2025R1): Appropriates moneys to the Department of Education for distribution to the Oregon Coast Visitors Association for the purpose of promoting seafood in the public schools of this state.”
 
-Parsed context: recipient parsed from the captured text: **Department of Education**, out of the **General Fund**, for the biennium **beginning 2025** (fiscal years 2026–2027).
+Parsed context: first of 2 recipients named: **Department of Education**, out of the **General Fund**, for the biennium **beginning 2025** (fiscal years 2026–2027).
 
 Extraction status: **items-without-stated-total**. No itemization to reconcile against.
+
+The mirrored text names **2 recipients** in separate sections: **Department of Education** (section 1); **State Department of Agriculture** (section 3). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 The mirrored text has dollar amounts in **3 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 
 The full text of this bill lives in the `oregon-legislature` corpus as `measure-2025r1-hb3568` and is referenced, not copied.
 
 ## Section 1 — single-appropriation
+
+Recipient named in this section: **Department of Education**.
 
 **Stated appropriation**
 
@@ -94,6 +111,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 Line items sum to **$600,000** — which matches NO stated appropriation in this section.
 
 ## Section 3 — single-appropriation
+
+Recipient named in this section: **State Department of Agriculture**.
 
 **Stated appropriation**
 

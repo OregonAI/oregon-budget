@@ -48,6 +48,24 @@ blank_recipient: false
 modifies_prior_appropriations: 3
 amends_prior_law: 0
 recipients_in_itemization: []
+appropriation_recipients:
+- name: Judicial Department
+  sections:
+  - '1'
+  - '4'
+  - '5'
+  - '6'
+  - '7'
+  - '8'
+  - '11'
+  stated_amounts:
+  - 389786
+  - 61242
+  - 8735212
+  - 8735211
+  - 14902860
+  - 792500
+  shared_sections: []
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -70,6 +88,8 @@ This bill appropriates in **11 separate sections**. Each is reconciled on its ow
 The full text of this bill lives in the `oregon-legislature` corpus as `measure-2025r1-hb5012` and is referenced, not copied.
 
 ## Section 1 — items-without-stated-total
+
+Recipient named in this section: **Judicial Department**.
 
 **Line items**
 
@@ -107,6 +127,8 @@ Line items sum to **$840,142,672** — which matches NO stated appropriation in 
 
 ## Section 4 — single-appropriation
 
+Recipient named in this section: **Judicial Department**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -114,6 +136,8 @@ Line items sum to **$840,142,672** — which matches NO stated appropriation in 
 | $389,786 | Fund, the amount of $389,786 for payment of expenses of the Oregon Law Commission. |
 
 ## Section 5 — single-appropriation
+
+Recipient named in this section: **Judicial Department**.
 
 **Stated appropriation**
 
@@ -123,6 +147,8 @@ Line items sum to **$840,142,672** — which matches NO stated appropriation in 
 
 ## Section 6 — single-appropriation
 
+Recipient named in this section: **Judicial Department**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -131,6 +157,8 @@ Line items sum to **$840,142,672** — which matches NO stated appropriation in 
 
 ## Section 7 — single-appropriation
 
+Recipient named in this section: **Judicial Department**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -138,6 +166,8 @@ Line items sum to **$840,142,672** — which matches NO stated appropriation in 
 | $8,735,211 | eral Fund, the amount of $8,735,211 for  the purpose of operating law libraries or providing law library services. |
 
 ## Section 8 — single-appropriation
+
+Recipient named in this section: **Judicial Department**.
 
 **Stated appropriation**
 
@@ -156,6 +186,8 @@ Line items sum to **$840,142,672** — which matches NO stated appropriation in 
 | (3) | Hood River Courthouse replacement planning | $42,549 | replacement planning................ $ 42,549 SECTION 10. Notwithstanding any other law limiting  expenditures, the limitation on ex- |
 
 ## Section 11 — single-appropriation
+
+Recipient named in this section: **Judicial Department**.
 
 **Stated appropriation**
 

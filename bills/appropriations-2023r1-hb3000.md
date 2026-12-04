@@ -47,6 +47,15 @@ blank_recipient: false
 modifies_prior_appropriations: 0
 amends_prior_law: 0
 recipients_in_itemization: []
+appropriation_recipients:
+- name: Department of Transportation
+  sections:
+  - '1'
+  - '2'
+  stated_amounts:
+  - 20000
+  - 5000
+  shared_sections: []
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -74,6 +83,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 1 — single-appropriation
 
+Recipient named in this section: **Department of Transportation**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -81,6 +92,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $20,000 | General Fund, the amount of $20,000, for deposit into the Roadside Memorial Fund  to cover costs of  fees to erect and maintain Fallen Hero roadside memorial signs made at the request |
 
 ## Section 2 — single-appropriation
+
+Recipient named in this section: **Department of Transportation**.
 
 **Stated appropriation**
 

@@ -48,6 +48,18 @@ blank_recipient: false
 modifies_prior_appropriations: 0
 amends_prior_law: 0
 recipients_in_itemization: []
+appropriation_recipients:
+- name: Department of Human Services
+  sections:
+  - '1'
+  stated_amounts: []
+  shared_sections: []
+- name: Emergency Board
+  sections:
+  - '5'
+  stated_amounts:
+  - 4000000
+  shared_sections: []
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -61,15 +73,19 @@ recipients_in_itemization: []
 
 HB 5026 (2019R1): Appropriates moneys from General Fund to Department of Human Services for certain biennial expenses.
 
-Parsed context: appropriated to **Department of Human Services**, out of the **General Fund**, for the biennium **beginning 2019** (fiscal years 2020–2021).
+Parsed context: first of 2 recipients named: **Department of Human Services**, out of the **General Fund**, for the biennium **beginning 2019** (fiscal years 2020–2021).
 
 Extraction status: **items-without-stated-total**. No itemization to reconcile against.
+
+This bill names **2 recipients** in separate sections: **Department of Human Services** (section 1); **Emergency Board** (section 5). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 This bill appropriates in **4 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 
 The full text of this bill lives in the `oregon-legislature` corpus as `measure-2019r1-hb5026` and is referenced, not copied.
 
 ## Section 1 — items-without-stated-total
+
+Recipient named in this section: **Department of Human Services**.
 
 **Line items**
 
@@ -107,6 +123,8 @@ Line items sum to **$3,841,035,869** — which matches NO stated appropriation i
 | (4) | Aging and people with disabilities and intellectual/developmental disabilities programs | $4,491,637,611 | disabilities programs......... $ 4,491,637,611 SECTION 4. |
 
 ## Section 5 — single-appropriation
+
+Recipient named in this section: **Emergency Board**.
 
 **Stated appropriation**
 

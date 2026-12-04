@@ -48,6 +48,20 @@ blank_recipient: false
 modifies_prior_appropriations: 0
 amends_prior_law: 0
 recipients_in_itemization: []
+appropriation_recipients:
+- name: Oregon Health Authority
+  sections:
+  - '1'
+  stated_amounts: []
+  shared_sections: []
+- name: Emergency Board
+  sections:
+  - '10'
+  - '11'
+  stated_amounts:
+  - 49000000
+  - 20000000
+  shared_sections: []
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -61,15 +75,19 @@ recipients_in_itemization: []
 
 HB 5024 (2021R1): Appropriates moneys from General Fund to Oregon Health Authority for certain biennial expenses.
 
-Parsed context: appropriated to **Oregon Health Authority**, out of the **General Fund**, for the biennium **beginning 2021** (fiscal years 2022–2023).
+Parsed context: first of 2 recipients named: **Oregon Health Authority**, out of the **General Fund**, for the biennium **beginning 2021** (fiscal years 2022–2023).
 
 Extraction status: **items-without-stated-total**. No itemization to reconcile against.
+
+This bill names **2 recipients** in separate sections: **Oregon Health Authority** (section 1); **Emergency Board** (sections 10, 11). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 This bill appropriates in **10 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 
 The full text of this bill lives in the `oregon-legislature` corpus as `measure-2021r1-hb5024` and is referenced, not copied.
 
 ## Section 1 — items-without-stated-total
+
+Recipient named in this section: **Oregon Health Authority**.
 
 **Line items**
 
@@ -149,6 +167,8 @@ Line items sum to **$3,628,672,665** — which matches NO stated appropriation i
 
 ## Section 10 — single-appropriation
 
+Recipient named in this section: **Emergency Board**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -156,6 +176,8 @@ Line items sum to **$3,628,672,665** — which matches NO stated appropriation i
 | $49,000,000 | General Fund, the amount of $49,000,000, to be allocated to the Oregon Health Authority for behavioral health system transformation and realignment activities. |
 
 ## Section 11 — single-appropriation
+
+Recipient named in this section: **Emergency Board**.
 
 **Stated appropriation**
 

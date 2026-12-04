@@ -47,6 +47,13 @@ blank_recipient: false
 modifies_prior_appropriations: 0
 amends_prior_law: 1
 recipients_in_itemization: []
+appropriation_recipients:
+- name: State Parks and Recreation Department
+  sections:
+  - '1'
+  stated_amounts:
+  - 1000000
+  shared_sections: []
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this

@@ -42,6 +42,30 @@ agency_registry_slug: judicial-department
 agency_registry_basis: das_number
 agency_registry_basis_key: JUDICIAL DEPT
 agency_registry_corpus: executive-regulatory-frameworks
+agency_registry_name: Judicial Department
+bill_recipient_count: 1
+bill_recipients:
+- name: Judicial Department
+  sections:
+  - '1'
+  - '4'
+  - '5'
+  - '6'
+  - '7'
+  - '8'
+  - '11'
+  stated_amounts:
+  - 389786
+  - 61242
+  - 8735212
+  - 8735211
+  - 14902860
+  - 792500
+  shared_sections: []
+  registry_match:
+    matched_on: oar_name
+    registry_string: Judicial Department
+    exact: true
 biennium: beginning 2025
 fiscal_years:
 - 2026
@@ -66,11 +90,19 @@ biennium_to_fiscal_year_assumption: Oregon's fiscal year runs 1 July to 30 June 
 
 ## At a glance
 
-2025 Regular Session House Bill 5012 appropriates to **Judicial Department** (budget agency code `198`, registry slug `judicial-department`) for the **biennium beginning 2025**, which on the stated fiscal-year convention covers **FY2026–FY2027**.
+2025 Regular Session House Bill 5012 appropriates to **Judicial Department**, the recipient as the bill words it, for the **biennium beginning 2025**, which on the stated fiscal-year convention covers **FY2026–FY2027**.
+
+The registry body this resolved to is **Judicial Department** (budget agency code `198`, registry slug `judicial-department`). The bill's wording is the registry's OAR name for this body.
 
 **The spending mirror holds FY2026 only** — 1 of the biennium's 2 fiscal years. FY2027 is not in the mirror.
 
 In FY2026 that agency recorded **$171,472,710.51** of spending across 3,189 transactions and 1,373 distinct payees. This is FY2026 alone, not the biennium.
+
+## What the bill states for this recipient
+
+Read out of the bill's sections by a parser (`appropriations-2025r1-hb5012`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below.
+
+- Sections 1, 4, 5, 6, 7, 8, 11 ("Judicial Department"): the bill states $389,786 and $61,242 and $8,735,212 and $8,735,211 and $14,902,860 and $792,500 for this recipient alone.
 
 ## What this join does and does not say
 
@@ -90,6 +122,6 @@ Answering "was this appropriation spent?" needs an expenditure record carrying t
 
 - Appropriation figures: `appropriations-2025r1-hb5012` in this corpus — machine-extracted from bill text and **not human-reviewed**.
 - Bill text: `measure-2025r1-hb5012` in the `oregon-legislature` corpus, referenced not copied.
-- Agency identity: `judicial-department` in the `executive-regulatory-frameworks` corpus, whose registry carries the hand-reviewed `das_agency_number: 198`. Resolved here by matching this bill's `appropriated_to` string against that registry, exact-only.
+- Agency identity: `judicial-department` in the `executive-regulatory-frameworks` corpus, whose registry carries the hand-reviewed `das_agency_number: 198`. Resolved here by matching the bill's own wording of the recipient against that registry, exact-only (see the match sentence under At a glance).
 - Agency identity, independently: `_meta/agency-crosswalk.yml` resolves the expenditure feed's own name for this body, `JUDICIAL DEPT`, to the same slug on basis `das_number`. The `agency_registry_basis` in this document's frontmatter is THAT claim, about THAT string — not a description of how the bill's wording matched.
 - Spending: the committed Parquet mirror, reconciled against live SODA weekly.

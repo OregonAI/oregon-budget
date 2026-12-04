@@ -48,6 +48,16 @@ blank_recipient: false
 modifies_prior_appropriations: 0
 amends_prior_law: 0
 recipients_in_itemization: []
+appropriation_recipients:
+- name: Oregon Watershed Enhancement Board
+  sections:
+  - '1'
+  stated_amounts:
+  - 1000000
+  - 15466689
+  - 4240706
+  - 3452949
+  shared_sections: []
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -70,6 +80,8 @@ This bill appropriates in **4 separate sections**. Each is reconciled on its own
 The full text of this bill lives in the `oregon-legislature` corpus as `measure-2023r1-sb5539` and is referenced, not copied.
 
 ## Section 1 — multiple-totals-no-itemization
+
+Recipient named in this section: **Oregon Watershed Enhancement Board**.
 
 **Stated appropriation**
 

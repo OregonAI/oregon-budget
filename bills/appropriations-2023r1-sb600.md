@@ -47,6 +47,15 @@ blank_recipient: false
 modifies_prior_appropriations: 0
 amends_prior_law: 0
 recipients_in_itemization: []
+appropriation_recipients:
+- name: Higher Education Coordinating Commission
+  sections:
+  - '1'
+  - '2'
+  stated_amounts:
+  - 4980000
+  - 250000
+  shared_sections: []
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -74,6 +83,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 1 — single-appropriation
 
+Recipient named in this section: **Higher Education Coordinating Commission**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -81,6 +92,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $4,980,000 | 2023, out  of the General Fund, the amount of $4,980,000, for distribution to the Oregon Office for Community Dispute Resolution at the University  of Oregon for the purpose of increasing |
 
 ## Section 2 — single-appropriation
+
+Recipient named in this section: **Higher Education Coordinating Commission**.
 
 **Stated appropriation**
 

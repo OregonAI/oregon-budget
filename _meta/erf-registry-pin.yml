@@ -23,7 +23,7 @@
 #
 # Verified against this exact ref on 2026-12-03: `python3 src/build_joins.py --registry
 # <this ref's agencies.yml>` over the current bills/ and data/expenditures/ produced an
-# empty `git diff` across all 261 committed joins/ files.
+# empty `git diff` across all 433 committed joins/ files.
 #
 # Bumped 2026-12-03 from 34930fcd (2026-09-10) to ERF 6f139e5d (#466/#468: the current names
 # of DAS 588, 260, 258, 404 resolve as aliases) by an automated agent run, in the PR that

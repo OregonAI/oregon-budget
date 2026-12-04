@@ -47,6 +47,15 @@ blank_recipient: false
 modifies_prior_appropriations: 0
 amends_prior_law: 0
 recipients_in_itemization: []
+appropriation_recipients:
+- name: Oregon Watershed Enhancement Board
+  sections:
+  - '1'
+  - '2'
+  stated_amounts:
+  - 800000
+  - 10000000
+  shared_sections: []
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -74,6 +83,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 1 — single-appropriation
 
+Recipient named in this section: **Oregon Watershed Enhancement Board**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -81,6 +92,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $800,000 | out of the General Fund, the amount of $800,000, for deposit in  the Oregon Agricultural Heritage Fund established under ORS 541.978, for the purpose of hiring for the  following |
 
 ## Section 2 — single-appropriation
+
+Recipient named in this section: **Oregon Watershed Enhancement Board**.
 
 **Stated appropriation**
 

@@ -47,6 +47,19 @@ blank_recipient: false
 modifies_prior_appropriations: 0
 amends_prior_law: 0
 recipients_in_itemization: []
+appropriation_recipients:
+- name: Department of Education
+  sections:
+  - '1'
+  stated_amounts:
+  - 25
+  shared_sections: []
+- name: Higher Education Coordinating Commission
+  sections:
+  - '2'
+  stated_amounts:
+  - 25
+  shared_sections: []
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -64,15 +77,19 @@ The legislature mirror has no Enrolled document on file for this measure. Docume
 
 The measure's title as mirrored: “SB 265 (2019R1): Appropriates moneys from General Fund to Department of Education for purpose of awarding grants under Career and Technical Education Revitalization Grant Program.”
 
-Parsed context: recipient parsed from the captured text: **Department of Education**, out of the **General Fund**, for the biennium **beginning 2019** (fiscal years 2020–2021).
+Parsed context: first of 2 recipients named: **Department of Education**, out of the **General Fund**, for the biennium **beginning 2019** (fiscal years 2020–2021).
 
 Extraction status: **single-appropriation**. No itemization to reconcile against.
+
+The mirrored text names **2 recipients** in separate sections: **Department of Education** (section 1); **Higher Education Coordinating Commission** (section 2). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 The mirrored text has dollar amounts in **2 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 
 The full text of this bill lives in the `oregon-legislature` corpus as `measure-2019r1-sb265` and is referenced, not copied.
 
 ## Section 1 — single-appropriation
+
+Recipient named in this section: **Department of Education**.
 
 **Stated appropriation**
 
@@ -81,6 +98,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $25 | General Fund, the amount of $25 million,  which may be expended for the purpose of awarding grants under the  Career and Technical Education Revitalization Grant Program established ⚠ this amount appears more than once in the bill |
 
 ## Section 2 — single-appropriation
+
+Recipient named in this section: **Higher Education Coordinating Commission**.
 
 **Stated appropriation**
 

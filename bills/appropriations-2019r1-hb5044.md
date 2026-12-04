@@ -47,6 +47,12 @@ blank_recipient: false
 modifies_prior_appropriations: 0
 amends_prior_law: 0
 recipients_in_itemization: []
+appropriation_recipients:
+- name: Oregon Climate Authority
+  sections:
+  - '1'
+  stated_amounts: []
+  shared_sections: []
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -73,6 +79,8 @@ The mirrored text has dollar amounts in **4 separate sections**. Each is reconci
 The full text of this bill lives in the `oregon-legislature` corpus as `measure-2019r1-hb5044` and is referenced, not copied.
 
 ## Section 1 — items-without-stated-total
+
+Recipient named in this section: **Oregon Climate Authority**.
 
 **Line items**
 

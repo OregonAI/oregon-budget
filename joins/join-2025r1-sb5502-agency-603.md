@@ -42,6 +42,18 @@ agency_registry_slug: department-of-agriculture
 agency_registry_basis: das_number
 agency_registry_basis_key: AGRICULTURE, DEPT OF
 agency_registry_corpus: executive-regulatory-frameworks
+agency_registry_name: State Department of Agriculture
+bill_recipient_count: 1
+bill_recipients:
+- name: State Department of Agriculture
+  sections:
+  - '1'
+  stated_amounts: []
+  shared_sections: []
+  registry_match:
+    matched_on: name
+    registry_string: State Department of Agriculture
+    exact: true
 biennium: beginning 2025
 fiscal_years:
 - 2026
@@ -66,11 +78,19 @@ biennium_to_fiscal_year_assumption: Oregon's fiscal year runs 1 July to 30 June 
 
 ## At a glance
 
-2025 Regular Session Senate Bill 5502 appropriates to **State Department of Agriculture** (budget agency code `603`, registry slug `department-of-agriculture`) for the **biennium beginning 2025**, which on the stated fiscal-year convention covers **FY2026–FY2027**.
+2025 Regular Session Senate Bill 5502 appropriates to **State Department of Agriculture**, the recipient as the bill words it, for the **biennium beginning 2025**, which on the stated fiscal-year convention covers **FY2026–FY2027**.
+
+The registry body this resolved to is **State Department of Agriculture** (budget agency code `603`, registry slug `department-of-agriculture`). The registry's name for this body is "State Department of Agriculture", the bill's wording.
 
 **The spending mirror holds FY2026 only** — 1 of the biennium's 2 fiscal years. FY2027 is not in the mirror.
 
 In FY2026 that agency recorded **$28,771,615.61** of spending across 1,269 transactions and 643 distinct payees. This is FY2026 alone, not the biennium.
+
+## What the bill states for this recipient
+
+Read out of the bill's sections by a parser (`appropriations-2025r1-sb5502`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below.
+
+- Section 1 ("State Department of Agriculture"): the bill states no total amount for this recipient in the sections that name it (it may itemize; see `appropriations-2025r1-sb5502`).
 
 ## What this join does and does not say
 
@@ -90,6 +110,6 @@ Answering "was this appropriation spent?" needs an expenditure record carrying t
 
 - Appropriation figures: `appropriations-2025r1-sb5502` in this corpus — machine-extracted from bill text and **not human-reviewed**.
 - Bill text: `measure-2025r1-sb5502` in the `oregon-legislature` corpus, referenced not copied.
-- Agency identity: `department-of-agriculture` in the `executive-regulatory-frameworks` corpus, whose registry carries the hand-reviewed `das_agency_number: 603`. Resolved here by matching this bill's `appropriated_to` string against that registry, exact-only.
+- Agency identity: `department-of-agriculture` in the `executive-regulatory-frameworks` corpus, whose registry carries the hand-reviewed `das_agency_number: 603`. Resolved here by matching the bill's own wording of the recipient against that registry, exact-only (see the match sentence under At a glance).
 - Agency identity, independently: `_meta/agency-crosswalk.yml` resolves the expenditure feed's own name for this body, `AGRICULTURE, DEPT OF`, to the same slug on basis `das_number`. The `agency_registry_basis` in this document's frontmatter is THAT claim, about THAT string — not a description of how the bill's wording matched.
 - Spending: the committed Parquet mirror, reconciled against live SODA weekly.

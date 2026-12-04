@@ -48,6 +48,92 @@ blank_recipient: false
 modifies_prior_appropriations: 116
 amends_prior_law: 0
 recipients_in_itemization: []
+appropriation_recipients:
+- name: Emergency Board
+  sections:
+  - '1'
+  - '2'
+  - '3'
+  stated_amounts:
+  - 50000000
+  - 100000000
+  - 10000000
+  shared_sections: []
+- name: Oregon Department of Administrative Services
+  sections:
+  - '4'
+  - '85'
+  - '140'
+  stated_amounts: []
+  shared_sections: []
+- name: Higher Education Coordinating Commission
+  sections:
+  - '9'
+  - '31'
+  - '32'
+  - '50'
+  - '51'
+  stated_amounts:
+  - 500000
+  - 570000
+  - 280000
+  - 1200000
+  - 490000
+  shared_sections: []
+- name: Department of Revenue
+  sections:
+  - '40'
+  stated_amounts:
+  - 1060000
+  shared_sections: []
+- name: Department of Education
+  sections:
+  - '52'
+  stated_amounts:
+  - 480517
+  shared_sections: []
+- name: Judicial Department
+  sections:
+  - '54'
+  stated_amounts:
+  - 17942354
+  - 195200000
+  - 1200000
+  shared_sections: []
+- name: Oregon Business Development Department
+  sections:
+  - '55'
+  stated_amounts:
+  - 120000000
+  - 3000000
+  - 1650000
+  - 1
+  - 2000000
+  shared_sections: []
+- name: Oregon Military Department
+  sections:
+  - '71'
+  stated_amounts:
+  - 1000000
+  shared_sections: []
+- name: Department of Human Services
+  sections:
+  - '104'
+  stated_amounts:
+  - 9492916
+  shared_sections: []
+- name: Department of State Lands
+  sections:
+  - '119'
+  stated_amounts:
+  - 5000000
+  shared_sections: []
+- name: Department of Justice
+  sections:
+  - '131'
+  stated_amounts:
+  - 500000
+  shared_sections: []
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -61,15 +147,19 @@ recipients_in_itemization: []
 
 HB 5006 (2017R1): Appropriates moneys from General Fund to Emergency Board for allocations during biennium.
 
-Parsed context: appropriated to **Emergency Board**, out of the **General Fund**, for the biennium **beginning 2017** (fiscal years 2018–2019).
+Parsed context: first of 11 recipients named: **Emergency Board**, out of the **General Fund**, for the biennium **beginning 2017** (fiscal years 2018–2019).
 
 Extraction status: **items-without-stated-total**. No itemization to reconcile against.
+
+This bill names **11 recipients** in separate sections: **Emergency Board** (sections 1, 2, 3); **Oregon Department of Administrative Services** (sections 4, 85, 140); **Higher Education Coordinating Commission** (sections 9, 31, 32, 50, 51); **Department of Revenue** (section 40); **Department of Education** (section 52); **Judicial Department** (section 54); **Oregon Business Development Department** (section 55); **Oregon Military Department** (section 71); **Department of Human Services** (section 104); **Department of State Lands** (section 119); **Department of Justice** (section 131). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 This bill appropriates in **68 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 
 The full text of this bill lives in the `oregon-legislature` corpus as `measure-2017r1-hb5006` and is referenced, not copied.
 
 ## Section 1 — single-appropriation
+
+Recipient named in this section: **Emergency Board**.
 
 **Stated appropriation**
 
@@ -79,6 +169,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 2 — single-appropriation
 
+Recipient named in this section: **Emergency Board**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -87,6 +179,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 3 — single-appropriation
 
+Recipient named in this section: **Emergency Board**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -94,6 +188,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $10,000,000 | Fund, the amount of $10,000,000, to be allocated  to state agencies for compensation changes driven by collective bargaining for workers who are not state employees. |
 
 ## Section 4 — items-without-stated-total
+
+Recipient named in this section: **Oregon Department of Administrative Services**.
 
 **Line items**
 
@@ -127,6 +223,8 @@ Line items sum to **$3,935,000** — which matches NO stated appropriation in th
 
 ## Section 9 — single-appropriation
 
+Recipient named in this section: **Higher Education Coordinating Commission**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -151,6 +249,8 @@ Line items sum to **$3,935,000** — which matches NO stated appropriation in th
 
 ## Section 31 — single-appropriation
 
+Recipient named in this section: **Higher Education Coordinating Commission**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -158,6 +258,8 @@ Line items sum to **$3,935,000** — which matches NO stated appropriation in th
 | $570,000 | sity, for the biennium beginning July 1, 2017,  out of the General Fund, the amount of $570,000 for the Molluscan Broodstock Program at the  Hatfield Marine Science Center in conjunction |
 
 ## Section 32 — single-appropriation
+
+Recipient named in this section: **Higher Education Coordinating Commission**.
 
 **Stated appropriation**
 
@@ -199,6 +301,8 @@ Line items sum to **$3,935,000** — which matches NO stated appropriation in th
 
 ## Section 40 — single-appropriation
 
+Recipient named in this section: **Department of Revenue**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -231,6 +335,8 @@ Line items sum to **$3,935,000** — which matches NO stated appropriation in th
 
 ## Section 50 — single-appropriation
 
+Recipient named in this section: **Higher Education Coordinating Commission**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -238,6 +344,8 @@ Line items sum to **$3,935,000** — which matches NO stated appropriation in th
 | $1,200,000 | 1, 2017, out of the General Fund, the amount of  $1,200,000 for a grant to Eastern Oregon University for the information technology equipment facility project. ⚠ this amount appears more than once in the bill |
 
 ## Section 51 — single-appropriation
+
+Recipient named in this section: **Higher Education Coordinating Commission**.
 
 **Stated appropriation**
 
@@ -247,6 +355,8 @@ Line items sum to **$3,935,000** — which matches NO stated appropriation in th
 
 ## Section 52 — single-appropriation
 
+Recipient named in this section: **Department of Education**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -254,6 +364,8 @@ Line items sum to **$3,935,000** — which matches NO stated appropriation in th
 | $480,517 | General Fund, the amount of $480,517 for debt service on general  obligation bonds issued under Article XI-Q of  the Oregon Constitution for replacement and repair of roofs, and for |
 
 ## Section 54 — subsections-not-itemized
+
+Recipient named in this section: **Judicial Department**.
 
 **Stated appropriation**
 
@@ -271,6 +383,8 @@ Line items sum to **$3,935,000** — which matches NO stated appropriation in th
 | (3) | Notwithstanding any other law limiting expenditures, the amount of | $195,200,000 | (3) Notwithstanding any  other law limiting expenditures, the amount of $195,200,000 is established for the biennium beginning July 1, 2017, as the maximum  limit for payment of |
 
 ## Section 55 — subsections-not-itemized
+
+Recipient named in this section: **Oregon Business Development Department**.
 
 **Stated appropriation**
 
@@ -373,6 +487,8 @@ Line items sum to **$3,935,000** — which matches NO stated appropriation in th
 
 ## Section 71 — single-appropriation
 
+Recipient named in this section: **Oregon Military Department**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -420,6 +536,8 @@ Line items sum to **$3,935,000** — which matches NO stated appropriation in th
 | (4) | chapter ___, Oregon Laws 2017 (Enrolled House Bill 5015), for the biennium beginning July 1, 2017, is increased by | $175,000 | House Bill 5015), for the biennium beginning July 1, 2017, is increased by $175,000 for  the Crime Victims’ Services Division for the Oregon Crime Victims Law Center. |
 
 ## Section 85 — items-without-stated-total
+
+Recipient named in this section: **Oregon Department of Administrative Services**.
 
 **Line items**
 
@@ -502,6 +620,8 @@ Line items sum to **$3,006,000** — which matches NO stated appropriation in th
 
 ## Section 104 — single-appropriation
 
+Recipient named in this section: **Department of Human Services**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -558,6 +678,8 @@ Line items sum to **$3,716,930** — which matches NO stated appropriation in th
 
 ## Section 119 — single-appropriation
 
+Recipient named in this section: **Department of State Lands**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -610,6 +732,8 @@ Line items sum to **$1,114,991** — which matches NO stated appropriation in th
 
 ## Section 131 — single-appropriation
 
+Recipient named in this section: **Department of Justice**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -649,6 +773,8 @@ Line items sum to **$1,114,991** — which matches NO stated appropriation in th
 | (1) | chapter ___, Oregon Laws 2017 (Enrolled House Bill 5026), for the biennium beginning July 1, 2017, for programs, is increased by | $10,000 | Fund, the amount of $10,000,000, to be allocated  to state agencies for compensation changes driven by collective bargaining for workers who are not state employees. |
 
 ## Section 140 — items-without-stated-total
+
+Recipient named in this section: **Oregon Department of Administrative Services**.
 
 **Line items**
 

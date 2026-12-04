@@ -46,6 +46,28 @@ agency_registry_slug: judicial-department
 agency_registry_basis: das_number
 agency_registry_basis_key: JUDICIAL DEPT
 agency_registry_corpus: executive-regulatory-frameworks
+agency_registry_name: Judicial Department
+bill_recipient_count: 2
+bill_recipients:
+- name: Judicial Department
+  sections:
+  - '1'
+  - '4'
+  - '5'
+  - '6'
+  - '7'
+  - '8'
+  stated_amounts:
+  - 364969
+  - 57343
+  - 8179037
+  - 8179037
+  - 13957733
+  shared_sections: []
+  registry_match:
+    matched_on: oar_name
+    registry_string: Judicial Department
+    exact: true
 biennium: beginning 2023
 fiscal_years:
 - 2024
@@ -63,9 +85,19 @@ biennium_to_fiscal_year_assumption: Oregon's fiscal year runs 1 July to 30 June 
 
 ## At a glance
 
-2023 Regular Session Senate Bill 5512 appropriates to **Judicial Department** (budget agency code `198`, registry slug `judicial-department`) for the **biennium beginning 2023**, which on the stated fiscal-year convention covers **FY2024–FY2025**.
+2023 Regular Session Senate Bill 5512 appropriates to **Judicial Department**, the recipient as the bill words it, for the **biennium beginning 2023**, which on the stated fiscal-year convention covers **FY2024–FY2025**.
+
+The registry body this resolved to is **Judicial Department** (budget agency code `198`, registry slug `judicial-department`). The bill's wording is the registry's OAR name for this body.
+
+The bill names 2 recipients in all: Judicial Department (sections 1, 4, 5, 6, 7, 8); Emergency Board (section 12). Each one that resolves to a registry body has its own join document; those that do not are listed in `_meta/unresolved-agencies.md`.
 
 In those fiscal years that agency recorded **$403,154,029.44** of spending across 7,416 transactions and 2,012 distinct payees.
+
+## What the bill states for this recipient
+
+Read out of the bill's sections by a parser (`appropriations-2023r1-sb5512`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below.
+
+- Sections 1, 4, 5, 6, 7, 8 ("Judicial Department"): the bill states $364,969 and $57,343 and $8,179,037 and $8,179,037 and $13,957,733 for this recipient alone.
 
 ## What this join does and does not say
 
@@ -84,6 +116,6 @@ Answering "was this appropriation spent?" needs an expenditure record carrying t
 
 - Appropriation figures: `appropriations-2023r1-sb5512` in this corpus — machine-extracted from bill text and **not human-reviewed**.
 - Bill text: `measure-2023r1-sb5512` in the `oregon-legislature` corpus, referenced not copied.
-- Agency identity: `judicial-department` in the `executive-regulatory-frameworks` corpus, whose registry carries the hand-reviewed `das_agency_number: 198`. Resolved here by matching this bill's `appropriated_to` string against that registry, exact-only.
+- Agency identity: `judicial-department` in the `executive-regulatory-frameworks` corpus, whose registry carries the hand-reviewed `das_agency_number: 198`. Resolved here by matching the bill's own wording of the recipient against that registry, exact-only (see the match sentence under At a glance).
 - Agency identity, independently: `_meta/agency-crosswalk.yml` resolves the expenditure feed's own name for this body, `JUDICIAL DEPT`, to the same slug on basis `das_number`. The `agency_registry_basis` in this document's frontmatter is THAT claim, about THAT string — not a description of how the bill's wording matched.
 - Spending: the committed Parquet mirror, reconciled against live SODA weekly.

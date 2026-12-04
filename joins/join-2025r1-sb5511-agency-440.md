@@ -42,6 +42,19 @@ agency_registry_slug: department-of-consumer-and-business-services
 agency_registry_basis: das_number
 agency_registry_basis_key: CONSUMER & BUS SRVCS, DEPT
 agency_registry_corpus: executive-regulatory-frameworks
+agency_registry_name: Department of Consumer and Business Services
+bill_recipient_count: 1
+bill_recipients:
+- name: Department of Consumer and Business Services
+  sections:
+  - '3'
+  stated_amounts:
+  - 1808965
+  shared_sections: []
+  registry_match:
+    matched_on: oar_name
+    registry_string: Department of Consumer and Business Services
+    exact: true
 biennium: beginning 2025
 fiscal_years:
 - 2026
@@ -66,11 +79,19 @@ biennium_to_fiscal_year_assumption: Oregon's fiscal year runs 1 July to 30 June 
 
 ## At a glance
 
-2025 Regular Session Senate Bill 5511 appropriates to **Department of Consumer and Business Services** (budget agency code `440`, registry slug `department-of-consumer-and-business-services`) for the **biennium beginning 2025**, which on the stated fiscal-year convention covers **FY2026–FY2027**.
+2025 Regular Session Senate Bill 5511 appropriates to **Department of Consumer and Business Services**, the recipient as the bill words it, for the **biennium beginning 2025**, which on the stated fiscal-year convention covers **FY2026–FY2027**.
+
+The registry body this resolved to is **Department of Consumer and Business Services** (budget agency code `440`, registry slug `department-of-consumer-and-business-services`). The bill's wording is the registry's OAR name for this body.
 
 **The spending mirror holds FY2026 only** — 1 of the biennium's 2 fiscal years. FY2027 is not in the mirror.
 
 In FY2026 that agency recorded **$246,611,690.07** of spending across 1,845 transactions and 955 distinct payees. This is FY2026 alone, not the biennium.
+
+## What the bill states for this recipient
+
+Read out of the bill's sections by a parser (`appropriations-2025r1-sb5511`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below.
+
+- Section 3 ("Department of Consumer and Business Services"): the bill states $1,808,965 for this recipient alone.
 
 ## What this join does and does not say
 
@@ -90,6 +111,6 @@ Answering "was this appropriation spent?" needs an expenditure record carrying t
 
 - Appropriation figures: `appropriations-2025r1-sb5511` in this corpus — machine-extracted from bill text and **not human-reviewed**.
 - Bill text: `measure-2025r1-sb5511` in the `oregon-legislature` corpus, referenced not copied.
-- Agency identity: `department-of-consumer-and-business-services` in the `executive-regulatory-frameworks` corpus, whose registry carries the hand-reviewed `das_agency_number: 440`. Resolved here by matching this bill's `appropriated_to` string against that registry, exact-only.
+- Agency identity: `department-of-consumer-and-business-services` in the `executive-regulatory-frameworks` corpus, whose registry carries the hand-reviewed `das_agency_number: 440`. Resolved here by matching the bill's own wording of the recipient against that registry, exact-only (see the match sentence under At a glance).
 - Agency identity, independently: `_meta/agency-crosswalk.yml` resolves the expenditure feed's own name for this body, `CONSUMER & BUS SRVCS, DEPT`, to the same slug on basis `das_number`. The `agency_registry_basis` in this document's frontmatter is THAT claim, about THAT string — not a description of how the bill's wording matched.
 - Spending: the committed Parquet mirror, reconciled against live SODA weekly.

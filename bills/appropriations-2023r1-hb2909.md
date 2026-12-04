@@ -47,6 +47,13 @@ blank_recipient: false
 modifies_prior_appropriations: 0
 amends_prior_law: 0
 recipients_in_itemization: []
+appropriation_recipients:
+- name: Oregon Department of Administrative Services
+  sections:
+  - '1'
+  stated_amounts:
+  - 1190000
+  shared_sections: []
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -73,6 +80,8 @@ The mirrored text has dollar amounts in **2 separate sections**. Each is reconci
 The full text of this bill lives in the `oregon-legislature` corpus as `measure-2023r1-hb2909` and is referenced, not copied.
 
 ## Section 1 — single-appropriation
+
+Recipient named in this section: **Oregon Department of Administrative Services**.
 
 **Stated appropriation**
 

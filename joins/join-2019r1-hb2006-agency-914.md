@@ -46,6 +46,19 @@ agency_registry_slug: oregon-housing-and-community-services-department
 agency_registry_basis: das_number
 agency_registry_basis_key: HOUSING & COMM SRVCS, DEPT OF
 agency_registry_corpus: executive-regulatory-frameworks
+agency_registry_name: Housing and Community Services Department
+bill_recipient_count: 2
+bill_recipients:
+- name: Housing and Community Services Department
+  sections:
+  - '6'
+  stated_amounts:
+  - 3000000
+  shared_sections: []
+  registry_match:
+    matched_on: name
+    registry_string: Housing and Community Services Department
+    exact: true
 biennium: beginning 2019
 fiscal_years:
 - 2020
@@ -63,9 +76,19 @@ biennium_to_fiscal_year_assumption: Oregon's fiscal year runs 1 July to 30 June 
 
 ## At a glance
 
-2019 Regular Session House Bill 2006 appropriates to **Housing and Community Services Department** (budget agency code `914`, registry slug `oregon-housing-and-community-services-department`) for the **biennium beginning 2019**, which on the stated fiscal-year convention covers **FY2020–FY2021**.
+2019 Regular Session House Bill 2006 appropriates to **Housing and Community Services Department**, the recipient as the bill words it, for the **biennium beginning 2019**, which on the stated fiscal-year convention covers **FY2020–FY2021**.
+
+The registry body this resolved to is **Housing and Community Services Department** (budget agency code `914`, registry slug `oregon-housing-and-community-services-department`). The registry's name for this body is "Housing and Community Services Department", the bill's wording.
+
+The bill names 2 recipients in all: Housing and Community Services Department (section 6); Department of Justice (section 7). Each one that resolves to a registry body has its own join document; those that do not are listed in `_meta/unresolved-agencies.md`.
 
 In those fiscal years that agency recorded **$775,298,700.85** of spending across 1,339 transactions and 558 distinct payees.
+
+## What the bill states for this recipient
+
+Read out of the bill's sections by a parser (`appropriations-2019r1-hb2006`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below.
+
+- Section 6 ("Housing and Community Services Department"): the bill states $3,000,000 for this recipient alone.
 
 ## What this join does and does not say
 
@@ -84,6 +107,6 @@ Answering "was this appropriation spent?" needs an expenditure record carrying t
 
 - Appropriation figures: `appropriations-2019r1-hb2006` in this corpus — machine-extracted from bill text and **not human-reviewed**.
 - Bill text: `measure-2019r1-hb2006` in the `oregon-legislature` corpus, referenced not copied.
-- Agency identity: `oregon-housing-and-community-services-department` in the `executive-regulatory-frameworks` corpus, whose registry carries the hand-reviewed `das_agency_number: 914`. Resolved here by matching this bill's `appropriated_to` string against that registry, exact-only.
+- Agency identity: `oregon-housing-and-community-services-department` in the `executive-regulatory-frameworks` corpus, whose registry carries the hand-reviewed `das_agency_number: 914`. Resolved here by matching the bill's own wording of the recipient against that registry, exact-only (see the match sentence under At a glance).
 - Agency identity, independently: `_meta/agency-crosswalk.yml` resolves the expenditure feed's own name for this body, `HOUSING & COMM SRVCS, DEPT OF`, to the same slug on basis `das_number`. The `agency_registry_basis` in this document's frontmatter is THAT claim, about THAT string — not a description of how the bill's wording matched.
 - Spending: the committed Parquet mirror, reconciled against live SODA weekly.

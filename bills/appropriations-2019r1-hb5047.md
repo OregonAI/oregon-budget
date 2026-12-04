@@ -48,6 +48,21 @@ blank_recipient: false
 modifies_prior_appropriations: 1
 amends_prior_law: 0
 recipients_in_itemization: []
+appropriation_recipients:
+- name: Department of Education
+  sections:
+  - '1'
+  stated_amounts:
+  - 5504403
+  shared_sections: []
+- name: Department of Revenue
+  sections:
+  - '2'
+  - '3'
+  stated_amounts:
+  - 2789361
+  - 1165000
+  shared_sections: []
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -61,15 +76,19 @@ recipients_in_itemization: []
 
 HB 5047 (2019R1): Appropriates moneys from General Fund to specified state agencies for biennial expenses.
 
-Parsed context: appropriated to **Department of Education**, out of the **General Fund**, for the biennium **beginning 2019** (fiscal years 2020–2021).
+Parsed context: first of 2 recipients named: **Department of Education**, out of the **General Fund**, for the biennium **beginning 2019** (fiscal years 2020–2021).
 
 Extraction status: **items-without-stated-total**. No itemization to reconcile against.
+
+This bill names **2 recipients** in separate sections: **Department of Education** (section 1); **Department of Revenue** (sections 2, 3). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 This bill appropriates in **8 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 
 The full text of this bill lives in the `oregon-legislature` corpus as `measure-2019r1-hb5047` and is referenced, not copied.
 
 ## Section 1 — single-appropriation
+
+Recipient named in this section: **Department of Education**.
 
 **Stated appropriation**
 
@@ -79,6 +98,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 2 — single-appropriation
 
+Recipient named in this section: **Department of Revenue**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -86,6 +107,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $2,789,361 | General Fund, the amount of $2,789,361,  for the Corporate Division, for the implementation of the corporate activity tax established under chapter 122, Oregon Laws  2019 (Enrolled |
 
 ## Section 3 — single-appropriation
+
+Recipient named in this section: **Department of Revenue**.
 
 **Stated appropriation**
 

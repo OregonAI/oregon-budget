@@ -48,6 +48,14 @@ blank_recipient: false
 modifies_prior_appropriations: 0
 amends_prior_law: 0
 recipients_in_itemization: []
+appropriation_recipients:
+- name: Department of Early Learning and Care
+  sections:
+  - '1'
+  - '2'
+  stated_amounts:
+  - 652707
+  shared_sections: []
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -71,6 +79,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 1 — items-without-stated-total
 
+Recipient named in this section: **Department of Early Learning and Care**.
+
 **Line items**
 
 | # | Purpose (parsed) | Amount | Verbatim source line |
@@ -81,6 +91,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 Line items sum to **$740,352,786** — which matches NO stated appropriation in this section.
 
 ## Section 2 — single-appropriation
+
+Recipient named in this section: **Department of Early Learning and Care**.
 
 **Stated appropriation**
 

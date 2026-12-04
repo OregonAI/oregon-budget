@@ -47,6 +47,15 @@ blank_recipient: false
 modifies_prior_appropriations: 0
 amends_prior_law: 0
 recipients_in_itemization: []
+appropriation_recipients:
+- name: Oregon Watershed Enhancement Board
+  sections:
+  - '1'
+  - '2'
+  stated_amounts:
+  - 738652
+  - 9250000
+  shared_sections: []
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -74,6 +83,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 1 — single-appropriation
 
+Recipient named in this section: **Oregon Watershed Enhancement Board**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -81,6 +92,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $738,652 | out of the General  Fund, the amount of $738,652 for the purposes of hiring personnel and contracting for services to carry out the provisions of ORS 541.977 to 541.989. |
 
 ## Section 2 — single-appropriation
+
+Recipient named in this section: **Oregon Watershed Enhancement Board**.
 
 **Stated appropriation**
 

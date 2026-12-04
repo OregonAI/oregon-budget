@@ -48,6 +48,14 @@ blank_recipient: false
 modifies_prior_appropriations: 0
 amends_prior_law: 0
 recipients_in_itemization: []
+appropriation_recipients:
+- name: Higher Education Coordinating Commission
+  sections:
+  - '1'
+  - '7'
+  stated_amounts:
+  - 11090554
+  shared_sections: []
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -70,6 +78,8 @@ This bill appropriates in **12 separate sections**. Each is reconciled on its ow
 The full text of this bill lives in the `oregon-legislature` corpus as `measure-2025r1-sb5525` and is referenced, not copied.
 
 ## Section 1 — items-without-stated-total
+
+Recipient named in this section: **Higher Education Coordinating Commission**.
 
 **Line items**
 
@@ -128,6 +138,8 @@ Line items sum to **$1,880,460,727** — which matches NO stated appropriation i
 | $94,000,000 | $94,000,000 is established for the biennium beginning July 1, 2025, as the maximum limit for payment of expenses from lottery  moneys distributed from the Education Stability Fund to |
 
 ## Section 7 — single-appropriation
+
+Recipient named in this section: **Higher Education Coordinating Commission**.
 
 **Stated appropriation**
 

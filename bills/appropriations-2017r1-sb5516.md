@@ -48,6 +48,17 @@ blank_recipient: false
 modifies_prior_appropriations: 0
 amends_prior_law: 0
 recipients_in_itemization: []
+appropriation_recipients:
+- name: Department of Education
+  sections:
+  - '1'
+  - '2'
+  - '8'
+  - '9'
+  stated_amounts:
+  - 19851315
+  - 170000000
+  shared_sections: []
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -71,6 +82,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 1 — items-without-stated-total
 
+Recipient named in this section: **Department of Education**.
+
 **Line items**
 
 | # | Purpose (parsed) | Amount | Verbatim source line |
@@ -81,6 +94,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 Line items sum to **$89,484,866** — which matches NO stated appropriation in this section.
 
 ## Section 2 — items-without-stated-total
+
+Recipient named in this section: **Department of Education**.
 
 **Line items**
 
@@ -144,6 +159,8 @@ Line items sum to **$538,812,594** — which matches NO stated appropriation in 
 
 ## Section 8 — single-appropriation
 
+Recipient named in this section: **Department of Education**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -151,6 +168,8 @@ Line items sum to **$538,812,594** — which matches NO stated appropriation in 
 | $19,851,315 | beginning July 1, 2017, out of the General Fund, the amount of $19,851,315 for  debt service on Article XI-P general obligation bonds. |
 
 ## Section 9 — subsections-not-itemized
+
+Recipient named in this section: **Department of Education**.
 
 **Stated appropriation**
 

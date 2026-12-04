@@ -49,6 +49,7 @@ amends_prior_law: 0
 recipients_in_itemization:
 - Housing and Community Services Department
 - Department of Land Conservation and Development
+appropriation_recipients: []
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this

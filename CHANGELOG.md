@@ -6,6 +6,45 @@ Repo-curation dates only — official effective dates live in frontmatter.
 
 ## [Unreleased]
 
+### Fixed
+- 2026-12-03 — **A bill that appropriates to several bodies is joined to each of them (#85).**
+  Re-measured against the current tree: of the 271 bills with an Enrolled document, 46 name
+  more than one recipient in separate "there is appropriated to the X" sentences (the issue
+  counted 56 joins before #84 retired 388); 40 had a join for the first only and 6 (the
+  Emergency-Board-first omnibus bills, e.g. 2017R1 HB 5006 with ten further bodies) had none.
+  `extract_appropriations.py` now records every recipient with the sections that name it
+  and the stated totals of the sections that name only it (`appropriation_recipients`,
+  regenerated for all 740 bill documents); each section of a multi-section bill says which
+  recipient it is for, and the summary no longer puts the whole bill under the first
+  (`appropriated_to` is unchanged and still the first). `build_joins.py` builds one join per
+  registry body: **433 join documents (717 entries) from 261 (260 on main plus HB 5031 from the pin
+  bump): +172 new, 0 deleted; the 260 on main differ only in the intended ways** (checked by
+  script against main). 267 of the 269
+  in-range enrolled bills have a join; 2 have none (an Elliott State Research Forest
+  Authority bill, a modifies-only bill). A section that names two recipients attributes its
+  amount to neither and the join says so; a recipient with no stated total says the bill
+  states none. A recipient that does not resolve is listed in the unresolved report (49
+  bill/recipient pairs, 47 on bills that were joined to their other recipients; 29 are the
+  Emergency Board). Two new names (Oregon Board of Licensed Professional Counselors and
+  Therapists, Oregon Board of Psychology) are recorded in `_meta/agency-crosswalk.yml` as
+  `not-reviewed`; the crosswalk's bill domain now counts every named recipient. Itemized
+  "(1) To the X:" bills are not split (none has an Enrolled document today).
+  - A covered fiscal year in which the agency recorded no spending (agency 258 has no FY2022
+    row, and 2022R1 HB 5202 is a 258 join) no longer gets a `joins:` key pointing at an
+    agency-year document that does not exist (#87, smaller item); the join says the mirror
+    holds no spending for it.
+  - `join_lookup` returns `bill_recipients`, `bill_recipient_count` and `agency_registry_name`.
+- 2026-12-03 — **A join names the recipient as the bill words it, and the registry body
+  separately (#86).** The sentence was "appropriates to **<registry name>**", which in 6 of the
+  260 joins on main (the issue's 13 included joins #84 retired) named a body the bill does not (bill: Department of Early Learning and Care, Department
+  of the State Fire Marshal, Oregon Department of Emergency Management; registry: the Education
+  Department's Early Learning Division, State Police's Office of State Fire Marshal, the Military
+  Department's Office of Emergency Management). It now prints the bill's own words, then "The
+  registry body this resolved to is ...", then why: the registry's OAR name, an alias it lists,
+  its own name for the body, or a difference of only a leading "Oregon"/"State". Nothing says a
+  body was renamed or is "now" something: no mirrored source in this corpus says so. New
+  frontmatter: `agency_registry_name`, `bill_recipients[].registry_match`.
+
 ### Changed
 - 2026-12-03 — **ERF registry pin bumped 34930fcd → 6f139e5d, joins regenerated (#86).** The
   registry now resolves the current names of DAS 588, 260, 258 and 404 (executive-regulatory-

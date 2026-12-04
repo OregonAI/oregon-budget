@@ -48,6 +48,23 @@ blank_recipient: false
 modifies_prior_appropriations: 0
 amends_prior_law: 0
 recipients_in_itemization: []
+appropriation_recipients:
+- name: Department of State Lands
+  sections:
+  - '1'
+  stated_amounts:
+  - 1060000
+  shared_sections: []
+- name: State Department of Fish and Wildlife
+  sections:
+  - '2'
+  stated_amounts: []
+  shared_sections: []
+- name: Higher Education Coordinating Commission
+  sections:
+  - '3'
+  stated_amounts: []
+  shared_sections: []
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -61,15 +78,19 @@ recipients_in_itemization: []
 
 HB 3114 (2021R1): Appropriates moneys from General Fund to Department of State Lands, State Department of Fish and Wildlife and Higher Education Coordinating Commission in certain amounts for certain purposes related to ocean chemistry.
 
-Parsed context: appropriated to **Department of State Lands**, out of the **General Fund**, for the biennium **beginning 2021** (fiscal years 2022–2023).
+Parsed context: first of 3 recipients named: **Department of State Lands**, out of the **General Fund**, for the biennium **beginning 2021** (fiscal years 2022–2023).
 
 Extraction status: **partly-reconciled**. Some sections reconcile; others state an amount with no itemization to check it against.
+
+This bill names **3 recipients** in separate sections: **Department of State Lands** (section 1); **State Department of Fish and Wildlife** (section 2); **Higher Education Coordinating Commission** (section 3). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 This bill appropriates in **3 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 
 The full text of this bill lives in the `oregon-legislature` corpus as `measure-2021r1-hb3114` and is referenced, not copied.
 
 ## Section 1 — reconciled
+
+Recipient named in this section: **Department of State Lands**.
 
 **Stated appropriation**
 
@@ -94,6 +115,8 @@ Line items sum to **$1,060,000** — and that matches the stated appropriation a
 
 ## Section 2 — items-without-stated-total
 
+Recipient named in this section: **State Department of Fish and Wildlife**.
+
 **Line items**
 
 | # | Purpose (parsed) | Amount | Verbatim source line |
@@ -104,6 +127,8 @@ Line items sum to **$1,060,000** — and that matches the stated appropriation a
 Line items sum to **$470,000** — which matches NO stated appropriation in this section.
 
 ## Section 3 — items-without-stated-total
+
+Recipient named in this section: **Higher Education Coordinating Commission**.
 
 **Line items**
 

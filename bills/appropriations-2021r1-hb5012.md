@@ -48,6 +48,22 @@ blank_recipient: false
 modifies_prior_appropriations: 2
 amends_prior_law: 0
 recipients_in_itemization: []
+appropriation_recipients:
+- name: Judicial Department
+  sections:
+  - '1'
+  - '4'
+  - '5'
+  - '6'
+  - '7'
+  - '8'
+  stated_amounts:
+  - 334221
+  - 53934
+  - 7492047
+  - 7492047
+  - 12784050
+  shared_sections: []
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -70,6 +86,8 @@ This bill appropriates in **10 separate sections**. Each is reconciled on its ow
 The full text of this bill lives in the `oregon-legislature` corpus as `measure-2021r1-hb5012` and is referenced, not copied.
 
 ## Section 1 — items-without-stated-total
+
+Recipient named in this section: **Judicial Department**.
 
 **Line items**
 
@@ -105,6 +123,8 @@ Line items sum to **$559,698,320** — which matches NO stated appropriation in 
 
 ## Section 4 — single-appropriation
 
+Recipient named in this section: **Judicial Department**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -112,6 +132,8 @@ Line items sum to **$559,698,320** — which matches NO stated appropriation in 
 | $334,221 | Fund, the amount of $334,221 for payment of expenses of the Oregon Law Commission. |
 
 ## Section 5 — single-appropriation
+
+Recipient named in this section: **Judicial Department**.
 
 **Stated appropriation**
 
@@ -121,6 +143,8 @@ Line items sum to **$559,698,320** — which matches NO stated appropriation in 
 
 ## Section 6 — single-appropriation
 
+Recipient named in this section: **Judicial Department**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -129,6 +153,8 @@ Line items sum to **$559,698,320** — which matches NO stated appropriation in 
 
 ## Section 7 — single-appropriation
 
+Recipient named in this section: **Judicial Department**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -136,6 +162,8 @@ Line items sum to **$559,698,320** — which matches NO stated appropriation in 
 | $7,492,047 | eral Fund, the amount of $7,492,047  for the purpose of providing conciliation and mediation services in circuit courts. ⚠ this amount appears more than once in the bill |
 
 ## Section 8 — single-appropriation
+
+Recipient named in this section: **Judicial Department**.
 
 **Stated appropriation**
 

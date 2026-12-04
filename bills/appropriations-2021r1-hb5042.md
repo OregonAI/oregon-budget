@@ -48,6 +48,31 @@ blank_recipient: false
 modifies_prior_appropriations: 81
 amends_prior_law: 0
 recipients_in_itemization: []
+appropriation_recipients:
+- name: State Forestry Department
+  sections:
+  - '75'
+  stated_amounts:
+  - 1500000
+  shared_sections: []
+- name: Oregon Department of Administrative Services
+  sections:
+  - '76'
+  - '77'
+  stated_amounts: []
+  shared_sections: []
+- name: Department of Education
+  sections:
+  - '87'
+  - '89'
+  - '91'
+  - '92'
+  stated_amounts:
+  - 195624228
+  - 41200000
+  - 500386
+  - 3000000
+  shared_sections: []
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -61,9 +86,11 @@ recipients_in_itemization: []
 
 HB 5042 (2021R1): Modifies certain appropriations from General Fund to specified state agencies and Emergency Board for biennium ending June 30, 2021.
 
-Parsed context: appropriated to **State Forestry Department**, out of the **General Fund**, for the biennium **ending 2021** (fiscal years 2020–2021).
+Parsed context: first of 3 recipients named: **State Forestry Department**, out of the **General Fund**, for the biennium **ending 2021** (fiscal years 2020–2021).
 
 Extraction status: **items-without-stated-total**. No itemization to reconcile against.
+
+This bill names **3 recipients** in separate sections: **State Forestry Department** (section 75); **Oregon Department of Administrative Services** (sections 76, 77); **Department of Education** (sections 87, 89, 91, 92). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 This bill appropriates in **32 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 
@@ -239,6 +266,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 75 — single-appropriation
 
+Recipient named in this section: **State Forestry Department**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -246,6 +275,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $1,500,000 | by $1,500,000. ⚠ this amount appears more than once in the bill |
 
 ## Section 76 — items-without-stated-total
+
+Recipient named in this section: **Oregon Department of Administrative Services**.
 
 **Line items**
 
@@ -266,6 +297,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 Line items sum to **$3,653,781** — which matches NO stated appropriation in this section.
 
 ## Section 77 — items-without-stated-total
+
+Recipient named in this section: **Oregon Department of Administrative Services**.
 
 **Line items**
 
@@ -299,6 +332,8 @@ Line items sum to **$20,000,000** — which matches NO stated appropriation in t
 
 ## Section 87 — single-appropriation
 
+Recipient named in this section: **Department of Education**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -315,6 +350,8 @@ Line items sum to **$20,000,000** — which matches NO stated appropriation in t
 
 ## Section 89 — single-appropriation
 
+Recipient named in this section: **Department of Education**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -323,6 +360,8 @@ Line items sum to **$20,000,000** — which matches NO stated appropriation in t
 
 ## Section 91 — single-appropriation
 
+Recipient named in this section: **Department of Education**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -330,6 +369,8 @@ Line items sum to **$20,000,000** — which matches NO stated appropriation in t
 | $500,386 | General Fund, the amount of $500,386 for the staffing and other administrative  costs of im- plementing and administering the Summer Learning and Child Care program. |
 
 ## Section 92 — single-appropriation
+
+Recipient named in this section: **Department of Education**.
 
 **Stated appropriation**
 

@@ -47,6 +47,22 @@ blank_recipient: false
 modifies_prior_appropriations: 0
 amends_prior_law: 1
 recipients_in_itemization: []
+appropriation_recipients:
+- name: Oregon Department of Administrative Services
+  sections:
+  - '1'
+  stated_amounts:
+  - 8875000
+  shared_sections: []
+- name: Oregon Business Development Department
+  sections:
+  - '3'
+  - '4'
+  - '5'
+  stated_amounts:
+  - 400000
+  - 50000
+  shared_sections: []
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -64,15 +80,19 @@ The legislature mirror has no Enrolled document on file for this measure. Docume
 
 The measure's title as mirrored: “HB 3191 (2025R1): Appropriates moneys to support arts and cultural organizations in Oregon.”
 
-Parsed context: recipient parsed from the captured text: **Oregon Department of Administrative Services**, out of the **General Fund**, for the biennium **beginning 2025** (fiscal years 2026–2027).
+Parsed context: first of 2 recipients named: **Oregon Department of Administrative Services**, out of the **General Fund**, for the biennium **beginning 2025** (fiscal years 2026–2027).
 
 Extraction status: **single-appropriation**. No itemization to reconcile against.
+
+The mirrored text names **2 recipients** in separate sections: **Oregon Department of Administrative Services** (section 1); **Oregon Business Development Department** (sections 3, 4, 5). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 The mirrored text has dollar amounts in **3 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 
 The full text of this bill lives in the `oregon-legislature` corpus as `measure-2025r1-hb3191` and is referenced, not copied.
 
 ## Section 1 — single-appropriation
+
+Recipient named in this section: **Oregon Department of Administrative Services**.
 
 **Stated appropriation**
 
@@ -82,6 +102,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 3 — single-appropriation
 
+Recipient named in this section: **Oregon Business Development Department**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -89,6 +111,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $400,000 | the biennium beginning July 1, 2025, out of the General Fund, the amount  of $400,000 for deposit in the Cultural Resources Economic Fund established under section 6,  chapter 786, |
 
 ## Section 5 — single-appropriation
+
+Recipient named in this section: **Oregon Business Development Department**.
 
 **Stated appropriation**
 

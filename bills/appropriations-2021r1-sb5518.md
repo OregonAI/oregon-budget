@@ -48,6 +48,20 @@ blank_recipient: false
 modifies_prior_appropriations: 0
 amends_prior_law: 0
 recipients_in_itemization: []
+appropriation_recipients:
+- name: State Forestry Department
+  sections:
+  - '1'
+  - '6'
+  stated_amounts:
+  - 3816424
+  shared_sections: []
+- name: Emergency Board
+  sections:
+  - '5'
+  stated_amounts:
+  - 14000000
+  shared_sections: []
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -61,15 +75,19 @@ recipients_in_itemization: []
 
 SB 5518 (2021R1): Appropriates moneys from General Fund to State Forestry Department for certain biennial expenses.
 
-Parsed context: appropriated to **State Forestry Department**, out of the **General Fund**, for the biennium **beginning 2021** (fiscal years 2022–2023).
+Parsed context: first of 2 recipients named: **State Forestry Department**, out of the **General Fund**, for the biennium **beginning 2021** (fiscal years 2022–2023).
 
 Extraction status: **items-without-stated-total**. No itemization to reconcile against.
+
+This bill names **2 recipients** in separate sections: **State Forestry Department** (sections 1, 6); **Emergency Board** (section 5). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 This bill appropriates in **6 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 
 The full text of this bill lives in the `oregon-legislature` corpus as `measure-2021r1-sb5518` and is referenced, not copied.
 
 ## Section 1 — items-without-stated-total
+
+Recipient named in this section: **State Forestry Department**.
 
 **Line items**
 
@@ -122,6 +140,8 @@ Line items sum to **$107,468,647** — which matches NO stated appropriation in 
 
 ## Section 5 — single-appropriation
 
+Recipient named in this section: **Emergency Board**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -129,6 +149,8 @@ Line items sum to **$107,468,647** — which matches NO stated appropriation in 
 | $14,000,000 | Fund, the amount of $14,000,000, to be allocated to the State  Forestry Department for fire protection expenses. |
 
 ## Section 6 — single-appropriation
+
+Recipient named in this section: **State Forestry Department**.
 
 **Stated appropriation**
 

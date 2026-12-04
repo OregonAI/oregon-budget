@@ -48,6 +48,95 @@ blank_recipient: false
 modifies_prior_appropriations: 121
 amends_prior_law: 0
 recipients_in_itemization: []
+appropriation_recipients:
+- name: Emergency Board
+  sections:
+  - '1'
+  - '2'
+  - '3'
+  - '4'
+  - '75'
+  - '76'
+  - '121'
+  - '122'
+  stated_amounts:
+  - 75000000
+  - 200000000
+  - 20000000
+  - 20000000
+  - 3000000
+  - 5700000
+  - 1000000
+  - 1146094
+  shared_sections: []
+- name: Department of Corrections
+  sections:
+  - '16'
+  stated_amounts:
+  - 1650000
+  shared_sections: []
+- name: Oregon Business Development Department
+  sections:
+  - '35'
+  stated_amounts:
+  - 10000000
+  shared_sections: []
+- name: Judicial Department
+  sections:
+  - '54'
+  stated_amounts:
+  - 2000000
+  shared_sections: []
+- name: Legislative Administration Committee
+  sections:
+  - '56'
+  stated_amounts:
+  - 766117
+  - 5168000
+  shared_sections: []
+- name: Office of the Governor
+  sections:
+  - '57'
+  stated_amounts:
+  - 250000
+  shared_sections: []
+- name: Higher Education Coordinating Commission
+  sections:
+  - '72'
+  stated_amounts:
+  - 975000
+  shared_sections: []
+- name: State Forestry Department
+  sections:
+  - '87'
+  - '88'
+  stated_amounts:
+  - 200000
+  - 1700000
+  shared_sections: []
+- name: Department of Human Services
+  sections:
+  - '106'
+  stated_amounts:
+  - 5757349
+  shared_sections: []
+- name: Oregon Department of Administrative Services
+  sections:
+  - '115'
+  stated_amounts: []
+  shared_sections: []
+- name: Department of Land Conservation and Development
+  sections:
+  - '136'
+  stated_amounts:
+  - 2005563
+  shared_sections: []
+- name: State Department of Energy
+  sections:
+  - '157'
+  stated_amounts:
+  - 2000000
+  shared_sections: []
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -61,15 +150,19 @@ recipients_in_itemization: []
 
 HB 5050 (2019R1): Appropriates moneys from General Fund to Emergency Board for allocations during biennium.
 
-Parsed context: appropriated to **Emergency Board**, out of the **General Fund**, for the biennium **beginning 2019** (fiscal years 2020–2021).
+Parsed context: first of 12 recipients named: **Emergency Board**, out of the **General Fund**, for the biennium **beginning 2019** (fiscal years 2020–2021).
 
 Extraction status: **items-without-stated-total**. No itemization to reconcile against.
+
+This bill names **12 recipients** in separate sections: **Emergency Board** (sections 1, 2, 3, 4, 75, 76, 121, 122); **Department of Corrections** (section 16); **Oregon Business Development Department** (section 35); **Judicial Department** (section 54); **Legislative Administration Committee** (section 56); **Office of the Governor** (section 57); **Higher Education Coordinating Commission** (section 72); **State Forestry Department** (sections 87, 88); **Department of Human Services** (section 106); **Oregon Department of Administrative Services** (section 115); **Department of Land Conservation and Development** (section 136); **State Department of Energy** (section 157). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 This bill appropriates in **73 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 
 The full text of this bill lives in the `oregon-legislature` corpus as `measure-2019r1-hb5050` and is referenced, not copied.
 
 ## Section 1 — single-appropriation
+
+Recipient named in this section: **Emergency Board**.
 
 **Stated appropriation**
 
@@ -79,6 +172,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 2 — single-appropriation
 
+Recipient named in this section: **Emergency Board**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -87,6 +182,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 3 — single-appropriation
 
+Recipient named in this section: **Emergency Board**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -94,6 +191,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $20,000,000 | Fund, the amount of $20,000,000, to be allocated  to state agencies for compensation changes driven by collective bargaining for workers who are not state employees. ⚠ this amount appears more than once in the bill |
 
 ## Section 4 — single-appropriation
+
+Recipient named in this section: **Emergency Board**.
 
 **Stated appropriation**
 
@@ -150,6 +249,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 16 — single-appropriation
 
+Recipient named in this section: **Department of Corrections**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -205,6 +306,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $157,290 | $157,290 is  established for the biennium beginning July 1, 2019, as the maximum limit for payment of expenses for debt service from fees, moneys  or other revenues, including Mis- |
 
 ## Section 35 — single-appropriation
+
+Recipient named in this section: **Oregon Business Development Department**.
 
 **Stated appropriation**
 
@@ -286,6 +389,8 @@ Line items sum to **$3,600,000** — which matches NO stated appropriation in th
 
 ## Section 54 — single-appropriation
 
+Recipient named in this section: **Judicial Department**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -293,6 +398,8 @@ Line items sum to **$3,600,000** — which matches NO stated appropriation in th
 | $2,000,000 | Oregon State University Extension Service, is increased by $2,000,000 for fire  resilience and resistance. ⚠ this amount appears more than once in the bill |
 
 ## Section 56 — subsections-not-itemized
+
+Recipient named in this section: **Legislative Administration Committee**.
 
 **Stated appropriation**
 
@@ -309,6 +416,8 @@ Line items sum to **$3,600,000** — which matches NO stated appropriation in th
 | (3) | Notwithstanding any other law limiting expenditures, the amount of | $5,168,000 | (3) Notwithstanding any other law  limiting expenditures, the amount of $5,168,000 is es- tablished for the biennium beginning  July 1, 2019, as the maximum limit for payment of ex- |
 
 ## Section 57 — single-appropriation
+
+Recipient named in this section: **Office of the Governor**.
 
 **Stated appropriation**
 
@@ -342,6 +451,8 @@ Line items sum to **$3,600,000** — which matches NO stated appropriation in th
 
 ## Section 72 — single-appropriation
 
+Recipient named in this section: **Higher Education Coordinating Commission**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -366,6 +477,8 @@ Line items sum to **$3,600,000** — which matches NO stated appropriation in th
 
 ## Section 75 — single-appropriation
 
+Recipient named in this section: **Emergency Board**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -373,6 +486,8 @@ Line items sum to **$3,600,000** — which matches NO stated appropriation in th
 | $3,000,000 | General Fund, the amount of $3,000,000,  to be allocated for the implementation of grand jury recording and chapter 650, Oregon Laws 2017. |
 
 ## Section 76 — single-appropriation
+
+Recipient named in this section: **Emergency Board**.
 
 **Stated appropriation**
 
@@ -420,6 +535,8 @@ Line items sum to **$18,327,563** — which matches NO stated appropriation in t
 
 ## Section 87 — single-appropriation
 
+Recipient named in this section: **State Forestry Department**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -427,6 +544,8 @@ Line items sum to **$18,327,563** — which matches NO stated appropriation in t
 | $200,000 | Fund, the amount of $200,000,000, to be allocated to state agencies  for state employee com- pensation changes for the biennium beginning July 1, 2019. ⚠ this amount appears more than once in the bill |
 
 ## Section 88 — single-appropriation
+
+Recipient named in this section: **State Forestry Department**.
 
 **Stated appropriation**
 
@@ -474,6 +593,8 @@ Line items sum to **$18,327,563** — which matches NO stated appropriation in t
 
 ## Section 106 — single-appropriation
 
+Recipient named in this section: **Department of Human Services**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -505,6 +626,8 @@ Line items sum to **$18,327,563** — which matches NO stated appropriation in t
 | (4) | chapter ___, Oregon Laws 2019 (Enrolled Senate Bill 5502), for the biennium beginning July 1, 2019, for the Oregon Historical Society, is increased by | $1,250,000 | for the Oregon Historical Society, is increased by $1,250,000. |
 
 ## Section 115 — items-without-stated-total
+
+Recipient named in this section: **Oregon Department of Administrative Services**.
 
 **Line items**
 
@@ -578,6 +701,8 @@ Line items sum to **$21,692,930** — which matches NO stated appropriation in t
 
 ## Section 121 — single-appropriation
 
+Recipient named in this section: **Emergency Board**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -585,6 +710,8 @@ Line items sum to **$21,692,930** — which matches NO stated appropriation in t
 | $1,000,000 | General Fund, the amount of $1,000,000, to  be allocated to the Oregon Department of Cor- rections or the Public Defense Services Commission, or both, for costs  relating to chapter |
 
 ## Section 122 — single-appropriation
+
+Recipient named in this section: **Emergency Board**.
 
 **Stated appropriation**
 
@@ -641,6 +768,8 @@ Line items sum to **$21,692,930** — which matches NO stated appropriation in t
 | $1,500,000 | and vocational  rehabilitation services, is increased by $1,500,000 for the Double Up Food Bucks program. ⚠ this amount appears more than once in the bill |
 
 ## Section 136 — single-appropriation
+
+Recipient named in this section: **Department of Land Conservation and Development**.
 
 **Stated appropriation**
 
@@ -713,6 +842,8 @@ Line items sum to **$21,692,930** — which matches NO stated appropriation in t
 | $1,500,000 | and vocational  rehabilitation services, is increased by $1,500,000 for the Double Up Food Bucks program. ⚠ this amount appears more than once in the bill |
 
 ## Section 157 — single-appropriation
+
+Recipient named in this section: **State Department of Energy**.
 
 **Stated appropriation**
 

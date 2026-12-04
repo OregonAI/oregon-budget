@@ -48,6 +48,15 @@ blank_recipient: false
 modifies_prior_appropriations: 0
 amends_prior_law: 0
 recipients_in_itemization: []
+appropriation_recipients:
+- name: Housing and Community Services Department
+  sections:
+  - '1'
+  - '5'
+  stated_amounts:
+  - 25612305
+  - 6426282
+  shared_sections: []
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -70,6 +79,8 @@ This bill appropriates in **5 separate sections**. Each is reconciled on its own
 The full text of this bill lives in the `oregon-legislature` corpus as `measure-2017r1-hb5012` and is referenced, not copied.
 
 ## Section 1 — single-appropriation
+
+Recipient named in this section: **Housing and Community Services Department**.
 
 **Stated appropriation**
 
@@ -102,6 +113,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $129,920,182 | $129,920,182 is established for the biennium beginning July 1, 2017, as the  maximum limit for payment of expenses from federal  funds other than those described in sections 2 and 6 of this |
 
 ## Section 5 — single-appropriation
+
+Recipient named in this section: **Housing and Community Services Department**.
 
 **Stated appropriation**
 

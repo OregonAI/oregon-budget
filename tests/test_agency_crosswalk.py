@@ -660,7 +660,9 @@ def test_documents_by_agency_floor_for_deq_now_includes_its_spending():
     mirrored on 2026-12-02). 23 since the 2025-27 joins landed (#82): DEQ has two 2025-27
     appropriations, so two new join documents. 13 since joins were limited to bills with an
     Enrolled version (#84): 10 of DEQ's 15 joins rested on bills that never got past
-    Introduced and were retired, leaving 5 join documents plus the 8 expenditure documents."""
+    Introduced and were retired, leaving 5 join documents plus the 8 expenditure documents.
+    15 since a bill that appropriates to several bodies gets a join for each (#85): 2021R1
+    HB 5006 and 2022R1 HB 5202 also name DEQ, so two more join documents, 7 plus 8."""
     import yaml as _yaml
     matches = []
     for root in ("joins", "expenditures"):
@@ -668,4 +670,4 @@ def test_documents_by_agency_floor_for_deq_now_includes_its_spending():
             fm = _yaml.safe_load(p.read_text().split("---\n", 2)[1])
             if fm.get("agency_registry_slug") == "department-of-environmental-quality":
                 matches.append(fm["id"])
-    assert len(matches) == 13, (len(matches), matches)
+    assert len(matches) == 15, (len(matches), matches)

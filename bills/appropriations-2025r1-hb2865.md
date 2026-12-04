@@ -47,6 +47,27 @@ blank_recipient: false
 modifies_prior_appropriations: 0
 amends_prior_law: 0
 recipients_in_itemization: []
+appropriation_recipients:
+- name: Department of the State Fire Marshal
+  sections:
+  - '1'
+  - '3'
+  stated_amounts:
+  - 300000
+  - 25000
+  shared_sections: []
+- name: Water Resources Department
+  sections:
+  - '2'
+  stated_amounts:
+  - 250000
+  shared_sections: []
+- name: Oregon Department of Emergency Management
+  sections:
+  - '4'
+  stated_amounts:
+  - 2126040
+  shared_sections: []
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -64,15 +85,19 @@ The legislature mirror has no Enrolled document on file for this measure. Docume
 
 The measure's title as mirrored: “HB 2865 (2025R1): Appropriates moneys from the General Fund to specified state agencies for specified purposes related to emergency management for the biennium beginning July 1, 2025.”
 
-Parsed context: recipient parsed from the captured text: **Department of the State Fire Marshal**, out of the **General Fund**, for the biennium **beginning 2025** (fiscal years 2026–2027).
+Parsed context: first of 3 recipients named: **Department of the State Fire Marshal**, out of the **General Fund**, for the biennium **beginning 2025** (fiscal years 2026–2027).
 
 Extraction status: **single-appropriation**. No itemization to reconcile against.
+
+The mirrored text names **3 recipients** in separate sections: **Department of the State Fire Marshal** (sections 1, 3); **Water Resources Department** (section 2); **Oregon Department of Emergency Management** (section 4). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 The mirrored text has dollar amounts in **4 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 
 The full text of this bill lives in the `oregon-legislature` corpus as `measure-2025r1-hb2865` and is referenced, not copied.
 
 ## Section 1 — single-appropriation
+
+Recipient named in this section: **Department of the State Fire Marshal**.
 
 **Stated appropriation**
 
@@ -82,6 +107,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 2 — single-appropriation
 
+Recipient named in this section: **Water Resources Department**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -90,6 +117,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 3 — single-appropriation
 
+Recipient named in this section: **Department of the State Fire Marshal**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -97,6 +126,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $25,000 | out of the General  Fund, the amount of $25,000 to study and develop recommendations re- garding ways to develop, enhance or expand the ability  of rural fire protection districts to |
 
 ## Section 4 — single-appropriation
+
+Recipient named in this section: **Oregon Department of Emergency Management**.
 
 **Stated appropriation**
 

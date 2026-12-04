@@ -336,6 +336,29 @@ def split_sections(flowed: str) -> list[str]:
     return parts or [flowed]
 
 
+def recipients_by_section(seen: list[tuple[str, list[str], list]]) -> list[dict]:
+    """Every body the bill appropriates to, in order of first appearance (oregon-budget#85).
+
+    `seen` is (section label, the names that section appropriates to, that section's stated
+    totals). A recipient's `stated_amounts` are the stated totals of the sections that name
+    ONLY it. A section naming two or more recipients is `shared_sections` for each, and its
+    figures go to NEITHER: the parsed text does not say how the amount divides, and giving
+    each the first figure, or all of them, would be an allocation the bill does not state.
+    """
+    out: dict[str, dict] = {}
+    for label, names, amounts in seen:
+        for name in names:
+            e = out.setdefault(name, {"name": name, "sections": [], "stated_amounts": [],
+                                      "shared_sections": []})
+            if label not in e["sections"]:
+                e["sections"].append(label)
+            if len(names) > 1:
+                e["shared_sections"].append(label)
+            else:
+                e["stated_amounts"] += amounts
+    return list(out.values())
+
+
 def parse_bill(flowed: str, raw_lines: list[str]) -> dict:
     """Candidate appropriations from one bill. Structure only — no judgement."""
     body = APPROPRIATED_TO.search(flowed)
@@ -344,7 +367,11 @@ def parse_bill(flowed: str, raw_lines: list[str]) -> dict:
     fys = biennium_fiscal_years(*bien.groups()) if bien else None
 
     sections = []
+    seen = []                      # (section label, names the section appropriates to)
     for n, chunk in enumerate(split_sections(flowed), 1):
+        label = re.match(r"SECTION\s+(\d+)\.", chunk)
+        names = list(dict.fromkeys(m.group(1).strip()
+                                   for m in APPROPRIATED_TO.finditer(chunk)))
         totals = []
         for m in AMOUNT_OF.finditer(chunk):
             quote, ambiguous = verbatim_for(m.group(0)[m.group(0).index("$"):], raw_lines)
@@ -377,8 +404,10 @@ def parse_bill(flowed: str, raw_lines: list[str]) -> dict:
             is_item = bool(lead) and m.start() >= lead.end() \
                 and not SUBSECTION_PROSE.search(m.group(2))
             (items if is_item else subsections).append(entry)
+        if names:
+            seen.append((label.group(1) if label else str(n), names,
+                         [t["amount"] for t in totals]))
         if totals or items or subsections:
-            label = re.match(r"SECTION\s+(\d+)\.", chunk)
             sections.append({"section": label.group(1) if label else str(n),
                              "stated_totals": totals, "line_items": items,
                              "subsections": subsections})
@@ -389,6 +418,7 @@ def parse_bill(flowed: str, raw_lines: list[str]) -> dict:
         "biennium": (f"{bien.group(1).lower()} {bien.group(2)}" if bien else None),
         "biennium_fiscal_years": fys,
         "sections": sections,
+        "recipients": recipients_by_section(seen),
         "stated_totals": [t for s in sections for t in s["stated_totals"]],
         "line_items": [i for s in sections for i in s["line_items"]],
         "subsections": [x for s in sections for x in s["subsections"]],
@@ -553,6 +583,11 @@ def build_doc(measure: dict, parsed: dict, rec: dict, sibling_sha: str, today: s
         "modifies_prior_appropriations": parsed.get("modifies_prior_appropriations", 0),
         "amends_prior_law": parsed.get("amends_prior_law", 0),
         "recipients_in_itemization": parsed.get("recipients_in_itemization", []),
+        # EVERY body the text appropriates to, with the sections that name it and the stated
+        # totals of the sections that name ONLY it (oregon-budget#85). `appropriated_to`
+        # above stays the first of them. build_joins.py builds one join per recipient from
+        # this, and says so where the bill states no per-recipient amount.
+        "appropriation_recipients": parsed.get("recipients", []),
     }
     if fm["enrolled"] is None:
         # Present ONLY when unknown, so build_joins (offline) can report the reason.
@@ -606,7 +641,12 @@ def build_doc(measure: dict, parsed: dict, rec: dict, sibling_sha: str, today: s
         L.append(f"The measure's title as mirrored: \u201c{measure['title']}\u201d")
     L.append("")
     bits = []
-    if parsed["appropriated_to"]:
+    recips = parsed.get("recipients") or []
+    if parsed["appropriated_to"] and len(recips) > 1:
+        # Not "appropriated to X": that would put the whole bill under the first recipient,
+        # which is what oregon-budget#85 found.
+        bits.append(f"first of {len(recips)} recipients named: **{parsed['appropriated_to']}**")
+    elif parsed["appropriated_to"]:
         bits.append(f"appropriated to **{parsed['appropriated_to']}**" if enrolled is True
                     else f"recipient parsed from the captured text: "
                          f"**{parsed['appropriated_to']}**")
@@ -625,6 +665,15 @@ def build_doc(measure: dict, parsed: dict, rec: dict, sibling_sha: str, today: s
                                    "no itemization to check it against.",
               }.get(rec["status"], "No itemization to reconcile against.")
     L.append(f"Extraction status: **{rec['status']}**. {detail}")
+    if len(recips) > 1:
+        L.append("")
+        lead = ("This bill names" if enrolled is True else "The mirrored text names")
+        where = "; ".join(
+            f"**{r['name']}** (section{'s' if len(r['sections']) > 1 else ''} "
+            f"{', '.join(r['sections'])})" for r in recips)
+        L.append(f"{lead} **{len(recips)} recipients** in separate sections: {where}. Each "
+                 f"section below says which. Where one section names more than one "
+                 f"recipient, the parsed text does not divide its amounts between them.")
     if len(parsed["sections"]) > 1:
         L.append("")
         # Only an Enrolled document lets the corpus say the bill appropriates; for any other
@@ -645,6 +694,16 @@ def build_doc(measure: dict, parsed: dict, rec: dict, sibling_sha: str, today: s
         if len(parsed["sections"]) > 1:
             L.append(f"## Section {sec['section']} — {e.get('status','')}")
             L.append("")
+            named = [r["name"] for r in recips if sec["section"] in r["sections"]]
+            if len(named) == 1:
+                L.append(f"Recipient named in this section: **{named[0]}**.")
+                L.append("")
+            elif named:
+                L.append("Recipients named in this section: "
+                         + "; ".join(f"**{n}**" for n in named)
+                         + ". The parsed text does not divide the amounts below between "
+                           "them.")
+                L.append("")
         _tables(L, sec, e)
 
     L.append("## Curator notes")

@@ -46,6 +46,19 @@ agency_registry_slug: bureau-of-labor-and-industries
 agency_registry_basis: das_number
 agency_registry_basis_key: LABOR & IND, BUREAU OF
 agency_registry_corpus: executive-regulatory-frameworks
+agency_registry_name: Bureau of Labor and Industries
+bill_recipient_count: 1
+bill_recipients:
+- name: Bureau of Labor and Industries
+  sections:
+  - '1'
+  stated_amounts:
+  - 17829892
+  shared_sections: []
+  registry_match:
+    matched_on: oar_name
+    registry_string: Bureau of Labor and Industries
+    exact: true
 biennium: beginning 2021
 fiscal_years:
 - 2022
@@ -63,9 +76,17 @@ biennium_to_fiscal_year_assumption: Oregon's fiscal year runs 1 July to 30 June 
 
 ## At a glance
 
-2021 Regular Session House Bill 5015 appropriates to **Bureau of Labor and Industries** (budget agency code `839`, registry slug `bureau-of-labor-and-industries`) for the **biennium beginning 2021**, which on the stated fiscal-year convention covers **FY2022–FY2023**.
+2021 Regular Session House Bill 5015 appropriates to **Bureau of Labor and Industries**, the recipient as the bill words it, for the **biennium beginning 2021**, which on the stated fiscal-year convention covers **FY2022–FY2023**.
+
+The registry body this resolved to is **Bureau of Labor and Industries** (budget agency code `839`, registry slug `bureau-of-labor-and-industries`). The bill's wording is the registry's OAR name for this body.
 
 In those fiscal years that agency recorded **$24,847,862.97** of spending across 503 transactions and 234 distinct payees.
+
+## What the bill states for this recipient
+
+Read out of the bill's sections by a parser (`appropriations-2021r1-hb5015`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below.
+
+- Section 1 ("Bureau of Labor and Industries"): the bill states $17,829,892 for this recipient alone.
 
 ## What this join does and does not say
 
@@ -84,6 +105,6 @@ Answering "was this appropriation spent?" needs an expenditure record carrying t
 
 - Appropriation figures: `appropriations-2021r1-hb5015` in this corpus — machine-extracted from bill text and **not human-reviewed**.
 - Bill text: `measure-2021r1-hb5015` in the `oregon-legislature` corpus, referenced not copied.
-- Agency identity: `bureau-of-labor-and-industries` in the `executive-regulatory-frameworks` corpus, whose registry carries the hand-reviewed `das_agency_number: 839`. Resolved here by matching this bill's `appropriated_to` string against that registry, exact-only.
+- Agency identity: `bureau-of-labor-and-industries` in the `executive-regulatory-frameworks` corpus, whose registry carries the hand-reviewed `das_agency_number: 839`. Resolved here by matching the bill's own wording of the recipient against that registry, exact-only (see the match sentence under At a glance).
 - Agency identity, independently: `_meta/agency-crosswalk.yml` resolves the expenditure feed's own name for this body, `LABOR & IND, BUREAU OF`, to the same slug on basis `das_number`. The `agency_registry_basis` in this document's frontmatter is THAT claim, about THAT string — not a description of how the bill's wording matched.
 - Spending: the committed Parquet mirror, reconciled against live SODA weekly.

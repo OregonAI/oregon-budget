@@ -47,6 +47,17 @@ blank_recipient: false
 modifies_prior_appropriations: 0
 amends_prior_law: 0
 recipients_in_itemization: []
+appropriation_recipients:
+- name: Higher Education Coordinating Commission
+  sections:
+  - '3'
+  stated_amounts: []
+  shared_sections: []
+- name: Oregon Department of Administrative Services
+  sections:
+  - '4'
+  stated_amounts: []
+  shared_sections: []
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -64,9 +75,11 @@ The legislature mirror has no Enrolled document on file for this measure. Docume
 
 The measure's title as mirrored: “SB 1554 (2020R1): Appropriates moneys from General Fund to Oregon Ocean Science Fund, State Department of Fish and Wildlife, Higher Education Coordinating Commission and Oregon Department of Administrative Services for certain ocean program purposes.”
 
-Parsed context: recipient parsed from the captured text: **Higher Education Coordinating Commission**, out of the **General Fund**, for the biennium **ending 2021** (fiscal years 2020–2021).
+Parsed context: first of 2 recipients named: **Higher Education Coordinating Commission**, out of the **General Fund**, for the biennium **ending 2021** (fiscal years 2020–2021).
 
 Extraction status: **items-without-stated-total**. No itemization to reconcile against.
+
+The mirrored text names **2 recipients** in separate sections: **Higher Education Coordinating Commission** (section 3); **Oregon Department of Administrative Services** (section 4). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 The mirrored text has dollar amounts in **3 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 
@@ -101,6 +114,8 @@ Line items sum to **$1,060,000** — which matches NO stated appropriation in th
 | (4) | to support the scientific and technical advisory committee of the Ocean Policy Advisory Council to contract with a university to research and prepare the reports required under section 4, chapter 27 | $250,000 | (4) $250,000 to support the scientific  and technical advisory committee of the Ocean Pol- icy Advisory Council to contract with a university to research and prepare the reports  re- |
 
 ## Section 3 — subsections-not-itemized
+
+Recipient named in this section: **Higher Education Coordinating Commission**.
 
 **Other amounts in this section** — separate statutory provisions (a further appropriation, a spending cap, an expenditure limitation). They are **not** components of the appropriation above and must never be summed with it or with each other.
 

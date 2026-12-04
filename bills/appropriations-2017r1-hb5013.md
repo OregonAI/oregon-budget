@@ -48,6 +48,20 @@ blank_recipient: false
 modifies_prior_appropriations: 0
 amends_prior_law: 0
 recipients_in_itemization: []
+appropriation_recipients:
+- name: Judicial Department
+  sections:
+  - '1'
+  - '4'
+  - '5'
+  - '6'
+  - '7'
+  stated_amounts:
+  - 330493
+  - 53427
+  - 7410219
+  - 7410220
+  shared_sections: []
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -70,6 +84,8 @@ This bill appropriates in **7 separate sections**. Each is reconciled on its own
 The full text of this bill lives in the `oregon-legislature` corpus as `measure-2017r1-hb5013` and is referenced, not copied.
 
 ## Section 1 — items-without-stated-total
+
+Recipient named in this section: **Judicial Department**.
 
 **Line items**
 
@@ -105,6 +121,8 @@ Line items sum to **$435,508,935** — which matches NO stated appropriation in 
 
 ## Section 4 — single-appropriation
 
+Recipient named in this section: **Judicial Department**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -112,6 +130,8 @@ Line items sum to **$435,508,935** — which matches NO stated appropriation in 
 | $330,493 | Fund, the amount of $330,493 for payment of expenses of the Oregon Law Commission. |
 
 ## Section 5 — single-appropriation
+
+Recipient named in this section: **Judicial Department**.
 
 **Stated appropriation**
 
@@ -121,6 +141,8 @@ Line items sum to **$435,508,935** — which matches NO stated appropriation in 
 
 ## Section 6 — single-appropriation
 
+Recipient named in this section: **Judicial Department**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -128,6 +150,8 @@ Line items sum to **$435,508,935** — which matches NO stated appropriation in 
 | $7,410,219 | eral Fund, the amount of $7,410,219  for the purpose of providing conciliation and mediation services in circuit courts. |
 
 ## Section 7 — single-appropriation
+
+Recipient named in this section: **Judicial Department**.
 
 **Stated appropriation**
 

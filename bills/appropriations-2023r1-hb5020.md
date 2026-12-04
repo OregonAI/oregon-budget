@@ -48,6 +48,18 @@ blank_recipient: false
 modifies_prior_appropriations: 0
 amends_prior_law: 0
 recipients_in_itemization: []
+appropriation_recipients:
+- name: State Forestry Department
+  sections:
+  - '1'
+  stated_amounts: []
+  shared_sections: []
+- name: Emergency Board
+  sections:
+  - '5'
+  stated_amounts:
+  - 14000000
+  shared_sections: []
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -61,15 +73,19 @@ recipients_in_itemization: []
 
 HB 5020 (2023R1): Appropriates moneys from General Fund to State Forestry Department for certain biennial expenses.
 
-Parsed context: appropriated to **State Forestry Department**, out of the **General Fund**, for the biennium **beginning 2023** (fiscal years 2024–2025).
+Parsed context: first of 2 recipients named: **State Forestry Department**, out of the **General Fund**, for the biennium **beginning 2023** (fiscal years 2024–2025).
 
 Extraction status: **items-without-stated-total**. No itemization to reconcile against.
+
+This bill names **2 recipients** in separate sections: **State Forestry Department** (section 1); **Emergency Board** (section 5). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 This bill appropriates in **5 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 
 The full text of this bill lives in the `oregon-legislature` corpus as `measure-2023r1-hb5020` and is referenced, not copied.
 
 ## Section 1 — items-without-stated-total
+
+Recipient named in this section: **State Forestry Department**.
 
 **Line items**
 
@@ -120,6 +136,8 @@ Line items sum to **$167,552,566** — which matches NO stated appropriation in 
 | (5) | Planning branch | $328,947 | (5) Planning branch........................ $ 328,947 SECTION 5. (1) In  addition to and not in lieu of any other appropriation, there is appro- |
 
 ## Section 5 — single-appropriation
+
+Recipient named in this section: **Emergency Board**.
 
 **Stated appropriation**
 

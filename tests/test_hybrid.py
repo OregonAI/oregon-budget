@@ -285,21 +285,24 @@ def test_join_lookup_resolves_both_directions(config):
     dataset_key direction is the half that needed a real tool."""
     mcp = build_server(config)
     # Was hb4105 / agency 443; HB 4105 never got past Introduced, so #84 retired its join.
+    # HB 5204 names several bodies and has a join for each (#85), so look for 525 among them.
     a = call(mcp, "join_lookup", document_id="appropriations-2024r1-hb5204")
-    assert a["found"] and a["joins"][0]["agency_code"] == "525"
+    assert a["found"] and "525" in {j["agency_code"] for j in a["joins"]}
     b = call(mcp, "join_lookup", dataset_key="agency=525;fiscal_year=2024")
     assert b["found"] and b["join_documents"] >= 1
 
 
 def test_no_join_is_not_no_relationship(config):
-    """Some appropriations can never be joined (here the Emergency Board, which names no
-    agency the registry resolves). A bare empty result would read as 'these are unrelated'.
-    Was appropriations-2025r1-hb2408 until FY2026 joined the 2025-27 biennium (#82)."""
+    """Some appropriations can never be joined (here a body the registry has no counterpart
+    for). A bare empty result would read as 'these are unrelated'. Was
+    appropriations-2025r1-hb2408 until FY2026 joined the 2025-27 biennium (#82), then
+    2025r1-hb5006 (Emergency Board first) until #85 joined it to the other bodies it names;
+    2023R1 HB 5048 names only the Elliott State Research Forest Authority."""
     r = call(build_server(config), "join_lookup",
-             document_id="appropriations-2025r1-hb5006")
+             document_id="appropriations-2023r1-hb5048")
     assert r["found"] is False
     assert "not evidence no relationship exists" in r["note"]
-    assert r["searched"] == "appropriations-2025r1-hb5006"
+    assert r["searched"] == "appropriations-2023r1-hb5048"
 
 
 def test_a_bill_with_no_enrolled_document_has_no_join_and_the_tool_says_why(config):
@@ -365,3 +368,18 @@ def test_every_join_records_the_biennium_assumption(config):
     r = call(build_server(config), "join_lookup",
              document_id="appropriations-2024r1-hb5204")
     assert "fiscal year runs 1 July" in r["joins"][0]["biennium_to_fiscal_year_assumption"]
+
+
+def test_join_lookup_returns_one_join_per_recipient_with_the_bills_own_wording(config):
+    """HB 3992 (2025 special session) appropriates to two bodies in separate sections; both
+    are joined (oregon-budget#85), and each response says what the BILL calls its recipient
+    apart from the registry's name for the body (#86)."""
+    r = call(build_server(config), "join_lookup", document_id="appropriations-2025s1-hb3992")
+    assert r["found"] is True
+    by_code = {j["agency_code"]: j for j in r["joins"]}
+    assert sorted(by_code) == ["107", "143"]
+    das = by_code["107"]
+    assert das["bill_recipients"][0]["name"] == "Oregon Department of Administrative Services"
+    assert das["bill_recipients"][0]["stated_amounts"] == [500000]
+    assert das["bill_recipient_count"] == 2
+    assert das["agency_registry_name"]

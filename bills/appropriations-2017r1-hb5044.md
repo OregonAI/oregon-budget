@@ -48,6 +48,13 @@ blank_recipient: false
 modifies_prior_appropriations: 1
 amends_prior_law: 0
 recipients_in_itemization: []
+appropriation_recipients:
+- name: State Forestry Department
+  sections:
+  - '2'
+  stated_amounts:
+  - 1689072
+  shared_sections: []
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -78,6 +85,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | (1) | + | $10,117,589 | General Fund Ch. 655 1(1) +$10,117,589 Administration, |
 
 ## Section 2 — single-appropriation
+
+Recipient named in this section: **State Forestry Department**.
 
 **Stated appropriation**
 

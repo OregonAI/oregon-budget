@@ -48,6 +48,19 @@ blank_recipient: false
 modifies_prior_appropriations: 0
 amends_prior_law: 0
 recipients_in_itemization: []
+appropriation_recipients:
+- name: Chief Education Office
+  sections:
+  - '1'
+  stated_amounts:
+  - 4022118
+  shared_sections: []
+- name: Emergency Board
+  sections:
+  - '2'
+  stated_amounts:
+  - 3972118
+  shared_sections: []
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -61,15 +74,19 @@ recipients_in_itemization: []
 
 SB 5522 (2017R1): Appropriates moneys from General Fund to Chief Education Office for expenses incurred in first year of biennium.
 
-Parsed context: appropriated to **Chief Education Office**, out of the **General Fund**, for the biennium **beginning 2017** (fiscal years 2018–2019).
+Parsed context: first of 2 recipients named: **Chief Education Office**, out of the **General Fund**, for the biennium **beginning 2017** (fiscal years 2018–2019).
 
 Extraction status: **single-appropriation**. No itemization to reconcile against.
+
+This bill names **2 recipients** in separate sections: **Chief Education Office** (section 1); **Emergency Board** (section 2). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 This bill appropriates in **2 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 
 The full text of this bill lives in the `oregon-legislature` corpus as `measure-2017r1-sb5522` and is referenced, not copied.
 
 ## Section 1 — single-appropriation
+
+Recipient named in this section: **Chief Education Office**.
 
 **Stated appropriation**
 
@@ -78,6 +95,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $4,022,118 | ginning July 1, 2017, out of the General Fund, the amount of $4,022,118 for expenses incurred during the first year of the biennium. |
 
 ## Section 2 — single-appropriation
+
+Recipient named in this section: **Emergency Board**.
 
 **Stated appropriation**
 

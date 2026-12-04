@@ -48,6 +48,21 @@ blank_recipient: false
 modifies_prior_appropriations: 0
 amends_prior_law: 0
 recipients_in_itemization: []
+appropriation_recipients:
+- name: Housing and Community Services Department
+  sections:
+  - '1'
+  - '5'
+  stated_amounts:
+  - 153793142
+  - 50273038
+  shared_sections: []
+- name: Emergency Board
+  sections:
+  - '8'
+  stated_amounts:
+  - 10000000
+  shared_sections: []
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -61,15 +76,19 @@ recipients_in_itemization: []
 
 HB 5011 (2021R1): Appropriates moneys from General Fund to Housing and Community Services Department for biennial expenses and for debt service.
 
-Parsed context: appropriated to **Housing and Community Services Department**, out of the **General Fund**, for the biennium **beginning 2021** (fiscal years 2022–2023).
+Parsed context: first of 2 recipients named: **Housing and Community Services Department**, out of the **General Fund**, for the biennium **beginning 2021** (fiscal years 2022–2023).
 
 Extraction status: **single-appropriation**. No itemization to reconcile against.
+
+This bill names **2 recipients** in separate sections: **Housing and Community Services Department** (sections 1, 5); **Emergency Board** (section 8). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 This bill appropriates in **7 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 
 The full text of this bill lives in the `oregon-legislature` corpus as `measure-2021r1-hb5011` and is referenced, not copied.
 
 ## Section 1 — single-appropriation
+
+Recipient named in this section: **Housing and Community Services Department**.
 
 **Stated appropriation**
 
@@ -103,6 +122,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 5 — single-appropriation
 
+Recipient named in this section: **Housing and Community Services Department**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -118,6 +139,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $1 | for the biennium beginning July 1, 2021, out of the General Fund, the amount of $153,793,142. ⚠ this amount appears more than once in the bill |
 
 ## Section 8 — single-appropriation
+
+Recipient named in this section: **Emergency Board**.
 
 **Stated appropriation**
 

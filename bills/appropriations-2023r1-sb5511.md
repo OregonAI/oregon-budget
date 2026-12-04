@@ -48,6 +48,27 @@ blank_recipient: false
 modifies_prior_appropriations: 0
 amends_prior_law: 0
 recipients_in_itemization: []
+appropriation_recipients:
+- name: Housing and Community Services Department
+  sections:
+  - '1'
+  - '5'
+  - '7'
+  - '8'
+  - '9'
+  - '10'
+  - '11'
+  - '12'
+  stated_amounts:
+  - 162221112
+  - 116081170
+  - 105300000
+  - 7500000
+  - 4000000
+  - 9700000
+  - 2500000
+  - 6000000
+  shared_sections: []
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -70,6 +91,8 @@ This bill appropriates in **11 separate sections**. Each is reconciled on its ow
 The full text of this bill lives in the `oregon-legislature` corpus as `measure-2023r1-sb5511` and is referenced, not copied.
 
 ## Section 1 — single-appropriation
+
+Recipient named in this section: **Housing and Community Services Department**.
 
 **Stated appropriation**
 
@@ -103,6 +126,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 5 — single-appropriation
 
+Recipient named in this section: **Housing and Community Services Department**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -110,6 +135,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $116,081,170 | for the biennium beginning July 1, 2023, out of the General Fund, the amount  of $116,081,170 for debt service for bond-related activities. |
 
 ## Section 7 — single-appropriation
+
+Recipient named in this section: **Housing and Community Services Department**.
 
 **Stated appropriation**
 
@@ -119,6 +146,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 8 — single-appropriation
 
+Recipient named in this section: **Housing and Community Services Department**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -126,6 +155,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $7,500,000 | 1, 2023, out of the General Fund, the amount of  $7,500,000, for deposit into the Housing Fi- nance Fund established by ORS 456.720 for down payment  assistance to be paired with |
 
 ## Section 9 — single-appropriation
+
+Recipient named in this section: **Housing and Community Services Department**.
 
 **Stated appropriation**
 
@@ -135,6 +166,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 10 — single-appropriation
 
+Recipient named in this section: **Housing and Community Services Department**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -143,6 +176,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 11 — single-appropriation
 
+Recipient named in this section: **Housing and Community Services Department**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -150,6 +185,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $2,500,000 | July 1, 2023, out of the General Fund, the  amount of $2,500,000 for deposit into the Manu- factured Home Preservation Fund established by ORS 458.366 for decommissioning,  repair |
 
 ## Section 12 — single-appropriation
+
+Recipient named in this section: **Housing and Community Services Department**.
 
 **Stated appropriation**
 

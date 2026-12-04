@@ -48,6 +48,53 @@ blank_recipient: false
 modifies_prior_appropriations: 2
 amends_prior_law: 0
 recipients_in_itemization: []
+appropriation_recipients:
+- name: Housing and Community Services Department
+  sections:
+  - '1'
+  - '2'
+  - '3'
+  - '4'
+  - '5'
+  - '6'
+  - '7'
+  - '8'
+  - '11'
+  - '12'
+  - '13'
+  - '15'
+  stated_amounts:
+  - 7386826
+  - 26213174
+  - 200000
+  - 20900000
+  - 64300000
+  - 5000000
+  - 1125824
+  - 1145303
+  - 26135000
+  - 1250000
+  - 5000000
+  - 200854
+  shared_sections: []
+- name: Oregon Department of Emergency Management
+  sections:
+  - '9'
+  - '10'
+  stated_amounts:
+  - 923925
+  - 722631
+  shared_sections: []
+- name: Department of Human Services
+  sections:
+  - '16'
+  - '17'
+  - '18'
+  stated_amounts:
+  - 12500000
+  - 6250000
+  - 1171469
+  shared_sections: []
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -61,15 +108,19 @@ recipients_in_itemization: []
 
 HB 5019 (2023R1): Appropriates moneys from General Fund to specified state agencies for certain purposes related to housing.
 
-Parsed context: appropriated to **Housing and Community Services Department**, out of the **General Fund**, for the biennium **ending 2023** (fiscal years 2022–2023).
+Parsed context: first of 3 recipients named: **Housing and Community Services Department**, out of the **General Fund**, for the biennium **ending 2023** (fiscal years 2022–2023).
 
 Extraction status: **single-appropriation**. No itemization to reconcile against.
+
+This bill names **3 recipients** in separate sections: **Housing and Community Services Department** (sections 1, 2, 3, 4, 5, 6, 7, 8, 11, 12, 13, 15); **Oregon Department of Emergency Management** (sections 9, 10); **Department of Human Services** (sections 16, 17, 18). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 This bill appropriates in **18 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 
 The full text of this bill lives in the `oregon-legislature` corpus as `measure-2023r1-hb5019` and is referenced, not copied.
 
 ## Section 1 — single-appropriation
+
+Recipient named in this section: **Housing and Community Services Department**.
 
 **Stated appropriation**
 
@@ -79,6 +130,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 2 — single-appropriation
 
+Recipient named in this section: **Housing and Community Services Department**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -86,6 +139,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $26,213,174 | 1, 2023, out of the General Fund,  the amount of $26,213,174 for homelessness prevention services delivered through the  Oregon Eviction Diversion and Prevention and Eviction Pre- |
 
 ## Section 3 — single-appropriation
+
+Recipient named in this section: **Housing and Community Services Department**.
 
 **Stated appropriation**
 
@@ -95,6 +150,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 4 — single-appropriation
 
+Recipient named in this section: **Housing and Community Services Department**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -102,6 +159,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $20,900,000 | 2023, out of the  General Fund, the amount of $20,900,000 to increase shelter capacity and connections to shelter, support rapid rehousing  initiatives, provide capacity support for cul- |
 
 ## Section 5 — single-appropriation
+
+Recipient named in this section: **Housing and Community Services Department**.
 
 **Stated appropriation**
 
@@ -111,6 +170,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 6 — single-appropriation
 
+Recipient named in this section: **Housing and Community Services Department**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -118,6 +179,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $5,000,000 | 1, 2023, out of the General Fund, the amount of $5,000,000 to provide support  to members of federally recognized Indian tribes in Oregon experiencing homelessness. ⚠ this amount appears more than once in the bill |
 
 ## Section 7 — single-appropriation
+
+Recipient named in this section: **Housing and Community Services Department**.
 
 **Stated appropriation**
 
@@ -127,6 +190,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 8 — single-appropriation
 
+Recipient named in this section: **Housing and Community Services Department**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -134,6 +199,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $1,145,303 | 1, 2023, out of  the General Fund, the amount of $1,145,303 for the administration of homelessness prevention programs  and local plans addressing unsheltered homelessness in |
 
 ## Section 9 — single-appropriation
+
+Recipient named in this section: **Oregon Department of Emergency Management**.
 
 **Stated appropriation**
 
@@ -143,6 +210,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 10 — single-appropriation
 
+Recipient named in this section: **Oregon Department of Emergency Management**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -150,6 +219,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $722,631 | July 1, 2023, out of the General Fund,  the amount of $722,631 for the coordination of efforts to address homelessness in designated homelessness  emergency areas as part of the acti- |
 
 ## Section 11 — single-appropriation
+
+Recipient named in this section: **Housing and Community Services Department**.
 
 **Stated appropriation**
 
@@ -159,6 +230,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 12 — single-appropriation
 
+Recipient named in this section: **Housing and Community Services Department**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -166,6 +239,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $1,250,000 | July 1, 2023, out of the General Fund, the amount of $1,250,000  for the administration of support provided to address homelessness in communities within the OR-505 - Oregon Bal- |
 
 ## Section 13 — single-appropriation
+
+Recipient named in this section: **Housing and Community Services Department**.
 
 **Stated appropriation**
 
@@ -183,6 +258,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 15 — single-appropriation
 
+Recipient named in this section: **Housing and Community Services Department**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -190,6 +267,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $200,854 | July 1, 2023, out of the General Fund, the amount of $200,854, for administration  of the pro- vision of services and assistance to school-aged children enrolled  in kindergarten through |
 
 ## Section 16 — single-appropriation
+
+Recipient named in this section: **Department of Human Services**.
 
 **Stated appropriation**
 
@@ -199,6 +278,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 17 — single-appropriation
 
+Recipient named in this section: **Department of Human Services**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -206,6 +287,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $6,250,000 | of the General Fund, the  amount of $6,250,000 for the purpose of providing two-year grants to organizations operating host home projects to establish, continue or expand operation of |
 
 ## Section 18 — single-appropriation
+
+Recipient named in this section: **Department of Human Services**.
 
 **Stated appropriation**
 

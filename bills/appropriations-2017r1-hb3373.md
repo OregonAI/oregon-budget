@@ -47,6 +47,17 @@ blank_recipient: false
 modifies_prior_appropriations: 0
 amends_prior_law: 0
 recipients_in_itemization: []
+appropriation_recipients:
+- name: Housing and Community Services Department
+  sections:
+  - '1'
+  stated_amounts: []
+  shared_sections: []
+- name: Department of Land Conservation and Development
+  sections:
+  - '2'
+  stated_amounts: []
+  shared_sections: []
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -64,9 +75,11 @@ The legislature mirror has no Enrolled document on file for this measure. Docume
 
 The measure's title as mirrored: “HB 3373 (2017R1): Appropriates moneys to Housing and Community Services Department and Department of Land Conservation and Development to employ two full-time equivalent employees to perform services relating to increasing availability of affordable housing.”
 
-Parsed context: recipient parsed from the captured text: **Housing and Community Services Department**, out of the **General Fund**, for the biennium **beginning 2017** (fiscal years 2018–2019).
+Parsed context: first of 2 recipients named: **Housing and Community Services Department**, out of the **General Fund**, for the biennium **beginning 2017** (fiscal years 2018–2019).
 
 Extraction status: **amounts-left-blank**. No itemization to reconcile against.
+
+The mirrored text names **2 recipients** in separate sections: **Housing and Community Services Department** (section 1); **Department of Land Conservation and Development** (section 2). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 The full text of this bill lives in the `oregon-legislature` corpus as `measure-2017r1-hb3373` and is referenced, not copied.
 

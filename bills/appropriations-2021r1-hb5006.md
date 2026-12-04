@@ -48,6 +48,179 @@ blank_recipient: false
 modifies_prior_appropriations: 177
 amends_prior_law: 0
 recipients_in_itemization: []
+appropriation_recipients:
+- name: Emergency Board
+  sections:
+  - '1'
+  - '34'
+  - '35'
+  - '167'
+  - '168'
+  - '169'
+  - '265'
+  - '267'
+  - '281'
+  stated_amounts:
+  - 50000000
+  - 198000000
+  - 20000000
+  - 10000000
+  - 2500000
+  - 150000000
+  - 10000000
+  - 5130265
+  - 19000000
+  - 55000000
+  - 30000000
+  shared_sections: []
+- name: Department of Justice
+  sections:
+  - '13'
+  - '55'
+  - '56'
+  - '106'
+  stated_amounts:
+  - 5000000
+  - 1269000
+  - 2000000
+  - 6000000
+  shared_sections: []
+- name: Department of State Police
+  sections:
+  - '19'
+  stated_amounts:
+  - 2674818
+  shared_sections: []
+- name: Higher Education Coordinating Commission
+  sections:
+  - '52'
+  stated_amounts:
+  - 867805
+  shared_sections: []
+- name: Oregon Watershed Enhancement Board
+  sections:
+  - '69'
+  stated_amounts: []
+  shared_sections: []
+- name: Oregon Department of Administrative Services
+  sections:
+  - '84'
+  - '153'
+  - '173'
+  stated_amounts:
+  - 1500000
+  - 2000000
+  shared_sections: []
+- name: Oregon Criminal Justice Commission
+  sections:
+  - '92'
+  stated_amounts:
+  - 10000000
+  shared_sections: []
+- name: State Department of Energy
+  sections:
+  - '107'
+  - '110'
+  - '111'
+  stated_amounts:
+  - 10000000
+  - 3500000
+  - 10831296
+  shared_sections: []
+- name: Department of Environmental Quality
+  sections:
+  - '112'
+  - '116'
+  stated_amounts:
+  - 350000
+  - 3000000
+  shared_sections: []
+- name: State Department of Fish and Wildlife
+  sections:
+  - '120'
+  stated_amounts:
+  - 545000
+  shared_sections: []
+- name: Department of Transportation
+  sections:
+  - '147'
+  stated_amounts:
+  - 2000000
+  shared_sections: []
+- name: Department of Revenue
+  sections:
+  - '154'
+  stated_amounts:
+  - 23200000
+  shared_sections: []
+- name: Judicial Department
+  sections:
+  - '164'
+  stated_amounts:
+  - 1241098
+  shared_sections: []
+- name: State Parks and Recreation Department
+  sections:
+  - '177'
+  - '178'
+  stated_amounts:
+  - 2232560
+  - 316480
+  shared_sections: []
+- name: State Forestry Department
+  sections:
+  - '183'
+  stated_amounts:
+  - 5000000
+  shared_sections: []
+- name: Oregon Business Development Department
+  sections:
+  - '192'
+  - '193'
+  - '194'
+  - '195'
+  - '198'
+  - '287'
+  stated_amounts:
+  - 4000000
+  - 80000
+  - 50000000
+  - 25000000
+  shared_sections: []
+- name: Housing and Community Services Department
+  sections:
+  - '229'
+  - '230'
+  - '268'
+  - '273'
+  - '275'
+  - '278'
+  stated_amounts:
+  - 30000000
+  - 5000000
+  - 2000000
+  - 30000000
+  - 3000000
+  - 100383496
+  shared_sections: []
+- name: Water Resources Department
+  sections:
+  - '231'
+  stated_amounts:
+  - 250000
+  shared_sections: []
+- name: Department of Consumer and Business Services
+  sections:
+  - '263'
+  stated_amounts:
+  - 10678004
+  shared_sections: []
+- name: Mental Health Regulatory Agency
+  sections:
+  - '266'
+  stated_amounts:
+  - 300000
+  shared_sections: []
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -61,15 +234,19 @@ recipients_in_itemization: []
 
 HB 5006 (2021R1): Appropriates moneys from General Fund to Emergency Board for allocations during biennium.
 
-Parsed context: appropriated to **Emergency Board**, out of the **General Fund**, for the biennium **beginning 2021** (fiscal years 2022–2023).
+Parsed context: first of 20 recipients named: **Emergency Board**, out of the **General Fund**, for the biennium **beginning 2021** (fiscal years 2022–2023).
 
 Extraction status: **items-without-stated-total**. No itemization to reconcile against.
+
+This bill names **20 recipients** in separate sections: **Emergency Board** (sections 1, 34, 35, 167, 168, 169, 265, 267, 281); **Department of Justice** (sections 13, 55, 56, 106); **Department of State Police** (section 19); **Higher Education Coordinating Commission** (section 52); **Oregon Watershed Enhancement Board** (section 69); **Oregon Department of Administrative Services** (sections 84, 153, 173); **Oregon Criminal Justice Commission** (section 92); **State Department of Energy** (sections 107, 110, 111); **Department of Environmental Quality** (sections 112, 116); **State Department of Fish and Wildlife** (section 120); **Department of Transportation** (section 147); **Department of Revenue** (section 154); **Judicial Department** (section 164); **State Parks and Recreation Department** (sections 177, 178); **State Forestry Department** (section 183); **Oregon Business Development Department** (sections 192, 193, 194, 195, 198, 287); **Housing and Community Services Department** (sections 229, 230, 268, 273, 275, 278); **Water Resources Department** (section 231); **Department of Consumer and Business Services** (section 263); **Mental Health Regulatory Agency** (section 266). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 This bill appropriates in **189 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 
 The full text of this bill lives in the `oregon-legislature` corpus as `measure-2021r1-hb5006` and is referenced, not copied.
 
 ## Section 1 — multiple-totals-no-itemization
+
+Recipient named in this section: **Emergency Board**.
 
 **Stated appropriation**
 
@@ -121,6 +298,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 13 — single-appropriation
 
+Recipient named in this section: **Department of Justice**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -136,6 +315,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | (5) | chapter ___, Oregon Laws 2021 (Enrolled Senate Bill 5535), for the biennium beginning July 1, 2021, for debt service, is increased by | $2,151,329 | creased by $2,151,329. |
 
 ## Section 19 — single-appropriation
+
+Recipient named in this section: **Department of State Police**.
 
 **Stated appropriation**
 
@@ -185,6 +366,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 34 — single-appropriation
 
+Recipient named in this section: **Emergency Board**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -192,6 +375,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $10,000,000 | by the Oregon Military Department, for emergency management, is  increased by $10,000,000, for recapitalization of the State  Preparedness and Incident Response Equipment Grant Pro- ⚠ this amount appears more than once in the bill |
 
 ## Section 35 — single-appropriation
+
+Recipient named in this section: **Emergency Board**.
 
 **Stated appropriation**
 
@@ -274,6 +459,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 52 — single-appropriation
 
+Recipient named in this section: **Higher Education Coordinating Commission**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -290,6 +477,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 55 — single-appropriation
 
+Recipient named in this section: **Department of Justice**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -297,6 +486,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $1,269,000 | General Fund, the amount of $1,269,000, for  the Crime Victim and Survivor Services Division, for the Oregon Crime Victims Law Center. |
 
 ## Section 56 — single-appropriation
+
+Recipient named in this section: **Department of Justice**.
 
 **Stated appropriation**
 
@@ -402,6 +593,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 69 — items-without-stated-total
 
+Recipient named in this section: **Oregon Watershed Enhancement Board**.
+
 **Line items**
 
 | # | Purpose (parsed) | Amount | Verbatim source line |
@@ -485,6 +678,8 @@ Line items sum to **$16,420,000** — which matches NO stated appropriation in t
 | (1) | chapter ___, Oregon Laws 2021 (Enrolled House Bill 5002), for the biennium beginning July 1, 2021, for the Chief Operating Office, is increased by | $3,765,271 | Chief Operating Office, is increased by $3,765,271  for a disparity study to improve state pro- curement practices. |
 
 ## Section 84 — items-without-stated-total
+
+Recipient named in this section: **Oregon Department of Administrative Services**.
 
 **Line items**
 
@@ -601,6 +796,8 @@ Line items sum to **$64,982,439** — which matches NO stated appropriation in t
 
 ## Section 92 — single-appropriation
 
+Recipient named in this section: **Oregon Criminal Justice Commission**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -689,6 +886,8 @@ Line items sum to **$64,982,439** — which matches NO stated appropriation in t
 
 ## Section 106 — single-appropriation
 
+Recipient named in this section: **Department of Justice**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -696,6 +895,8 @@ Line items sum to **$64,982,439** — which matches NO stated appropriation in t
 | $6,000,000 | General Fund, the amount of $6,000,000, for  the Crime Victim and Survivor Services Division, for child abuse intervention centers. |
 
 ## Section 107 — single-appropriation
+
+Recipient named in this section: **State Department of Energy**.
 
 **Stated appropriation**
 
@@ -713,6 +914,8 @@ Line items sum to **$64,982,439** — which matches NO stated appropriation in t
 
 ## Section 110 — single-appropriation
 
+Recipient named in this section: **State Department of Energy**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -721,6 +924,8 @@ Line items sum to **$64,982,439** — which matches NO stated appropriation in t
 
 ## Section 111 — single-appropriation
 
+Recipient named in this section: **State Department of Energy**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -728,6 +933,8 @@ Line items sum to **$64,982,439** — which matches NO stated appropriation in t
 | $10,831,296 | the General Fund, the amount of $10,831,296, for a grant program  to incentivize energy effi- cient rebuilding after the 2020 wildfires. |
 
 ## Section 112 — single-appropriation
+
+Recipient named in this section: **Department of Environmental Quality**.
 
 **Stated appropriation**
 
@@ -761,6 +968,8 @@ Line items sum to **$64,982,439** — which matches NO stated appropriation in t
 
 ## Section 116 — single-appropriation
 
+Recipient named in this section: **Department of Environmental Quality**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -776,6 +985,8 @@ Line items sum to **$64,982,439** — which matches NO stated appropriation in t
 | (5) | chapter ___, Oregon Laws 2021 (Enrolled Senate Bill 5516), for the biennium beginning July 1, 2021, for debt service, is increased by | $395,030 | vice, is increased by $395,030. |
 
 ## Section 120 — single-appropriation
+
+Recipient named in this section: **State Department of Fish and Wildlife**.
 
 **Stated appropriation**
 
@@ -905,6 +1116,8 @@ Line items sum to **$64,982,439** — which matches NO stated appropriation in t
 
 ## Section 147 — single-appropriation
 
+Recipient named in this section: **Department of Transportation**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -951,6 +1164,8 @@ Line items sum to **$6,202,928** — which matches NO stated appropriation in th
 
 ## Section 153 — single-appropriation
 
+Recipient named in this section: **Oregon Department of Administrative Services**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -958,6 +1173,8 @@ Line items sum to **$6,202,928** — which matches NO stated appropriation in th
 | $1,500,000 | July 1, 2021, out of the  General Fund, the amount of $1,500,000, for distribution to the Northwest Health Foundation Fund II for researching ways to ensure equitable outcomes in |
 
 ## Section 154 — single-appropriation
+
+Recipient named in this section: **Department of Revenue**.
 
 **Stated appropriation**
 
@@ -1023,6 +1240,8 @@ Line items sum to **$6,202,928** — which matches NO stated appropriation in th
 
 ## Section 164 — single-appropriation
 
+Recipient named in this section: **Judicial Department**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -1039,6 +1258,8 @@ Line items sum to **$6,202,928** — which matches NO stated appropriation in th
 
 ## Section 167 — single-appropriation
 
+Recipient named in this section: **Emergency Board**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -1047,6 +1268,8 @@ Line items sum to **$6,202,928** — which matches NO stated appropriation in th
 
 ## Section 168 — single-appropriation
 
+Recipient named in this section: **Emergency Board**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -1054,6 +1277,8 @@ Line items sum to **$6,202,928** — which matches NO stated appropriation in th
 | $10,000,000 | by the Oregon Military Department, for emergency management, is  increased by $10,000,000, for recapitalization of the State  Preparedness and Incident Response Equipment Grant Pro- ⚠ this amount appears more than once in the bill |
 
 ## Section 169 — single-appropriation
+
+Recipient named in this section: **Emergency Board**.
 
 **Stated appropriation**
 
@@ -1071,6 +1296,8 @@ Line items sum to **$6,202,928** — which matches NO stated appropriation in th
 
 ## Section 173 — single-appropriation
 
+Recipient named in this section: **Oregon Department of Administrative Services**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -1079,6 +1306,8 @@ Line items sum to **$6,202,928** — which matches NO stated appropriation in th
 
 ## Section 177 — single-appropriation
 
+Recipient named in this section: **State Parks and Recreation Department**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -1086,6 +1315,8 @@ Line items sum to **$6,202,928** — which matches NO stated appropriation in th
 | $2,232,560 | 2021, out of the General Fund, the amount of $2,232,560, for the payment of debt service. |
 
 ## Section 178 — single-appropriation
+
+Recipient named in this section: **State Parks and Recreation Department**.
 
 **Stated appropriation**
 
@@ -1102,6 +1333,8 @@ Line items sum to **$6,202,928** — which matches NO stated appropriation in th
 | (5) | chapter ___, Oregon Laws 2021 (Enrolled Senate Bill 5518), for the biennium beginning July 1, 2021, for debt service, is increased by | $260,395 | creased by $260,395. |
 
 ## Section 183 — single-appropriation
+
+Recipient named in this section: **State Forestry Department**.
 
 **Stated appropriation**
 
@@ -1143,6 +1376,8 @@ Line items sum to **$6,202,928** — which matches NO stated appropriation in th
 
 ## Section 192 — single-appropriation
 
+Recipient named in this section: **Oregon Business Development Department**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -1151,6 +1386,8 @@ Line items sum to **$6,202,928** — which matches NO stated appropriation in th
 
 ## Section 193 — single-appropriation
 
+Recipient named in this section: **Oregon Business Development Department**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -1158,6 +1395,8 @@ Line items sum to **$6,202,928** — which matches NO stated appropriation in th
 | $80,000 | safety improvements ................. $ 80,000,000 (2) Newberg Dundee Bypass, ⚠ this amount appears more than once in the bill |
 
 ## Section 194 — items-without-stated-total
+
+Recipient named in this section: **Oregon Business Development Department**.
 
 **Line items**
 
@@ -1175,6 +1414,8 @@ Line items sum to **$6,202,928** — which matches NO stated appropriation in th
 Line items sum to **$4,238,074** — which matches NO stated appropriation in this section.
 
 ## Section 195 — items-without-stated-total
+
+Recipient named in this section: **Oregon Business Development Department**.
 
 **Line items**
 
@@ -1240,6 +1481,8 @@ Line items sum to **$772,000** — which matches NO stated appropriation in this
 | (48) | Lakeview - Water Treatment Facility | $15,000,000 | $15,000,000 is established for the biennium beginning July 1, 2021, as the maximum limit for payment of expenses by  the Department of Environmental Quality from American Rescue |
 
 ## Section 198 — single-appropriation
+
+Recipient named in this section: **Oregon Business Development Department**.
 
 **Stated appropriation**
 
@@ -1373,6 +1616,8 @@ Line items sum to **$9,149,378** — which matches NO stated appropriation in th
 
 ## Section 229 — single-appropriation
 
+Recipient named in this section: **Housing and Community Services Department**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -1381,6 +1626,8 @@ Line items sum to **$9,149,378** — which matches NO stated appropriation in th
 
 ## Section 230 — single-appropriation
 
+Recipient named in this section: **Housing and Community Services Department**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -1388,6 +1635,8 @@ Line items sum to **$9,149,378** — which matches NO stated appropriation in th
 | $5,000,000 | General Fund, the amount of  $5,000,000, for crime victim and survivor services, to assist victims of domestic violence and sexual assault with housing needs. ⚠ this amount appears more than once in the bill |
 
 ## Section 231 — single-appropriation
+
+Recipient named in this section: **Water Resources Department**.
 
 **Stated appropriation**
 
@@ -1586,6 +1835,8 @@ Line items sum to **$14,443,481** — which matches NO stated appropriation in t
 
 ## Section 263 — single-appropriation
 
+Recipient named in this section: **Department of Consumer and Business Services**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -1593,6 +1844,8 @@ Line items sum to **$14,443,481** — which matches NO stated appropriation in t
 | $10,678,004 | July 1, 2021, out of the  General Fund, the amount of $10,678,004, for a residential and com- mercial fire hardening grant program. |
 
 ## Section 265 — single-appropriation
+
+Recipient named in this section: **Emergency Board**.
 
 **Stated appropriation**
 
@@ -1602,6 +1855,8 @@ Line items sum to **$14,443,481** — which matches NO stated appropriation in t
 
 ## Section 266 — single-appropriation
 
+Recipient named in this section: **Mental Health Regulatory Agency**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -1609,6 +1864,8 @@ Line items sum to **$14,443,481** — which matches NO stated appropriation in t
 | $300,000 | creased by $300,000. ⚠ this amount appears more than once in the bill |
 
 ## Section 267 — single-appropriation
+
+Recipient named in this section: **Emergency Board**.
 
 **Stated appropriation**
 
@@ -1618,6 +1875,8 @@ Line items sum to **$14,443,481** — which matches NO stated appropriation in t
 
 ## Section 268 — single-appropriation
 
+Recipient named in this section: **Housing and Community Services Department**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -1625,6 +1884,8 @@ Line items sum to **$14,443,481** — which matches NO stated appropriation in t
 | $2,000,000 | General Fund, the amount of $2,000,000, for the Office of the Attorney  General and admin- istration, for bias crimes response. ⚠ this amount appears more than once in the bill |
 
 ## Section 273 — single-appropriation
+
+Recipient named in this section: **Housing and Community Services Department**.
 
 **Stated appropriation**
 
@@ -1634,6 +1895,8 @@ Line items sum to **$14,443,481** — which matches NO stated appropriation in t
 
 ## Section 275 — single-appropriation
 
+Recipient named in this section: **Housing and Community Services Department**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -1641,6 +1904,8 @@ Line items sum to **$14,443,481** — which matches NO stated appropriation in t
 | $3,000,000 | $3,000,000 is established for the biennium beginning July 1, 2021, as the maximum limit  for payment of expenses by the Oregon  Department of Administrative Services from American ⚠ this amount appears more than once in the bill |
 
 ## Section 278 — single-appropriation
+
+Recipient named in this section: **Housing and Community Services Department**.
 
 **Stated appropriation**
 
@@ -1658,6 +1923,8 @@ Line items sum to **$14,443,481** — which matches NO stated appropriation in t
 
 ## Section 281 — single-appropriation
 
+Recipient named in this section: **Emergency Board**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -1673,6 +1940,8 @@ Line items sum to **$14,443,481** — which matches NO stated appropriation in t
 | (3) | chapter ___, Oregon Laws 2021 (Enrolled Senate Bill 5535), for the biennium beginning July 1, 2021, for emergency management, is increased by | $20,000,000 | General Fund, the amount of $20,000,000, to be allocated to  state agencies for compensation changes driven by collective bargaining for workers who are not state employees. |
 
 ## Section 287 — single-appropriation
+
+Recipient named in this section: **Oregon Business Development Department**.
 
 **Stated appropriation**
 

@@ -48,6 +48,59 @@ blank_recipient: false
 modifies_prior_appropriations: 219
 amends_prior_law: 1
 recipients_in_itemization: []
+appropriation_recipients:
+- name: Chief Education Office
+  sections:
+  - '48'
+  stated_amounts: []
+  shared_sections: []
+- name: Emergency Board
+  sections:
+  - '127'
+  - '130'
+  - '132'
+  - '156'
+  - '169'
+  - '179'
+  stated_amounts:
+  - 2000000
+  - 30000000
+  - 300000
+  - 1656115
+  - 650000
+  - 2500000
+  shared_sections: []
+- name: Oregon Department of Administrative Services
+  sections:
+  - '150'
+  - '173'
+  stated_amounts:
+  - 1435000
+  shared_sections: []
+- name: Public Defense Services Commission
+  sections:
+  - '154'
+  stated_amounts:
+  - 450000
+  shared_sections: []
+- name: Secretary of State
+  sections:
+  - '155'
+  stated_amounts:
+  - 1663885
+  shared_sections: []
+- name: Office of the Governor
+  sections:
+  - '157'
+  stated_amounts:
+  - 230772
+  shared_sections: []
+- name: Housing and Community Services Department
+  sections:
+  - '165'
+  stated_amounts:
+  - 200000
+  shared_sections: []
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -61,9 +114,11 @@ recipients_in_itemization: []
 
 HB 5201 (2018R1): Appropriates moneys from General Fund to Emergency Board for allocations during biennium.
 
-Parsed context: appropriated to **Chief Education Office**, out of the **General Fund**, for the biennium **ending 2019** (fiscal years 2018–2019).
+Parsed context: first of 7 recipients named: **Chief Education Office**, out of the **General Fund**, for the biennium **ending 2019** (fiscal years 2018–2019).
 
 Extraction status: **items-without-stated-total**. No itemization to reconcile against.
+
+This bill names **7 recipients** in separate sections: **Chief Education Office** (section 48); **Emergency Board** (sections 127, 130, 132, 156, 169, 179); **Oregon Department of Administrative Services** (sections 150, 173); **Public Defense Services Commission** (section 154); **Secretary of State** (section 155); **Office of the Governor** (section 157); **Housing and Community Services Department** (section 165). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 This bill appropriates in **69 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 
@@ -353,6 +408,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 127 — single-appropriation
 
+Recipient named in this section: **Emergency Board**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -369,6 +426,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 130 — single-appropriation
 
+Recipient named in this section: **Emergency Board**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -384,6 +443,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | (2) | chapter 579, Oregon Laws 2017, for the biennium ending June 30, 2019, for the public guardian and conservator program, is increased by | $200,000 | vices, is  increased by $200,000 for the eradication and treatment of trees infected with Sud- den Oak Death within the Cape Sebastian State Scenic Corridor. |
 
 ## Section 132 — single-appropriation
+
+Recipient named in this section: **Emergency Board**.
 
 **Stated appropriation**
 
@@ -469,6 +530,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 150 — items-without-stated-total
 
+Recipient named in this section: **Oregon Department of Administrative Services**.
+
 **Line items**
 
 | # | Purpose (parsed) | Amount | Verbatim source line |
@@ -522,6 +585,8 @@ Line items sum to **$5,295,000** — which matches NO stated appropriation in th
 
 ## Section 154 — subsections-not-itemized
 
+Recipient named in this section: **Public Defense Services Commission**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -535,6 +600,8 @@ Line items sum to **$5,295,000** — which matches NO stated appropriation in th
 | (2) | chapter 582, Oregon Laws 2017, for the biennium ending June 30, 2019, for professional services, is increased by | $1,340,000 | creased by $1,340,000 to  expand the Parent Child Representation Program to additional counties. |
 
 ## Section 155 — subsections-not-itemized
+
+Recipient named in this section: **Secretary of State**.
 
 **Stated appropriation**
 
@@ -550,6 +617,8 @@ Line items sum to **$5,295,000** — which matches NO stated appropriation in th
 
 ## Section 156 — single-appropriation
 
+Recipient named in this section: **Emergency Board**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -557,6 +626,8 @@ Line items sum to **$5,295,000** — which matches NO stated appropriation in th
 | $1,656,115 | eral Fund, the amount of $1,656,115, to be allocated to the Secretary of State for  the Elections Division and county costs of conducting the January 2018 special election. |
 
 ## Section 157 — single-appropriation
+
+Recipient named in this section: **Office of the Governor**.
 
 **Stated appropriation**
 
@@ -598,6 +669,8 @@ Line items sum to **$5,295,000** — which matches NO stated appropriation in th
 
 ## Section 165 — single-appropriation
 
+Recipient named in this section: **Housing and Community Services Department**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -625,6 +698,8 @@ Line items sum to **$5,295,000** — which matches NO stated appropriation in th
 
 ## Section 169 — single-appropriation
 
+Recipient named in this section: **Emergency Board**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -649,6 +724,8 @@ Line items sum to **$5,295,000** — which matches NO stated appropriation in th
 
 ## Section 173 — single-appropriation
 
+Recipient named in this section: **Oregon Department of Administrative Services**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -672,6 +749,8 @@ Line items sum to **$5,295,000** — which matches NO stated appropriation in th
 | (2) | chapter 565, Oregon Laws 2017, for the biennium ending June 30, 2019, for grant programs, is increased by | $300,000 | eral Fund,  the amount of $300,000, to be allocated to the Department of Human Services for caseload costs or ventilator-assisted services in nursing facilities. |
 
 ## Section 179 — single-appropriation
+
+Recipient named in this section: **Emergency Board**.
 
 **Stated appropriation**
 

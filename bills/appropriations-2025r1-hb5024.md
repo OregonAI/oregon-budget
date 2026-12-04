@@ -48,6 +48,21 @@ blank_recipient: false
 modifies_prior_appropriations: 0
 amends_prior_law: 0
 recipients_in_itemization: []
+appropriation_recipients:
+- name: Oregon Business Development Department
+  sections:
+  - '1'
+  - '2'
+  - '3'
+  - '4'
+  - '5'
+  - '6'
+  - '7'
+  stated_amounts:
+  - 1685000
+  - 77160206
+  - 100000
+  shared_sections: []
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -71,6 +86,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 1 — items-without-stated-total
 
+Recipient named in this section: **Oregon Business Development Department**.
+
 **Line items**
 
 | # | Purpose (parsed) | Amount | Verbatim source line |
@@ -84,6 +101,8 @@ Line items sum to **$117,162,210** — which matches NO stated appropriation in 
 
 ## Section 2 — single-appropriation
 
+Recipient named in this section: **Oregon Business Development Department**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -92,6 +111,8 @@ Line items sum to **$117,162,210** — which matches NO stated appropriation in 
 
 ## Section 3 — single-appropriation
 
+Recipient named in this section: **Oregon Business Development Department**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -99,6 +120,8 @@ Line items sum to **$117,162,210** — which matches NO stated appropriation in 
 | $77,160,206 | 2025, out of the General  Fund, the amount of $77,160,206, for infrastructure, for grants ap- proved in section 9, chapter 109, Oregon Laws 2024. |
 
 ## Section 4 — items-without-stated-total
+
+Recipient named in this section: **Oregon Business Development Department**.
 
 **Line items**
 
@@ -110,6 +133,8 @@ Line items sum to **$117,162,210** — which matches NO stated appropriation in 
 Line items sum to **$2,640,000** — which matches NO stated appropriation in this section.
 
 ## Section 5 — items-without-stated-total
+
+Recipient named in this section: **Oregon Business Development Department**.
 
 **Line items**
 
@@ -123,6 +148,8 @@ Line items sum to **$8,684,687** — which matches NO stated appropriation in th
 
 ## Section 6 — single-appropriation
 
+Recipient named in this section: **Oregon Business Development Department**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -130,6 +157,8 @@ Line items sum to **$8,684,687** — which matches NO stated appropriation in th
 | $100,000 | 2025, out of the General Fund, the amount of $100,000, for infrastructure, for grants approved in section 28, chapter 606, Oregon Laws 2023. |
 
 ## Section 7 — items-without-stated-total
+
+Recipient named in this section: **Oregon Business Development Department**.
 
 **Line items**
 

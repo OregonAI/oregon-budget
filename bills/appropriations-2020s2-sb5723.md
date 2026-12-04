@@ -48,6 +48,45 @@ blank_recipient: false
 modifies_prior_appropriations: 314
 amends_prior_law: 0
 recipients_in_itemization: []
+appropriation_recipients:
+- name: Oregon Department of Administrative Services
+  sections:
+  - '109'
+  - '311'
+  - '336'
+  stated_amounts:
+  - 2000000
+  - 250000
+  - 1500000
+  shared_sections: []
+- name: Oregon Business Development Department
+  sections:
+  - '237'
+  - '238'
+  stated_amounts:
+  - 7000000
+  - 4220000
+  shared_sections: []
+- name: Legislative Administration Committee
+  sections:
+  - '260'
+  stated_amounts:
+  - 1350000
+  shared_sections: []
+- name: Emergency Board
+  sections:
+  - '262'
+  - '342'
+  stated_amounts:
+  - 1000000
+  - 100000000
+  shared_sections: []
+- name: Housing and Community Services Department
+  sections:
+  - '343'
+  stated_amounts:
+  - 2000000
+  shared_sections: []
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -61,9 +100,11 @@ recipients_in_itemization: []
 
 SB 5723 (2020S2): Appropriates moneys from General Fund to Emergency Board for allocations during biennium.
 
-Parsed context: appropriated to **Oregon Department of Administrative Services**, out of the **General Fund**, for the biennium **ending 2021** (fiscal years 2020–2021).
+Parsed context: first of 5 recipients named: **Oregon Department of Administrative Services**, out of the **General Fund**, for the biennium **ending 2021** (fiscal years 2020–2021).
 
 Extraction status: **single-appropriation**. No itemization to reconcile against.
+
+This bill names **5 recipients** in separate sections: **Oregon Department of Administrative Services** (sections 109, 311, 336); **Oregon Business Development Department** (sections 237, 238); **Legislative Administration Committee** (section 260); **Emergency Board** (sections 262, 342); **Housing and Community Services Department** (section 343). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 This bill appropriates in **112 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 
@@ -270,6 +311,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | (21) | chapter 644, Oregon Laws 2019, for the biennium ending June 30, 2021, for Klamath County to acquire, install, and maintain stream gauges, is decreased by | $30,000 | install, and maintain stream gauges, is decreased by $30,000. |
 
 ## Section 109 — single-appropriation
+
+Recipient named in this section: **Oregon Department of Administrative Services**.
 
 **Stated appropriation**
 
@@ -567,6 +610,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 237 — single-appropriation
 
+Recipient named in this section: **Oregon Business Development Department**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -574,6 +619,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $7,000,000 | 2021, out of the  General Fund, for infrastructure, the amount of $7,000,000 for a grant to the City of Sweet Home for a wastewater treatment plant upgrade. |
 
 ## Section 238 — single-appropriation
+
+Recipient named in this section: **Oregon Business Development Department**.
 
 **Stated appropriation**
 
@@ -639,6 +686,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 260 — single-appropriation
 
+Recipient named in this section: **Legislative Administration Committee**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -646,6 +695,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $1,350,000 | out of the General Fund, the amount of $1,350,000 for the Capitol Accessibility,  Maintenance and Safety project. |
 
 ## Section 262 — single-appropriation
+
+Recipient named in this section: **Emergency Board**.
 
 **Stated appropriation**
 
@@ -768,6 +819,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | (4) | chapter 427, Oregon Laws 2019, for the biennium ending June 30, 2021, for the East Metro Gang Enforcement Team, is decreased by | $1,002,167 | creased by $1,002,167. |
 
 ## Section 311 — single-appropriation
+
+Recipient named in this section: **Oregon Department of Administrative Services**.
 
 **Stated appropriation**
 
@@ -922,6 +975,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 336 — single-appropriation
 
+Recipient named in this section: **Oregon Department of Administrative Services**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -930,6 +985,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 342 — single-appropriation
 
+Recipient named in this section: **Emergency Board**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -937,6 +994,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $100,000,000 | eral Fund, the amount of $100,000,000, to be allocated to  the Oregon Health Authority or the Department of Human  Services for caseload costs or other budget challenges that the agency |
 
 ## Section 343 — single-appropriation
+
+Recipient named in this section: **Housing and Community Services Department**.
 
 **Stated appropriation**
 

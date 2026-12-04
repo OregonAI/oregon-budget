@@ -46,6 +46,27 @@ agency_registry_slug: oregon-housing-and-community-services-department
 agency_registry_basis: das_number
 agency_registry_basis_key: HOUSING & COMM SRVCS, DEPT OF
 agency_registry_corpus: executive-regulatory-frameworks
+agency_registry_name: Housing and Community Services Department
+bill_recipient_count: 6
+bill_recipients:
+- name: Housing and Community Services Department
+  sections:
+  - '27'
+  - '29'
+  - '31'
+  - '33'
+  - '35'
+  stated_amounts:
+  - 20000000
+  - 20000000
+  - 4500000
+  - 27101190
+  - 2500000
+  shared_sections: []
+  registry_match:
+    matched_on: name
+    registry_string: Housing and Community Services Department
+    exact: true
 biennium: ending 2023
 fiscal_years:
 - 2022
@@ -63,9 +84,19 @@ biennium_to_fiscal_year_assumption: Oregon's fiscal year runs 1 July to 30 June 
 
 ## At a glance
 
-2023 Regular Session House Bill 5045 appropriates to **Housing and Community Services Department** (budget agency code `914`, registry slug `oregon-housing-and-community-services-department`) for the **biennium ending 2023**, which on the stated fiscal-year convention covers **FY2022–FY2023**.
+2023 Regular Session House Bill 5045 appropriates to **Housing and Community Services Department**, the recipient as the bill words it, for the **biennium ending 2023**, which on the stated fiscal-year convention covers **FY2022–FY2023**.
+
+The registry body this resolved to is **Housing and Community Services Department** (budget agency code `914`, registry slug `oregon-housing-and-community-services-department`). The registry's name for this body is "Housing and Community Services Department", the bill's wording.
+
+The bill names 6 recipients in all: Housing and Community Services Department (sections 27, 29, 31, 33, 35); Commission for the Blind (section 39); Department of Education (section 64); Public Defense Services Commission (sections 81, 109, 110); Oregon Business Development Department (section 103); Oregon Department of Administrative Services (section 122). Each one that resolves to a registry body has its own join document; those that do not are listed in `_meta/unresolved-agencies.md`.
 
 In those fiscal years that agency recorded **$1,785,410,417.93** of spending across 1,849 transactions and 819 distinct payees.
+
+## What the bill states for this recipient
+
+Read out of the bill's sections by a parser (`appropriations-2023r1-hb5045`, not human-reviewed). These are appropriation figures, not spending, and they are not set against the spending below.
+
+- Sections 27, 29, 31, 33, 35 ("Housing and Community Services Department"): the bill states $20,000,000 and $20,000,000 and $4,500,000 and $27,101,190 and $2,500,000 for this recipient alone.
 
 ## What this join does and does not say
 
@@ -84,6 +115,6 @@ Answering "was this appropriation spent?" needs an expenditure record carrying t
 
 - Appropriation figures: `appropriations-2023r1-hb5045` in this corpus — machine-extracted from bill text and **not human-reviewed**.
 - Bill text: `measure-2023r1-hb5045` in the `oregon-legislature` corpus, referenced not copied.
-- Agency identity: `oregon-housing-and-community-services-department` in the `executive-regulatory-frameworks` corpus, whose registry carries the hand-reviewed `das_agency_number: 914`. Resolved here by matching this bill's `appropriated_to` string against that registry, exact-only.
+- Agency identity: `oregon-housing-and-community-services-department` in the `executive-regulatory-frameworks` corpus, whose registry carries the hand-reviewed `das_agency_number: 914`. Resolved here by matching the bill's own wording of the recipient against that registry, exact-only (see the match sentence under At a glance).
 - Agency identity, independently: `_meta/agency-crosswalk.yml` resolves the expenditure feed's own name for this body, `HOUSING & COMM SRVCS, DEPT OF`, to the same slug on basis `das_number`. The `agency_registry_basis` in this document's frontmatter is THAT claim, about THAT string — not a description of how the bill's wording matched.
 - Spending: the committed Parquet mirror, reconciled against live SODA weekly.

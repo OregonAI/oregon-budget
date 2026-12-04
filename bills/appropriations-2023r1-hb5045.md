@@ -48,6 +48,56 @@ blank_recipient: false
 modifies_prior_appropriations: 106
 amends_prior_law: 4
 recipients_in_itemization: []
+appropriation_recipients:
+- name: Housing and Community Services Department
+  sections:
+  - '27'
+  - '29'
+  - '31'
+  - '33'
+  - '35'
+  stated_amounts:
+  - 20000000
+  - 20000000
+  - 4500000
+  - 27101190
+  - 2500000
+  shared_sections: []
+- name: Commission for the Blind
+  sections:
+  - '39'
+  stated_amounts:
+  - 200000
+  shared_sections: []
+- name: Department of Education
+  sections:
+  - '64'
+  stated_amounts:
+  - 285339
+  shared_sections: []
+- name: Public Defense Services Commission
+  sections:
+  - '81'
+  - '109'
+  - '110'
+  stated_amounts:
+  - 757765
+  - 181864
+  - 150966
+  - 715885
+  - 2902779
+  shared_sections: []
+- name: Oregon Business Development Department
+  sections:
+  - '103'
+  stated_amounts:
+  - 5000000
+  shared_sections: []
+- name: Oregon Department of Administrative Services
+  sections:
+  - '122'
+  stated_amounts: []
+  shared_sections: []
 ---
 
 > **NON-AUTHORITATIVE — UNREVIEWED MACHINE EXTRACTION.** Every figure on this
@@ -61,9 +111,11 @@ recipients_in_itemization: []
 
 HB 5045 (2023R1): Modifies certain appropriations from General Fund to specified state agencies and Emergency Board for biennium ending June 30, 2023.
 
-Parsed context: appropriated to **Housing and Community Services Department**, out of the **General Fund**, for the biennium **ending 2023** (fiscal years 2022–2023).
+Parsed context: first of 6 recipients named: **Housing and Community Services Department**, out of the **General Fund**, for the biennium **ending 2023** (fiscal years 2022–2023).
 
 Extraction status: **items-without-stated-total**. No itemization to reconcile against.
+
+This bill names **6 recipients** in separate sections: **Housing and Community Services Department** (sections 27, 29, 31, 33, 35); **Commission for the Blind** (section 39); **Department of Education** (section 64); **Public Defense Services Commission** (sections 81, 109, 110); **Oregon Business Development Department** (section 103); **Oregon Department of Administrative Services** (section 122). Each section below says which. Where one section names more than one recipient, the parsed text does not divide its amounts between them.
 
 This bill appropriates in **46 separate sections**. Each is reconciled on its own: item numbering restarts per section, so amounts must never be pooled across them.
 
@@ -95,6 +147,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 27 — single-appropriation
 
+Recipient named in this section: **Housing and Community Services Department**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -102,6 +156,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $20,000,000 | Laws 2021, for the biennium ending June 30, 2023, is decreased by $20,000,000, for development of affordable rental homes for purchase. ⚠ this amount appears more than once in the bill |
 
 ## Section 29 — single-appropriation
+
+Recipient named in this section: **Housing and Community Services Department**.
 
 **Stated appropriation**
 
@@ -111,6 +167,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 31 — single-appropriation
 
+Recipient named in this section: **Housing and Community Services Department**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -118,6 +176,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $4,500,000 | 30, 2023, out of the General Fund, the amount of $4,500,000, for deposit into  the Housing and Community Services Revolving Account established by ORS 456.574, for  down payment as- |
 
 ## Section 33 — single-appropriation
+
+Recipient named in this section: **Housing and Community Services Department**.
 
 **Stated appropriation**
 
@@ -127,6 +187,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 35 — single-appropriation
 
+Recipient named in this section: **Housing and Community Services Department**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -134,6 +196,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $2,500,000 | 30, 2023, out of the General Fund, the amount of $2,500,000, for deposit into the  Emergency Housing Account  established by ORS 458.620, for homelessness response and prevention ser- |
 
 ## Section 39 — single-appropriation
+
+Recipient named in this section: **Commission for the Blind**.
 
 **Stated appropriation**
 
@@ -215,6 +279,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 64 — single-appropriation
 
+Recipient named in this section: **Department of Education**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -254,6 +320,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | (1) | chapter 668, Oregon Laws 2021, for the biennium ending June 30, 2023, for health systems, health policy and analytics, and public health, is decreased by | $5,000,000 | health, is decreased by $5,000,000, for a rebalance. |
 
 ## Section 81 — multiple-totals-no-itemization
+
+Recipient named in this section: **Public Defense Services Commission**.
 
 **Stated appropriation**
 
@@ -329,6 +397,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 103 — single-appropriation
 
+Recipient named in this section: **Oregon Business Development Department**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -353,6 +423,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 
 ## Section 109 — single-appropriation
 
+Recipient named in this section: **Public Defense Services Commission**.
+
 **Stated appropriation**
 
 | Amount | Verbatim source line |
@@ -360,6 +432,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | $715,885 | out of the General Fund, the amount of $715,885, for nonroutine expenses,  for the unrepre- sented defendants/persons crisis. |
 
 ## Section 110 — single-appropriation
+
+Recipient named in this section: **Public Defense Services Commission**.
 
 **Stated appropriation**
 
@@ -432,6 +506,8 @@ The full text of this bill lives in the `oregon-legislature` corpus as `measure-
 | (8) | chapter 444, Oregon Laws 2021, for the biennium ending June 30, 2023, for the Administrative Services Division, is decreased by | $475,000 | is decreased by $475,000, for a rebalance. |
 
 ## Section 122 — items-without-stated-total
+
+Recipient named in this section: **Oregon Department of Administrative Services**.
 
 **Line items**
 
