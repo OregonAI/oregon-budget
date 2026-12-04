@@ -60,7 +60,9 @@ class HybridBackend(FileBackend):
         # wrong answer this corpus could produce.
         fm = self._mirrored_fields(doc.get("path"), keys=("human_reviewed",
                                                           "extraction_status",
-                                                          "sibling_document_id"))
+                                                          "sibling_document_id",
+                                                          "enrolled",
+                                                          "bill_text_versions_available"))
         if fm.get("human_reviewed") is False:
             doc["review_status"] = {
                 "human_reviewed": False,
@@ -73,6 +75,25 @@ class HybridBackend(FileBackend):
                     "source line beside each figure, or cite the bill itself."),
                 "authoritative_text": fm.get("sibling_document_id"),
             }
+            # oregon-budget#84: whether the bill got an Enrolled text version. Present only on
+            # appropriation documents; true / false / null (= unknown, no version list).
+            # "Enrolled" means passed both chambers -- the mirror holds text versions, not
+            # the Governor's action, so nothing here says "enacted" or "signed".
+            if "enrolled" in fm:
+                doc["review_status"]["enrolled"] = fm["enrolled"]
+                doc["review_status"]["bill_text_versions_available"] = fm.get(
+                    "bill_text_versions_available")
+                if fm["enrolled"] is False:
+                    doc["review_status"]["warning"] += (
+                        " NEVER ENROLLED: the legislature mirror lists no Enrolled version "
+                        "of this bill, so the figures are what its Introduced text would "
+                        "have appropriated, not an appropriation the mirror shows was "
+                        "passed. No join to agency spending is built for it.")
+                elif fm["enrolled"] is None:
+                    doc["review_status"]["warning"] += (
+                        " ENROLLED STATUS UNKNOWN: the legislature mirror gave no version "
+                        "list for this bill, so whether it passed both chambers is not "
+                        "known here. No join to agency spending is built for it.")
 
         m = EXPENDITURE_DOC.match(doc_id)
         if not m:

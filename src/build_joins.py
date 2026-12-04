@@ -25,33 +25,46 @@ So a join document says: this appropriation was made to this agency, that agency
 spending in the covered fiscal years is this, and THE SECOND DOES NOT ACCOUNT FOR THE
 FIRST. The link is entity-and-period, not dollars.
 
+A JOIN IS BUILT ONLY FOR A BILL THAT HAS AN ENROLLED VERSION (owner decision 2026-12-03,
+oregon-budget#84). Saying "HB 2408 appropriates to X" beside the agency's real spending
+states a law the legislature mirror gives no sign was passed: 469 of the 740 appropriation
+documents rest on a measure whose `bill_text_versions_available` is `[Introduced]` only. The
+bill's document stays in bills/ and says so (`enrolled: false`, a NEVER ENROLLED banner);
+`plan_joins` sorts every bill into exactly one outcome and `prune_stale` deletes the join
+documents a run no longer produces, so nothing is retired by hand and nothing can be
+recreated by the next run. "Enrolled" means passed both chambers, never "signed" or
+"enacted": the mirror records text versions, not the Governor's action. A bill with no
+version list is UNKNOWN, not never-enrolled: it gets no join either (an honest none beats a
+wrong one) and is reported apart.
+
 THE COVERAGE IS PARTIAL, AND SAYING SO IS THE POINT
 ---------------------------------------------------
-Re-measured 2026-12-03 over the 740 appropriation documents in bills/ (oregon-budget#82;
-the 2026-09-04 note said 192 fell after the mirror and the README said 196 -- both counted a
-mirror that stopped at FY2025, and neither survives FY2026 being mirrored):
+Re-measured 2026-12-03 over the 740 appropriation documents in bills/ (oregon-budget#82 and
+#84; the 2026-09-04 note said 192 fell after the mirror and the README said 196 -- both
+counted a mirror that stopped at FY2025, and neither survives FY2026 being mirrored):
 
-    544  biennium overlaps FY2019-FY2025   -> was the whole join window until #82
     734  biennium overlaps FY2019-FY2026   -> inside the expenditure mirror, wholly or in part
       6  entirely outside it               (2 end before FY2019, 4 record no biennium)
+    465  of the 734 never enrolled         -> no join, by decision (section 0 of the report)
+    269  of the 734 have an Enrolled version
 
 The window is the manifest's (see `mirrored_years`), not a literal, so a refresh that adds
-FY2027 widens it with no edit here. Of the 734 inside, a recipient that resolves to an
-agency code gets a join document (648 documents, 1,028 entries at the time of writing,
-every one checked by `--check`); the rest are recorded as unresolved with a stated reason
-rather than guessed -- `--unresolved-report` writes _meta/unresolved-agencies.md with the
-breakdown (62 bills leave the recipient blank, 14 name a body the registry has no
-counterpart for, 5 name a body with no DAS number, 2 are a probable name variant awaiting
-a human, ...).
+FY2027 widens it with no edit here. Of the 269 enrolled bills inside, a recipient that
+resolves to an agency code gets a join document (260 documents, 419 entries at the time of
+writing, every one checked by `--check`); the other 9 are recorded as unresolved with a
+stated reason rather than guessed -- `--unresolved-report` writes
+_meta/unresolved-agencies.md with the breakdown (6 name the Emergency Board, which has no
+registry counterpart; 1 names another body with none; 1 only modifies prior session laws; 1
+is a probable name variant awaiting a human).
 
 PARTIAL BIENNIUMS. A biennium is two fiscal years and the mirror may hold only one of them:
-2025-27 has FY2026 and no FY2027; 2017-19 has FY2019 and no FY2018. 268 of the 648 joins
-are such (174 and 94). They are joined to the year the mirror has and say so three ways --
+2025-27 has FY2026 and no FY2027; 2017-19 has FY2019 and no FY2018. 101 of the 260 joins
+are such (51 and 50). They are joined to the year the mirror has and say so three ways --
 a PARTIAL BIENNIUM banner at the top of the document, the title ("FY2026 only (partial
 biennium FY2026-FY2027)"), and the frontmatter fields `biennium_coverage: partial`,
 `biennium_fiscal_years` (the whole biennium) and `fiscal_years_not_mirrored`. Those fields
 appear ONLY on a partial join; a join over a whole biennium carries none of them, which is
-what keeps the 380 older documents byte-identical. `--check` re-derives the coverage from
+what keeps the 159 other documents free of them. `--check` re-derives the coverage from
 the bill and the manifest and fails a join that is partial and does not say so, or says so
 and is not. No document, here or in the MCP tool, offers a spent-to-appropriated ratio.
 
@@ -325,6 +338,75 @@ def load_bills() -> list[dict]:
     return out
 
 
+def enrollment_of(fm: dict) -> bool | None:
+    """The bill document's `enrolled`: True, False, or None when absent or null.
+
+    Written by extract_appropriations.py from the sibling's `bill_text_versions_available`
+    and re-verified against the sibling by its `--check --sibling`. An absent key is
+    UNKNOWN, never "not enrolled": a document written before the field existed says
+    nothing either way.
+    """
+    v = fm.get("enrolled")
+    return v if isinstance(v, bool) else None
+
+
+def plan_joins(bills: list[dict], by_name: dict, mirror=None) -> dict:
+    """Sort every appropriation into exactly one outcome. The one place that decides.
+
+    A join is built ONLY for a bill with an Enrolled version (owner decision 2026-12-03,
+    oregon-budget#84): "HB 2408 appropriates to X" beside real spending states a law the
+    mirror gives no sign was passed. Order matters and is the point:
+
+      out_of_range    no fiscal year of its biennium is in the mirror (unchanged)
+      never_enrolled  versions are listed and none is Enrolled      -> no join
+      unknown         no version list recorded                      -> no join
+      unresolved      enrolled, but the agency does not resolve exactly
+      joins           enrolled and resolved                         -> (fm, org) pairs
+
+    UNKNOWN IS NOT NEVER-ENROLLED. Neither gets a join -- an honest none beats a wrong one,
+    this repo's rule for anything it cannot establish -- but they are reported apart, because
+    "we looked and it never passed" and "we have no record" must not be one state.
+
+    Enrollment is tested BEFORE the agency, so a bill that would be dropped either way is
+    counted under the reason that does not depend on the registry. That keeps the unresolved
+    lists (the agency-curation work) lists of bills that could actually be joined.
+    """
+    out = {"joins": [], "never_enrolled": [], "unknown": [], "unresolved": [],
+           "out_of_range": []}
+    for fm in bills:
+        if biennium_coverage(fm.get("biennium_fiscal_years"), mirror)[2] == "none":
+            out["out_of_range"].append(fm)
+            continue
+        state = enrollment_of(fm)
+        if state is False:
+            out["never_enrolled"].append(fm)
+        elif state is None:
+            out["unknown"].append(fm)
+        else:
+            org = resolve_agency(fm.get("appropriated_to") or "", by_name)
+            if org:
+                out["joins"].append((fm, org))
+            else:
+                out["unresolved"].append(fm)
+    return out
+
+
+def prune_stale(out_dir: Path, keep: set[str]) -> list[str]:
+    """Delete the join documents in `out_dir` whose id (file stem) is not in `keep`.
+
+    The generator used to only ever WRITE, so a join it stopped producing stayed on disk and
+    `build_joins.py` plus a hand `rm` was the only way to retire one -- and nothing stopped a
+    later run recreating it. Now what is on disk is exactly what a run produced. joins/ holds
+    nothing else, so this cannot take a hand-written file with it.
+    """
+    removed = []
+    for p in sorted(out_dir.glob("*.md")):
+        if p.stem not in keep:
+            p.unlink()
+            removed.append(p.name)
+    return removed
+
+
 def spending(con, agency: str, years: list[int]) -> dict:
     ys = ", ".join(str(int(y)) for y in years)
     row = con.execute(
@@ -532,6 +614,28 @@ def check_coverage(p: Path, fm: dict, mirror) -> int:
     return bad
 
 
+def check_enrolled(p: Path, fm: dict) -> int:
+    """A join must rest on a bill with an Enrolled version (oregon-budget#84).
+
+    Read from the BILL's own `enrolled`, never from what the join says about itself. A join
+    on a never-enrolled bill, or on one whose enrollment is unknown, is a failure: it states
+    "appropriates" for a bill the mirror gives no sign was passed. (That the bill's `enrolled`
+    matches the sibling is `extract_appropriations.py --check --sibling`'s claim.)"""
+    bill_path = BILLS / f"{fm.get('appropriation_document')}.md"
+    if not bill_path.is_file():
+        return 0                      # the dangling reference is reported by the caller
+    bill = yaml.safe_load(bill_path.read_text().split("---\n", 2)[1])
+    state = enrollment_of(bill)
+    if state is True:
+        return 0
+    print(f"  FAIL {p.name}: its bill {fm['appropriation_document']} is "
+          + ("never enrolled (versions listed: "
+             f"{bill.get('bill_text_versions_available')}); no join may rest on it"
+             if state is False else
+             "of unknown enrollment (no `enrolled` recorded); no join may rest on it"))
+    return 1
+
+
 def check(con) -> int:
     """Referential integrity for every `joins:` block. The gate the toolkit does not have."""
     docs = {p.stem for root in ("expenditures", "bills", "datasets", "joins")
@@ -564,6 +668,7 @@ def check(con) -> int:
                 print(f"  FAIL {p.name}: {ref} {fm[ref]!r} resolves nowhere")
                 bad += 1
         bad += check_coverage(p, fm, mirror)
+        bad += check_enrolled(p, fm)
     print(f"\n{len(files)} join document(s), {entries} join entries checked")
     print("every document_id resolves and every key matches rows" if not bad
           else f"  {bad} problem(s)")
@@ -680,15 +785,10 @@ def unresolved_report(registry: Path) -> int:
                 best, score = o, j
         return best, score
 
+    plan = plan_joins(load_bills(), by_name)
     groups = collections.defaultdict(list)
-    for p in sorted(BILLS.glob("*.md")):
-        fm = yaml.safe_load(p.read_text().split("---\n", 2)[1])
-        if biennium_coverage(fm.get("biennium_fiscal_years"))[2] == "none":
-            continue
-        name = (fm.get("appropriated_to") or "").strip()
-        if resolve_agency(name, by_name):
-            continue
-        groups[name].append(fm)
+    for fm in plan["unresolved"]:
+        groups[(fm.get("appropriated_to") or "").strip()].append(fm)
 
     blank, modifies, multi, missing, variant, nocode, absent = [], [], [], [], [], [], []
     for name, docs in groups.items():
@@ -739,13 +839,50 @@ def unresolved_report(registry: Path) -> int:
          f"Do not edit by hand._", "",
          f"**{n} appropriations** across **{len(groups)} distinct names** overlap the "
          f"{mirror_span()} expenditure mirror (wholly or in part — a biennium the mirror "
-         f"holds only one fiscal year of counts) but name an agency that does not "
-         f"resolve against the sibling registry's `das_agency_number`, so no join was "
-         f"built.", "",
+         f"holds only one fiscal year of counts) and have an Enrolled version, but name "
+         f"an agency that does not resolve against the sibling registry's "
+         f"`das_agency_number`, so no join was built. Sections 1-4 below list ONLY "
+         f"such bills; a bill with no Enrolled version is listed in section 0 and never "
+         f"here, because no agency mapping would give it a join.", "",
          "Resolution is deliberately exact-only. A near-match attaches an appropriation to "
          "the wrong agency and the result reads as a finding — which is how the "
          "*Legislative* Revenue Office once got matched to the Department of Revenue. "
          "Everything below stays unjoined until a human confirms it.", ""]
+
+    def by_session(fms):
+        c = collections.Counter(f["id"].split("-")[1] for f in fms)
+        return ", ".join(f"{k.upper()} {v}" for k, v in sorted(c.items()))
+
+    def id_table(fms):
+        rows = ["| appropriation document | recipient the bill names | text versions listed |",
+                "|---|---|---|"]
+        for f in sorted(fms, key=lambda f: f["id"]):
+            vers = ", ".join(f.get("bill_text_versions_available") or []) or "none"
+            rows.append(f"| `{f['id']}` | {(f.get('appropriated_to') or '—')} | {vers} |")
+        return rows
+
+    ne, unk = plan["never_enrolled"], plan["unknown"]
+    L += ["## 0. Never enrolled — no join, by decision", "",
+          f"**{len(ne)} appropriations.** Reason: **never enrolled**. The sibling's measure "
+          f"document lists the bill's text versions and none is `Enrolled`, so the bill "
+          f"never passed both chambers as far as the mirror can show, and a join stating "
+          f"that it \"appropriates\" to an agency would state a law the mirror gives no "
+          f"sign was passed (owner decision, oregon-budget#84). Each bill's appropriation "
+          f"document stays in `bills/`, says so at the top, and carries `enrolled: false`. "
+          f"\"Enrolled\" is a statement about text versions, not about the Governor's "
+          f"action. By session: {by_session(ne) or 'none'}. Counted over the bills whose "
+          f"biennium overlaps the {mirror_span()} mirror; a bill with no resolvable agency "
+          f"is listed here too, under the one reason that does not depend on the "
+          f"registry.", ""]
+    L += id_table(ne) if ne else ["_None._"]
+    L += ["", "## 0b. Enrolled status unknown — no join", "",
+          f"**{len(unk)} appropriation{'s' if len(unk) != 1 else ''}.** The bill's document "
+          f"records no `enrolled` value, because the sibling gave no list of text versions "
+          f"for it. That is **not** \"never enrolled\": nobody knows. No join is built "
+          f"(an honest none beats a wrong one), and it is counted apart so it cannot be "
+          f"mistaken for a dead bill.", ""]
+    L += id_table(unk) if unk else ["_None._"]
+    L += [""]
 
     L += ["## 1. The BILL leaves the recipient blank — nothing to fix", "",
           f"**{sum(len(d) for _, d, _, _ in blank)} appropriations.** The text reads "
@@ -852,6 +989,8 @@ def unresolved_report(registry: Path) -> int:
     out = ROOT / "_meta" / "unresolved-agencies.md"
     out.write_text("\n".join(L))
     print(f"wrote {out.relative_to(ROOT)}")
+    print(f"  {len(ne):>4} never enrolled (no join, by decision; section 0)")
+    print(f"  {len(unk):>4} enrolled status unknown (no join; section 0b)")
     print(f"  {sum(len(d) for _,d,_,_ in blank):>4} bill leaves recipient blank (no fix exists)")
     print(f"  {sum(len(d) for _,d,_,_ in modifies):>4} modifies prior session laws (null is accurate)")
     print(f"  {sum(len(d) for _,d,_,_ in multi):>4} multi-recipient itemization (no single recipient)")
@@ -903,34 +1042,30 @@ def main() -> int:
 
     today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     OUT.mkdir(exist_ok=True)
-    written = out_of_range = unresolved = partial_n = 0
-    unresolved_names = []
-    for fm in load_bills():
-        years = fm.get("biennium_fiscal_years") or []
-        coverage = biennium_coverage(years)[2]
-        if coverage == "none":
-            out_of_range += 1
-            continue
-        partial_n += coverage == "partial"
-        org = resolve_agency(fm.get("appropriated_to") or "", by_name)
-        if not org:
-            unresolved += 1
-            unresolved_names.append((fm["id"], (fm.get("appropriated_to") or "")[:48]))
-            continue
+    plan = plan_joins(load_bills(), by_name)
+    kept = set()
+    for fm, org in plan["joins"]:
         doc_id, text = build(fm, org, con, today, cw)
         (OUT / f"{doc_id}.md").write_text(text)
-        written += 1
+        kept.add(doc_id)
+    removed = prune_stale(OUT, kept)
+    partial_n = sum(biennium_coverage(fm["biennium_fiscal_years"])[2] == "partial"
+                    for fm, _ in plan["joins"])
 
-    print(f"{written} join document(s) -> {OUT.relative_to(ROOT)}/")
-    print(f"  {out_of_range} appropriation(s) fall outside the mirror's {mirror_span()} "
-          f"range and CANNOT be joined")
-    print(f"  {partial_n} appropriation(s) cover only part of their biennium in the mirror "
-          f"(joined, marked biennium_coverage: partial; includes any that went unresolved "
-          f"below)")
-    print(f"  {unresolved} overlap the mirror but name an agency that does not resolve "
-          f"exactly:")
-    for i, n in unresolved_names:
-        print(f"    {i}: {n!r}")
+    print(f"{len(plan['joins'])} join document(s) -> {OUT.relative_to(ROOT)}/")
+    print(f"  {len(removed)} stale join document(s) removed (no longer produced)")
+    print(f"  {len(plan['out_of_range'])} appropriation(s) fall outside the mirror's "
+          f"{mirror_span()} range and CANNOT be joined")
+    print(f"  {len(plan['never_enrolled'])} appropriation(s) never enrolled (versions listed, "
+          f"none Enrolled): no join, listed in _meta/unresolved-agencies.md")
+    print(f"  {len(plan['unknown'])} appropriation(s) of unknown enrollment (no version "
+          f"list): no join")
+    print(f"  {partial_n} joined appropriation(s) cover only part of their biennium in the "
+          f"mirror (marked biennium_coverage: partial)")
+    print(f"  {len(plan['unresolved'])} enrolled appropriation(s) overlap the mirror but "
+          f"name an agency that does not resolve exactly:")
+    for fm in plan["unresolved"]:
+        print(f"    {fm['id']}: {(fm.get('appropriated_to') or '')[:48]!r}")
     print("\nEvery join is human_reviewed: false, and links an entity and a period — "
           "never dollars to dollars.")
     return 0

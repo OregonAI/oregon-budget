@@ -221,6 +221,20 @@ def test_unreviewed_appropriations_are_flagged_not_served_as_fact(config):
     assert r["authoritative_text"] == "measure-2025r1-hb2408"
 
 
+def test_get_document_returns_the_enrolled_field_and_a_never_enrolled_warning(config):
+    """oregon-budget#84. The document body carries the banner, but a tool consumer reads the
+    structured block, so the field and the plain statement ride in `review_status` too."""
+    fw = CorpusFramework(config)
+    r = fw.get_document("appropriations-2025r1-hb2408")["review_status"]
+    assert r["enrolled"] is False
+    assert r["bill_text_versions_available"] == ["Introduced"]
+    assert "never enrolled" in r["warning"].lower()
+    assert "enacted" not in r["warning"].lower() and "signed" not in r["warning"].lower()
+    ok = fw.get_document("appropriations-2025r1-hb5002")["review_status"]
+    assert ok["enrolled"] is True
+    assert "never enrolled" not in ok["warning"].lower()
+
+
 def test_mirrored_documents_carry_no_review_block(config):
     """The flag must mean something. Attaching it to everything would make it noise."""
     assert "review_status" not in CorpusFramework(config).get_document(DOC)
@@ -233,9 +247,10 @@ def test_join_lookup_resolves_both_directions(config):
     the document side is what the pre-1.6.0 get_document workaround could already do; the
     dataset_key direction is the half that needed a real tool."""
     mcp = build_server(config)
-    a = call(mcp, "join_lookup", document_id="appropriations-2024r1-hb4105")
-    assert a["found"] and a["joins"][0]["agency_code"] == "443"
-    b = call(mcp, "join_lookup", dataset_key="agency=443;fiscal_year=2024")
+    # Was hb4105 / agency 443; HB 4105 never got past Introduced, so #84 retired its join.
+    a = call(mcp, "join_lookup", document_id="appropriations-2024r1-hb5204")
+    assert a["found"] and a["joins"][0]["agency_code"] == "525"
+    b = call(mcp, "join_lookup", dataset_key="agency=525;fiscal_year=2024")
     assert b["found"] and b["join_documents"] >= 1
 
 
@@ -250,11 +265,34 @@ def test_no_join_is_not_no_relationship(config):
     assert r["searched"] == "appropriations-2025r1-hb5006"
 
 
+def test_a_never_enrolled_bill_has_no_join_and_the_tool_says_why(config):
+    """oregon-budget#84. A bill whose mirrored text never got past Introduced gets no join,
+    and `found: false` must not read as "nothing is known": the response names the reason
+    and carries the field, whether asked by appropriation id or by the legislature's
+    measure id."""
+    for doc in ("appropriations-2025r1-hb2408", "measure-2025r1-hb2408"):
+        r = call(build_server(config), "join_lookup", document_id=doc)
+        assert r["found"] is False, doc
+        assert r["enrolled"] is False
+        assert r["bill_text_versions_available"] == ["Introduced"]
+        assert "never enrolled" in r["note"].lower()
+        assert "enacted" not in r["note"].lower() and "signed" not in r["note"].lower()
+
+
+def test_a_join_response_says_its_bill_is_enrolled(config):
+    r = call(build_server(config), "join_lookup",
+             document_id="appropriations-2025r1-hb5002")
+    assert r["found"] is True
+    assert r["joins"][0]["bill_enrolled"] is True
+
+
 def test_a_partial_biennium_join_says_so_in_the_tool_response(config):
     """2025-27 has FY2026 actuals and no FY2027. The tool must hand a caller the field AND
     a warning, so a full-biennium appropriation is not read beside half a biennium."""
+    # Was hb2408; that bill never got past Introduced, so #84 retired its join. hb5002 is
+    # enrolled and also 2025-27.
     r = call(build_server(config), "join_lookup",
-             document_id="appropriations-2025r1-hb2408")
+             document_id="appropriations-2025r1-hb5002")
     assert r["found"] is True
     j = r["joins"][0]
     assert j["biennium_coverage"] == "partial"
@@ -265,7 +303,7 @@ def test_a_partial_biennium_join_says_so_in_the_tool_response(config):
 
 def test_a_full_biennium_join_is_not_flagged_partial(config):
     r = call(build_server(config), "join_lookup",
-             document_id="appropriations-2024r1-hb4105")
+             document_id="appropriations-2024r1-hb5204")
     assert r["joins"][0]["biennium_coverage"] == "full"
     assert "PARTIAL BIENNIUM" not in r["warning"]
 
@@ -274,7 +312,7 @@ def test_joins_never_claim_dollars_account_for_dollars(config):
     """The corpus's central fabrication risk. An agency's total spending does not account
     for any one appropriation, and the response must say so unprompted."""
     r = call(build_server(config), "join_lookup",
-             document_id="appropriations-2024r1-hb4105")
+             document_id="appropriations-2024r1-hb5204")
     assert "never dollars with dollars" in r["warning"]
     assert all(j["human_reviewed"] is False for j in r["joins"])
 
@@ -283,5 +321,5 @@ def test_every_join_records_the_biennium_assumption(config):
     """Mapping a biennium onto fiscal years is the single most likely source of a
     plausible wrong number, so it travels with the join rather than living in a script."""
     r = call(build_server(config), "join_lookup",
-             document_id="appropriations-2024r1-hb4105")
+             document_id="appropriations-2024r1-hb5204")
     assert "fiscal year runs 1 July" in r["joins"][0]["biennium_to_fiscal_year_assumption"]

@@ -658,7 +658,9 @@ def test_documents_by_agency_floor_for_deq_now_includes_its_spending():
     documents and 8 expenditure documents, both now carrying the slug, so the floor
     documents_by_agency answers from this corpus's committed files is 21 (20 until FY2026 was
     mirrored on 2026-12-02). 23 since the 2025-27 joins landed (#82): DEQ has two 2025-27
-    appropriations, so two new join documents."""
+    appropriations, so two new join documents. 13 since joins were limited to bills with an
+    Enrolled version (#84): 10 of DEQ's 15 joins rested on bills that never got past
+    Introduced and were retired, leaving 5 join documents plus the 8 expenditure documents."""
     import yaml as _yaml
     matches = []
     for root in ("joins", "expenditures"):
@@ -666,4 +668,4 @@ def test_documents_by_agency_floor_for_deq_now_includes_its_spending():
             fm = _yaml.safe_load(p.read_text().split("---\n", 2)[1])
             if fm.get("agency_registry_slug") == "department-of-environmental-quality":
                 matches.append(fm["id"])
-    assert len(matches) == 23, (len(matches), matches)
+    assert len(matches) == 13, (len(matches), matches)

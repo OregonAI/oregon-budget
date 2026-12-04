@@ -101,7 +101,10 @@ def bill(years):
     return {"id": "appropriations-test-hb0000", "citation": "Test HB 0000",
             "source_url": "https://example.invalid/x", "biennium_fiscal_years": years,
             "biennium": "beginning 2025", "sibling_corpus": "oregon-legislature",
-            "sibling_document_id": "measure-test-hb0000"}
+            "sibling_document_id": "measure-test-hb0000",
+            # #84: a join rests only on a bill with an Enrolled version; these tests are
+            # about coverage, so the fixture bill is an enrolled one.
+            "enrolled": True}
 
 
 ORG = {"das_agency_number": "107", "slug": "test-agency", "name": "Test Agency"}
@@ -260,7 +263,8 @@ def test_unresolved_report_derives_its_window_from_the_mirror(tmp_path, monkeypa
     bills.mkdir()
     (tmp_path / "_meta").mkdir()
     fm = {"id": "appropriations-test-hb0001", "appropriated_to": "Nowhere Board",
-          "biennium_fiscal_years": [2026, 2027]}          # half mirrored -> must be listed
+          "biennium_fiscal_years": [2026, 2027],          # half mirrored -> must be listed
+          "enrolled": True}                               # #84: only enrolled bills are listed here
     (bills / "appropriations-test-hb0001.md").write_text("---\n" + yaml.safe_dump(fm) + "---\n")
     reg = tmp_path / "agencies.yml"
     reg.write_text(yaml.safe_dump({"organizations": [

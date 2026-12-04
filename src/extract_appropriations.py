@@ -131,6 +131,22 @@ BIENNIUM = re.compile(r"biennium\s+(beginning|ending)\s+\w+\s+\d{1,2},\s*(\d{4})
 BLANK_AMOUNT = re.compile(r"the\s+amount\s+of\s+\$\s*(?![\d])")
 
 
+def enrollment(versions) -> bool | None:
+    """Did the bill get an Enrolled text version? True / False / None (unknown).
+
+    Read from the sibling measure document's `bill_text_versions_available`. "Enrolled"
+    means the bill passed both chambers; the mirror records which TEXT VERSIONS exist, not
+    the Governor's action, so this never says "enacted" or "signed" (oregon-budget#84).
+
+    None -- no version list at all -- is NOT False. A bill we know nothing about is not a
+    bill we know to be dead, and the corpus keeps the two states apart: neither gets a
+    join, but only the second is reported as "never enrolled".
+    """
+    if not versions:
+        return None
+    return "Enrolled" in versions
+
+
 def biennium_fiscal_years(word: str, year: str | int) -> list[int]:
     """The two Oregon fiscal years a biennium covers.
 
@@ -460,6 +476,12 @@ def build_doc(measure: dict, parsed: dict, rec: dict, sibling_sha: str, today: s
         "sibling_document_id": mid,
         "sibling_snapshot_id": measure["snapshot_id"],
         "sibling_source_sha256": sibling_sha,
+        # Whether the bill got an Enrolled text version, copied from the sibling's measure
+        # document (oregon-budget#84). true / false / null (= no version list, unknown).
+        # `--check --sibling` fails a document whose value disagrees with the sibling, and
+        # build_joins.py builds a join only where this is true.
+        "enrolled": enrollment(measure.get("versions")),
+        "bill_text_versions_available": measure.get("versions"),
         "extraction_status": rec["status"],
         "appropriated_to": parsed["appropriated_to"],
         "fund": parsed["fund"],
@@ -478,15 +500,46 @@ def build_doc(measure: dict, parsed: dict, rec: dict, sibling_sha: str, today: s
     L.append("> a person. It is not the text of any bill and must not be quoted as an")
     L.append(f"> appropriation. The authoritative text is `{measure['source_url']}`.")
     L.append("")
+    enrolled = fm["enrolled"]
+    versions = ", ".join(measure.get("versions") or []) or "none listed"
+    if enrolled is False:
+        L.append(f"> **NEVER ENROLLED — INTRODUCED VERSION ONLY.** The legislature mirror "
+                 f"lists these text versions for this measure: {versions}. No Enrolled "
+                 f"version exists in the mirror, so no join to agency spending is built "
+                 f"for it. \"Enrolled\" means a bill passed both chambers; the mirror "
+                 f"records which text versions exist, not what the Governor did.")
+        L.append("")
+    elif enrolled is None:
+        L.append("> **ENROLLED STATUS UNKNOWN.** The legislature mirror gives no list of "
+                 "text versions for this measure, so whether an Enrolled version exists "
+                 "is not known here. No join to agency spending is built for it.")
+        L.append("")
     L.append(f"# Appropriations in {measure['citation']}")
     L.append("")
     L.append("## At a glance")
     L.append("")
-    L.append(f"{measure['title']}")
+    if enrolled is True:
+        L.append(f"{measure['title']}")
+    elif enrolled is False:
+        L.append(f"No Enrolled version exists in the legislature mirror for this measure "
+                 f"(versions listed: {versions}). The figures on this page are what the "
+                 f"Introduced text would have appropriated had it been enrolled as "
+                 f"introduced; nothing here says it passed.")
+        L.append("")
+        L.append(f"The measure's title as mirrored: \u201c{measure['title']}\u201d")
+    else:
+        L.append(f"Whether an Enrolled version of this measure exists is not known: the "
+                 f"legislature mirror gives no version list. The figures on this page are "
+                 f"read from the text version the mirror captured and are not a statement "
+                 f"that the bill passed.")
+        L.append("")
+        L.append(f"The measure's title as mirrored: \u201c{measure['title']}\u201d")
     L.append("")
     bits = []
     if parsed["appropriated_to"]:
-        bits.append(f"appropriated to **{parsed['appropriated_to']}**")
+        bits.append(f"appropriated to **{parsed['appropriated_to']}**" if enrolled is True
+                    else f"recipient parsed from the captured text: "
+                         f"**{parsed['appropriated_to']}**")
     if parsed["fund"]:
         bits.append(f"out of the **{parsed['fund']}**")
     if parsed["biennium"]:
@@ -580,11 +633,37 @@ def load_measures(sibling: Path, session: str) -> list[dict]:
         out.append({"id": fm["id"], "citation": fm["citation"], "title": fm.get("title", ""),
                     "source_url": fm.get("source_url", ""),
                     "snapshot_id": fm.get("snapshot_id"), "session": session,
+                "versions": fm.get("bill_text_versions_available"),
                     "sha256": fm.get("source_sha256", "")})
     return out
 
 
 QUOTE_CELL = re.compile(r"^\|.*?\|\s*\$[\d,]+\s*\|(.+)\|\s*$|^\|\s*\$[\d,]+\s*\|(.+)\|\s*$")
+
+
+def enrollment_problem(fm: dict, sibling: Path) -> str | None:
+    """Does this document's `enrolled` (and the version list it was read from) still match
+    the sibling's measure document? None when it does.
+
+    build_joins.py trusts the document's `enrolled` -- it runs offline, with no sibling --
+    so this is the check that keeps that trust honest (oregon-budget#84). A document saying
+    "never enrolled" for a bill that has since gained an Enrolled version would leave a real
+    bill without its join; the opposite would keep a join on a bill that never passed.
+    """
+    session = fm["id"].split("-")[1].upper()
+    mp = sibling / "measures" / session / f"{fm.get('sibling_document_id')}.md"
+    if not mp.is_file():
+        return (f"sibling measure document {mp.relative_to(sibling)} is gone, so `enrolled: "
+                f"{fm.get('enrolled')}` cannot be confirmed")
+    versions = yaml.safe_load(mp.read_text().split("---\n", 2)[1]).get(
+        "bill_text_versions_available")
+    if fm.get("enrolled") is not enrollment(versions):
+        return (f"`enrolled: {fm.get('enrolled')}` but the sibling's "
+                f"bill_text_versions_available is {versions} (enrolled: {enrollment(versions)})")
+    if fm.get("bill_text_versions_available") != versions:
+        return (f"bill_text_versions_available {fm.get('bill_text_versions_available')} "
+                f"differs from the sibling's {versions}")
+    return None
 
 
 def check(sibling: Path) -> int:
@@ -619,6 +698,10 @@ def check(sibling: Path) -> int:
             bad += 1
             continue
         checked += 1
+        problem = enrollment_problem(fm, sibling)
+        if problem:
+            print(f"  FAIL {p.name}: {problem}")
+            bad += 1
         if hashlib.sha256(snap.read_bytes()).hexdigest() != fm.get("sibling_source_sha256"):
             print(f"  DRIFT {p.name}: the sibling's snapshot has changed since extraction — "
                   f"re-run the extractor; the quotations below may describe text that no "
@@ -645,7 +728,8 @@ def check(sibling: Path) -> int:
           f"{sibling.name}")
     if drifted:
         print(f"  {drifted} document(s) reference a snapshot that has since changed")
-    print("every quotation traces to the sibling's committed bytes" if not bad
+    print("every quotation traces to the sibling's committed bytes, and every `enrolled` "
+          "agrees with the sibling's version list" if not bad
           else f"  {bad} problem(s)")
     return 1 if (bad or drifted) else 0
 
