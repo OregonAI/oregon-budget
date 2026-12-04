@@ -110,8 +110,10 @@ AMENDS_PRIOR = re.compile(r"chapter\s+\d+,\s+Oregon\s+Laws\s+\d{4},\s+is\s+amend
 # an item number and a capital "To" stand between "appropriated" and every recipient, and
 # there are SEVERAL recipients — a shape the single appropriated_to field cannot represent
 # without attributing the whole bill to one of them. Recipients are captured as a list and
-# reported; per-recipient joins are deliberately NOT built until the join model can carry
-# them (a wrong single join is worse than an honest none). The terminator is a colon OR a
+# reported; ITEMIZED recipients get no per-recipient join (the list does not say which
+# amount is whose, and a wrong single join is worse than an honest none). Recipients named
+# in separate "there is appropriated to the X" sentences are another shape and DO each get
+# one (`recipients_by_section`, oregon-budget#85). The terminator is a colon OR a
 # comma: HB 2983's own two recipients split one each way ("To the Housing and Community
 # Services Department:" / "To the Department of Land Conservation and Development, the
 # amount of").

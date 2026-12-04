@@ -45,6 +45,24 @@ Repo-curation dates only — official effective dates live in frontmatter.
   body was renamed or is "now" something: no mirrored source in this corpus says so. New
   frontmatter: `agency_registry_name`, `bill_recipients[].registry_match`.
 
+- 2026-12-03 — **A part-year fiscal year in the mirror cannot make a biennium read as whole
+  (#87).** `mirrored_years` now counts only COMPLETE years: a year whose file was fetched
+  at least 90 days after it closed (`YEAR_CLOSE_MARGIN_DAYS`, a judgement, not a measured fact),
+  or one the manifest marks `complete`. A year with no fetch date and no flag is not assumed
+  complete. Today FY2019-FY2026 are all complete (FY2026 was fetched 155 days after it closed),
+  so no join changes; had the dataset carried FY2027 rows on a refresh before June 2027 plus the
+  margin, the 79 2025-27 joins would have lost the PARTIAL BIENNIUM banner. Now they keep it,
+  the part-year rows are not counted, and `fiscal_years_in_progress: [2027]` and the banner name
+  the year. Smaller items from the same issue: a missing or malformed manifest exits with a
+  message naming the file (it raised a raw `FileNotFoundError`/`KeyError` at import); a gap in
+  the manifest reads "FY2019–FY2022, FY2024–FY2026" instead of one continuous span; the
+  coverage fields are typed by `--check` (`extra_schema_checks` cannot do it: it parses the
+  whole `.md` as YAML and frontmatter is not a YAML document); the `joins:` key for a year with
+  no rows is gone (see #85 above); `join_lookup` on an enrolled bill that can never be joined
+  (2017R1 SB 5508) is now tested; stale counts in `_meta/source-manifest.yml`,
+  `_meta/corpus.yml` and `ci.yml` re-measured (758,789 rows, FY2019-FY2026, 624 agency-year
+  documents, 6,096 quoted lines). The ingest does not write `complete` yet.
+
 ### Changed
 - 2026-12-03 — **ERF registry pin bumped 34930fcd → 6f139e5d, joins regenerated (#86).** The
   registry now resolves the current names of DAS 588, 260, 258 and 404 (executive-regulatory-

@@ -202,7 +202,7 @@ def register(mcp, framework):
             # "No mapping recorded" is NOT "no relationship exists". Of 740
             # appropriations, 469 have no Enrolled document on file and are never joined (that case
             # is answered above, with its reason), 2 enrolled ones fall outside the mirrored
-            # fiscal years, and 9 more name no agency that resolves (2026-12-03;
+            # fiscal years, and 2 more name no recipient that resolves (2026-12-03;
             # `build_joins.py --unresolved-report` has the live list). A caller must be able to tell that
             # from a missing document.
             return framework.with_envelope(

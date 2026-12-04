@@ -19,10 +19,10 @@ content_roots:                       # where document files live (document/hybri
                                      # jurisdiction-wide root: one doc_type for the
                                      # whole directory —
   # Expenditure summaries: one document per agency per fiscal year. The source data is
-  # 668,906 vendor-level rows; that is a database, not a corpus. 82 agencies x 7 fiscal
-  # years bounds this at 574, but only 544 of those pairs exist — 30 agency-years have no
+  # 758,789 vendor-level rows; that is a database, not a corpus. 82 agencies x 8 fiscal
+  # years bounds this at 656, but only 624 of those pairs exist — 32 agency-years have no
   # spending at all, and emitting documents for them would fabricate years that never
-  # happened. 544 is both a shape the platform can index and the grain the question is
+  # happened. 624 is both a shape the platform can index and the grain the question is
   # actually asked at ("what did DAS spend in 2024").
   - path: "expenditures"
     doc_type: dataset_doc
@@ -152,7 +152,7 @@ api:
   domain: data.oregon.gov
   app_token_env: SOCRATA_APP_TOKEN   # optional; raises the anonymous throttle ceiling
   datasets:
-    expenditures: y9g9-xsxs          # 668,906 rows, FY2019-2025, vendor-level
+    expenditures: y9g9-xsxs          # 758,789 rows, FY2019-2026, vendor-level
     budgeted_revenue: mwsa-rpk9      # 80 rows, department-level
     lottery_expenditures: anxj-teqh  # 5,702 rows
   measured:

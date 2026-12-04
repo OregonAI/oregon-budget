@@ -23,7 +23,10 @@ import build_joins                                              # noqa: E402
 
 def write_manifest(tmp_path, years):
     m = tmp_path / "manifest.json"
-    m.write_text(json.dumps({"files": [{"fiscal_year": str(y), "file": f"expenditures-{y}.parquet"}
+    # `mirrored_at` far after every year closed: a year counts only when it is complete
+    # (#87; tests/test_part_year_mirror.py is about the part-year case).
+    m.write_text(json.dumps({"files": [{"fiscal_year": str(y), "file": f"expenditures-{y}.parquet",
+                                        "mirrored_at": "2030-01-01T00:00:00Z"}
                                        for y in years]}))
     return m
 

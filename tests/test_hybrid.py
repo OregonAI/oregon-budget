@@ -383,3 +383,13 @@ def test_join_lookup_returns_one_join_per_recipient_with_the_bills_own_wording(c
     assert das["bill_recipients"][0]["stated_amounts"] == [500000]
     assert das["bill_recipient_count"] == 2
     assert das["agency_registry_name"]
+
+
+def test_an_enrolled_appropriation_outside_the_mirror_is_not_called_unrelated(config):
+    """2017R1 SB 5508 has an Enrolled document, but its biennium (FY2016-17) is before the
+    mirror and the text names no recipient, so no join can ever be built for it. The tool must
+    say 'no join recorded', never 'no relationship'. (oregon-budget#87: no tool test covered
+    an appropriation that can never be joined.)"""
+    r = call(build_server(config), "join_lookup", document_id="appropriations-2017r1-sb5508")
+    assert r["found"] is False and r["join_documents"] == 0
+    assert "not evidence no relationship exists" in r["note"]

@@ -98,7 +98,10 @@ such document opens with a **PARTIAL BIENNIUM** banner and carries `biennium_cov
 carry none of the three, and no partial join offers a spent-to-appropriated ratio. A tool
 that sets an appropriation beside a join's spending must read `biennium_coverage` first,
 or it compares a full biennium with half of one. `join_lookup` returns the field and a
-warning.
+warning. A fiscal year counts as held only when it is complete (its file was fetched at least 90
+days after the year closed, or the manifest says so): if the dataset carries part of FY2027
+before it closes, the 2025–27 joins stay partial and name FY2027 as in progress
+(`fiscal_years_in_progress`) instead of reading as whole.
 
 Mapping a biennium onto fiscal years is the single most likely source of a plausible wrong
 number, so the assumption travels **on every join document** rather than living in a

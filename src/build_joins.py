@@ -75,6 +75,12 @@ what keeps the 286 other documents free of them. `--check` re-derives the covera
 the bill and the manifest and fails a join that is partial and does not say so, or says so
 and is not. No document, here or in the MCP tool, offers a spent-to-appropriated ratio.
 
+A YEAR IN PROGRESS IS NOT A YEAR HELD (oregon-budget#87). `mirrored_years` counts a fiscal
+year only when its file was fetched at least YEAR_CLOSE_MARGIN_DAYS after the year closed (or
+the manifest says `complete: true`). If the dataset ever carries part of FY2027 before it
+closes, the 2025-27 joins stay PARTIAL: the part-year rows are not counted, and the banner and
+`fiscal_years_in_progress` say which year is in progress. `--check` fails a join that does not.
+
 Do not trust these numbers over the live ones: `python3 src/build_joins.py --check` prints
 the join count and `--unresolved-report` the rest. They are here so the denominator is
 stated next to the claim, not so the claim outlives the data.
@@ -153,8 +159,58 @@ def pinned_registry_ref(path: Path = ERF_REGISTRY_PIN) -> str:
 MANIFEST = ROOT / "data" / "expenditures" / "manifest.json"
 
 
+# A fiscal year ends 30 June of the year it is named for. The mirror's file for it counts as
+# COMPLETE only when it was fetched at least this long after that (oregon-budget#87): the
+# agencies keep posting to a year after it closes, and the dataset may carry a year in
+# progress. 90 days is a conservative judgement, not a measured fact -- the dataset does not
+# say when a year is final, and FY2026 was mirrored 155 days after it closed. A manifest
+# entry may say `complete: true|false` itself, which beats this inference.
+YEAR_CLOSE_MARGIN_DAYS = 90
+
+
+def _read_manifest(path: Path) -> list[tuple[int, dict]]:
+    """[(fiscal year, manifest entry)], or exit with a message that names the file."""
+    import json
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except FileNotFoundError:
+        sys.exit(f"{path} is missing -- run src/ingest_expenditures.py to mirror the "
+                 f"expenditure data. Refusing to build joins without knowing which fiscal "
+                 f"years the mirror holds.")
+    except (ValueError, UnicodeDecodeError) as e:
+        sys.exit(f"{path} is not valid JSON ({e}) -- re-run src/ingest_expenditures.py")
+    try:
+        return [(int(f["fiscal_year"]), f) for f in data["files"]]
+    except (KeyError, TypeError, ValueError):
+        sys.exit(f"{path} is malformed: expected {{\"files\": [{{\"fiscal_year\": ..., ...}}]}} "
+                 f"as src/ingest_expenditures.py writes it -- re-run it")
+
+
+def _is_complete(entry: dict, top_mirrored_at: str | None) -> bool:
+    """Is this year's file known to hold a CLOSED year? Unknown is not complete: counting a
+    year no one can vouch for is the defect this exists to prevent."""
+    from datetime import date, timedelta
+    if isinstance(entry.get("complete"), bool):
+        return entry["complete"]
+    fetched = entry.get("mirrored_at") or top_mirrored_at
+    try:
+        fetched_on = datetime.fromisoformat(str(fetched).replace("Z", "+00:00")).date()
+    except ValueError:
+        return False
+    closes = date(int(entry["fiscal_year"]), 6, 30) + timedelta(days=YEAR_CLOSE_MARGIN_DAYS)
+    return fetched_on >= closes
+
+
+def _year_states(path: Path) -> tuple[frozenset[int], frozenset[int]]:
+    import json
+    entries = _read_manifest(path)
+    top = json.loads(path.read_text(encoding="utf-8")).get("mirrored_at")
+    done = frozenset(y for y, e in entries if _is_complete(e, top))
+    return done, frozenset(y for y, _ in entries) - done
+
+
 def mirrored_years(manifest: Path | None = None) -> frozenset[int]:
-    """The fiscal years the expenditure mirror actually holds, read from its manifest.
+    """The COMPLETE fiscal years the expenditure mirror holds, read from its manifest.
 
     This used to be `set(range(2019, 2026))`, a literal that had to be edited by hand every
     time a year was mirrored -- and was not, for FY2026, so the 2025-27 appropriations sat
@@ -162,27 +218,42 @@ def mirrored_years(manifest: Path | None = None) -> frozenset[int]:
     The manifest is written by ingest_expenditures.py from the files it wrote, so the window
     cannot disagree with the data.
 
-    Raises rather than returning an empty set: an empty window would quietly join nothing
-    and report every appropriation as outside the mirror."""
-    import json
+    A year the mirror holds only part of (fetched before it closed) is NOT in this set
+    (oregon-budget#87): it would have turned the PARTIAL BIENNIUM banner off for a biennium
+    whose second year is in progress. See `in_progress_years`.
+
+    Exits with a message, not a traceback, when the manifest is missing or malformed, and
+    rather than returning an empty set: an empty window would quietly join nothing and
+    report every appropriation as outside the mirror."""
     path = manifest or MANIFEST
-    years = frozenset(int(f["fiscal_year"])
-                      for f in json.loads(path.read_text(encoding="utf-8"))["files"])
+    years, _ = _year_states(path)
     if not years:
-        sys.exit(f"{path} lists no fiscal years -- refusing to build joins against an "
-                 f"empty mirror")
+        sys.exit(f"{path} lists no complete fiscal years -- refusing to build joins "
+                 f"against an empty mirror")
     return years
 
 
+def in_progress_years(manifest: Path | None = None) -> frozenset[int]:
+    """Fiscal years the manifest lists that are not (known to be) complete (#87)."""
+    return _year_states(manifest or MANIFEST)[1]
+
+
 MIRROR_YEARS = mirrored_years()
+MIRROR_IN_PROGRESS = in_progress_years()
 MAINTAINER = "@dzinck"
 DISCLAIMER = "NON-AUTHORITATIVE"
 
 
 def fy_span(years) -> str:
-    """'FY2024–FY2025', or 'FY2026' for a single year."""
+    """'FY2024–FY2025', 'FY2026', or runs joined by commas when the years have a gap:
+    'FY2019–FY2022, FY2024–FY2026' (a mirror missing FY2023 must not read as continuous)."""
     years = sorted(years)
-    return f"FY{years[0]}" if len(years) == 1 else f"FY{years[0]}–FY{years[-1]}"
+    runs, start = [], years[0]
+    for prev, y in zip(years, years[1:] + [None]):
+        if y is None or y != prev + 1:
+            runs.append(f"FY{start}" if start == prev else f"FY{start}–FY{prev}")
+            start = y
+    return ", ".join(runs)
 
 
 def mirror_span(mirror=None) -> str:
@@ -589,7 +660,7 @@ def stated_for_recipients(recs: list[dict], bill_id: str) -> list[str]:
 
 
 def build(fm: dict, org: dict, con, today: str, cw: dict,
-          mirror=None) -> tuple[str, str]:
+          mirror=None, in_progress=None) -> tuple[str, str]:
     code = org["das_agency_number"]
     basis, basis_key = basis_provenance(code, cw)
     years, not_mirrored, coverage = biennium_coverage(fm["biennium_fiscal_years"], mirror)
@@ -597,6 +668,9 @@ def build(fm: dict, org: dict, con, today: str, cw: dict,
         raise ValueError(f"{fm['id']}: no fiscal year of its biennium "
                          f"{fm['biennium_fiscal_years']} is in the mirror; nothing to join")
     partial = coverage == "partial"
+    # Of the years the mirror does not count, the ones it holds PART of (oregon-budget#87).
+    in_prog = sorted(y for y in not_mirrored
+                     if y in (MIRROR_IN_PROGRESS if in_progress is None else in_progress))
     # The recipient(s) the bill itself names that resolved to this body; a document built
     # without plan_recipients (a test, an older caller) has the one `appropriated_to`.
     recipients = fm.get("_join_recipients") or [
@@ -670,7 +744,9 @@ def build(fm: dict, org: dict, con, today: str, cw: dict,
         # `biennium_coverage` first -- see the banner and "At a glance" in the body.
         **({"biennium_coverage": "partial",
             "biennium_fiscal_years": list(fm["biennium_fiscal_years"]),
-            "fiscal_years_not_mirrored": not_mirrored} if partial else {}),
+            "fiscal_years_not_mirrored": not_mirrored,
+            **({"fiscal_years_in_progress": in_prog} if in_prog else {})}
+           if partial else {}),
         # The mapping that makes this join possible, recorded ON the join rather than
         # applied silently. A reader who rejects it can discard this document.
         "biennium_to_fiscal_year_assumption": (
@@ -686,9 +762,13 @@ def build(fm: dict, org: dict, con, today: str, cw: dict,
     L.append("> appropriation — see below. Neither side has been checked by a person.")
     if partial:
         L.append("")
+        absent = [y for y in not_mirrored if y not in in_prog]
+        held = (f"The spending mirror holds {cspan}"
+                + (f", has only part of {fy_span(in_prog)} (a year IN PROGRESS, not counted "
+                   f"here)" if in_prog else "")
+                + (f" and holds nothing for {fy_span(absent)}" if absent else ""))
         L.append(f"> **PARTIAL BIENNIUM — {cspan} ONLY.** The appropriation is for the "
-                 f"biennium {bspan}. The spending mirror holds {cspan} and holds nothing "
-                 f"for {fy_span(not_mirrored)}, so every spending figure below covers "
+                 f"biennium {bspan}. {held}, so every spending figure below covers "
                  f"part of the biennium. It is not a full-biennium total, and it must not "
                  f"be set against the appropriation as a share or a percentage spent.")
     L.append("")
@@ -716,7 +796,12 @@ def build(fm: dict, org: dict, con, today: str, cw: dict,
     if partial:
         L.append(f"**The spending mirror holds {cspan} only** — {len(years)} of the "
                  f"biennium's {len(fm['biennium_fiscal_years'])} fiscal years. "
-                 f"{fy_span(not_mirrored)} is not in the mirror.")
+                 + (f"{fy_span(not_mirrored)} is not counted: the mirror holds only part of "
+                    f"{fy_span(in_prog)}, a year in progress." if in_prog and
+                    set(in_prog) == set(not_mirrored)
+                    else f"{fy_span(not_mirrored)} is not in the mirror."
+                    + (f" (Part of {fy_span(in_prog)}, a year in progress, is held but not "
+                       f"counted.)" if in_prog else "")))
         L.append("")
     scope = f"In {cspan}" if partial else "In those fiscal years"
     if sp["total"] is not None:
@@ -796,7 +881,12 @@ def build(fm: dict, org: dict, con, today: str, cw: dict,
     return doc_id, f"---\n{yaml.safe_dump(out_fm, sort_keys=False, allow_unicode=True, width=100)}---\n\n" + "\n".join(L)
 
 
-def check_coverage(p: Path, fm: dict, mirror) -> int:
+def _is_int_list(v) -> bool:
+    return isinstance(v, list) and all(isinstance(x, int) and not isinstance(x, bool)
+                                       for x in v)
+
+
+def check_coverage(p: Path, fm: dict, mirror, in_progress=None) -> int:
     """Problems with one join's statement of how much of its biennium it covers.
 
     A join over part of a biennium must be marked partial, name the years it lacks, and say
@@ -809,7 +899,26 @@ def check_coverage(p: Path, fm: dict, mirror) -> int:
         return 0                      # the dangling reference is reported by the caller
     bill = yaml.safe_load(bill_path.read_text().split("---\n", 2)[1])
     covered, missing, kind = biennium_coverage(bill.get("biennium_fiscal_years"), mirror)
+    in_prog = sorted(y for y in missing
+                     if y in (MIRROR_IN_PROGRESS if in_progress is None else in_progress))
     bad = 0
+    # The coverage fields are typed HERE: `extra_schema_checks` cannot do it (it parses the
+    # whole .md as YAML, and a frontmatter document is not one). A string "2026" in
+    # `biennium_fiscal_years` would otherwise slip past every comparison below.
+    for key in ("fiscal_years", "biennium_fiscal_years", "fiscal_years_not_mirrored",
+                "fiscal_years_in_progress"):
+        if key in fm and not _is_int_list(fm[key]):
+            print(f"  FAIL {p.name}: {key} must be a list of integers, got {fm[key]!r}")
+            bad += 1
+    if "biennium_coverage" in fm and fm["biennium_coverage"] != "partial":
+        print(f"  FAIL {p.name}: biennium_coverage must be 'partial' or absent, got "
+              f"{fm['biennium_coverage']!r}")
+        bad += 1
+    if list(fm.get("fiscal_years_in_progress") or []) != (in_prog if kind == "partial" else []):
+        print(f"  FAIL {p.name}: fiscal_years_in_progress {fm.get('fiscal_years_in_progress')} "
+              f"is not the year(s) the manifest holds only part of ({in_prog}) -- a join "
+              f"must say a missing year is in progress, and only when it is")
+        bad += 1
     if list(fm.get("fiscal_years") or []) != covered:
         print(f"  FAIL {p.name}: fiscal_years {fm.get('fiscal_years')} is not the part of "
               f"its biennium the mirror holds ({covered})")
@@ -862,7 +971,7 @@ def check(con) -> int:
         print("no join documents", file=sys.stderr)
         return 1
     bad = entries = 0
-    mirror = mirrored_years()
+    mirror, in_progress = mirrored_years(), in_progress_years()
     for p in files:
         fm = yaml.safe_load(p.read_text().split("---\n", 2)[1])
         for j in fm.get("joins") or []:
@@ -884,7 +993,7 @@ def check(con) -> int:
             if fm.get(ref) and fm[ref] not in docs:
                 print(f"  FAIL {p.name}: {ref} {fm[ref]!r} resolves nowhere")
                 bad += 1
-        bad += check_coverage(p, fm, mirror)
+        bad += check_coverage(p, fm, mirror, in_progress)
         bad += check_enrolled(p, fm)
     print(f"\n{len(files)} join document(s), {entries} join entries checked")
     print("every document_id resolves and every key matches rows" if not bad
