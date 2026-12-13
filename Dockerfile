@@ -31,6 +31,7 @@
 # pyarrow and duckdb are the mirror/analysis stack and would add ~60 MB of wheels that no
 # request touches. The committed data/ Parquet is still in the image because it is in the
 # repo and git must stay clean — it just is not read at runtime.
+
 # STAGE 1 -- THE SEMANTIC INDEX (oregon-budget#99, corpus-toolkit#256). The vector index is
 # built HERE, from the content this image holds, so it cannot drift from it and nothing is
 # built by hand, uploaded or mounted. Only /embeddings leaves this stage: the fetched model

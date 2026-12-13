@@ -7,7 +7,7 @@ Repo-curation dates only — official effective dates live in frontmatter.
 ## [Unreleased]
 
 ### Added
-- 2026-12-13 -- **The `Dockerfile` builds the semantic (vector) index in the image build** (#99, corpus-toolkit#256).
+- 2026-12-13 — **The `Dockerfile` builds the semantic (vector) index in the image build** (#99, corpus-toolkit#256).
   Stage 1 fetches the pinned static CPU model `minishlab/potion-retrieval-32M` (`corpus-fetch-semantic-model`,
   checked against the new `_meta/semantic-model.manifest.json`) and builds the index from the documents the image
   holds (`corpus-build-semantic-index`); the serving image copies only `/embeddings`, sets `CORPUS_EMBEDDINGS_DIR`
