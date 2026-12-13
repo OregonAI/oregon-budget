@@ -34,9 +34,10 @@ credentials.json
 
 .DS_Store
 
-# The semantic vector artifact. DERIVED and REBUILDABLE from the documents beside it
-# (`python3 -m corpus_toolkit.semantic.build`), and large — a chunk-level index runs from a
-# few MB to a few hundred. It is built on a GPU host and mounted into the container at
-# runtime, never committed and never baked, the same arrangement the platform already uses
-# for executive-regulatory-frameworks.
+# A local copy of the semantic vector index (vectors.i8.npy, chunks.jsonl, meta.json), for
+# development only. The image builds its own at /embeddings, in the Dockerfile's first stage,
+# from the documents it holds; nothing is committed, mounted or built by hand. It must stay
+# ignored: a populated folder would add `?? _meta/embeddings/` to `git status --porcelain`,
+# which is half of the FTS cache key, so the index baked at image build would be judged stale
+# and rebuilt on the first request. Build one locally with `corpus-build-semantic-index`.
 _meta/embeddings/
