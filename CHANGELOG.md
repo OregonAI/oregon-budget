@@ -6,6 +6,18 @@ Repo-curation dates only — official effective dates live in frontmatter.
 
 ## [Unreleased]
 
+### Added
+- 2026-12-13 — **The `Dockerfile` builds the semantic (vector) index in the image build** (#99, corpus-toolkit#256).
+  Stage 1 fetches the pinned static CPU model `minishlab/potion-retrieval-32M` (`corpus-fetch-semantic-model`,
+  checked against the new `_meta/semantic-model.manifest.json`) and builds the index from the documents the image
+  holds (`corpus-build-semantic-index`); the serving image copies only `/embeddings`, sets `CORPUS_EMBEDDINGS_DIR`
+  and `CORPUS_SEMANTIC_DIR`, and fails the build if the index and the corpus disagree on document count. It holds
+  no model and no `model2vec`, so queries need `CORPUS_SEMANTIC_ENCODER_URL` (the shared static encoder) at run
+  time. `_meta/corpus.yml` names `semantic_backend`, `semantic_model` and `semantic_model_revision` under
+  `plugins:`. Stage 1's toolkit install is derived from `requirements.txt`, still the only pin site.
+  `tests/test_image.py` pins all of it. The GPU-built index mounted from the host is no longer how the corpus
+  is served. No document, snapshot or source file changed.
+
 ### Fixed
 - 2026-12-03 — **Second review of #85-#87 (findings 1-6, 9).** (1) A section that amends "Section N,
   chapter ___, Oregon Laws YYYY (Enrolled ... Bill N), is amended to read" (a same-session Act not
